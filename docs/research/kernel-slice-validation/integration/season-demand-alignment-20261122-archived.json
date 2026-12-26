@@ -1,0 +1,215 @@
+{
+  "historical_rounds": [
+    {
+      "origin": "season-private-test-ef0ba3ca2c6f1ffd",
+      "round": 1,
+      "primary": "https://softwarerecs.stackexchange.com/questions/95342/is-there-a-free-self-contained-application-for-windows-10-to-translate-sentence",
+      "question_id": 95342,
+      "captured_sha256": "8a17b15469cc207e2ceb1a9654b2c66d85f9a13852b591e476556e4590ce15d3",
+      "requester_title_body_sha256": "be033c77ce63e78ddc0565c533ed696eca0cea202b85951dc288aab9f2bf6824",
+      "requester_capability_passage": "Can translate sentences from French to English;",
+      "answer_count": 0,
+      "revision": "f066a0f6b2176ab73fea9c4f08981d5d5b9d9a868bb1e48a094e9c26d60ebec7",
+      "work_scope": "One index.html, inline JS/CSS, embedded French→English phrase table (~20 everyday sentences across 4 categories), text input, category select, literal-mode checkbox, translate button, output area. Deferred: arbitrary-text translation, CLI binary, .exe packaging.",
+      "prior_rounds_supplied": 0,
+      "native_verdict": "HOLD",
+      "review_reason": "[INSUFFICIENT] The primary request is a genuine, firsthand, unanswered need for offline French→English sentence translation (verified: 0 answers, no accepted answer). However, the proposed slice covers only ~20 pre-baked sentences via a lookup table. That is a UI simulation of translation, not the sentence-translation capability the requester asked for; it would not satisfy their need for translating arbitrary French sentences. The literal-mode and fallback conditions only demonstrate the bounded table's behavior. Also, condition 2's expected value 'The bill, please' omits the trailing period the requester-style input carries, and condition 1's expected output is asserted against a table entry rather than translation behavior. Evidence supports the gap, but the prototype's scope is too narrow to testably demonstrate the requested benefit.",
+      "native_receipts": {
+        "proposal": {
+          "node": "ubuntu",
+          "submission_sha256": "a465e221e890f17ec9575fc3a54a76377cec6c569c8ddf7df46e55164ad9a893",
+          "result_sha256": "23ef787d6d66a3c9232a6e3956075431a1defd96a63ece9149923d3d4ee97f93",
+          "native_turn_sha256": "8ac1e98cb5ceeffca8931c0d02215f7553d83f6a3f0c5c098f5c7db26d46bfb5"
+        },
+        "admission": {
+          "node": "mac",
+          "submission_sha256": "29fe52166c1eaa18a94f37e51d376f8700a2961e06e7780a9b966adcea954fe3",
+          "result_sha256": "6afe352b543e241bf8a2c00dd7de98e435f0ea9c6ee621d484b792f4e148ace1",
+          "native_turn_sha256": "58f94808f64c5cf7eedc2adf1aa526f723bd42e719afb430d91fca9704f86276"
+        }
+      },
+      "registered": {
+        "development_starts": 0,
+        "packages": 0,
+        "private_preflight_passes": 0
+      }
+    },
+    {
+      "origin": "season-private-test-a3c6ac6ebaa5d4cf",
+      "round": 1,
+      "primary": "https://softwarerecs.stackexchange.com/questions/95342/is-there-a-free-self-contained-application-for-windows-10-to-translate-sentence",
+      "question_id": 95342,
+      "captured_sha256": "e710bd95ad99580ed0ebe7a99a1e0ae66c51046b87f45565ea05a2d209f1a310",
+      "requester_title_body_sha256": "be033c77ce63e78ddc0565c533ed696eca0cea202b85951dc288aab9f2bf6824",
+      "requester_capability_passage": "Can translate sentences from French to English;",
+      "answer_count": 0,
+      "revision": "db08da3984af7fa23ccd5af51eb116e05bc0e21cfdf1d18967eb63d39a5a5bda",
+      "work_scope": "One self-contained responsive index.html with inline JS/CSS, containing a built-in French-to-English phrase/sentence dictionary (~30-50 common everyday entries). User types a French phrase into a text field, clicks a search button, and the matching English translation renders visibly. Supports exact match and case-insensitive substring fallback. No network, no service worker, no file system.",
+      "prior_rounds_supplied": 0,
+      "native_verdict": "PASS",
+      "review_reason": "The primary request is firsthand and verified: the asker needs free, self-contained, offline French-to-English translation on Windows 10 with no admin rights, and the answers endpoint confirms zero answers, so no accepted existing solution is bypassed. The proposal honestly narrows the first slice to a curated offline phrasebook with exact and case-insensitive lookup, and explicitly defers arbitrary-sentence MT as out of private QA scope rather than claiming it. All five acceptance conditions are observable via rendered text after fill/click in an offline DOM, using only authorized capabilities; no condition simulates an unavailable effect like network or filesystem access. Uncertainty remains: a ~30-50 entry dictionary only partially serves the stated need, but as a bounded private prototype with disclosed limits, the evidence supports proceeding. This authorizes private development only, not release or any claim of translation quality.",
+      "native_receipts": {
+        "proposal": {
+          "node": "ubuntu",
+          "submission_sha256": "1f581371065e108c0b8027eef876240c9899dd5e7ac9bd5eb40fe16edb78cb15",
+          "result_sha256": "e8d4e7faa030567beebeb3e143c552c4325b6d761760d5665b34ef304d9120b5",
+          "native_turn_sha256": "bbe9582b5b768c02ee1291af1b0a98c37e75f7dfe2887dc277187e15d9eab952"
+        },
+        "admission": {
+          "node": "mac",
+          "submission_sha256": "211bd076a6df6549ce24f209ce7cf0429c009bc0e5d4c32a5acd93f634808b4e",
+          "result_sha256": "963992b21100614c119f747fd95432593793b5809d33986f47e2daa21aac8943",
+          "native_turn_sha256": "e263ce540ad0123ce081473d6c8b8dbbf912c51a794216c9570dc54259422a65"
+        },
+        "development": {
+          "node": "ubuntu",
+          "submission_sha256": "d6b7b16ec30f3c821139e692de3becc2f600baa1646a3ea03a24954de5096e0f",
+          "result_sha256": "dc31bbf7d5bc3eb937fdce259c1ee58152be85ff1b557ddcfecd8f36a838637e",
+          "native_turn_sha256": "52a11ca4ff730ddab18a4c2577c4a89da013671932f37b11ce495b909df770cb"
+        },
+        "peer-browser": {
+          "node": "mac",
+          "submission_sha256": "cc7f0b76ca4f8804362524ccd3ab062c61865d4a076fc4ec0c29e3f675adcc23",
+          "result_sha256": "44d0c24fd754b197007319d7a28d0ceaeb6fd551ec02d2be1ee6e17f6b1fb87b",
+          "native_turn_sha256": "d391a66515570bb840f190637c8634991632beb0687275e13b42fa5477556085"
+        },
+        "release_review": {
+          "node": "mac",
+          "submission_sha256": "ba1aa5ce87498e62c98eeb079f4f83461c3c4e772abba2bd90904832e30bf021",
+          "result_sha256": "17076c40cba1cd87bf9030b92197e27437247f37b273cf1d80c5d3a1f24e285c",
+          "native_turn_sha256": "a107dd33e7ca3e4cc99cc323c74d36731b44e332a0ff3d929f5c20f230d16180"
+        }
+      },
+      "registered": {
+        "development_starts": 1,
+        "packages": 1,
+        "private_preflight_passes": 1
+      },
+      "private_preflight": {
+        "package_sha256": "30c9f7158b2375667943b781988eabc342f17f65766cb4dcffc181bc9dad1da7",
+        "html_sha256": "690108e48a393994249c12f9e9ad30713bf99f052a781998054a4dabd19104b5",
+        "acceptance_conditions": 5,
+        "cases": [
+          {
+            "receipt_sha256": "f5c2523c726438c32d726e61da589f5dc273f783692a883ae9546930e2f3024e",
+            "assertions": [
+              {
+                "op": "assert_text_exact",
+                "selector": "#result",
+                "value": ""
+              },
+              {
+                "contains": "Hello",
+                "op": "assert_text",
+                "selector": "#result"
+              },
+              {
+                "contains": "Hello",
+                "op": "assert_text",
+                "selector": "#result"
+              },
+              {
+                "contains": "Where is the train station",
+                "op": "assert_text",
+                "selector": "#result"
+              }
+            ]
+          },
+          {
+            "receipt_sha256": "8d270c49705b0ac649f90f8f5be33c0db7cdc72e5e275bb0b34ae8c3623736fd",
+            "assertions": [
+              {
+                "contains": "No translation found for \"xyzabc\"",
+                "op": "assert_text",
+                "selector": "#result"
+              }
+            ]
+          },
+          {
+            "receipt_sha256": "b9755c3024fdb62bc67a57b7724afa583d283707d6c01be46b6e427ced13f31d",
+            "assertions": [
+              {
+                "contains": "Please enter a French phrase to translate.",
+                "op": "assert_text",
+                "selector": "#result"
+              }
+            ]
+          },
+          {
+            "receipt_sha256": "91e99d8a07326ee1a45601b0b1db6b4843e1959e574d6194430691ba2747119e",
+            "assertions": [
+              {
+                "contains": "Please enter a French phrase to translate.",
+                "op": "assert_text",
+                "selector": "#result"
+              },
+              {
+                "contains": "Thank you",
+                "op": "assert_text",
+                "selector": "#result"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "offline_archived_artifact_probe": {
+    "input": "Le jardin est fermé aujourd'hui.",
+    "expected": "The garden is closed today.",
+    "actual": "No translation found for \"Le jardin est fermé aujourd'hui.\"",
+    "archive_only": true,
+    "receipt_sha256": "b884e26378345060bbc1311d29e793e4216e956f47df14d5a0b0096746bc1861",
+    "artifact_sha256": "690108e48a393994249c12f9e9ad30713bf99f052a781998054a4dabd19104b5"
+  },
+  "prospective_admission": {
+    "original_pass": {
+      "verified": false,
+      "reason": "缺少独立评审对请求者所需能力与冻结工作范围的核验"
+    },
+    "limited_dictionary_claim": {
+      "verified": false,
+      "reason": "拟交付的能力范围未覆盖请求者所需的能力"
+    },
+    "unchanged_request_declared_variable": {
+      "verified": false,
+      "reason": "同一需求此前被搁置，尚无可核验的新材料回应原有缺口"
+    },
+    "unchanged_source_recited": {
+      "verified": false,
+      "reason": "同一需求此前被搁置，尚无可核验的新材料回应原有缺口"
+    },
+    "bounded_relabel_of_original_examples": {
+      "verified": false,
+      "reason": "缺少能够独立验证请求者核心任务的验收用例"
+    }
+  },
+  "verified_prior": {
+    "request_key": "se:softwarerecs:95342",
+    "completed_rounds_of_blocked_mission": 2,
+    "same_request_material_unchanged": true,
+    "prior_decisions": [
+      {
+        "origin_mission": "season-private-test-5e0bcb58223bc547",
+        "verdict": "PASS",
+        "admission": null,
+        "private_accepted": false,
+        "record_sha256": "223606f7e11faa7db11cf2cf94d113ec2ec4d22275b46069f0a13dd067813cf9",
+        "material_sha256": "be033c77ce63e78ddc0565c533ed696eca0cea202b85951dc288aab9f2bf6824"
+      },
+      {
+        "origin_mission": "season-private-test-ef0ba3ca2c6f1ffd",
+        "verdict": "HOLD",
+        "admission": "HOLD",
+        "private_accepted": false,
+        "record_sha256": "d5380e64429c9d21efc5952472e2a0d9d4e263accb833a825aec486b2b72eb07",
+        "material_sha256": "be033c77ce63e78ddc0565c533ed696eca0cea202b85951dc288aab9f2bf6824"
+      }
+    ]
+  },
+  "prospective_release_on_original_four_cases": {
+    "verified": false,
+    "reason": "私有浏览器证据未证实独立评审事先选定的核心任务"
+  },
+  "external_model_calls_in_replay": 0
+}

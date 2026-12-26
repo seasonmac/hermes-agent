@@ -1,0 +1,46 @@
+{
+  "active_worker_template_sha256": "156373e2b43e3a1332226039ad75f93603dfcf12333cf7904fcc9680da5325c2",
+  "application_modules_imported_on_ubuntu": false,
+  "approved_ssh_target_matches_both_routes": true,
+  "canonical_observed_metadata_sha256": "7e1324f79aff3978ec9b423786d545c66ae2e6d7b729fd54d1496564bd9d2aea",
+  "cross_host_recovery_verified": false,
+  "local_baseline_receipt_sha256": "34ea9bf81679934e263786badd2383cf63b8868666ee4c927f5dd47b38eff979",
+  "locked_dependency_metadata_checked": 11,
+  "locked_dependency_metadata_matched": 10,
+  "model_calls": 0,
+  "observed": {
+    "implementation": "cpython",
+    "packages": {
+      "aiohttp": "3.14.5",
+      "cryptography": "50.0.2",
+      "fastapi": "0.133.1",
+      "openai": "2.54.0",
+      "pydantic": "2.14.1",
+      "pytest": null,
+      "rich": "14.3.4",
+      "ruamel-yaml": "0.18.16",
+      "starlette": "1.9.0",
+      "truststore": "0.10.5",
+      "websockets": "15.0.1"
+    },
+    "python": "3.14.9"
+  },
+  "pilot_started_on_ubuntu": false,
+  "production_entry_verified": false,
+  "recorded_at_utc": "2026-11-23T06:36:25+00:00",
+  "remote_file_modifications_requested": 0,
+  "remote_package_installs": 0,
+  "requirements_delta": {
+    "pytest": {
+      "expected": "9.1.1",
+      "installed": null
+    }
+  },
+  "same_python_in_ordinary_and_closed_ubuntu_lanes": true,
+  "schema": "hermes-c3-ubuntu-worker-python-metadata-v1",
+  "scope": "One approved SSH command against the current configured Ubuntu worker interpreter. Python -I -B, standard-library metadata only.",
+  "sealed_source_archive_sha256": "857a22702b4e0f013b0e6ac4117a3c44b1099177b8811ef7901b3198faf27af5",
+  "sealed_uv_lock_sha256": "d0ae8bfd20db7a8ca0e75418df718315c58088b120366227cc62ee8fe25d4274",
+  "source_transfers": 0,
+  "worker_python_path_sha256": "8c6557e1eb2ac491eff73c9017f96a53f043e33412c989f3735c53d372dc5cfe"
+}

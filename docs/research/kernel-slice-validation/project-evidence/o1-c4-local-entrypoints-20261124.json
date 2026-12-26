@@ -1,0 +1,76 @@
+{
+  "c4": {
+    "live_controller_writes": 0,
+    "original_archive_proof": {
+      "digests_sha256": {
+        "archived_controller_receipt": "5d9c5a04fcb1ea00b2785ac9a51331f51d8298903445d81a547754d233fd7538",
+        "observer": "9f03470aeebc8d9d7cf260e73642dd5a5e98ed9e86347f248a050945218f6eee",
+        "original_native_packet": "9e3de4469631281e2df3887b36c097c716e67865a812142516b3c159839a71b8",
+        "original_native_progress": "6b34738a3b46cb0614205f7e16318aa7a29c03f6315f5e2d8ef2e89921988e32",
+        "raw_source": "1e94a87bd21ce76956eccf8ec76306595e2afa223566bfb05c62cb6f62caae4c",
+        "worker_source": "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990"
+      },
+      "external_actions": 0,
+      "field_settlement": false,
+      "isolated_ledger": {
+        "cli_invocations": 2,
+        "cold_replay_byte_equal": true,
+        "cold_replay_ledger_changes": 0,
+        "schema_version": 6,
+        "source_binding_rows": 1,
+        "source_receipt_rows": 1,
+        "verified_source_version": 1
+      },
+      "originals": {
+        "byte_changes": 0,
+        "files_compared_before_after": 4,
+        "writes": 0
+      },
+      "receipt": {
+        "cold_cli_stdout_sha256": "57671064d3982182cc83612ae108693aa3995a5865c18a1cffe3d3d5a5c0c6a9",
+        "controller_and_native_match_after_removing_replay_marker": true,
+        "selected_source_count": 1,
+        "source_bytes": 6797
+      },
+      "recorded_at_utc": "2026-11-23T16:51:04.335767+00:00",
+      "schema": "hermes-c4-original-a-cold-verification-v1",
+      "scope": "same retained original A native research files, independently pinned controller receipt, and new isolated ordinary v6 ledger with fixture authorization",
+      "worker_invocations": 0
+    },
+    "original_archive_proof_sha256": "5ec2bcd7233ef93893bc9028ac1feef8530ce3e2815c558aa7b7ba939ef26da5",
+    "router_connection_deployed": false,
+    "tests_passed": 95
+  },
+  "cards_accepted_total": 7,
+  "new_e3_field_missions": 0,
+  "o1": {
+    "closed_gate_preflight_regressions_red": 3,
+    "formal_duration_started": false,
+    "gate_protection_red_sha256": "79e0ceab9f7746151320db22607d48cbc255bd02b4ce04f11f4a3fad50a9e250",
+    "outage_checkpoint_emitted_by_adapter": false,
+    "powered_live_nodes_contacted_for_o1": 0,
+    "scheduler_installed": false,
+    "tests_passed": 62
+  },
+  "recorded_at_utc": "2026-11-23T16:52:15.390417+00:00",
+  "regression": {
+    "failed": 0,
+    "files": 9,
+    "passed": 157,
+    "stdout_sha256": "215184a30dc5939308b60186738f2baaa8e9654e48b6b97391643a4a4418c145"
+  },
+  "schema": "hermes-o1-c4-local-entrypoints-20261124-v1",
+  "scope": "Local integration only. O1 used contract fixtures and authenticated loopback. C4 used fixture authorizations and isolated ledgers, including retained A source bytes.",
+  "sources_sha256": {
+    "c4_source_observer.py": "9f03470aeebc8d9d7cf260e73642dd5a5e98ed9e86347f248a050945218f6eee",
+    "observability.py": "294197469963b1843ad20796ea2f7c0da35c4393a2ab98cdc3a76669345b9f01",
+    "observability_capture.py": "d86cec6093f420d11c07f80a32773e377b87f83dfa923df75ef6245b8ce74125",
+    "observability_node_readback.py": "7bd7f67bd2be4f3d7b25614be88e70f1517f013da82063fe4d95b7629d38a986",
+    "observability_tick.py": "abbe1538170a0e93677e6d401eab23c4d70c09102110c114e189bafc6636b219",
+    "test_c4_source_observer.py": "0860bd0575821d56513f89bb2300f1f2ded2b4d98913cdac90fff1bee3c96978",
+    "test_observability.py": "0fd00aabed8026174cb10ebb5e729344ecf8a1f70d17a13a485653cb5877a59c",
+    "test_observability_capture.py": "d4090b25e4de71593392350e0fb840731dd7154a624b4c0df9906c7bd3a18471",
+    "test_observability_node_readback.py": "50ce70b7344724e5cac0e6b686252499eee3ef8643a1a643c2f26ed8c1bdbf0f",
+    "test_observability_tick.py": "6a1438ea14865a29dfb078ff6cf44c17b686031f23583c791406d4ca77b1572c"
+  }
+}

@@ -153,7 +153,7 @@ class GatewayPluginInjectionMixin:
     def _schedule_plugin_message_injection(
         self, *, content: str, plugin_id: str, session_key: Optional[str] = None,
         origin: Optional[Mapping[str, Any]] = None, plugin_home: Optional[Path] = None,
-        keyless: bool = False, calling_session_key: str = "",
+        keyless: bool = False, calling_session_key: str = "", expected_session_id: Optional[str] = None,
     ) -> bool:
         """Schedule a plugin-triggered turn on the live gateway loop (thread-safe).
 
@@ -163,6 +163,8 @@ class GatewayPluginInjectionMixin:
         from gateway.run import safe_schedule_threadsafe
         loop = getattr(self, "_gateway_loop", None)
         if not getattr(self, "_running", False) or loop is None or loop.is_closed():
+            return False
+        if expected_session_id is not None and (keyless or origin is not None):
             return False
 
         if keyless:
@@ -181,11 +183,13 @@ class GatewayPluginInjectionMixin:
             target = f"origin={source.platform.value}/{source.chat_id}"
             coro = self._dispatch_plugin_origin_injection(source=source, content=content, plugin_id=plugin_id)
         else:
-            if not self._plugin_session_key_admissible(session_key, plugin_home=plugin_home, plugin_id=plugin_id):
+            if not self._plugin_session_key_admissible(session_key, plugin_home=plugin_home, plugin_id=plugin_id,
+                                                       expected_session_id=expected_session_id):
                 return False
             target = f"session={session_key}"
             coro = self._dispatch_plugin_message_injection(
                 session_key=session_key, content=content, plugin_id=plugin_id, plugin_home=plugin_home,
+                expected_session_id=expected_session_id,
             )
         try:
             current_loop = asyncio.get_running_loop()
@@ -259,11 +263,18 @@ class GatewayPluginInjectionMixin:
                            plugin_id, target)
         return authorized
 
-    def _plugin_session_key_admissible(self, session_key: str, *, plugin_home: Optional[Path], plugin_id: str) -> bool:
+    def _plugin_session_key_admissible(self, session_key: str, *, plugin_home: Optional[Path], plugin_id: str,
+                                       expected_session_id: Optional[str] = None) -> bool:
         """Synchronous refusal of a keyed injection into another profile's session (local or
         messaging), so the plugin gets ``False``; an unknown key is decided at dispatch, as before.
         Dispatch rechecks."""
         entry = self.session_store.lookup_by_session_key(session_key)
+        if expected_session_id is not None:
+            from gateway.session_authorities import authority_for_home
+            if (entry is None or entry.origin is None or entry.origin.platform == Platform.LOCAL
+                    or entry.session_id != expected_session_id or plugin_home is None
+                    or authority_for_home(self, plugin_home) is None):
+                return False
         if entry is None or entry.origin is None:
             return True
         from gateway.session_identity import replace_source
@@ -309,6 +320,7 @@ class GatewayPluginInjectionMixin:
 
     async def _dispatch_plugin_message_injection(
         self, *, session_key: str, content: str, plugin_id: str, plugin_home: Optional[Path] = None,
+        expected_session_id: Optional[str] = None,
     ) -> bool:
         """Route a plugin-triggered turn through the session's live adapter."""
         if not self._plugin_injection_accepting():
@@ -316,9 +328,14 @@ class GatewayPluginInjectionMixin:
         entry = await self.async_session_store.lookup_by_session_key(session_key)
         if entry is None or entry.origin is None or not self._plugin_injection_accepting():
             return False
+        if expected_session_id is not None and entry.session_id != expected_session_id:
+            return False
 
         from gateway.session_identity import replace_source
         source = replace_source(self._restored_source(entry))
+        if expected_session_id is not None and (source.platform == Platform.LOCAL
+                                                or source.user_id != entry.origin.user_id):
+            return False
         if source.platform == Platform.LOCAL:
             return await self._dispatch_plugin_local_injection(source, entry, content=content, plugin_id=plugin_id,
                                                                plugin_home=plugin_home)
@@ -344,10 +361,10 @@ class GatewayPluginInjectionMixin:
         prime_revived_egress(adapter, event)
         async with self._plugin_injection_scope(source):
             admitted = await self._admit_plugin_injection(
-                adapter, source, session_key=session_key, session_id=entry.session_id,
-                content=content, plugin_id=plugin_id)
-            if admitted is not None:
-                return admitted
+                adapter, source, session_key=session_key, session_id=expected_session_id or entry.session_id,
+                content=content, plugin_id=plugin_id, strict=expected_session_id is not None)
+            if admitted is not None or expected_session_id is not None:
+                return bool(admitted)
             await adapter.handle_message(event)
         logger.info(
             "Plugin message injection dispatched: plugin=%s session=%s session_id=%s",
@@ -487,7 +504,7 @@ class GatewayPluginInjectionMixin:
 
     async def _admit_plugin_injection(
         self, adapter, source: SessionSource, *, session_key: str, session_id: str, content: str,
-        plugin_id: str,
+        plugin_id: str, strict: bool = False,
     ) -> Optional[bool]:
         """Under a session authority, commit the plugin turn into the session's durable FIFO as a
         trusted producer admission (the heartbeat / completion seam) instead of running it on the
@@ -506,6 +523,8 @@ class GatewayPluginInjectionMixin:
             allow_gateway_control=False, message_id=identity,
             metadata={"gateway_session_key": session_key, "gateway_session_id": session_id},
         )
+        if strict:
+            event.metadata["gateway_session_strict"] = True
         try:
             await authority.admit_automation(adapter, event, identity)
         except RuntimeStoreError as exc:

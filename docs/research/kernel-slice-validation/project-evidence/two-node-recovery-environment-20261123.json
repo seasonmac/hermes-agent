@@ -1,0 +1,45 @@
+{
+  "schema": "hermes-c3-sealed-pilot-environment-v1",
+  "scope": "isolated Darwin archived-source dependency and clean POSIX shell pilot boot preflight",
+  "observed_at_utc": "2026-11-23T06:16:45+00:00",
+  "archive_sha256": "857a22702b4e0f013b0e6ac4117a3c44b1099177b8811ef7901b3198faf27af5",
+  "archive_bytes": 25787526,
+  "archive_members": 4592,
+  "archive_lock_sha256": "d0ae8bfd20db7a8ca0e75418df718315c58088b120366227cc62ee8fe25d4274",
+  "archive_pilot_sha256": "7d838c976353b99f6a39c6ad8b61914223532723db46051edb0fc3e750de29e6",
+  "system": "Darwin",
+  "machine": "arm64",
+  "python": "3.14.9",
+  "python_metadata_range": ">=3.11,<3.15",
+  "local_environment_locked_packages": {
+    "aiohttp": "3.14.5",
+    "cryptography": "50.0.2",
+    "fastapi": "0.133.1",
+    "openai": "2.54.0",
+    "pydantic": "2.14.1",
+    "pytest": "9.1.1",
+    "rich": "14.3.4",
+    "ruamel-yaml": "0.18.16",
+    "starlette": "1.9.0",
+    "truststore": "0.10.5",
+    "websockets": "15.0.1"
+  },
+  "clean_shell": "/bin/sh",
+  "checkout_path_contains_spaces": true,
+  "pinned_environment": {
+    "gateway_pilot_ready": true,
+    "process_exit": 0,
+    "model_requests": 0
+  },
+  "missing_test_dependency": {
+    "detected": true,
+    "module": "pytest",
+    "process_exit": 1,
+    "gateway_pilot_ready": false
+  },
+  "actual_ubuntu_environment_checked": false,
+  "cross_host_verified": false,
+  "production_entry_verified": false,
+  "new_remote_operations": 0,
+  "paid_model_calls": 0
+}

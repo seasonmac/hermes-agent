@@ -1,0 +1,37 @@
+{
+  "authorization": "not_granted",
+  "bundle_file_count": 16,
+  "candidate_unit_sha256_projected": "d94c993084abe5af667c61f207e7edf0a17bf1027549004ed2d97d2d019417c7",
+  "checked_at_utc": "2026-11-24T08:43:54.649716+00:00",
+  "drop_in": "/home/season/.config/systemd/user/hermes-gateway.service.d/90-hermes-e3-sender-observer.conf",
+  "drop_in_sha256": "e2a8c0429bc774f77de36c41d2a122f8f978e303d545e5928e1ebe8dc78a202e",
+  "interpreter_lexical_argv0": "/home/season/.hermes/tools/python-3.14.9+20261021-linux-x64/bin/python3",
+  "interpreter_resolved_executable": "/home/season/.hermes/tools/python-3.14.9+20261021-linux-x64/bin/python3.14",
+  "launcher_sha256": "3010cd88721e90aacedb13062c0ad13690239f7497a29b6d1ba15c3052c311dc",
+  "live_writes": 0,
+  "manifest_sha256": "8a04e96c0d8ac9f2baaf79c57889b559a1674b977fa3ae11fa3e706554b80157",
+  "native_argv_correction": {
+    "hermes_pm_resolves_lexical_bin_python3": true,
+    "incorrect_resolved_argv_causes_managed_reexec_and_breaks_exact_launcher": true,
+    "managed_bootstrap_compares_executable_path_lexically": true,
+    "production_pm_current_and_update_recovery_markers_verified": false
+  },
+  "native_projection_receipt_sha256": "79bfab9f5579d783d63402d8b14b34b23185c0d3dafaa935f3afddb7a5d97b7e",
+  "old_exec_stop_commands_sha256": "333bf07953ad47da46a690653135275937a0c3437fb920e6af9a829031856a4b",
+  "old_pid": 2472373,
+  "old_unit_sha256": "259ebf964c6a882d83baa825b3a232a12b2c5ca4bba76648612c91c2cde2783d",
+  "prior_preview_superseded_manifest_sha256": "fe61b39716f4b2de09befb88e8ef2a879e1e50f9118d2659107d479f402505a1",
+  "proof_scope": "Same original Ubuntu process and native effective unit. Corrected candidate is a local projection only.",
+  "remaining_site_evidence": [
+    "startup grant for the exact new unit and manifest",
+    "authenticated same-process actual compiler provenance for the predecessor and stock rollback",
+    "post-install runtime source proof, exact job, watcher, and Feishu authentication"
+  ],
+  "rollback_prior_drop_in_absent": true,
+  "runtime_reference_destination": "/home/season/.local/share/hermes-e3-startup-observer/authority/unit-observer-ref.json",
+  "schema": "hermes-e3-local-unit-transition-preview-v2",
+  "source_transfers": 0,
+  "startup_bundle_destination": "/home/season/.local/share/hermes-e3-startup-observer/20261124",
+  "superseded_preview_sha256": "d69f277cc805dd726f584fbe60da305fae482ea72bbb9e17e8efebf1d0f6fc8a",
+  "unit": "hermes-gateway.service"
+}

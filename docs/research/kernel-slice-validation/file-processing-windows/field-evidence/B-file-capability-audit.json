@@ -1,0 +1,22 @@
+{
+  "release": "7312df538992b39218d6c66034474f65f0eca5d0685fa1f78c7bb96019560699",
+  "window": "B",
+  "native_independent_verdict": "HOLD",
+  "reason_code": "UNTESTABLE",
+  "review_receipt_sha256": "8a4a3d400a7e998d59de5fac29c87d01d2744b550e554184b3d8ad72b02e7d14",
+  "reason_sha256": "b49636308bbb75e7577c5b9f375fbd5d4a7befaa0de3c27912a56cf7dad692db",
+  "coordinate_repair_receipt_sha256": "b0fe4f6ffb5b70eef8a8baf113182fb8025c263dda44f9acc310ca3d27521ef9",
+  "firsthand_primary_read_and_identity_verified": true,
+  "original_required_capabilities": [
+    "read and write actual DOCX or ODT files",
+    "unpack ZIP containers",
+    "parse XML"
+  ],
+  "verified_private_browser_scope": [
+    "DOM fill or select",
+    "click or check",
+    "visible text or field assertions"
+  ],
+  "proposed_private_demonstration_scope": "simulate separation of content and styles in a browser",
+  "autonomous_gate": "HOLD before development because the original file workflow lacked independently verifiable execution"
+}

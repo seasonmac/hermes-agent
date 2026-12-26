@@ -1,0 +1,20 @@
+{
+  "platform": {"os": "macOS", "version": "27.2.1", "build": "26B131", "arch": "arm64"},
+  "probe_sha256": "72cad7421c63f04d5a95891b5042e47eb784e2c7b365fd532a2ef7c3abedd1c6",
+  "image_virtual_bytes": 16777216,
+  "filesystem_bytes": 16777216,
+  "image_device": "/dev/disk4",
+  "backing_before": {"allocated": 16777216, "logical": 16777216},
+  "backing_after_writes": {"allocated": 16777216, "logical": 16777216},
+  "byte_probe": {"outcome": "ENOSPC", "written": 16318464},
+  "object_probe": {"created": 39731, "outcome": "ENOSPC"},
+  "cleanup": true,
+  "outcome": "measured",
+  "independent_after_state": {
+    "observed_utc": "2026-11-23T03:17:48Z",
+    "attached_images": 0,
+    "leftover_scratch_roots": 0,
+    "leftover_scratch_mounts": 0,
+    "probe_device_present": false
+  }
+}

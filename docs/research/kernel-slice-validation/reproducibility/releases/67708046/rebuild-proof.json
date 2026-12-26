@@ -1,0 +1,47 @@
+{
+  "candidate_double_replay_byte_identical": true,
+  "changed": {
+    "native_mission_worker.py": "aab95e07b6785a12fc1ef9a1f82b6abce3f17ff3b71ee75f573e2f550bb6ec5f",
+    "private_mission.py": "a82289b20a5e83f9e6398957afbb3f9592a2c911393a66c035785d90de75307b",
+    "private_proposer_recheck.py": "053624f909362e8b463fa51ee70ce7ef065cd11f7354864f21a5a79d81b98fef"
+  },
+  "cold_replay_sha256": "297d31c7c279ca635018897f87631a7ab8b07cdfb0567af5cb9f66f89998f049",
+  "deployed": false,
+  "external_operations": 0,
+  "files": 96,
+  "fixture_sha256": "e71bfa8b9a777083ac2d390382e82687c45401f3893be1c816f340d9e319da98",
+  "flag": "group_proposer_assigned_reads_v1",
+  "forbidden_events": 0,
+  "historical_input_files": 1117,
+  "historical_jobs": 27,
+  "imports": {
+    "all_local_import_origins_verified": true,
+    "ed25519_sign_verify": true,
+    "files": 96,
+    "machine": "arm64",
+    "os": "Darwin",
+    "python": "3.14.9",
+    "python_modules_imported": 91,
+    "sqlite": "3.53.1",
+    "tree_sha256": "67708046068cc9a65bd030e1742305d7265907062e35edfb545413391181b7db",
+    "venv_distributions": {
+      "cffi": "2.1.1",
+      "cryptography": "50.0.2",
+      "pip": "26.2.2",
+      "pycparser": "3.11"
+    }
+  },
+  "integration": {
+    "failed": 0,
+    "files": 130,
+    "log_sha256": "5219e4fc508a5fdadfe2086683a91b3538e46e20279d62b3085f8e514eea9814",
+    "passed": 778
+  },
+  "kind": "prospective_local_candidate",
+  "old_new_only_release_field_differs": true,
+  "previous": "c7ffb979523c3ce9e30f9bece66ae56b985a89aff9eb89ef06e9b9c1313c5b5f",
+  "raw_pair_masked_audit_sha256": "c1ba7008d5986ecbd32a054f9037b84bdb46cd65701ea8ca6257e8e51a0dbf25",
+  "release": "67708046068cc9a65bd030e1742305d7265907062e35edfb545413391181b7db",
+  "source_archive_sha256": "db5f729322d1bf208268a643bf67fd95752000e4d4efde28a548334c103393ef",
+  "worker_updated_on_either_site": false
+}

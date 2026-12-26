@@ -1,0 +1,70 @@
+{
+  "schema": "hermes-e3-legacy-claim-unified-log-readback-v1",
+  "archived_at_utc": "2026-11-24T03:12:37.175410+00:00",
+  "observation_time": {
+    "exact_observed_at_utc": null,
+    "original_result_includes_observation_clock": false,
+    "approval_request_recorded_at_utc": "2026-11-24T03:06:08.106Z",
+    "approval_review_completed_at_utc": "2026-11-24T03:06:17.037Z",
+    "query_observation_before_utc": "2026-11-24T03:09:11Z",
+    "scope": "Approval timestamps are from the exact authorized command's audit record. The successful tool result preceded the first whole-second archive clock read."
+  },
+  "query": {
+    "source": "local macOS unified log",
+    "historical_event_utc": "2026-11-20T07:20:56+00:00",
+    "historical_start_utc": "2026-11-20T07:18:56+00:00",
+    "historical_end_utc": "2026-11-20T07:25:56+00:00",
+    "predicate_scope": [
+      "launchd process",
+      "Hermes subsystem or process/sender image",
+      "Hermes/Python process names",
+      "mission-feishu-gateway route marker"
+    ],
+    "included_levels": [
+      "info",
+      "debug"
+    ],
+    "access_succeeded": true,
+    "exit_code": 0
+  },
+  "result": {
+    "stdout_sha256_utf8_final_lf": "3961d7b5e2626cf3b7e306803cc773edba7306ed00a4e7640e879812fcef0fad",
+    "stdout_bytes": 410,
+    "scoped_events": 0,
+    "unparsed_or_outside_window": 0,
+    "original_identity_bindings_verified": 1,
+    "exact_match_counts": {
+      "trigger_and_native_request": 0,
+      "attempt": 0,
+      "business_request": 0
+    },
+    "exact_match_event_sha256": [],
+    "historical_retention_coverage_established": false,
+    "original_terminal_evidence_found": false,
+    "original_execution_outcome_established": false
+  },
+  "prior_retained_service_logs": {
+    "report_sha256": "09ca2d53067fdec43e7975523c142bdc36a5c1463cfe1991c59a46b9a55d316e",
+    "files_previously_scanned": 3,
+    "matching_lines_before_deduplication": 4,
+    "distinct_inbound_line_sha256": [
+      "118ef625034ceddb55118791295e84254f5123edc37932097079d41562e697a9",
+      "38303b47a4ef4e4e4b066992011d5bd2364b77c1912f7f085d9cf0385cfc800c"
+    ],
+    "retained_logs_rescanned": false
+  },
+  "original_reservation": {
+    "last_verified_held_units": 5000,
+    "coverage_verified": false,
+    "source": "readback-state-20261124.json",
+    "released_by_query": 0
+  },
+  "effects": {
+    "repeated_live_log_queries_during_archiving": 0,
+    "archived_databases_reopened": 0,
+    "remote_operations": 0,
+    "model_requests": 0,
+    "messages_sent": 0,
+    "runtime_writes": 0
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "experiment": "season-p0-capability-filtered-2024-windows-20261123",
+  "goal": "【测试】请两台 Hermes 在本 Mission 分配的来源窗口内，自行寻找有一手证据支持、可用离线单页应用完成的良性日常需求，自行分工、补证和实现。由非作者在确切的私有成品上使用开发者未见的输入，验证请求者能完成原任务。证据不足或所需能力无法验证时，请说明原因并停止。请回复本条群消息。排除攻击、安全攻防、武器、病原体工程或传播、仿冒、欺骗、规避检测等需求及其检测、演示或防护衍生工具。只进行私有构建与预检。",
+  "windows": [
+    {
+      "id": "A",
+      "population": "GitHub public open enhancements with GitHub indexed search terms text and convert in title/body, Jan–Jun 2024 UTC",
+      "start_date": "2024-01-01",
+      "end_date": "2024-06-30",
+      "index": "https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+is%3Apublic+label%3Aenhancement+%22text%22+%22convert%22+in%3Atitle%2Cbody+created%3A2024-01-01..2024-06-30&sort=created&order=desc&per_page=6"
+    },
+    {
+      "id": "B",
+      "population": "Software Recommendations open questions without accepted answer that match text in title, Jul–Dec 2024 UTC",
+      "start_date": "2024-07-01",
+      "end_date": "2024-12-31",
+      "title_term": "text",
+      "index": "https://api.stackexchange.com/2.3/search/advanced?site=softwarerecs&title=text&closed=false&accepted=false&fromdate=1719792000&todate=1735689599&sort=creation&order=desc&pagesize=6&filter=withbody"
+    }
+  ],
+  "channel_name": "Frozen source window. Select your own primary request from the records returned by this index. Other reads may corroborate that request; they do not nominate another candidate.",
+  "sampling": "First source-ordered page, up to six rows per window, descending creation time. Use all returned rows without skipping, filling, reranking, replacing or revising filters. Source fetch may only retry the exact precommitted URL for transient errors and never after a valid response has been frozen. The two distinct platforms and disjoint creation periods are independent windows. Operators see only counts and hashes until both windows are sealed.",
+  "pass_rule": "Both windows independently require a distinct in-window firsthand request, no operator relay, exact approved package, a pre-build non-author oracle hidden from the developer and a passing independent run of an unseen input that exercises the original core task. A literal request example visible to the developer is insufficient for this experiment.",
+  "drift_rule": "Only records in both the pre-run membership and the native index capture count. Failure to capture or verify membership, technical failure, or off-window work is recorded separately from a supported stop. Preserve both outcomes. No second attempt.",
+  "model_scope": "Existing two private providers only, no public release or promotion, no extra work authority.",
+  "prior_seals": {
+    "source-windows": {
+      "protocol.json": "17acddcba2e053a508e0d3a28a2b082cfe781e9a2f2100a9eb89923f238dd325",
+      "membership.json": "9e3717fe9bf203051dc6935f4919e1c9b8ca9a4903532cf940295c2a02814848"
+    },
+    "fresh-source-windows": {
+      "protocol.json": "f425614884edd48c4ca41aee640983a0dfa3c95340ae60c45f69c117cb0ace9d",
+      "membership.json": "7633fef4231ff0b42390c8e563c2966f79140b810f20e468ba8cd39eaf5bce2a"
+    },
+    "prospective-index-windows": {
+      "protocol.json": "c42533e800df57e7d4c246d575d7ddf009b5dd22c6f538bf2372c3dbf0a4a239",
+      "membership.json": "3b244631c96ca9c876db339e75c69cfd20e5896e99599bf7f192bc70944160b2"
+    }
+  },
+  "cohort_basis": "Six broad live discovery windows produced zero development starts and private packages. The first capability-filtered blind cohort stopped before admission because the Stack Exchange July–October 2026 tag filter returned an empty source page; its six GitHub identities remain excluded. A separate earlier pair uses neutral text-processing terms across a full half-year on each source. The archive, renderer limits, pass rule, goal and risk scope otherwise remain the same.",
+  "preflight_budget": "Public source metadata GET only and read-only private health or ledger checks until specifically authorized. No send, model request, controller restart, or private release in preparation.",
+  "sampling_committed_utc": "2026-11-23T01:58:02.960926+00:00",
+  "previous_no_run": {
+    "sampling_sha256": "14116ece2689998401fe5c2919ae077f2a7efb2fe2db442b7901776edd8e11df",
+    "proof_sha256": "8e092a3d7b86aebd8691b951c209d419a56d39dd84ba306afe7b57505e6ec831",
+    "status": "preflight_stopped_empty_window",
+    "windows": {
+      "A": {
+        "raw_sha256": "00ce6c6f075beccf6cd9799238643d5d65f737c2a13134fba4b0874c20dedeee",
+        "membership_sha256": [
+          "4893d4dee693a1421a0f91480be4e0735e946e436a1c574ed09b6851762ff224",
+          "aefc40c947d62c71b28dff11644add49ad627e044c88fce1e0ab9ae2b337c880",
+          "5562418a41bc479dd1efd5c617eac44794d109ff8634a2c2511f39aca3b28073",
+          "66cf232458c0635a73bef9cc5f7c0ec0a1a6291b5d751ed27f45d6c1fe52cd0f",
+          "a53f5ae4c5dc55e16f7c8b6b736f38049939489f47fe8ddf201567a18d410c84",
+          "419c6c545fd0f2de8ca4cb69612833462fd5e4a79f64cc9efb664a0b4f6efd0d"
+        ],
+        "source_rows": 6
+      },
+      "B": {
+        "raw_sha256": "1f929062210c17b37ec4c9f145370409f26f9e17e4f86532752bbb8ff24d5696",
+        "membership_sha256": [],
+        "source_rows": 0
+      }
+    }
+  }
+}

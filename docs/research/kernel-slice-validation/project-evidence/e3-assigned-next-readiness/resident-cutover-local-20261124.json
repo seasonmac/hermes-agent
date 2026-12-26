@@ -1,0 +1,59 @@
+{
+  "schema": "hermes-e3-resident-cutover-local-v1",
+  "verified_at_utc": "2026-11-24T05:30:44Z",
+  "scope": "temporary controller subprocesses with actual PrivateBridge constructors, authenticated loopback and an isolated supervisor fixture",
+  "sources": {
+    "field_resident_cutover.py": "f324c562475debf3c9a3d8639373c10b064a5f505eaa08548edd8aa14e0cf2a6",
+    "field_cutover_store.py": "3a5357f662294942ccfabb3db3e89970871715e0e374f6ee09af6c2149fd1f78",
+    "field_cutover_history.py": "bdf32d1946b05297d478c5eba0a80fa08c87ced35192c7accbb06e83d63ece5e",
+    "field_cutover_preflight.py": "5dc0e2482cab86ddbec580d5e34cd8c8322f32392dbf823ff5b36a0b30c56613",
+    "field_resident_observer.py": "baa78a9a4094550b3f12ccd3653bb5d388978085fb633d37bc674c7a9880e4ae",
+    "test_field_resident_cutover.py": "0b7b719a92b626110917623f7c441850476074c55ea5593ae02fbf49070b3438",
+    "test_field_cutover_history.py": "0a97f880a93bec70e5981eb75581c400404ca40e5d71093469873ce6985125d9",
+    "test_field_cutover_preflight.py": "073dab72c7dcfcefdaa77e30004d19fdd30629f60a05223dfa52925eeb9644ea",
+    "test_field_resident_observer.py": "17b13da93f1a3221681c21c692f2adcf3604a9b65dc1fae3ec44a63c5f36b6f4",
+    "test_field_resident_cutover_matrix.py": "b90538ac71ff68305295d250a07f09c75cf101f9ebcec41f12afa7e3fc8da7c5"
+  },
+  "release_scope": {
+    "recovered_predecessor_files": 96,
+    "predecessor_release_sha256": "c7ffb979523c3ce9e30f9bece66ae56b985a89aff9eb89ef06e9b9c1313c5b5f",
+    "fixture_overlay_files": 97,
+    "fixture_overlay_release_sha256": "cc4b8bcfd619574fe718464502b48d49f82446b3dff53e8cdbbb11f670a6ef96",
+    "overlay": {
+      "private_feishu_service.py": "79592c66200aaca754634a01442d3efaf7fee6cc2476d3f7fcafcc869abdbad4",
+      "private_field_admission.py": "57777873df8f048ff3bdd939b708727e87e26273378ee5822673ca980c6c225c"
+    },
+    "sqlite_user_version": 5,
+    "sqlite_journal": "rollback",
+    "empty_field_admission_table_preprovisioned_in_fixture_only": true,
+    "approved_production_release": false
+  },
+  "matrix": {
+    "old_result_commits_just_before_predecessor_stops": "activated_with_exact_original_delta",
+    "original_send_during_listener_gap": "one_original_scoped_recovery_after_restart",
+    "old_result_commits_before_candidate_stops_for_rollback": "predecessor_restored_after_post_stop_delta_and_compatibility_checks",
+    "post_commit_ack_lost": "original_durable_result_verified_without_another_send",
+    "operator_interrupted_after_post_commit_ack_lost": "cold_reconciliation_without_another_send_or_restart",
+    "candidate_store_missing_required_gate_schema": "rejected_before_stopping_predecessor",
+    "isolated_v5_to_v6_constructor_mutation": "rejected_by_preflight",
+    "same_physical_ledger_inode": true,
+    "synthetic_old_attempt_reserved_units_after_completion": 5000,
+    "additional_attempts_messages_projections_usage": 0
+  },
+  "regressions": {
+    "log_sha256": "4e7b12c279390754b26bc7f7e7e394f1536afeef66b66c00ad01966891e3f474",
+    "files": 20,
+    "passed": 277,
+    "failed": 0,
+    "subprocess_matrix_cases": 6
+  },
+  "field": {
+    "actual_historical_original_result_available": false,
+    "live_owner_process_provider_bound": false,
+    "live_resident_sender_and_per_window_operator_bound": false,
+    "production_updates": 0,
+    "external_messages": 0,
+    "paid_model_calls": 0,
+    "new_field_missions_started": 0
+  }
+}

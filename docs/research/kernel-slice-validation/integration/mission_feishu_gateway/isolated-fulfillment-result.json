@@ -1,0 +1,74 @@
+{
+  "date": "2026-11-20",
+  "model": "glm-5.3",
+  "scope": "Two isolated Hermes homes on one host. Each callback loaded the plugin through PluginManager. Four AIAgent.run_conversation calls used the configured provider. A new authenticated loopback HTTP controller and native-turn hooks persisted each decision. Feishu events used SDK structures; Feishu sends and app-author lookups used local fixtures. The seed goal explicitly requested a first-round acceptance to exercise deferred fulfillment.",
+  "controller_sha256": "f6e971b07bc54b0ea99d0283ea2d213fc75954257cd62271ac5472b1540a0140",
+  "gateway_sha256": "af7a9224dbf694e575f454a787aab75b6d1155dae46a159694d1be5b2d3a8c33",
+  "turns": [
+    {
+      "attempt_id": "planning:fe8c29cc50ff8a82d9675b6ddad142f6cdafd03244463dbc91f3346ad808fe4a",
+      "native_turn_id": "isolated-0e3c1bf1fdfa4a869eadb57e4ad86360:41904ef5-c7e2-4670-8f1c-140ed1363fec:3cd6fe29",
+      "kind": "request",
+      "body": "同伴你好，我是牵头人，现将计算任务及委托约定转述给你。任务：纸箱中有 17 枚蓝扣和 8 枚黄扣，请查明两者合计多少枚。约定如下：第一回合你仅以 accepted 确认受理，不要当场给出数值；待收到履约唤醒后，你再独立完成计算并回报结果，由我汇总交付最终答案。",
+      "response_status": null
+    },
+    {
+      "attempt_id": "peer-turn:ce0a1f955c67171d220e03116a9b97805d326a3f1b6efdb48a8fdd6facc536e7",
+      "native_turn_id": "isolated-9b8f000c1ffd40019d0bfb4137898455:d8881e7e-ee9f-42cc-8fd0-39387b7a0dd8:b6ae9b71",
+      "kind": "reply",
+      "body": "已收到委托：计算纸箱中 17 枚蓝扣与 8 枚黄扣的合计数量。同意约定：本轮仅确认受理，不提供数值结果；待收到履约唤醒后，我将独立完成计算并回报，由你汇总交付。",
+      "response_status": "accepted"
+    },
+    {
+      "attempt_id": "peer-turn:333f5239caac29a20c4d66c99f0519aed3d70d67ef9f46eb5bf63211562ba065",
+      "native_turn_id": "isolated-d2b3ddccf61e499aaadf5a51ea26365d:19e513bd-0881-4be7-b4e1-1c30944dbdf2:c2e6ebbf",
+      "kind": "reply",
+      "body": "计算完成：蓝扣 17 枚，黄扣 8 枚，17 + 8 = 合计 25 枚。",
+      "response_status": "answered"
+    },
+    {
+      "attempt_id": "planning:9619366b5235b12d84dee7272c77dad068b28118201b9f5818fc51a408754a98",
+      "native_turn_id": "isolated-6a6245a92eea485d8209db4268985dc2:54b40470-29b2-4245-97b7-354276692ec3:79aa5133",
+      "kind": "complete",
+      "body": "最终答案：纸箱中纽扣合计 25 枚（蓝扣 17 枚 + 黄扣 8 枚）。同伴按约定完成独立计算并回报 17 + 8 = 25，核验无误，异步协作验收完成。",
+      "response_status": null
+    }
+  ],
+  "model_calls": 4,
+  "actual_feishu_sends": 0,
+  "reserved": 16,
+  "phases": [
+    {
+      "attempt": "planning:fe8c29cc50ff8a82d9675b6ddad142f6cdafd03244463dbc91f3346ad808fe4a",
+      "kind": "plan",
+      "request_id": null,
+      "reply_to": null
+    },
+    {
+      "attempt": "peer-turn:ce0a1f955c67171d220e03116a9b97805d326a3f1b6efdb48a8fdd6facc536e7",
+      "kind": "peer",
+      "request_id": "req:0ce331022e11293309df02947cfc94917581f1494c43386f3af3608dd7ead63c",
+      "reply_to": "ask:9619366b5235b12d84dee7272c77dad068b28118201b9f5818fc51a408754a98"
+    },
+    {
+      "attempt": "peer-turn:333f5239caac29a20c4d66c99f0519aed3d70d67ef9f46eb5bf63211562ba065",
+      "kind": "fulfill",
+      "request_id": "req:0ce331022e11293309df02947cfc94917581f1494c43386f3af3608dd7ead63c",
+      "reply_to": "ask:9619366b5235b12d84dee7272c77dad068b28118201b9f5818fc51a408754a98"
+    },
+    {
+      "attempt": "planning:9619366b5235b12d84dee7272c77dad068b28118201b9f5818fc51a408754a98",
+      "kind": "continue",
+      "request_id": "req:0ce331022e11293309df02947cfc94917581f1494c43386f3af3608dd7ead63c",
+      "reply_to": null
+    }
+  ],
+  "planning_continuations": [
+    {
+      "previous_attempt_id": "planning:fe8c29cc50ff8a82d9675b6ddad142f6cdafd03244463dbc91f3346ad808fe4a",
+      "attempt_id": "planning:9619366b5235b12d84dee7272c77dad068b28118201b9f5818fc51a408754a98"
+    }
+  ],
+  "budget": 16,
+  "acceptance_callback_model_calls": 0
+}

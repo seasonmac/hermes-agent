@@ -1,0 +1,85 @@
+{
+  "valid": {
+    "request": {
+      "protocol_version": 1,
+      "kind": "request",
+      "message_id": "message:req-1",
+      "mission_id": "mission:1",
+      "collaboration_id": "collab:1",
+      "contract_revision": 1,
+      "sender_agent_id": "hermes",
+      "recipient_agent_id": "codex",
+      "sender_step": {"step_id": "step:analysis", "step_revision": 1},
+      "recipient_step": {"step_id": "step:review", "step_revision": 1},
+      "request_id": "request:1",
+      "body": "请独立核对分母。\n保留两种口径的歧义。"
+    },
+    "reply": {
+      "protocol_version": 1,
+      "kind": "reply",
+      "message_id": "message:reply-1",
+      "mission_id": "mission:1",
+      "collaboration_id": "collab:1",
+      "contract_revision": 1,
+      "sender_agent_id": "codex",
+      "recipient_agent_id": "hermes",
+      "sender_step": {"step_id": "step:review", "step_revision": 1},
+      "recipient_step": {"step_id": "step:analysis", "step_revision": 1},
+      "request_id": "request:1",
+      "reply_to": "message:req-1",
+      "response_status": "needs_evidence",
+      "body": "请提供分组前样本数。"
+    },
+    "receipt": {
+      "protocol_version": 1,
+      "kind": "receipt",
+      "message_id": "receipt:1",
+      "mission_id": "mission:1",
+      "collaboration_id": "collab:1",
+      "contract_revision": 1,
+      "in_reply_to": "message:req-1",
+      "request_id": "request:1",
+      "recipient_step": {"step_id": "step:review", "step_revision": 1},
+      "status": "runtime_recorded"
+    },
+    "control": {
+      "protocol_version": 1,
+      "kind": "control",
+      "message_id": "control:1",
+      "mission_id": "mission:1",
+      "collaboration_id": "collab:1",
+      "contract_revision": 1,
+      "command": "pause",
+      "expected_control_version": 0
+    }
+  },
+  "invalid": [
+    {"name": "unknown_version", "based_on": "request", "set": {"protocol_version": 2}},
+    {"name": "unknown_kind", "based_on": "request", "set": {"kind": "approval"}},
+    {"name": "native_id_in_business_envelope", "based_on": "request", "set": {"native_turn_id": "turn:1"}},
+    {"name": "legacy_ambiguous_step", "based_on": "request", "omit": ["recipient_step"], "set": {"step_id": "step:review"}},
+    {"name": "missing_sender_step", "based_on": "request", "omit": ["sender_step"]},
+    {"name": "multiple_recipients", "based_on": "request", "set": {"recipient_agent_id": ["codex", "hermes"]}},
+    {"name": "bool_revision", "based_on": "request", "set": {"contract_revision": true}},
+    {"name": "revision_zero", "based_on": "request", "set": {"recipient_step": {"step_id": "step:review", "step_revision": 0}}},
+    {"name": "unexpected_nested_property", "based_on": "request", "set": {"sender_step": {"step_id": "step:analysis", "step_revision": 1, "attempt_id": "attempt:1"}}},
+    {"name": "blank_id", "based_on": "request", "set": {"request_id": ""}},
+    {"name": "id_with_trailing_newline", "based_on": "request", "set": {"request_id": "request:1\n"}},
+    {"name": "empty_body", "based_on": "request", "set": {"body": ""}},
+    {"name": "request_claims_to_be_reply", "based_on": "request", "set": {"reply_to": "message:other"}},
+    {"name": "reply_missing_original_request", "based_on": "reply", "omit": ["reply_to"]},
+    {"name": "reply_claims_verified", "based_on": "reply", "set": {"response_status": "verified"}},
+    {"name": "receipt_claims_transport_acceptance", "based_on": "receipt", "set": {"status": "transport_accepted"}},
+    {"name": "receipt_missing_correlation", "based_on": "receipt", "omit": ["in_reply_to"]},
+    {"name": "control_self_declares_principal", "based_on": "control", "set": {"principal": "owner"}},
+    {"name": "control_missing_version", "based_on": "control", "omit": ["expected_control_version"]},
+    {"name": "control_negative_version", "based_on": "control", "set": {"expected_control_version": -1}},
+    {"name": "control_unknown_command", "based_on": "control", "set": {"command": "force_retry"}}
+  ],
+  "invalid_json": {
+    "duplicate_keys": "{\"kind\": \"request\", \"kind\": \"reply\"}",
+    "duplicate_nested_keys": "{\"sender_step\": {\"step_revision\": 1, \"step_revision\": 2}}",
+    "decimal_revision": "{\"contract_revision\": 1.0}",
+    "non_json_number": "{\"contract_revision\": NaN}"
+  }
+}

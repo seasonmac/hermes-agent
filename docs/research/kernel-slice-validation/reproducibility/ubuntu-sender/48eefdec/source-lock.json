@@ -1,0 +1,17 @@
+{
+  "schema": "hermes-e3-ubuntu-sender-source-lock-v1",
+  "source_archive": "source-18e2e78be04586c0ca7808c1cf07672879a5d8bea2d1578ab8548f470b282e1a.zip",
+  "source_archive_sha256": "18e2e78be04586c0ca7808c1cf07672879a5d8bea2d1578ab8548f470b282e1a",
+  "formal_sender_sha256": "48eefdec6cb2882154d18d0de3404c0b446818984f15cc275f251c16cbf06980",
+  "members": {
+    "__init__.py": {
+      "bytes": 37366,
+      "sha256": "48eefdec6cb2882154d18d0de3404c0b446818984f15cc275f251c16cbf06980"
+    },
+    "plugin.yaml": {
+      "bytes": 260,
+      "sha256": "00a8ea329fd54db242f53144b028fb89ed2ee6fbdcb787bdbae9d27500e555bf"
+    }
+  },
+  "scope": "Original E3 Ubuntu sender source and companion manifest preserved byte-for-byte before the Mac profile-scoped candidate. No staging or production operations."
+}

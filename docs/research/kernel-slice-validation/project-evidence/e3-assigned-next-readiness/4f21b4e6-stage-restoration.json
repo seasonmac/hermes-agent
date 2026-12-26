@@ -1,0 +1,19 @@
+{
+  "archived_deployment_intent_unchanged": true,
+  "checked_at_utc": "2026-11-23T12:25:23.524543+00:00",
+  "cold_replay_equals_original_candidate": true,
+  "cold_replay_input_files": 1117,
+  "cold_replay_results": 27,
+  "cold_replay_sha256": "acd6c5d09070a0693cf091112e0ae52cdefe6903fcea7a3f7f3deba72c5d7353",
+  "current_tree_sha256": "4f21b4e69f41bff64eb81ef56cdfb1075188c7cbad98860f15cec3e19eeb7c99",
+  "detected_test_cache_files": 37,
+  "files": 96,
+  "history_or_live_configuration_changed": false,
+  "imports_verified": 91,
+  "live_actions": 0,
+  "prior_scratch_tree_sha256": "fdd7ce2f9a6e31de12d613a439a36c0dd6e80089cf15e1a0264a8a0296ea7de3",
+  "release": "4f21b4e69f41bff64eb81ef56cdfb1075188c7cbad98860f15cec3e19eeb7c99",
+  "retained_prior_scratch_for_recovery": true,
+  "source_dir_mode": "0500",
+  "source_file_mode": "0400"
+}

@@ -1,0 +1,47 @@
+{
+  "plan": {
+    "default_template_sha256": "8f40a58ccb080b3510906b023909a7bd42cbf03bc66b423c20cb007cbc19f541",
+    "frozen_at": "2026-11-22T14:53:22.208248+00:00",
+    "goal_sha256": "8227b7cd793b3aed8b53ff43596f3e3a37a2775457000316b70d71a4417f998a",
+    "protocol_sha256": "f425614884edd48c4ca41aee640983a0dfa3c95340ae60c45f69c117cb0ace9d",
+    "release": "ebc954fbf3e588566509663c89d7a8aa2369eae1c47b97d3b8191c7995f550d3",
+    "supervisor_plist_sha256": "3057f7c0c0d834bf6065452513267f0d9fd7c916f4871c993ab9274302bba5ff",
+    "windows": [
+      {
+        "id": "A",
+        "mission": "season-private-test-8a4cf86b2a1b336b",
+        "template_sha256": "d03ae9ee1b658a911d33c3c1ca6a6201f13d30b466ca6e2025c9dbce706f688d"
+      },
+      {
+        "id": "B",
+        "mission": "season-private-test-bdfae0e00c68bb7b",
+        "template_sha256": "1446e60add85d595f4dd67c5fc4d1db37adc6a96445650b4bb7e4f2ff36d8f41"
+      }
+    ]
+  },
+  "hosts": {
+    "mac": {
+      "feishu": "connected",
+      "gateway_sha256": "af7a9224dbf694e575f454a787aab75b6d1155dae46a159694d1be5b2d3a8c33",
+      "model": "glm-5.3",
+      "provider": "custom",
+      "workers": [
+        "c8f02ad4d2849ecdeb146bccb2e2c7199a1562abd3a81e5e6d39d6383669fa69",
+        "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046"
+      ]
+    },
+    "ubuntu": {
+      "feishu": "connected",
+      "gateway_sha256": "af7a9224dbf694e575f454a787aab75b6d1155dae46a159694d1be5b2d3a8c33",
+      "model": "glm-5.2",
+      "provider": "alibaba-cn",
+      "workers": [
+        "c8f02ad4d2849ecdeb146bccb2e2c7199a1562abd3a81e5e6d39d6383669fa69",
+        "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046"
+      ]
+    }
+  },
+  "dedicated_controller_authenticated": true,
+  "release": "ebc954fbf3e588566509663c89d7a8aa2369eae1c47b97d3b8191c7995f550d3",
+  "baseline_channel_sha256": "2cae96655ffd480bf85a9af4eb6f4fc773fbe601de83128f85b350c7869d9e62"
+}

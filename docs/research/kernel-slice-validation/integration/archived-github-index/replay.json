@@ -1,0 +1,30 @@
+{
+  "kind": "offline_replay_of_authenticated_window_a_capture",
+  "protocol_sha256": "f425614884edd48c4ca41aee640983a0dfa3c95340ae60c45f69c117cb0ace9d",
+  "raw_index_sha256": "a4ebd6d619b6d5da5d3c20e6e8eafd19d060ca4f6be23484c4b3266a78d22998",
+  "captured_bytes": 64596,
+  "captured_members_matching_precommit_in_order": 6,
+  "legacy": {
+    "presentation": "github_search_index",
+    "worker_sha256": "c8f02ad4d2849ecdeb146bccb2e2c7199a1562abd3a81e5e6d39d6383669fa69",
+    "archived_rounds_reproduced_exactly": 3,
+    "visible_members": 4,
+    "rows_omitted": 2,
+    "excerpt_characters": 2129,
+    "excerpt_sha256": "edeec7a4f543f724d889569819aef9e27ee34fa4f0569d41d3bbe346d0092c8d"
+  },
+  "candidate": {
+    "presentation": "github_frozen_issue_index_v1",
+    "worker_sha256": "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990",
+    "visible_members": 6,
+    "rows_omitted": 0,
+    "excerpt_characters": 3054,
+    "excerpt_sha256": "679ec85f198dbe0b78696d1f3386a09f9709c15df23e7964721f24ca3c0a8cf1",
+    "identity_title_and_direct_urls_match_capture": true,
+    "presentation_matches_handoff_and_citation": true,
+    "record_link_authorization_matches_displayed_issue_and_comments_urls": true,
+    "http_fixture_gets": 1,
+    "request_url_matches_frozen_index": true
+  },
+  "external_calls": 0
+}

@@ -1288,6 +1288,13 @@ def _sdk_build(request_cls: Any, **fields: Any) -> Any:
     return builder.build()
 
 
+@dataclass(frozen=True)
+class _MentionRoster:
+    file_stat: os.stat_result
+    ids: dict[str, str]
+    pattern: re.Pattern[str] | None
+
+
 class FeishuAdapter(FeishuChoiceCardsMixin, FeishuSyntheticEventsMixin, BasePlatformAdapter):
     """Feishu/Lark bot adapter."""
     # Answers /p/<profile>/... on the default listener for a served secondary (shared_ingress).
@@ -1348,10 +1355,7 @@ class FeishuAdapter(FeishuChoiceCardsMixin, FeishuSyntheticEventsMixin, BasePlat
         self._approval_counter = prompt_id_counter()
         self._update_prompt_state: dict[int, dict[str, str]] = {}
         self._update_prompt_counter = prompt_id_counter()
-        # Outbound mention auto-conversion: name→open_id roster loaded from mention_roster_path.
-        self._mention_roster_cache: Optional[dict[str, str]] = None
-        self._mention_roster_mtime: float = 0.0
-        self._mention_pattern: Optional[re.Pattern] = None
+        self._mention_roster_cache: _MentionRoster | None = None
         self._init_choice_card_state()
         # Reaction deletion needs the opaque reaction_id from create, cached per message_id.
         self._pending_processing_reactions: OrderedDict[str, str] = OrderedDict()
@@ -2029,30 +2033,32 @@ class FeishuAdapter(FeishuChoiceCardsMixin, FeishuSyntheticEventsMixin, BasePlat
             logger.warning("[Feishu] Failed to get chat info for %s", chat_id, exc_info=True)
             return fallback
 
-    def _get_mention_roster(self) -> dict[str, str]:
-        """Load and cache the name→open_id roster from mention_roster_path.
-
-        Reloads when the file's mtime changes so roster edits take effect without restart.
-        Returns an empty dict when no path is configured or loading fails.
-        """
-        path = getattr(self, "_mention_roster_path", "") or ""
+    def _get_mention_roster(self) -> _MentionRoster | None:
+        """Cache the roster until its file changes or is replaced."""
+        path = getattr(self, "_mention_roster_path", "")
         if not path:
-            return {}
+            return None
         try:
-            mtime = os.path.getmtime(path)
+            stat = os.stat(path)
         except OSError:
-            return {}
-        cache = getattr(self, "_mention_roster_cache", None)
-        if cache is not None and mtime == getattr(self, "_mention_roster_mtime", 0.0):
+            self._mention_roster_cache = None
+            return None
+        cache = self._mention_roster_cache
+        if cache and stat.st_mtime_ns == cache.file_stat.st_mtime_ns and os.path.samestat(stat, cache.file_stat):
             return cache
         try:
             with open(path, "r", encoding="utf-8") as fh:
+                stat = os.fstat(fh.fileno())
                 data = json.load(fh)
-        except (OSError, json.JSONDecodeError, ValueError):
+        except (OSError, ValueError):
             logger.warning("[Feishu] Failed to load mention roster from %s", path)
-            return {}
+            return None
+        agents = (data.get("agents") or {}) if isinstance(data, dict) else None
+        if not isinstance(agents, dict):
+            logger.warning("[Feishu] Invalid mention roster structure in %s", path)
+            return None
         roster: dict[str, str] = {}
-        for _agent_key, info in (data.get("agents") or {}).items():
+        for info in agents.values():
             if not isinstance(info, dict):
                 continue
             name = str(info.get("name", "")).strip()
@@ -2065,47 +2071,25 @@ class FeishuAdapter(FeishuChoiceCardsMixin, FeishuSyntheticEventsMixin, BasePlat
                     base = name.split("\u25b6")[0].strip()
                     if base and base not in roster:
                         roster[base] = bot_id
-        self._mention_roster_cache = roster
-        self._mention_roster_mtime = mtime
-        # Build a compiled regex: @name1|@name2|... sorted by length desc for longest-match-first.
-        names = sorted(roster.keys(), key=len, reverse=True)
-        self._mention_pattern = (
-            re.compile(r"@(" + "|".join(re.escape(n) for n in names) + ")")
-            if names else None
-        )
+        names = sorted(roster, key=len, reverse=True)  # Match a full name before its base name.
+        pattern = re.compile(r"@(" + "|".join(re.escape(name) for name in names) + ")") if names else None
+        cache = self._mention_roster_cache = _MentionRoster(stat, roster, pattern)
         logger.info("[Feishu] Loaded mention roster (%d names) from %s", len(roster), path)
-        return roster
+        return cache
 
     def _convert_plain_mentions(self, content: str) -> str:
-        """Convert plain-text @岗位名 in outbound messages to native Feishu <at> tags.
-
-        When a bot writes "@数据管家▶Mac" as plain text, Feishu does not create a mention
-        event, so the target bot's require_mention gate rejects the message. This method
-        rewrites such plain-text mentions into ``<at user_id="ou_...">name</at>`` tags that
-        Feishu's md renderer turns into real mentions.
-
-        Already-native ``<at ...>...</at>`` tags are left intact — the name inside them is
-        preceded by ``>``, not ``@``, so the ``@name`` pattern does not match.
-        """
+        """Rewrite plain-text @names as native Feishu mentions to trigger mention events."""
         if "@" not in content:
             return content
-        pattern = getattr(self, "_mention_pattern", None)
-        if pattern is None:
-            roster = self._get_mention_roster()
-            if not roster:
-                return content
-            pattern = getattr(self, "_mention_pattern", None)
-            if pattern is None:
-                return content
+        roster = self._get_mention_roster()
+        if roster is None or roster.pattern is None:
+            return content
 
         def _replace(match: re.Match) -> str:
             name = match.group(1)
-            open_id = self._mention_roster_cache.get(name, "") if self._mention_roster_cache else ""
-            if not open_id:
-                return match.group(0)
-            return f'<at user_id="{open_id}">{name}</at>'
+            return f'<at user_id="{roster.ids[name]}">{name}</at>'
 
-        return pattern.sub(_replace, content)
+        return roster.pattern.sub(_replace, content)
 
     def format_message(self, content: str) -> str:
         """Feishu text messages are plain text by default; plain-text @mentions are
@@ -3780,12 +3764,14 @@ class FeishuAdapter(FeishuChoiceCardsMixin, FeishuSyntheticEventsMixin, BasePlat
 
     async def _send_raw_message(
         self, *, chat_id: str, msg_type: str, payload: str, reply_to: Optional[str], metadata: Optional[dict[str, Any]],
+        uuid_value: Optional[str] = None,
     ) -> Any:
+        uuid_value = uuid_value or str(uuid.uuid4())
         thread_id = (metadata or {}).get("thread_id")
         effective_reply_to = reply_to or ((metadata or {}).get("reply_to_message_id") if thread_id else None)
         if effective_reply_to:
             body = self._build_reply_message_body(
-                content=payload, msg_type=msg_type, reply_in_thread=bool(thread_id), uuid_value=str(uuid.uuid4()),
+                content=payload, msg_type=msg_type, reply_in_thread=bool(thread_id), uuid_value=uuid_value,
             )
             request = self._build_reply_message_request(effective_reply_to, body)
             return await self._run_blocking(self._client.im.v1.message.reply, request)
@@ -3797,7 +3783,7 @@ class FeishuAdapter(FeishuChoiceCardsMixin, FeishuSyntheticEventsMixin, BasePlat
         else:
             receive_id, receive_id_type = chat_id, "open_id" if chat_id.startswith("ou_") else "chat_id"
         body = self._build_create_message_body(
-            receive_id=receive_id, msg_type=msg_type, content=payload, uuid_value=str(uuid.uuid4()),
+            receive_id=receive_id, msg_type=msg_type, content=payload, uuid_value=uuid_value,
         )
         request = self._build_create_message_request(receive_id_type, body)
         return await self._run_blocking(self._client.im.v1.message.create, request)
@@ -3961,10 +3947,13 @@ class FeishuAdapter(FeishuChoiceCardsMixin, FeishuSyntheticEventsMixin, BasePlat
     ) -> Any:
         last_error: Optional[Exception] = None
         active_reply_to = reply_to
+        # A transport error can occur after Feishu accepts the request.
+        request_uuid = str(uuid.uuid4())
 
         async def _raw(reply_target: Optional[str]) -> Any:
             return await self._send_raw_message(
                 chat_id=chat_id, msg_type=msg_type, payload=payload, reply_to=reply_target, metadata=metadata,
+                uuid_value=request_uuid,
             )
 
         for attempt in range(_FEISHU_SEND_ATTEMPTS):
@@ -3987,6 +3976,7 @@ class FeishuAdapter(FeishuChoiceCardsMixin, FeishuSyntheticEventsMixin, BasePlat
                             active_reply_to, code, chat_id,
                         )
                         active_reply_to = None
+                        request_uuid = str(uuid.uuid4())
                         response = await _raw(None)
                 return response
             except Exception as exc:

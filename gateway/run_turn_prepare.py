@@ -426,6 +426,7 @@ class GatewayTurnPrepareMixin:
                 return
 
         strict_session = bool(event_metadata.get("gateway_session_strict"))
+        exact_admission = strict_session and getattr(event, "_admitted_before_drain", False) is True
         pinned_session_id = str(event_metadata.get("gateway_session_id") or "").strip()
         if strict_session:
             session_entry = await self.async_session_store.lookup_by_session_key(expected_session_key)
@@ -434,6 +435,9 @@ class GatewayTurnPrepareMixin:
                     "Dropping internally routed event: expected session id=%s is no longer current for key=%s",
                     pinned_session_id or "missing", expected_session_key or "missing",
                 )
+                if exact_admission:
+                    from gateway.session_results import record_unexecuted_failure
+                    record_unexecuted_failure(None, error="The pinned gateway session is no longer current.")
                 return
         else:
             # Internal wakes observe reset policy without counting as user activity, or periodic
@@ -466,15 +470,26 @@ class GatewayTurnPrepareMixin:
             session_entry = resolved_entry
         self._cache_session_source(session_key, source)
         if await asyncio.to_thread(self._is_telegram_topic_lane, source):
-            session_entry = await self._hmwa_heal_telegram_topic_binding(source, session_entry, session_key)
+            if exact_admission:
+                session_entry = await self._hmwa_heal_telegram_topic_binding(
+                    source, session_entry, session_key, read_only=True)
+            else:
+                session_entry = await self._hmwa_heal_telegram_topic_binding(source, session_entry, session_key)
+        if exact_admission:
+            # Compression can change the live entry in place. Carry the checked transcript into setup.
+            session_entry = dataclasses.replace(session_entry) if session_entry is not None else None
+            if (session_entry is None or session_entry.suspended or session_entry.session_id != pinned_session_id
+                    or self.session_store.peek_session_id(session_key) != pinned_session_id):
+                from gateway.session_results import record_unexecuted_failure
+                return record_unexecuted_failure(None, error="The pinned gateway session is no longer current.")
         from gateway.run_heartbeat_acceptance import resolve_heartbeat_owner
         if not await resolve_heartbeat_owner(self, event, session_entry):
             return
         return source, session_entry, session_key
 
-    async def _hmwa_heal_telegram_topic_binding(self, source, session_entry, session_key):
+    async def _hmwa_heal_telegram_topic_binding(self, source, session_entry, session_key, *, read_only=False):
         """Follow the (chat_id, thread_id) topic binding — healed to its compression tip — or record
-        a fresh one. Returns the (possibly switched) session entry."""
+        a fresh one. With a pinned admission, verify the binding without changing it or the route."""
         publication = self._telegram_topic_publication_token(source)
         binding = None
         try:
@@ -486,6 +501,8 @@ class GatewayTurnPrepareMixin:
         except Exception:
             logger.debug("Failed to read Telegram topic binding", exc_info=True)
         if not binding:
+            if read_only:
+                return None
             if self._telegram_topic_publication_moved(source, publication):
                 return session_entry  # the switch in flight writes the binding itself
             try:
@@ -507,6 +524,10 @@ class GatewayTurnPrepareMixin:
                 canonical_session_id = bound_session_id
             if canonical_session_id and canonical_session_id != bound_session_id:
                 bound_session_id = canonical_session_id
+        if read_only:
+            if bound_session_id != session_entry.session_id or self._telegram_topic_publication_moved(source, publication):
+                return None
+            return session_entry
         if bound_session_id and bound_session_id != session_entry.session_id:
             # A binding whose sessions row is gone (deleted with foreign_keys OFF, so ON DELETE CASCADE
             # never fired) is stale, not a resume target: switching onto it lets the next peer refresh

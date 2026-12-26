@@ -1,0 +1,145 @@
+{
+  "schema": "hermes-c3-cross-host-recovery-20261124-v1",
+  "verified_at_utc": "2026-11-24T02:01:16Z",
+  "scope": "user-authorized isolated Mac–Ubuntu recovery matrix and cold start on both hosts; no production switch",
+  "candidate": {
+    "source_archive_sha256": "857a22702b4e0f013b0e6ac4117a3c44b1099177b8811ef7901b3198faf27af5",
+    "transfer_bundle_sha256": "f5656dafcbfe6166a090b168de5b4710ddab7eeb4ffe63525a974c13d6793061",
+    "exact_overlay_files": 4,
+    "restored_tree_sha256": "29c667ed8bb8de85807c8e499b865281ea636c199fbbe9956bb7765121004664",
+    "source_files_per_node": 4592,
+    "uv_lock_sha256": "d0ae8bfd20db7a8ca0e75418df718315c58088b120366227cc62ee8fe25d4274",
+    "ubuntu_private_mode": "0700",
+    "ubuntu_python": "3.14.9",
+    "ubuntu_locked_dependencies_matched": 10
+  },
+  "matrix": {
+    "matrix": {
+      "calls": [
+        [
+          "outage",
+          "prompt.lookup_receipt"
+        ],
+        [
+          "reconnect",
+          "prompt.lookup_receipt"
+        ],
+        [
+          "cancel",
+          "prompt.cancel"
+        ],
+        [
+          "reconnect",
+          "prompt.receipt"
+        ]
+      ],
+      "claim_first": "unknown during loss, original native admission recovered, cancelled once",
+      "connection_replaced": "SSH forwarding",
+      "deadline_clock": "controlled fixture clock at durable reply ingress",
+      "deadline_matrix": [
+        {
+          "deadline": 10,
+          "native_gateways": 2,
+          "receipt_time": 9,
+          "replayed_messages": 0,
+          "state": "ready"
+        },
+        {
+          "deadline": 10,
+          "native_gateways": 2,
+          "receipt_time": 10,
+          "replayed_messages": 0,
+          "state": "waiting_human"
+        }
+      ],
+      "external_messages": 0,
+      "gateway_ticket_redeemed_on_reconnect": true,
+      "gateways": {
+        "controller_host": {
+          "os": "Darwin",
+          "python": "3.14.9"
+        },
+        "peer": {
+          "os": "Linux",
+          "python": "3.14.9"
+        }
+      },
+      "lookup_rejects_wrong_session_principal_digest_or_request": true,
+      "node_reopened_only_after_reconciliation": true,
+      "paid_calls": 0,
+      "pause_first": "admitted but never claimed or dispatched",
+      "recovery_submissions": 0,
+      "reserved_for_unreported_usage": 30,
+      "rotation": "new session rejects old lookup; original input/session/principal/attempt still prove original",
+      "synthetic_provider_requests": {
+        "deadline": {
+          "first": 2,
+          "second": 2
+        },
+        "disconnect_cancel": {
+          "first": 0,
+          "second": 1
+        }
+      },
+      "terminal_events": 1
+    },
+    "sha256": "b26fbca8efb5258e91d6b5683f39a7c9eae4f110420a047aea05c976ce02070c"
+  },
+  "cold_start": {
+    "mac_and_ubuntu_byte_identical_to_local_baseline": true,
+    "stdout_sha256": "2c935c0ac160d63889beed6e40bcdf0208fcbea5cae3be4f81623d8534178d75",
+    "result": {
+      "control_version": 2,
+      "external_messages": 0,
+      "inflight_native_id_retained": true,
+      "new_gateway_process": true,
+      "original_gateway_status": {
+        "inflight": "unknown",
+        "unseen-terminal": "terminal"
+      },
+      "original_input_hashes_retained": true,
+      "outcomes": {
+        "before-submit": "unknown",
+        "inflight": "unknown",
+        "terminal": "completed",
+        "unseen-terminal": "completed"
+      },
+      "paid_model_calls": 0,
+      "paused": true,
+      "recovery_rpc_methods": [
+        "prompt.lookup_receipt",
+        "prompt.lookup_receipt",
+        "prompt.receipt",
+        "prompt.lookup_receipt",
+        "prompt.lookup_receipt",
+        "prompt.receipt"
+      ],
+      "recovery_submissions": 0,
+      "synthetic_provider_requests": 3,
+      "synthetic_reservation_retained": 90,
+      "synthetic_usage_recorded_once": 30
+    }
+  },
+  "teardown": {
+    "staged_cwd_processes": 0,
+    "staging_removed": true,
+    "production_instance_unchanged_before_and_after_cleanup": true,
+    "production_service_active": true,
+    "production_baseline_sha256": "1954e306d5e3b2be9e57c2fd0599b49736afbb3c91d00163f1ec94abef89f7ff"
+  },
+  "fixture_stderr": {
+    "ubuntu_cross_host_matrix_loopback_client_closed": true,
+    "ubuntu_cold_start_loopback_client_closed": true,
+    "all_probe_exit_codes": 0
+  },
+  "field": {
+    "c3_cross_host_matrix_accepted": true,
+    "c3a_production_entry_verified": false,
+    "legacy_attempt_action_taken": false,
+    "production_restarts_requested": 0,
+    "paid_model_calls": 0,
+    "external_messages": 0,
+    "cards_accepted": 8,
+    "cards_total": 20
+  }
+}

@@ -1,5 +1,6 @@
 """Exact execution results commit with settlement, before delivery/publication."""
 from contextvars import ContextVar
+from dataclasses import asdict
 
 from hermes_state_runtime import RuntimeStoreError, _admission, _epoch, settle_session_input
 
@@ -117,6 +118,17 @@ def admission_result(db, admission_id):
         saved = conn.execute('SELECT value FROM state_meta WHERE key=?',
                              (_RESULT_PREFIX + admission_id,)).fetchone()
         return load_result(saved[0]) if saved else None
+
+
+def receipt_payload(db, receipt, *, include_result):
+    """Project the exact result committed with settlement, when the reader requested it."""
+    out = asdict(receipt)
+    if include_result and receipt.status == 'terminal':
+        saved = admission_result(db, receipt.admission_id)
+        if saved is not None:
+            out['result'] = saved['result']
+            out['usage'] = saved.get('usage') or {}
+    return out
 
 
 def close_discarded_turn(db, conn, row, notice=None, *, replace_after=None, display_metadata=None):

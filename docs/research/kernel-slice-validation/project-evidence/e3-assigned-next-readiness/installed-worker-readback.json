@@ -1,0 +1,28 @@
+{
+  "checked_at_utc": "2026-11-23T06:02:47.771848+00:00",
+  "controller_launchd_running": true,
+  "controller_release_identified_from_service_arguments": true,
+  "messages_sent": 0,
+  "model_calls": 0,
+  "scope": "read_only_active_controller_template_and_two_worker_artifacts",
+  "template_sha256": "156373e2b43e3a1332226039ad75f93603dfcf12333cf7904fcc9680da5325c2",
+  "worker_routes": {
+    "mac": {
+      "closed_actual_sha256": "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046",
+      "closed_matches_previous": true,
+      "matches_candidate_public": false,
+      "matches_configured_closed": true,
+      "matches_configured_public": true,
+      "public_actual_sha256": "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990"
+    },
+    "ubuntu": {
+      "closed_actual_sha256": "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046",
+      "closed_matches_previous": true,
+      "matches_candidate_public": false,
+      "matches_configured_closed": true,
+      "matches_configured_public": true,
+      "public_actual_sha256": "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990"
+    }
+  },
+  "worker_transfers": 0
+}

@@ -1,0 +1,34 @@
+{
+  "mission": "season-private-DwEHbfePv9aYv8rZWiMubQ",
+  "human_message_time": "2026-11-22T02:23:23.189000+08:00",
+  "received_within_grant": true,
+  "admitted_once": true,
+  "source": "original gateway callback, shared job and private native ledger, read-only",
+  "status": "private_work_blocked",
+  "reason": "distinct_investigators_required",
+  "automatic_retry_scheduled": false,
+  "controller_failures": 1,
+  "operator_redrives": 0,
+  "group_replies": 0,
+  "lead": "mac",
+  "lead_state": "completed",
+  "provider_requests": 4,
+  "public_read_statuses": [
+    200,
+    200,
+    200,
+    200
+  ],
+  "assignment_fields": [
+    [
+      "objective"
+    ]
+  ],
+  "peer_attempts": 0,
+  "counts": {
+    "private_child_assignments": 0,
+    "native_review_starts": 0,
+    "release_intents": 0
+  },
+  "receipt_sha256": "584c385236440be4ea527b2e728334da61f0d1bc914dfd37d1afe26750035bb2"
+}

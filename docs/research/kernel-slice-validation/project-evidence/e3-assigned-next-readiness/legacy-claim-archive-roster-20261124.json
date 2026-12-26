@@ -1,0 +1,32 @@
+{
+  "checked_at_utc": "2026-11-23T16:16:37.951852+00:00",
+  "scope": "Independent exact-attempt read-only search on retained standalone snapshots, excluding active databases and any snapshot with a WAL or rollback journal.",
+  "prior_audit_sha256": "07a4de8fcfb10a2fad776f702abf5cd4aaf0b55c748d82dd0d0c7080a1ffe488",
+  "original_attempt_sha256": "8ad6a1afa8c4d78ba85efe124d03365447565e5df9dd2ea7edaa08be7eebbe38",
+  "original_trigger_sha256": "70d30cb1f71811fec071e81ca8647f665cff19594c637ca29be434985ae13aa5",
+  "archive_inventory_sha256": "a6f8ce760fef53e901c33db1c84a943f20cedb136aad48324a5d183630c0cc19",
+  "inventory_definition": "SHA-256 of compact sorted JSON mapping relative archive paths under the Hermes home to their raw file digests.",
+  "controller": {
+    "snapshots": 20,
+    "exact_claimed_rows": 20,
+    "native_ids": 0,
+    "terminal_fingerprints": 0,
+    "result_hashes": 0,
+    "usage_rows": 0
+  },
+  "gateway": {
+    "snapshots": 2,
+    "exact_continue_rows": 2,
+    "native_sessions": 0,
+    "native_turns": 0,
+    "results": 0,
+    "registered_rows": 0,
+    "directed_rows": 0,
+    "projection_answers": 0
+  },
+  "historical_route": "The original one_round continue was handled by classic Feishu pre/post LLM hooks. The retained gateway result field is turns.result. The later accepted_work queue belongs to the private non-turn path.",
+  "historical_outcome_known": false,
+  "reservation_held_units": 5000,
+  "live_writes": 0,
+  "native_replays": 0
+}

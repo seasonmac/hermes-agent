@@ -1,0 +1,10 @@
+{
+  "version": "joplin-prototype-intake-v1",
+  "repository": "laurent22/joplin",
+  "label": "enhancement",
+  "query": {"state": "open", "labels": "enhancement", "sort": "created", "direction": "asc", "per_page": 100, "page": 1},
+  "eligibility": {"author_type": "User", "is_pull_request": false, "state": "open"},
+  "minimum_plus_one": 3,
+  "selection": "Within the returned page, sort by created_at ascending, then numeric issue ID ascending. Select the first eligible row at or above the threshold and the first eligible row below it. Leave an absent branch absent.",
+  "scope": "Single-source admission for a bounded local exploratory prototype. The enhancement label includes feature requests and code enhancements. A +1 is a GitHub issue reaction count, not proof of independent customers, retention or willingness to pay."
+}

@@ -1,0 +1,16 @@
+{
+  "original_controller": "bcceea8147759ad2888e0e5d8009cc0c8ce06aac58373b6da88cdfa4aaaea073",
+  "original_receipt_sha256": "70896c8e0186b50eabdfc85f6ea72428000edbe16be9d5865a702b9fa4703651",
+  "original_archive_unchanged": true,
+  "archived_files": 15,
+  "frozen_inserted_flag_only_in_copy": true,
+  "historical_attempt_state": "unknown",
+  "isolated_candidate_state": "failed",
+  "technical_body_reconstructed": true,
+  "known_builds": 0,
+  "actual_new_native_or_provider_calls": 0,
+  "recorded_original_queries": 1,
+  "new_native_submits": 0,
+  "external_sends": 0,
+  "candidate_summary_sha256": "51eb9ce126bb66a9e188fe0e10d09373d9a99003fc48c3f6440c37a6432d5b70"
+}

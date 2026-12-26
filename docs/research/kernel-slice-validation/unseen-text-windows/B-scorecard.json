@@ -1,0 +1,92 @@
+{
+  "window": "B",
+  "mission": "season-private-test-8ff2d872751b6740",
+  "release": "bcceea8147759ad2888e0e5d8009cc0c8ce06aac58373b6da88cdfa4aaaea073",
+  "trigger_sha256": "96828bc59235e433c0d559b2fe56581f25699e7b0a92bc970dc30521a97c3e3d",
+  "reply_sha256": "e5e6f9bdf3395a18c494a7168b1bfb0c30a36d1815d1fdd107408e1b2f26160e",
+  "registered_members": 6,
+  "in_authenticated_native_capture": 6,
+  "rounds": [
+    {
+      "mission": "season-private-test-8ff2d872751b6740",
+      "verified_result_sha256": "6e5e006f6427176f3424187f0b99fe5d03a771229cf9f4083941d7c9cb6519bf",
+      "stop_peer": null,
+      "stop_further_rounds": false,
+      "projects": [
+        {
+          "child": "season-private-test-8ff2d872751b6740.1",
+          "owner": "ubuntu",
+          "request_sha256": "97413ccb499e7cca81f7138c24674a1fa420deed9170ba528c64ee3badcb228d",
+          "identification": "primary_record",
+          "in_precommit_and_native": true,
+          "in_this_planner_projection": true,
+          "previously_proposed": false,
+          "work_sha256": "d1ba7b569549c9e191aa145af14a348f2d384ef790f36eefb60c903619d8da69",
+          "raw_vote": null,
+          "effective_admission": "not_admitted",
+          "finding": "证据回执没有逐项对应原提案引用",
+          "package_sha256": [],
+          "development_starts": 0,
+          "private_preflight": "not_run"
+        }
+      ]
+    },
+    {
+      "mission": "season-private-test-8ff2d872751b6740.r1",
+      "verified_result_sha256": "0ebf48679ef91b49c5a837dcd4034f4f5609f356ccda686bc799e1ee8c95fae9",
+      "stop_peer": "unverified_new_opportunity",
+      "stop_further_rounds": false,
+      "projects": [
+        {
+          "child": "season-private-test-8ff2d872751b6740.r1.1",
+          "owner": "ubuntu",
+          "request_sha256": "97413ccb499e7cca81f7138c24674a1fa420deed9170ba528c64ee3badcb228d",
+          "identification": "primary_record",
+          "in_precommit_and_native": true,
+          "in_this_planner_projection": true,
+          "previously_proposed": false,
+          "work_sha256": "b7b29e5445b0ed0ccd529a75afc999eacdd110f1f535b51f10c47b95d1fce6d3",
+          "raw_vote": "PASS",
+          "effective_admission": "not_admitted",
+          "finding": "重复调查同一原始需求，未核实能解决此前疑点的新证据",
+          "package_sha256": [],
+          "development_starts": 0,
+          "private_preflight": "not_run"
+        }
+      ]
+    },
+    {
+      "mission": "season-private-test-8ff2d872751b6740.r2",
+      "verified_result_sha256": "bf7e133ddcd64fb4597f3557298e635a0e7354a97a378d5622731c30379e8058",
+      "stop_peer": "independent_challenger_upheld_stop",
+      "stop_further_rounds": true,
+      "projects": []
+    }
+  ],
+  "authenticated_seed_count": 1,
+  "original_reply_count": 1,
+  "operator_redrives": 0,
+  "cold_replay": {
+    "scope": "private copy of full shared SQLite with relocated lock directory",
+    "result": "ignore",
+    "redelivery_fresh_nonce": "ignore",
+    "same_sender_ack_replayed": true,
+    "same_sql_dump": true,
+    "new_private_dispatches": 0,
+    "new_group_sends": 0,
+    "new_native_or_provider_requests": 0
+  },
+  "elapsed_seconds": 360.417,
+  "native_private_preflight_passes": 0,
+  "original_task_verification": "no_artifact_for_unseen_input",
+  "credited_packages": [],
+  "totals": {
+    "provider_requests": 19,
+    "reported_tokens": 155395,
+    "native_gets": 14,
+    "development_starts": 0,
+    "private_packages": 0,
+    "external_delivery_intents": 0
+  },
+  "invoice_amount": null
+}

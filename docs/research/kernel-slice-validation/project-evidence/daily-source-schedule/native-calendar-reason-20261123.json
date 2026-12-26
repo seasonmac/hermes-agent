@@ -1,0 +1,81 @@
+{
+  "scope": "Temporary, non-networked native user LaunchAgents on the actual Mac; different labels and schedules from the production D5 collector.",
+  "macos_product_version": "27.2.1",
+  "source_sha256": {
+    "observe.py": "9be44ab74b24f09b57db8ad9d2e2283b3b1a391a02348916751db8eac1012f7f",
+    "schedule.py": "be5c5dfee77a272874039029638740c798a163a28ac91d007a796a1f77066c17",
+    "test_observe.py": "f66d3b28e32d8ccc4c833a78bfaa741feb3f17c0b318a44060940c8ef9c28c5f"
+  },
+  "probes": {
+    "original_natural": {
+      "raw_probe_report_sha256": "4defddaa91a09b373ee53f641f6c7eda521bcca48eabcbe8c6da7fd1d0c439ed",
+      "probe_plist_sha256": "8112eb822a65415907940184c63a36efd32026ae97f2b69480c9f645837ec809",
+      "scheduled_utc": "2026-11-23T14:13:00+00:00",
+      "actual_start_utc": "2026-11-23T14:13:03.664218+00:00",
+      "blame_for_pid": "xpc event",
+      "blame_for_service": "xpc event",
+      "reported_immediate_reason": "xpc event",
+      "reported_event_streams": [
+        "com.apple.launchd.calendarinterval"
+      ],
+      "receipt_created": false,
+      "receipt_trigger": null,
+      "runs": 1,
+      "temporary_job_absent_after_cleanup": true
+    },
+    "patched_manual": {
+      "raw_probe_report_sha256": "b624b918cd82dfa1aa04a7ef8e4f8e5a0bc60becc6e6b21f8961a2d23c509d2d",
+      "probe_plist_sha256": "f744f5d4f2400209b1f7d5f2f60cc3520f3fa12a5edb27c21b3ff516b911a8bd",
+      "scheduled_utc": "2026-11-23T14:23:00+00:00",
+      "actual_start_utc": "2026-11-23T14:22:23.704031+00:00",
+      "blame_for_pid": "non-ipc demand",
+      "blame_for_service": "non-ipc demand",
+      "reported_immediate_reason": null,
+      "reported_event_streams": [
+        "com.apple.launchd.calendarinterval"
+      ],
+      "receipt_created": false,
+      "receipt_trigger": null,
+      "runs": 1,
+      "temporary_job_absent_after_cleanup": true
+    },
+    "patched_natural": {
+      "raw_probe_report_sha256": "8898adff8f2e5741a774707d55d7578b72d99ca582ff6aaa754b4dbd1ca054a2",
+      "probe_plist_sha256": "35bb5593601499d316a380e19f1419ce1fe1e8052d60f0f096ba4f13d364f124",
+      "scheduled_utc": "2026-11-23T14:23:00+00:00",
+      "actual_start_utc": "2026-11-23T14:23:03.668409+00:00",
+      "blame_for_pid": "xpc event",
+      "blame_for_service": "xpc event",
+      "reported_immediate_reason": "xpc event",
+      "reported_event_streams": [
+        "com.apple.launchd.calendarinterval"
+      ],
+      "receipt_created": true,
+      "receipt_trigger": "calendar_confirmed",
+      "runs": 1,
+      "temporary_job_absent_after_cleanup": true
+    }
+  },
+  "field_observation_afterward": {
+    "day1_verified": true,
+    "day2_windows": 0,
+    "launchd": {
+      "last_exit": null,
+      "registration": "com.hermes.d5-source-capture.268435471",
+      "runs": 0,
+      "state": "not running"
+    },
+    "observed_at_utc": "2026-11-23T14:26:58Z",
+    "plist_sha256": "01e1ddd50fe05c482dd7a7e06ac5ba4035da43e530c9a5fe08007c98256d4752",
+    "reason": "before_calendar",
+    "scheduled_utc": "2026-11-24T01:58:00Z",
+    "state": "pending",
+    "trigger": "unobserved"
+  },
+  "tests": {
+    "files": 4,
+    "passed": 32,
+    "failed": 0,
+    "log_sha256": "573713b346552358ed890e588b43576d8331b594f1ba26e59f76754acad5c236"
+  }
+}

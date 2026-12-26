@@ -1,0 +1,52 @@
+{
+  "c4_field_accepted": false,
+  "end_to_end_cases": [
+    "confirmed original and explicit apply",
+    "lost acknowledgement after original completion then cold query-only recovery",
+    "overage remains unknown, accounted exactly once, and cannot be applied",
+    "unavailable original query recovers previously archived overage without resubmit"
+  ],
+  "new_field_missions": 0,
+  "production_enabled": false,
+  "provider_calls": 0,
+  "recorded_at_utc": "2026-11-23T17:59:20.864327+00:00",
+  "red_log_sha256": {
+    "missed_local_usage": "aea4002122ab066c7e6871da1eb22818e10560d412c2923bead961bda1271e30",
+    "missed_started_usage": "54db647bd2284147f305144cc040b5ccd2034bbfe6b534eefb2397e28adaade0",
+    "unrepresentable_local_usage": "cdd60da0c9665fd99a209dd6c07944ea06115d5eab17db6b472bb9063c4bed19"
+  },
+  "regression": {
+    "failed": 0,
+    "files": 10,
+    "passed": 184,
+    "stdout_sha256": "fad984fa04d26b1778530ff67f949e223185b75986b4a76fd738fae5027a664a"
+  },
+  "review_fixes": [
+    "freeze raw terminal even if normalized outcome is unknown",
+    "reverify exact local archive only for missing original readback or no-output transport unavailability",
+    "require worker expiry at or before frozen routing deadline for new dispatch",
+    "measure real local overage even before visible terminal without changing outcome",
+    "retain unrepresentable local overage and pause new commitments"
+  ],
+  "schema": "hermes-c4-controller-cold-integration-local-v1",
+  "scope": "Actual local v6 controller and sealed subprocess worker using synthetic HTTP and operator custody fixtures. It uses a durable local acceptance, not a Gateway admission.",
+  "sources_sha256": {
+    "c4_advisory_boundary.py": "389298ff88314a994f38f8cf5ae389fe9ffc779a244f336faa6e80b4baf944bd",
+    "c4_advisory_receipt.py": "6a2f8851bb4c85ded0dbaddb55fe115a1a5f17c93b4122fa7cacca3bec991949",
+    "c4_advisory_transport.py": "ca2ecc753d0c11550db6bf99a63588482b2191b79ef1d3d3dff7f6b3c9f9f6c7",
+    "c4_advisory_wire.py": "553c2c1525334f2e385fef6c8e9cdd41bd50f557735ddfb1486cac15ecd678a7",
+    "c4_advisory_worker.py": "a8a2b886d1d0a4a6277bed75bbf3692ea3f9edd32c4e182ed740fa6227cd7939",
+    "c4_native_router.py": "4111dc3e2cf1775f0a66c1e1848a9e9480f21fd8206d3699e5a368b615b4ddb1",
+    "native_mission_worker.py": "80943596402b721aaa33a8e1366440ea5d8600b9778605f0ffbf3f033ae48d36",
+    "test_c4_advisory_actual_wire.py": "cb6de6f2b82f90d155ff054561f381e88766979bde0abb892841ab583240c6cb",
+    "test_c4_advisory_boundary.py": "d720b4fcf4feacb24fba7c92d516e6843b0351e3a6479aa49cb0eb39ac6aec94",
+    "test_c4_advisory_receipt.py": "967d32dfac00560f7ed643ddb2ecbab924bd6a2dbb8a24be7d83a195df9c7bc9",
+    "test_c4_advisory_transport.py": "505b1f61f8de5ad943103876aa30139d2360657657b52c188dd1db99891bf247",
+    "test_c4_advisory_transport_end_to_end.py": "22c0c783918375298323d1b5b0cc1b424193a85c9e354e30d57c0cc329a03030",
+    "test_c4_advisory_wire.py": "a3e227b8c8f9bc708c38b1a8bc4c46d58f6724b7663ac4cb93ab51ae518ee1fe",
+    "test_c4_advisory_worker.py": "e41940cf87063ea118202ea0e178efbdc89a6e53c620e068685b435c19498fc9",
+    "test_c4_native_router.py": "a639593c155ce03d74dfb150566db0f34dc015bee4dbf78a2dd9b8ddbf9be282",
+    "test_native_worker_boundaries.py": "189ae221fb615f886c1490e9f6c583b9e128047d250c6f320e225f76abfd2829",
+    "test_request_routing.py": "18c5e682bae9efd8d86a4a80695dad6a158ffa27912764e6f032d14334e3cfca"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "canonical_runner": {
+    "failed": 0,
+    "files": 60,
+    "log_sha256": "f006f77d8879d80bd8d7fad5c3b8f853733b0c26ac8ac04790dab821c92c9e1b",
+    "passed": 787,
+    "skipped": 3
+  },
+  "native_base_and_local_projection_sha256": "bcbbf732164adb3155c025e3849015f9530448ce9ae9b4abe1d041ef6724f302",
+  "observer_bundle_manifest_sha256": "8a04e96c0d8ac9f2baaf79c57889b559a1674b977fa3ae11fa3e706554b80157",
+  "observer_bundle_runtime_support_activation_sha256": "f0fbd4fe2d7f3e16f816db11dc2a382d878e93b5bbbca9ef1aadb23781f290a3",
+  "schema": "hermes-e3-dual-unit-composition-local-v1",
+  "scope": {
+    "field_remaining": [
+      "old live loaded-source proof",
+      "exact observed rollback writer load proof",
+      "independent package transmission approval",
+      "actual activation and observer grant",
+      "exact same-process candidate load proof and endpoint identity"
+    ],
+    "group_sends": 0,
+    "local_only": [
+      "old identity and exact retirement",
+      "new effective unit and native start job",
+      "one manager reload and acknowledgement-loss recovery",
+      "candidate-bound restore grant",
+      "lexical Python argv and resolved running executable",
+      "refusal without real old load proof"
+    ],
+    "production_service_writes": 0,
+    "production_starts": 0,
+    "source_transfers": 0
+  },
+  "source_sha256": {
+    "field_sender_startup_package.py": "869e733d2175655916eb07b45395f50409fabef0d01e49e447633e80dd263a65",
+    "field_ubuntu_activation.py": "1a7f2c07d4c66c4db2a894945374e4bc8dc1ad365bb5a7b896f1956089352f9b",
+    "field_ubuntu_maintenance_operator.py": "4f13e662cd1f16d97c2b890aa3173ef91055f55ac12ee44cd8a48279f44274c5",
+    "field_ubuntu_unit_transition.py": "d9cb10deb8259653eb7a07b0254b0965653d7185d276c766d1b723868b6ed339",
+    "test_field_ubuntu_maintenance_operator.py": "dffc9bdf8c7e3e08c2bc09ec3b744ff460c372e92a4c4f8dce834143c577bd3d",
+    "test_field_ubuntu_unit_transition.py": "f5ec774b956e72121714716998adfca614660f05c364604735f8ebc8513dc036"
+  }
+}

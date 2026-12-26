@@ -1,0 +1,135 @@
+{
+  "scope": "private engineering preflight",
+  "development_stage": {
+    "mission": "native-self-correction-20261120-01",
+    "scope": "private engineering correction",
+    "stage_budget": 9,
+    "native_attempts": 9,
+    "provider_requests": 9,
+    "usage": {
+      "status": "reported",
+      "measured_sessions": 9,
+      "unknown_sessions": 0,
+      "known_session_subtotal": {
+        "prompt_tokens": 81447,
+        "completion_tokens": 8004,
+        "total_tokens": 89451
+      },
+      "prompt_tokens": 81447,
+      "completion_tokens": 8004,
+      "total_tokens": 89451,
+      "cost": null
+    },
+    "counts": {
+      "native_review_starts": 1,
+      "native_review_repairs": 1,
+      "release_acceptance": 0,
+      "release_authorizations": 0,
+      "release_intents": 0
+    },
+    "candidates": [
+      {
+        "package_sha256": "49000a92dc47bc3aabdad3a70c722317c80ca0e553f0c866b00932993b2176f7",
+        "html_sha256": "f42dd625dad4cf4b403b105f3a536d56cf0690933178c46ed232f62734836622",
+        "independent_failures": [
+          {
+            "inputs": [
+              "Zm9vYmF="
+            ],
+            "expected": {
+              "contains": "Length error",
+              "op": "assert_text",
+              "selector": "#dec-hex"
+            },
+            "observed": "Non-canonical padding: nonzero pad bits in symbol at position 6",
+            "receipt_sha256": "a996277b5dcf7f7fae43fd1cdd1cd3d3d4b3ef1246a32dce94d712bceb586d41"
+          }
+        ],
+        "smoke": "failed",
+        "frozen_passed": false,
+        "frozen_checks": 42,
+        "frozen_checks_passed": 42,
+        "independent_browser": "failed",
+        "independent_cases": 4,
+        "independent_passed": 3,
+        "native_release": "PASS",
+        "private_ready": false,
+        "release_blocked": "browser_smoke_failed"
+      },
+      {
+        "package_sha256": "f1c706c84ad7584886dc4b9ff443e721733f99f160b20f5111e116827ab40973",
+        "html_sha256": "0fd54aef1d3a9c542c79e6dd6471900ccd18a9b3f31724bdaead31190d705d44",
+        "independent_failures": [
+          {
+            "inputs": [
+              "foobar",
+              "é",
+              "€"
+            ],
+            "expected": {
+              "op": "assert_text_exact",
+              "selector": "#enc-out",
+              "value": "w6k="
+            },
+            "observed": "6Q==",
+            "receipt_sha256": "e939d0b31e71610afd9a9978fda781a1761aab791ac61cd977bf92f27b1b30f9"
+          }
+        ],
+        "smoke": "passed",
+        "frozen_passed": true,
+        "frozen_checks": 42,
+        "frozen_checks_passed": 42,
+        "independent_browser": "failed",
+        "independent_cases": 4,
+        "independent_passed": 3,
+        "native_release": "PASS",
+        "private_ready": false,
+        "release_blocked": "independent_browser_failed"
+      }
+    ]
+  },
+  "qa_mission": "private-peer-preflight-20261120-01",
+  "qa_receipt_sha256": "f0145f53cdba5b4ba43cb6d2218402f7668712bda54b83adece43b63e09a3773",
+  "qa_verdict": "PASS",
+  "qa_final_native_id": "hm-061e455ec86f6bcac58ff2e69b9f3b321cc6f40002e7675316aae9fa8905b185:c37a6584-7b47-4878-9e6b-c1213e96e71e:c024f583",
+  "candidate_sha256": "f1c706c84ad7584886dc4b9ff443e721733f99f160b20f5111e116827ab40973",
+  "artifact_sha256": "0fd54aef1d3a9c542c79e6dd6471900ccd18a9b3f31724bdaead31190d705d44",
+  "qa_groups": 4,
+  "qa_steps": 31,
+  "frozen_regression": {
+    "artifact_sha256": "0fd54aef1d3a9c542c79e6dd6471900ccd18a9b3f31724bdaead31190d705d44",
+    "suite_sha256": "8d96b2c2419c54206dfcf75645cced485b1bec7a278d48158caaa01720207d5a",
+    "receipt_sha256": "0f0f746861848b9b83f7727d82775f515dbd536d21ad95120971f5a5a6ddd722",
+    "passed": true,
+    "checks": 42,
+    "passed_checks": 42,
+    "historical_segments": [
+      {
+        "start": 0,
+        "end": 3,
+        "status": "invalid_native_plan"
+      },
+      {
+        "start": 3,
+        "end": 29,
+        "status": "passed"
+      },
+      {
+        "start": 29,
+        "end": 36,
+        "status": "passed"
+      },
+      {
+        "start": 36,
+        "end": 39,
+        "status": "passed"
+      }
+    ]
+  },
+  "qa_provider_requests": 2,
+  "qa_reported_tokens": 6808,
+  "qa_development_starts": 0,
+  "original_release_blocked": "independent_browser_failed",
+  "public_delivery_intents": 0,
+  "live_handoff": "separate QA stage initiated by operator; automatic preauthorized handoff verified with isolated integration tests"
+}

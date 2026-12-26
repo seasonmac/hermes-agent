@@ -1,0 +1,125 @@
+{
+  "mission": "season-directed-b0ca943d35",
+  "group": "season",
+  "controller_policy": {
+    "policy": "agent_directed",
+    "budget": 15000,
+    "reserve": 5000
+  },
+  "hermes_version": "0.23.1",
+  "gateway_plugin": "0.2.0",
+  "controller_sha256": "48a988ec4891be1538df39f0e59240141d0ca7eecb7ceab666b8b6f606e903e4",
+  "turns": [
+    {
+      "kind": "plan",
+      "node": "mac",
+      "trigger": "om_x100b60cba820c88ccfe55fc46bc34cf",
+      "attempt": "planning:12051ee5ba795af293580274690994f63ad838ec84b04485264ee59543657d1f",
+      "native_id": "20261119_134019_bdf0da40:20261119_134019_bdf0da40:7a0b2bd5",
+      "state": "completed",
+      "dispatched": "2026-11-20T16:02:13.832+08:00",
+      "result_recorded": "2026-11-20T16:02:21.929+08:00",
+      "model_action": "request",
+      "native_session": "20261119_134019_bdf0da40"
+    },
+    {
+      "kind": "peer",
+      "node": "ubuntu",
+      "trigger": "om_x100b60cba62b94a0c4c52cf5bfe114e",
+      "attempt": "peer-turn:5fa1ae9465bd76a6af5936943a1c6242c9d84b56f3a60ad614c77f92ffde31fb",
+      "native_id": "20261118_213959_a18fe7bd:20261118_213959_a18fe7bd:35aaaa50",
+      "state": "completed",
+      "dispatched": "2026-11-20T16:02:26.393+08:00",
+      "result_recorded": "2026-11-20T16:02:51.238+08:00",
+      "model_action": "reply",
+      "native_session": "20261118_213959_a18fe7bd"
+    },
+    {
+      "kind": "continue",
+      "node": "mac",
+      "trigger": "om_x100b60cba47098a0cff35c94c3b45c5",
+      "attempt": "planning:701d42c0b3c8d2d00d6d1df2296cf7590faa5a2c84255900533bf9bc07849d7f",
+      "native_id": "20261119_134019_bdf0da40:20261119_134019_bdf0da40:bb4dcc08",
+      "state": "completed",
+      "dispatched": "2026-11-20T16:02:54.520+08:00",
+      "result_recorded": "2026-11-20T16:02:58.967+08:00",
+      "model_action": "complete",
+      "native_session": "20261119_134019_bdf0da40"
+    }
+  ],
+  "projections": [
+    {
+      "kind": "start",
+      "source": "ubuntu",
+      "target": "mac",
+      "platform_message": "om_x100b60cba820c88ccfe55fc46bc34cf",
+      "received": "om_x100b60cba820c88ccfe55fc46bc34cf"
+    },
+    {
+      "kind": "request",
+      "source": "mac",
+      "target": "ubuntu",
+      "platform_message": "om_x100b60cba62b94a0c4c52cf5bfe114e",
+      "received": "om_x100b60cba62b94a0c4c52cf5bfe114e"
+    },
+    {
+      "kind": "reply",
+      "source": "ubuntu",
+      "target": "mac",
+      "platform_message": "om_x100b60cba47098a0cff35c94c3b45c5",
+      "received": "om_x100b60cba47098a0cff35c94c3b45c5"
+    }
+  ],
+  "agent_messages": [
+    {
+      "body": "请独立核对 7 × 8 的结果，直接回复你算得的乘积数字，仅凭口算，无需任何外部工具。",
+      "kind": "request",
+      "message_id": "ask:701d42c0b3c8d2d00d6d1df2296cf7590faa5a2c84255900533bf9bc07849d7f"
+    },
+    {
+      "body": "56",
+      "kind": "reply",
+      "message_id": "answer:81c054754cfe8e5e97eaf5c37315a85a00438d7064ec7146b1bf1cbf2110d6c8",
+      "reply_to": "ask:701d42c0b3c8d2d00d6d1df2296cf7590faa5a2c84255900533bf9bc07849d7f",
+      "response_status": "answered"
+    }
+  ],
+  "counts_after_live_delivery": {
+    "attempts": 3,
+    "feishu_turns": 3,
+    "feishu_projections": 3,
+    "planning_continuations": 1,
+    "consumptions": 2
+  },
+  "duplicate_retry": {
+    "same_uuid_receipt": "om_x100b60cba47098a0cff35c94c3b45c5",
+    "projection_id": "cb5a76b7-2a5d-57c1-b228-2799c6cb2f39",
+    "stored_callback_replay": {
+      "action": "ignore"
+    },
+    "counts_after_retry": {
+      "attempts": 3,
+      "feishu_turns": 3,
+      "feishu_projections": 3,
+      "planning_continuations": 1,
+      "consumptions": 2
+    }
+  },
+  "normal_final_delivery": {
+    "obligation": "989224f1ca51ecc375712b23",
+    "state": "delivered",
+    "recorded_at": "2026-11-20T16:02:59.608+08:00",
+    "body": "7 × 8 = 56，与同伴本轮独立核对结果一致，两个节点均确认无误，协作协议实测通过。",
+    "evidence_source": "Mac Hermes native delivery journal"
+  },
+  "steps": [
+    {
+      "id": "planning",
+      "state": "result_pending"
+    },
+    {
+      "id": "peer:ed8564ca4f1b9b459a8a2cabac560164b7fd12c494b56a498c611e1a87d974d3",
+      "state": "result_pending"
+    }
+  ]
+}

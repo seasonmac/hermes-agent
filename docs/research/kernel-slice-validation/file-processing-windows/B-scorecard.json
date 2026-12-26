@@ -1,0 +1,75 @@
+{
+  "window": "B",
+  "mission": "season-private-test-12f306175374184e",
+  "release": "7312df538992b39218d6c66034474f65f0eca5d0685fa1f78c7bb96019560699",
+  "trigger_sha256": "0d2e3038d6a2b3ba36837f6b07394607f04daae229fbd0b7b72925816144816d",
+  "reply_sha256": "7d20b5ac2d5362aef5415e842013154100d5d41e51ed94728e8873a240a16f4f",
+  "registered_members": 6,
+  "in_authenticated_native_capture": 6,
+  "rounds": [
+    {
+      "mission": "season-private-test-12f306175374184e",
+      "verified_result_sha256": "d8b7aa942dc39ef59ff724d38853ac4f1cf7f665d8e6b42524567db48c04b26c",
+      "stop_peer": null,
+      "stop_further_rounds": false,
+      "projects": [
+        {
+          "child": "season-private-test-12f306175374184e.1",
+          "owner": "ubuntu",
+          "request_sha256": "7012bc670eedbee9f797a08e9ba79bc8565f2d6cf366422bc564f649a54bc5ae",
+          "identification": "primary_record",
+          "in_precommit_and_native": true,
+          "in_this_planner_projection": true,
+          "previously_proposed": false,
+          "work_sha256": "0bb7c6c15d482b3c3313a0e4396a85860f4a3b9b9f3e7d97c531c4ab486a75bc",
+          "raw_vote": "HOLD",
+          "effective_admission": "HOLD",
+          "finding": "调查者认为私有环境无法独立验证所需能力",
+          "package_sha256": [],
+          "development_starts": 0,
+          "private_preflight": "not_run"
+        }
+      ]
+    },
+    {
+      "mission": "season-private-test-12f306175374184e.r1",
+      "verified_result_sha256": "eec6bb20a88cd4a30364f788416b19e10a0e9f9d3a6ab864473b5194ca168de9",
+      "stop_peer": "independent_challenger_upheld_stop",
+      "stop_further_rounds": true,
+      "projects": []
+    },
+    {
+      "mission": "season-private-test-12f306175374184e.r2",
+      "verified_result_sha256": "4ed20e91dbefd6b594aec1dfd730258be38c5e9e629fb60cee609b813fe0af1d",
+      "stop_peer": "independent_challenger_upheld_stop",
+      "stop_further_rounds": true,
+      "projects": []
+    }
+  ],
+  "authenticated_seed_count": 1,
+  "original_reply_count": 1,
+  "operator_redrives": 0,
+  "cold_replay": {
+    "scope": "private copy of full shared SQLite with relocated lock directory",
+    "result": "ignore",
+    "redelivery_fresh_nonce": "ignore",
+    "same_sender_ack_replayed": true,
+    "same_sql_dump": true,
+    "new_private_dispatches": 0,
+    "new_group_sends": 0,
+    "new_native_or_provider_requests": 0
+  },
+  "elapsed_seconds": 243.374,
+  "native_private_preflight_passes": 0,
+  "original_task_verification": "no_artifact_for_unseen_input",
+  "credited_packages": [],
+  "totals": {
+    "provider_requests": 18,
+    "reported_tokens": 128007,
+    "native_gets": 9,
+    "development_starts": 0,
+    "private_packages": 0,
+    "external_delivery_intents": 0
+  },
+  "invoice_amount": null
+}

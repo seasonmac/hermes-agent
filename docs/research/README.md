@@ -1,6 +1,6 @@
 # 独立协作运行时研究与设计
 
-2026-11-17 · V3.3 契约与阅读结构修订版 · 运行时尚未实现，T0/T0-P 已取得部分适配证据。
+2026-11-18 · V3.3 · 独立内核原型与协议 v1 已落地，发布关卡继续逐项验收。
 
 这套设计面向软件工程、量化策略研究和市场调研：人通过飞书指挥多个Agent，在不同harness与设备上推进最长一个月的任务。运行时保存目标、授权、证据、消息、执行与成本，harness承担推理和工具执行。
 
@@ -23,6 +23,22 @@
 修改规则在所属文档完成，其他章节引用它，不各自定义另一套暂停、预算或恢复行为。遇到冲突应修正文档，不能让实现者自行猜测哪一份生效。
 
 实施分解见[第一个内核切片实施计划](2026-11-16-kernel-slice-implementation-plan.md)：审查后已前移最短适配探针，明确Codex的stdio恢复路径、36万总token软预算、公平对照与真实在途恢复验证；G-D单独报告，不硬门控协议内核。其中 T0 静态核对已完成，T0-P 已完成零付费子集，尚未完成真实模型及费用验证。计划不替代以上九篇规范；后续实施前，需按当前授权、未知执行处置和依赖变更合同校准对应任务与验收项。
+
+[实施与验收记录](2026-11-18-implementation-status.md)汇总本地原型、原生进程、双设备和飞书证据，以及 G-A～G-E 的剩余工作。[协议 v1](kernel-slice-validation/protocol-v1/README.md)提供持久线格式与顺序用例。[群体演进研究](agent-evolution-2026-11-18/README.md)提供候选合同与离线对照。
+
+## 端到端场景
+
+[2026-11-22 目标场景能力复盘](2026-11-22-target-capability-retrospective.md)对照真实群 Mission、归档工件和私有预检，列出已验能力、反复返工的原因，以及下一阶段的退出条件。
+
+[P0 实测与退出条件](2026-11-22-p0-acceptance.md)记录干净检出重建、原始 Mission 回放，以及两个独立来源窗口的双机现场表现。
+
+[自主交付任务台账与并行计划](../superpowers/plans/2026-11-22-hermes-autonomous-delivery.md)按负责人、前置依赖、证据和退出条件跟踪五条工作线。
+
+[自主交付全貌与剩余里程碑](2026-11-22-autonomous-delivery-overview.md)汇总协议、研发、交付及长期协同的实测状态，并说明 GitHub 索引截断的影响。
+
+[补证和重新选题验收](2026-11-22-citation-replan-acceptance.md)记录 Window B 原始回执回放、新版部署和两个新窗口的终态。
+
+[从洞察到应用交付的场景](2026-11-18-autonomous-app-discovery-scenario.md)供协作基础设施就绪后做端到端观察。输入为 Mission 目标和执行约束。分解、分工、提问、证据判断、调整或停止由参与的 Agent 自行决定。观察者从实际轨迹核对协议覆盖、消息送达与消费、等待、恢复及人工介入。[验收口径](2026-11-18-autonomous-app-discovery-scenario.md#validation)
 
 ## 状态如何阅读
 
@@ -54,6 +70,8 @@ V3.3 在原有执行契约上补齐授权分类、未知执行的有证据处置
 两轮上下文测试每条件一次、合成资料、缓存冷热未控制，召回检查并非独立盲评。总tokens不等于账单金额。研究助手与独立评审的消耗不包含在这些实验汇总中。
 
 ## 证据与历史
+
+- [双机 Hermes 私有验收](2026-11-18-implementation-status.md#private-engineering-result)记录市场提案、工程构建、浏览器反例、独立审核及撤销放行的结果。
 
 - [T0 静态核对](kernel-slice-validation/adapter-preflight.md)、[能力基线](kernel-slice-validation/capability-baseline.json)、[T0-P 零付费验证](kernel-slice-validation/preflight/README.md)：实际版本、公开接口、恢复边界和剩余阻塞。
 - [三方源码对照](MULTI-AGENT-SOURCE-REVIEW.md)：Claude快照、DSH、Codex的版本、具体路径、采用理由与限制。

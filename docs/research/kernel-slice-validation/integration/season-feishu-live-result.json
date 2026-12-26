@@ -1,0 +1,97 @@
+{
+  "mission": "season-wake-1d307c629c",
+  "date": "2026-11-20",
+  "group": "season",
+  "policy": "one_round",
+  "model": "daily Hermes gateways, configured live models",
+  "hermes_version": "0.23.1",
+  "hermes_base_commit": "eb57ec50318eab4f3903fc362254d3b8f794a054",
+  "turns": [
+    {
+      "kind": "plan",
+      "node": "mac",
+      "trigger": "om_x100b60cb3a96e054ceab1d4b38de422",
+      "attempt": "planning:299da03ca140cc310120a80591e6b19dcdd14f8bacd499115addbae3ec8614f0",
+      "native_turn": "20261119_134019_bdf0da40:20261119_134019_bdf0da40:48ca5d6e",
+      "state": "completed",
+      "dispatch": "2026-11-20T15:31:21.079+08:00",
+      "result": "2026-11-20T15:31:26.402+08:00"
+    },
+    {
+      "kind": "peer",
+      "node": "ubuntu",
+      "trigger": "om_x100b60cb3a236084dfd35f5a46a8b9c",
+      "attempt": "peer-turn:766cac657061df5f727f73a51ded8ec371c5f77447acb75c8c407ebea8d94b56",
+      "native_turn": "20261118_213959_a18fe7bd:20261118_213959_a18fe7bd:0f600ad3",
+      "state": "completed",
+      "dispatch": "2026-11-20T15:31:30.747+08:00",
+      "result": "2026-11-20T15:31:47.031+08:00"
+    },
+    {
+      "kind": "continue",
+      "node": "mac",
+      "trigger": "om_x100b60cb38f464a8ce4e230a083b222",
+      "attempt": "planning:3c6f7e3e75cd08b6eb2c45630917d63e8ca322c48bf5bca4d19431e7f526e398",
+      "native_turn": "20261119_134019_bdf0da40:20261119_134019_bdf0da40:38df3946",
+      "state": "completed",
+      "dispatch": "2026-11-20T15:31:50.128+08:00",
+      "result": "2026-11-20T15:31:57.334+08:00"
+    }
+  ],
+  "projections": [
+    {
+      "kind": "start",
+      "sender": "ubuntu",
+      "receiver": "mac",
+      "send_ack": "om_x100b60cb3a96e054ceab1d4b38de422",
+      "received_as": "om_x100b60cb3a96e054ceab1d4b38de422"
+    },
+    {
+      "kind": "request",
+      "sender": "mac",
+      "receiver": "ubuntu",
+      "send_ack": "om_x100b60cb3a236084dfd35f5a46a8b9c",
+      "received_as": "om_x100b60cb3a236084dfd35f5a46a8b9c"
+    },
+    {
+      "kind": "reply",
+      "sender": "ubuntu",
+      "receiver": "mac",
+      "send_ack": "om_x100b60cb38f464a8ce4e230a083b222",
+      "received_as": "om_x100b60cb38f464a8ce4e230a083b222"
+    }
+  ],
+  "consumptions": [
+    {
+      "message": "answer:69f3391dd279d2eed66c4e655e67debfdf0af841896d3370ed95d3f47bfbf10a",
+      "attempt": "planning:3c6f7e3e75cd08b6eb2c45630917d63e8ca322c48bf5bca4d19431e7f526e398"
+    },
+    {
+      "message": "ask:3c6f7e3e75cd08b6eb2c45630917d63e8ca322c48bf5bca4d19431e7f526e398",
+      "attempt": "peer-turn:766cac657061df5f727f73a51ded8ec371c5f77447acb75c8c407ebea8d94b56"
+    }
+  ],
+  "continuations": [
+    {
+      "previous_attempt": "planning:299da03ca140cc310120a80591e6b19dcdd14f8bacd499115addbae3ec8614f0",
+      "attempt": "planning:3c6f7e3e75cd08b6eb2c45630917d63e8ca322c48bf5bca4d19431e7f526e398"
+    }
+  ],
+  "duplicate": {
+    "same_uuid_receipt": "om_x100b60cb38f464a8ce4e230a083b222",
+    "copy_message_id": "om_x100b60cbcc7054b0b05763fa0f2adc9",
+    "projection_id": "8904d7c3-0d13-5f84-9ee3-62aece68f8b8",
+    "mac_journal_observed": true,
+    "same_registered_content_sender_group": true,
+    "native_bridge_turns_for_copy": 0,
+    "hermes_messages_with_copy_platform_id": 0
+  },
+  "final_delivery": {
+    "obligation": "cae0f631a122ea606736f02d",
+    "state": "delivered",
+    "recorded_at": "2026-11-20T15:31:58.010+08:00",
+    "body": "北京时间 18:30 对应的 UTC 时间为 10:30（与同伴核对一致，北京时间为 UTC+8，18:30 − 8 小时 = 10:30），协作协议实测通过。",
+    "source": "Mac Hermes delivery_obligations; independent Feishu history read unavailable (230027)"
+  },
+  "scope": "Three live turns plus duplicate delivery. Planning step result awaits independent acceptance."
+}

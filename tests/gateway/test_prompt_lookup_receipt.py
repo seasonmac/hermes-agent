@@ -1,0 +1,168 @@
+"""Receipt recovery uses durable input identity without restoring a session."""
+import asyncio
+from hashlib import sha256
+from threading import Event
+from types import SimpleNamespace
+
+import pytest
+
+from gateway.config import Platform
+from gateway.session import SessionSource
+from gateway.session_admission_lookup import _can_read
+from gateway.session_authority import LiveSession, SessionAuthority
+from gateway.session_contract import SessionRef
+from gateway.session_controls import AuthorityConnection
+from hermes_state import SessionDB
+from hermes_state_local import POLICY_PREFIX
+from hermes_state_local_migration import LEGACY_PREFIX
+from hermes_state_runtime import (
+    admit_session_input,
+    begin_runtime_epoch,
+    claim_session_input,
+    list_session_admissions,
+    settle_session_input,
+)
+
+ORIGINAL = 'auth:v1:["","","original"]'
+CONTROLLER = 'auth:v1:["","","controller"]'
+
+
+@pytest.mark.asyncio
+async def test_lookup_returns_original_retained_receipt_without_reopening_session(tmp_path):
+    with SessionDB(db_path=tmp_path / 'state.db') as db:
+        db.create_session('s', source='test')
+        epoch = begin_runtime_epoch(db, instance_id='current')
+        authority = SessionAuthority(SimpleNamespace(_draining=False), profile_id='owned',
+                                     instance_id='current', db=db, epoch=epoch)
+        connection = AuthorityConnection(authority, object(), {'user_id': 'original'})
+        text = 'exact input café\n'
+        row = admit_session_input(db, epoch=epoch, principal_id=ORIGINAL, session_id='s',
+                                  request_id='r', payload={'text': text})
+        params = {'session_id': 's', 'request_id': 'r', 'principal_id': ORIGINAL,
+                  'input_digest': sha256(text.encode()).hexdigest(), 'include_result': True}
+
+        async def lookup(**overrides):
+            frame = await connection.dispatch({
+                'id': 1, 'method': 'prompt.lookup_receipt', 'params': {**params, **overrides},
+            })
+            return frame.get('result', frame)
+
+        queued = await lookup()
+        assert queued['receipt']['admission_id'] == row['admission_id']
+        assert queued['receipt']['status'] == 'queued'
+        started = claim_session_input(db, epoch=epoch, session_id='s')
+        assert (await lookup())['receipt']['status'] == 'started'
+        result = {'result': {'final_response': 'original answer'}, 'usage': {'total_tokens': 7}}
+        settle_session_input(db, epoch=epoch, admission_id=row['admission_id'],
+                             generation=started['generation'], outcome='completed', result=result)
+        terminal = await lookup()
+        assert terminal['receipt']['status'] == 'terminal'
+        assert terminal['receipt']['result'] == result['result']
+        assert terminal['receipt']['usage'] == result['usage']
+        assert await lookup(input_digest='0' * 64) == {'receipt': None}
+        assert (await lookup(input_digest=['invalid']))['error']['data']['reason'] == 'invalid_params'
+        assert await lookup(request_id='missing') == {'receipt': None}
+        assert 's' not in authority.sessions
+        assert not connection.subscriptions
+        assert len(list_session_admissions(db, session_id='s', pending_only=False)) == 1
+
+
+@pytest.mark.asyncio
+async def test_lookup_requires_exact_principal_even_with_session_control(tmp_path):
+    with SessionDB(db_path=tmp_path / 'state.db') as db:
+        db.create_session('s', source='test')
+        epoch = begin_runtime_epoch(db, instance_id='current')
+        authority = SessionAuthority(SimpleNamespace(_draining=False), profile_id='owned',
+                                     instance_id='current', db=db, epoch=epoch)
+        authority.sessions['s'] = LiveSession(None, 'route')
+        connection = AuthorityConnection(authority, object(), {'user_id': 'controller'})
+        text = 'exact input'
+        row = admit_session_input(db, epoch=epoch, principal_id=ORIGINAL, session_id='s',
+                                  request_id='r', payload={'text': text})
+        params = {'session_id': 's', 'request_id': 'r', 'principal_id': ORIGINAL,
+                  'input_digest': sha256(text.encode()).hexdigest()}
+
+        receipt = await connection.dispatch({
+            'id': 1, 'method': 'prompt.receipt', 'params': {
+                'session_id': 's', 'admission_id': row['admission_id'],
+            },
+        })
+        assert receipt['result']['status'] == 'queued'
+        assert receipt['result']['admission_id'] == row['admission_id']
+        for subject in (ORIGINAL, CONTROLLER):
+            reply = await connection.dispatch({
+                'id': 2, 'method': 'prompt.lookup_receipt', 'params': {**params, 'principal_id': subject},
+            })
+            assert reply.get('result') == {'receipt': None}
+
+        rejected = await connection.dispatch({
+            'id': 3, 'method': 'prompt.submit', 'params': {
+                'session_id': 's', 'input_id': 'r', 'text': text, 'submission_principal': ORIGINAL,
+            },
+        })
+        assert rejected['error']['data']['reason'] == 'permission_denied'
+        assert len(list_session_admissions(db, session_id='s', pending_only=False)) == 1
+
+
+@pytest.mark.parametrize('marker', [POLICY_PREFIX, LEGACY_PREFIX])
+def test_local_receipt_read_applies_current_capability_warm_and_cold(tmp_path, marker):
+    with SessionDB(db_path=tmp_path / 'state.db') as db:
+        sid = 'retained-cli-session'
+        db.create_session(sid, source='cli', chat_id=sid, user_id=ORIGINAL)
+        db._write_sql('INSERT INTO state_meta(key, value) VALUES(?, ?)', (marker + sid, '{}'))
+        epoch = begin_runtime_epoch(db, instance_id='current')
+        authority = SessionAuthority(SimpleNamespace(_draining=False), profile_id='owned',
+                                     instance_id='current', db=db, epoch=epoch)
+        ref = SessionRef(authority.profile_id, sid)
+        owner = AuthorityConnection(authority, object(), {'user_id': 'original'}).actor
+        former_operator = AuthorityConnection(authority, object(), {'user_id': 'controller'}).actor
+        operator = AuthorityConnection(authority, object(), {'user_id': 'controller'}, operator=True).actor
+        authority.sessions[sid] = LiveSession(SessionSource(Platform.LOCAL, sid, user_id=ORIGINAL), 'route')
+
+        for _ in range(2):
+            assert _can_read(authority, owner, ref)
+            assert _can_read(authority, operator, ref)
+            assert not _can_read(authority, former_operator, ref)
+            authority.sessions.clear()
+        assert sid not in authority.sessions
+
+
+@pytest.mark.asyncio
+async def test_lookup_refuses_if_authority_retires_during_read(tmp_path, monkeypatch):
+    from gateway import session_admission_lookup
+
+    with SessionDB(db_path=tmp_path / 'state.db') as db:
+        db.create_session('s', source='test')
+        epoch = begin_runtime_epoch(db, instance_id='current')
+        authority = SessionAuthority(SimpleNamespace(_draining=False), profile_id='owned',
+                                     instance_id='current', db=db, epoch=epoch)
+        connection = AuthorityConnection(authority, object(), {'user_id': 'original'})
+        text = 'fixture prompt'
+        admit_session_input(db, epoch=epoch, principal_id=ORIGINAL, session_id='s',
+                            request_id='r', payload={'text': text})
+        loop = asyncio.get_running_loop()
+        read_finished, resume_read = asyncio.Event(), Event()
+        find = session_admission_lookup.find_session_admission
+
+        def finish_after_retirement(*args, **kwargs):
+            receipt = find(*args, **kwargs)
+            loop.call_soon_threadsafe(read_finished.set)
+            assert resume_read.wait(5)
+            return receipt
+
+        monkeypatch.setattr(session_admission_lookup, 'find_session_admission', finish_after_retirement)
+        lookup = asyncio.create_task(connection.dispatch({
+            'id': 1, 'method': 'prompt.lookup_receipt', 'params': {
+                'session_id': 's', 'request_id': 'r', 'principal_id': ORIGINAL,
+                'input_digest': sha256(text.encode()).hexdigest(),
+            },
+        }))
+        try:
+            await asyncio.wait_for(read_finished.wait(), timeout=5)
+            authority.retired = True
+        finally:
+            resume_read.set()
+        reply = await lookup
+        assert reply.get('error', {}).get('data', {}).get('reason') == 'runtime_retired'
+        assert 's' not in authority.sessions
+        assert not connection.subscriptions

@@ -1,0 +1,112 @@
+{
+  "audit_side_effects": {
+    "archive_writes": 0,
+    "network_requests": 0,
+    "production_changes": 0,
+    "provider_calls": 0
+  },
+  "billing": {
+    "invoice_amount": null,
+    "paid_amounts": null,
+    "provider_side_submission_completeness_verified": false,
+    "vendor_statement_available": false
+  },
+  "checked_at_utc": "2026-11-23T14:58:00Z",
+  "field_credit_delta": {
+    "original_replies": 0,
+    "qualifying_deliveries": 0,
+    "successful_terminal_results": 0
+  },
+  "formal_observation_delta": {
+    "30d": null,
+    "72h": null,
+    "7d": null
+  },
+  "method": [
+    "Matched each retained gateway callback and start projection to the original stopped job and authenticated queue event. No original reply or redrive was recorded.",
+    "Matched complete role-ledger file and receipt inventories to their masked independent SHA-256 commitments. Opened each archived SQLite database in immutable read-only mode.",
+    "Matched exact Mission, Attempt, binding, payload digest, original route hostname and worker SHA-256, native session, mode fingerprint and final observed native turn. Reconciled the one unresolved controller ID with exact original worker packet and progress seals.",
+    "Reconciled completed HTTP request body traces, HTTP 200 response headers, unique provider response IDs and per-request token totals to the original worker and window totals."
+  ],
+  "original_duration_and_billing_evidence_preserved": true,
+  "prior_duration_evidence_sha256": "4965aee30a40d265bea13b1c8061d4477a7cb0b47a898f26496c61c1b7477bdf",
+  "schema": "hermes-o1-historical-technical-submission-custody-v1",
+  "scope": "Owner-held immutable archives for the two unreplied technical windows. Coverage is limited to the archived admitted attempts and the HTTP requests recorded in their worker receipts.",
+  "validation_code_sha256": {
+    "private_mission_transport.py": "6269c624e61dc11f2c9c6b2f280e03da1b3a0686395c515901318c36322d59ba",
+    "read_only_audit": "4a4af753468ee6a956c5e1a23f86355274e7f1ec7cf438eacf879f195f0fa6af"
+  },
+  "verified_local_custody": {
+    "archived_attempts_with_exact_packet_and_route_receipt": 13,
+    "archived_attempts_without_controller_native_id": 1,
+    "archived_ledger_attempts": 13,
+    "sealed_role_ledgers": 3,
+    "wire_requests_with_unique_provider_response_id": 20,
+    "worker_reported_total_tokens": 116346
+  },
+  "windows": {
+    "capability-filtered-2024-windows/B": {
+      "archived_attempts_missing_receipt": 0,
+      "archived_attempts_without_controller_native_id": 0,
+      "archived_native_callback_rows_sha256": "711dd800498872e8134a4114b340dc29e5a603633e6ebb304b621b98d4c0bece",
+      "archived_receipts_with_packet_route_identity": 8,
+      "archived_shared_rows_sha256": "76e22d7e1a2dc8a6908e71cea33e2bd7ac0ec37666a330a133a592ad92f4670b",
+      "controller_completed_attempts": 7,
+      "controller_failed_attempts": 1,
+      "controller_failures": 6,
+      "controller_release": "8bd05353353f4180ea80e75de390cf335d21230390a058616f5c2af7d4b9b675",
+      "existing_failed_review_receipt_reverified": {
+        "normalized_submission_receipt_sha256": "de54b5a61e4d2d00ffd09318ce601b88916896d1c6ecdf13613ac2288e386d2d",
+        "receipt_file_sha256": "d46eac6c5e0250da189f17d9fc2dce809b1c6e4f638a7e096974595a1033c912"
+      },
+      "historical_terminal_sha256": "7654ccb7f82dd4da17bdade46d0d66900bc467b8f9496e85632aae521ff257af",
+      "ledger_attempts": 8,
+      "masked_inventory_sha256": "f84b26f9ab8173da3edc2e17418acc4d77311c446d48646df0e266fd7be15992",
+      "original_inventory_sha256": "e75cadd0ad1cfbd2e55e0d4208601d1aab1e359abee9901d0f48cdcc11029e38",
+      "original_native_trigger_tied_to_stopped_job": true,
+      "provider_alibaba-cn": 6,
+      "provider_custom": 6,
+      "source_ledger_files": 2,
+      "terminal_characterization": "unreplied_technical_stop",
+      "wire_requests": 12,
+      "worker_completed_receipts": 7,
+      "worker_failed_receipts": 1,
+      "worker_reported_tokens": 74590
+    },
+    "unseen-text-windows/A": {
+      "archived_attempts_missing_receipt": 0,
+      "archived_attempts_without_controller_native_id": 1,
+      "archived_native_callback_rows_sha256": "03a727ac3504ab383a519a2e6bafcb00b008466b66639d20d660f0941ce89efc",
+      "archived_receipts_with_packet_route_identity": 5,
+      "archived_shared_rows_sha256": "15c6f30de4928740c07bce8238ad360f107d131d2645525332f32b61ae8fa05c",
+      "controller_completed_attempts": 4,
+      "controller_failures": 6,
+      "controller_release": "bcceea8147759ad2888e0e5d8009cc0c8ce06aac58373b6da88cdfa4aaaea073",
+      "controller_unknown_attempts": 1,
+      "historical_terminal_sha256": "11c48fb1e290acc944d12fcbc843470b006c323d4993cd0b15d52146c58ce97e",
+      "ledger_attempts": 5,
+      "masked_inventory_sha256": "37a94bc0b1ed32e13a17aec92da0d211d53480f928c786bb1fdf973338b8f0e4",
+      "original_inventory_sha256": "c2a2285e165ed84313521d2638200c1632ae63e473d1ce28dce9d4ff05fccc19",
+      "original_native_trigger_tied_to_stopped_job": true,
+      "provider_alibaba-cn": 3,
+      "provider_custom": 5,
+      "source_ledger_files": 1,
+      "terminal_characterization": "unreplied_technical_stop",
+      "unresolved_original_worker_receipt": {
+        "controller_native_id_present": false,
+        "controller_state": "unknown",
+        "credited_as_terminal_success": false,
+        "exact_original_worker_transcript": true,
+        "prior_masked_proof_sha256": "a265b24e57feec7e6cace13b6b65eca9814839312ae866fd77917d5fc32ff72d",
+        "receipt_file_sha256": "c5cdae1598fc0bb3a1d30e79b95d384eefe32fda8c6d8eaa723b97dc30f5076f",
+        "worker_packet_sha256": "c796eec53ebc9797c0d5caa52718a53bf840db495334f36dc5d2214b0c2096e6",
+        "worker_progress_sha256": "70896c8e0186b50eabdfc85f6ea72428000edbe16be9d5865a702b9fa4703651",
+        "worker_terminal_status": "failed"
+      },
+      "wire_requests": 8,
+      "worker_completed_receipts": 4,
+      "worker_failed_receipts": 1,
+      "worker_reported_tokens": 41756
+    }
+  }
+}

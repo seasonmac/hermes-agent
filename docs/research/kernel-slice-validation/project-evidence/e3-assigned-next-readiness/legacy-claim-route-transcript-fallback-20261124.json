@@ -1,0 +1,47 @@
+{
+  "schema": "hermes-e3-legacy-claim-route-transcript-fallback-v1",
+  "checked_at_utc": "2026-11-24T12:37:47.149193+00:00",
+  "scope": "Original 2026-11-20 07:20:58.468944 UTC Mac Feishu continue. One locally retained default-profile transcript fallback path for the route identified in the sealed mirror receipt.",
+  "gateway_source_version": "eb57ec50318eab4f3903fc362254d3b8f794a054",
+  "identity": {
+    "attempt_sha256_raw_utf8": "8ad6a1afa8c4d78ba85efe124d03365447565e5df9dd2ea7edaa08be7eebbe38",
+    "trigger_sha256_raw_utf8": "70d30cb1f71811fec071e81ca8647f665cff19594c637ca29be434985ae13aa5",
+    "route_session_id_sha256_raw_utf8": "511820cf0dfd68cceded3837272d9522744455a79f533b1bd3393b574ec929f7"
+  },
+  "route_binding": {
+    "receipt": "legacy-claim-mac-routing-mirror-20261124.json",
+    "mirror_sha256": "b5a68f44f052efb603e0970778a93889e01355d73968a01d7e27cb0f4c07c7f9",
+    "matching_created_and_updated_utc_pairs": 1,
+    "mirror_file_identity_stable_during_read": true
+  },
+  "readback": {
+    "relative_path_template": "sessions/<route session id>.jsonl",
+    "open_mode": "read-only, no leaf symlink following",
+    "result": "ENOENT",
+    "documents_opened": 0,
+    "exact_trigger_matches": null,
+    "source_rule": "The pinned gateway/session_transcript.py and hermes_state.py divert pending transcript rows to this JSONL on a replaced or quarantined state.db handle. Retention and original per-turn coverage are unestablished."
+  },
+  "adjudication": {
+    "original_acceptance": "unknown",
+    "original_terminal_state": "unknown",
+    "original_actual_usage": "unknown",
+    "prior_controller_state": "claimed",
+    "prior_controller_recorded_usage_units": 0,
+    "prior_controller_reserved_units_held": 5000,
+    "all_windows_zero_inflight_verified": false
+  },
+  "required_from_custodians": {
+    "mac_gateway_owner": "A retained original canonical Gateway terminal result bound to the original Mission, Attempt, trigger/native request, Mac route, native session and turn, or an affirmative original admission rejection bound to that request and Attempt. Use the sealed identity receipt to resolve the exact private identifiers. An archive directory listing or absence in a retention-limited source has insufficient coverage.",
+    "historical_provider_account_owner": "An independently authenticated request-level usage export or gateway provider-response trace with complete coverage of every billed call and retry attributable to the Attempt, including authoritative evidence of zero when applicable. Correlate original trigger/native request through session/turn to all provider request IDs. Bind the charge units and conversion to the original ledger. The controller reservation and its zero recorded usage rows are bookkeeping.",
+    "ledger_owner": "Keep the original hold pending. Any historical reconciliation needs exact source evidence and separate settlement authorization before changing the ledger."
+  },
+  "effects": {
+    "controller_gateway_archives_reopened": 0,
+    "provider_requests": 0,
+    "remote_operations": 0,
+    "messages_sent": 0,
+    "services_started": 0,
+    "runtime_writes": 0
+  }
+}

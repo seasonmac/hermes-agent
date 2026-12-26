@@ -1,0 +1,152 @@
+{
+  "schema": "hermes-c3-c3a-field-readiness-recheck-v1",
+  "checked_at_utc": "2026-11-23T04:18:21Z",
+  "scope": "current local candidate, two ordinary isolated Mac Gateways, loopback-only fixture models and temporary mission SQLite",
+  "candidate_provenance": {
+    "hermes_base_commit": "eb57ec50318eab4f3903fc362254d3b8f794a054",
+    "archived_source_tar_sha256": "857a22702b4e0f013b0e6ac4117a3c44b1099177b8811ef7901b3198faf27af5",
+    "staged_manifest_sha256": "0ab2022503020d0ef7917e515bd4f175aee5f6f69e7882cb8e7d31b71ec65b69",
+    "staged_paths_equal_in_current_checkout": 4592,
+    "archive_path_drift": false,
+    "entire_runtime_source_sha256": "967956cb9a53429f86cd66634533efadf4e2f6f77262e01b8136f383c701084a",
+    "runtime_source_files_equal": 28,
+    "controls_sha256": "bd4de4b7780bdeb442a76f231e8f8754b0b11b0a854d1a9c72ed6f7144a63cf0",
+    "authority_sha256": "f2e542e4ec77b78101e24bbc4105cf1b5fce632c3d4b028387fc656e365943cf",
+    "lookup_sha256": "5ff2b50a1a1d60f5b8cfb1acf1b55ab5fb9516a1086f1eb9e87c2bfa47dabb56",
+    "runtime_native_sha256": "2593f7a434eb79c1a633474b08738668390790b7f5c3a054e669c97e9b0ad52f",
+    "runtime_runner_sha256": "9825d09dc0094751d62db04026a72d3638c0989b4433037a7e3778863aaf39a9"
+  },
+  "prior_archive_readiness_sha256": "90c432e14309ab97ea28f90dae111014b2bd19b24154b34d9a74138b0ce7154b",
+  "current_two_gateway_probe_sha256": "32e82cf911e1a52351a8977cee68ffd9d298931670b5b3c75148c92d32e25e52",
+  "same_matrix_allowing_receipt_poll_count": true,
+  "current_two_gateway_result": {
+    "gateways": {
+      "controller_host": {
+        "os": "Darwin",
+        "python": "3.14.9"
+      },
+      "peer": {
+        "os": "Darwin",
+        "python": "3.14.9"
+      }
+    },
+    "gateway_ticket_redeemed_on_reconnect": true,
+    "node_reopened_only_after_reconciliation": true,
+    "connection_replaced": "loopback TCP",
+    "claim_first": "unknown during loss, original native admission recovered, cancelled once",
+    "pause_first": "admitted but never claimed or dispatched",
+    "rotation": "new session rejects old lookup; original input/session/principal/attempt still prove original",
+    "lookup_rejects_wrong_session_principal_digest_or_request": true,
+    "calls": [
+      [
+        "outage",
+        "prompt.lookup_receipt"
+      ],
+      [
+        "reconnect",
+        "prompt.lookup_receipt"
+      ],
+      [
+        "cancel",
+        "prompt.cancel"
+      ],
+      [
+        "reconnect",
+        "prompt.receipt"
+      ],
+      [
+        "reconnect",
+        "prompt.receipt"
+      ],
+      [
+        "reconnect",
+        "prompt.receipt"
+      ],
+      [
+        "reconnect",
+        "prompt.receipt"
+      ]
+    ],
+    "terminal_events": 1,
+    "reserved_for_unreported_usage": 30,
+    "synthetic_provider_requests": {
+      "disconnect_cancel": {
+        "first": 0,
+        "second": 1
+      },
+      "deadline": {
+        "first": 2,
+        "second": 2
+      }
+    },
+    "deadline_matrix": [
+      {
+        "receipt_time": 9,
+        "deadline": 10,
+        "state": "ready",
+        "native_gateways": 2,
+        "replayed_messages": 0
+      },
+      {
+        "receipt_time": 10,
+        "deadline": 10,
+        "state": "waiting_human",
+        "native_gateways": 2,
+        "replayed_messages": 0
+      }
+    ],
+    "deadline_clock": "controlled fixture clock at durable reply ingress",
+    "recovery_submissions": 0,
+    "paid_calls": 0,
+    "external_messages": 0
+  },
+  "current_cold_probe_sha256": "2c935c0ac160d63889beed6e40bcdf0208fcbea5cae3be4f81623d8534178d75",
+  "current_cold_byte_identical_to_prior": true,
+  "new_regressions": {
+    "gateway_recovery_passed": 39,
+    "runtime_recovery_and_close_passed": 14,
+    "observability_passed": 10,
+    "failed": 0
+  },
+  "last_archived_private_controller_distribution": {
+    "release_sha256": "bcceea8147759ad2888e0e5d8009cc0c8ce06aac58373b6da88cdfa4aaaea073",
+    "source_archive_sha256": "6827f861e21a793bdce90649d3e0d93f10ae4b9a3429064f105076af73995f34",
+    "gateway_lookup_in_archive": false,
+    "runtime_native_and_runner_match_local_recovery_candidate": false,
+    "included_runtime_pins": {
+      "native.py": "9a945c3e9d7d5c970782022ad1427d1b9f308c54db7908428b627bc88f9fb5d9",
+      "runner.py": "78af651dbe5dff8027d00a52a4f9423846ebfcb15b966acf8f5b246abde942da"
+    }
+  },
+  "prior_ubuntu_inspection": {
+    "mode": "read-only SSH version inspection",
+    "active_gateway_code_sha": "eb57ec50318eab4f3903fc362254d3b8f794a054",
+    "active_gateway_version": "0.23.1",
+    "older_checkout_sha": "427d605d4985c2d49a795493ef6c5d66413057d1",
+    "lookup_available_in_inspected_checkouts": false,
+    "candidate_copied": false,
+    "staging_blocker": "Automatic review denied transfer of internal candidate source without an explicitly authorized destination."
+  },
+  "cross_host_verified": false,
+  "production_entry_verified": false,
+  "source_transfer_retried": false,
+  "alternate_destination_used": false,
+  "live_faults_injected": 0,
+  "unlock": "Explicitly approved same-digest private Ubuntu checkout or approved delivery to that exact destination, matching Gateway/runtime on both hosts, then isolated same-build matrix and separately authorized real entry-path recovery acceptance.",
+  "related_O1_readiness_sha256": "4965aee30a40d265bea13b1c8061d4477a7cb0b47a898f26496c61c1b7477bdf",
+  "awaiting_exact_destination_authorization": {
+    "archive_filename": "c3a-recovery-stage.tar.gz",
+    "archive_bytes": 25787526,
+    "owner_only_local_copy": true,
+    "regular_relative_member_count": 4592,
+    "source_scope": "Selected Hermes source and tracked package resources, explicit recovery/test probes and 28 runtime source files.",
+    "excluded_inputs": [
+      "operator and provider environment files or credentials",
+      "production profiles, logs and session data",
+      "accounting exports",
+      "live SQLite databases",
+      "Git metadata"
+    ],
+    "remote_transfer_performed_in_this_recheck": false
+  }
+}

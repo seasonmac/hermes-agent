@@ -1,0 +1,9 @@
+name: mission-feishu-gateway
+version: 0.3.0
+description: Bind an explicitly addressed Feishu mission to its authenticated local controller.
+provides_hooks:
+  - pre_gateway_dispatch
+  - pre_llm_call
+  - transform_llm_output
+  - post_llm_call
+  - on_session_end

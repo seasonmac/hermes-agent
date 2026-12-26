@@ -1,0 +1,40 @@
+{
+  "window": "A",
+  "release": "bcceea8147759ad2888e0e5d8009cc0c8ce06aac58373b6da88cdfa4aaaea073",
+  "status": "unreplied_technical_block",
+  "authenticated_starts": 1,
+  "original_replies": 0,
+  "original_reply_dual_native_readback": false,
+  "controller_failures": 6,
+  "controller_error_class": "NativeTurnFailed",
+  "operator_redrives": 0,
+  "coverage": {
+    "precommitted_member_count": 6,
+    "covered_precommitted_members": 6,
+    "native_index_captures": [
+      {
+        "status": 200,
+        "truncated": false,
+        "matching_members": true,
+        "receipt_sha256": "9a42d8fad5580546a9bf13ceb5a59c6183ac9c7f066138349e412ff7e5016d9b",
+        "index_sha256": "9d2f4c5086802508482fe1d7b131b93f14f543b47a6c8bca4461b5e9a841b70e",
+        "sealed_rows_in_capture": 6,
+        "shown_rows": 6
+      }
+    ]
+  },
+  "independent_reviews": [],
+  "signed_private_packages": 0,
+  "exact_package_unseen_input_passes": 0,
+  "credited_delivery_receipts": [],
+  "totals": {
+    "provider_requests": 8,
+    "reported_tokens": 41756,
+    "requests_with_reported_tokens": 8,
+    "native_gets": 5,
+    "development_starts": 0,
+    "candidate_packages": 0,
+    "release_acceptance_rows": 0,
+    "invoice_amount": null
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "mission": "season-private-test-ef0ba3ca2c6f1ffd",
+  "release": "0e0bbe3edec5f6cae0abf94695392d1fad4548ab8b0b250a5e827ebebad9d384",
+  "status": "controller_blocked",
+  "authenticated_seeds": 1,
+  "registered_final_replies": 0,
+  "controller_failures": 6,
+  "controller_retry_at": -1.0,
+  "operator_redrives": 0,
+  "events": [
+    "mission_created",
+    "binding_registered",
+    "step_created",
+    "attempt_registered",
+    "goal_registered",
+    "claimed",
+    "feishu_turn_dispatched",
+    "private_work_queued",
+    "private_work_blocked"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "receipts": [
+        {
+          "node": "mac",
+          "step": "plan",
+          "state": "completed",
+          "receipt_sha256": "f6bd5853c59b48632f9e69aa81093c0a31d12e1a8f855a72c753ca1fdb93cf00",
+          "reads": 4
+        },
+        {
+          "node": "ubuntu",
+          "step": "proposal",
+          "state": "completed",
+          "receipt_sha256": "a465e221e890f17ec9575fc3a54a76377cec6c569c8ddf7df46e55164ad9a893",
+          "reads": 2
+        },
+        {
+          "node": "mac",
+          "step": "independent-review",
+          "state": "completed",
+          "receipt_sha256": "29fe52166c1eaa18a94f37e51d376f8700a2961e06e7780a9b966adcea954fe3",
+          "reads": 0,
+          "native_verdict": "HOLD",
+          "verified_question_passage_count": 12
+        },
+        {
+          "node": "mac",
+          "step": "summary",
+          "state": "completed",
+          "receipt_sha256": "9f292f7965fa85040f91be1eddd6e7599332d906efc240515c4ff3adda67098f",
+          "reads": 0
+        }
+      ],
+      "registered_counts": {
+        "native_review_decisions": 1,
+        "native_development_attempts": 0,
+        "release_candidates": 0,
+        "release_acceptance": 0
+      },
+      "ledger_summary": "season-private-test-ef0ba3ca2c6f1ffd.1：独立原生意见 HOLD，有效准入 HOLD，私有预检未运行。已有资料不足以证明该需求仍未解决。研发启动 0 次，已打包 0 个，私有预检通过 0 个。"
+    },
+    {
+      "round": 2,
+      "receipts": [
+        {
+          "node": "mac",
+          "step": "plan",
+          "state": "completed",
+          "receipt_sha256": "82682d60642fe542cb51d2df6c9d66cf7b24fde9eb565886536556d8bea4392a",
+          "reads": 4
+        },
+        {
+          "node": "ubuntu",
+          "step": "proposal",
+          "state": "completed",
+          "receipt_sha256": "f91b7a59debcc960b68eddd053948c2f7744dccbed1ce193ae8dd448b9d96f41",
+          "reads": 3
+        },
+        {
+          "node": "mac",
+          "step": "independent-review",
+          "state": "completed",
+          "receipt_sha256": "35007f9d3dc0c56d48e5fc0884834bb273a090eb3c2fcff1c16e8a48f548971f",
+          "reads": 0,
+          "native_verdict": "PASS",
+          "github_request_quote_contiguous": false,
+          "quote_present_after_collapsing_line_breaks": true,
+          "source_sha256": "3b541c6acc680a1486f047887cc7f5131d2db119ca6ef2814be09602a8447e7b"
+        },
+        {
+          "node": "mac",
+          "step": "summary",
+          "state": "completed",
+          "receipt_sha256": "e6f001518572d3f8497068b01eb4f756dcfc255b8b2fb11826aec21159dc94a5",
+          "reads": 0
+        }
+      ],
+      "previous_planning_observations_sha256": "b603af4a9b9da02e9002d80cadbf62be5250351cdaea1c8287731b6e25e5130e",
+      "registered_counts": {
+        "native_review_decisions": 0,
+        "native_development_attempts": 0,
+        "release_candidates": 0,
+        "release_acceptance": 0
+      },
+      "ledger_summary": "season-private-test-ef0ba3ca2c6f1ffd.r1.1：独立原生意见 PASS，有效准入 未获准入，私有预检未运行。独立评审未能从原始资料中核实所引需求。研发启动 0 次，已打包 0 个，私有预检通过 0 个。"
+    },
+    {
+      "round": 3,
+      "receipts": [
+        {
+          "node": "mac",
+          "step": "plan",
+          "state": "completed",
+          "receipt_sha256": "1a81077acba1b715d4a96891c39dde48b4bb47e90f778fa3172ec31cd0b977eb",
+          "reads": 0
+        },
+        {
+          "node": "ubuntu",
+          "step": "proposal",
+          "state": "completed",
+          "receipt_sha256": "ddc8e8c7e3253a7247ec852ab7ba8bb038563fdff5deaf946577a9ccdb6b4d7f",
+          "reads": 2
+        },
+        {
+          "node": "mac",
+          "step": "independent-review",
+          "state": "unknown",
+          "receipt_sha256": "052ecb9d26cb360b57f47c46a0d946af1def11e69d6a10c3839d92bad409aafb",
+          "reads": 0,
+          "receipt_status": "failed",
+          "native_completed": false,
+          "native_exit_reason": "unspecified",
+          "provider_requests": 1,
+          "http_status": 200,
+          "visible_response_bytes": 0,
+          "reported_reasoning_tokens": 538,
+          "detail": "native turn unspecified"
+        }
+      ],
+      "previous_planning_observations_sha256": "3ae46895df2002386e27b947e3c7a4630218cead72feef55afcf8d900dd9a8d9",
+      "registered_counts": {
+        "native_review_decisions": 0,
+        "native_development_attempts": 0,
+        "release_candidates": 0,
+        "release_acceptance": 0
+      }
+    }
+  ]
+}

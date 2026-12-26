@@ -1,0 +1,41 @@
+{
+  "imports": {
+    "all_local_import_origins_verified": true,
+    "ed25519_sign_verify": true,
+    "files": 92,
+    "machine": "arm64",
+    "os": "Darwin",
+    "python": "3.14.9",
+    "python_modules_imported": 87,
+    "sqlite": "3.53.1",
+    "tree_sha256": "8bd05353353f4180ea80e75de390cf335d21230390a058616f5c2af7d4b9b675",
+    "venv_distributions": {
+      "cffi": "2.1.1",
+      "cryptography": "50.0.2",
+      "pip": "26.2.2",
+      "pycparser": "3.11"
+    }
+  },
+  "deployed_pairwise_equal_files": 92,
+  "source_archive_sha256": "3c6ce9cfbf8234e5a94ce046ffcd0f31ca9c225e5d8104d623bcebc0fb44a731",
+  "replay": {
+    "changed": [
+      "private_mission.py",
+      "private_citation_handoff.py",
+      "private_proposer_citation_repair.py",
+      "private_proposer_recheck.py"
+    ],
+    "cold_replay_identical": true,
+    "cold_replay_sha256": "a5915a0df3bbd4add5edc7f4a171414837f6fea454815b19debbee9728d936b1",
+    "healthy": true,
+    "historical_input_files": 866,
+    "historical_jobs": 21,
+    "history_sha256": "95019ccc6de83462972a2c235f3cc38e8c75bf590204ce805aadf0454d215a6e",
+    "original_worker_routes_unchanged": true,
+    "previous": "c59144433ac2a5ac0a6a025b53ef6bdb88f9d41dd938a6717d244962431545bc",
+    "prospective_flag": "group_proposer_selector_repair_v1",
+    "raw_replay_sha256": "2ef54aaa26be5a53f69997f0d3e5f20224958dea96c883505024b9e7693dc3ca",
+    "release": "8bd05353353f4180ea80e75de390cf335d21230390a058616f5c2af7d4b9b675",
+    "rollback_created": true
+  }
+}

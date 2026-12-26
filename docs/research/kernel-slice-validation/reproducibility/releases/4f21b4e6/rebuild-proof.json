@@ -1,0 +1,53 @@
+{
+  "candidate_double_replay_byte_identical": true,
+  "changed": {
+    "native_mission_worker.py": "80943596402b721aaa33a8e1366440ea5d8600b9778605f0ffbf3f033ae48d36",
+    "private_mission_transport.py": "6269c624e61dc11f2c9c6b2f280e03da1b3a0686395c515901318c36322d59ba"
+  },
+  "deployed": false,
+  "exact_source_recapture_byte_identical": true,
+  "external_operations": 0,
+  "field_missions_started": 0,
+  "files": 96,
+  "forbidden_events": 0,
+  "historical_input_files": 1117,
+  "historical_jobs": 27,
+  "imports": {
+    "all_local_import_origins_verified": true,
+    "ed25519_sign_verify": true,
+    "files": 96,
+    "machine": "arm64",
+    "os": "Darwin",
+    "python": "3.14.9",
+    "python_modules_imported": 91,
+    "sqlite": "3.53.1",
+    "tree_sha256": "4f21b4e69f41bff64eb81ef56cdfb1075188c7cbad98860f15cec3e19eeb7c99",
+    "venv_distributions": {
+      "cffi": "2.1.1",
+      "cryptography": "50.0.2",
+      "pip": "26.2.2",
+      "pycparser": "3.11"
+    }
+  },
+  "independent_fresh_builds_match": true,
+  "isolation_probes_blocked": [
+    "socket.__new__",
+    "subprocess.Popen",
+    "read outside frozen inputs"
+  ],
+  "kind": "prospective_local_candidate",
+  "only_release_identity_changed": true,
+  "previous": "67708046068cc9a65bd030e1742305d7265907062e35edfb545413391181b7db",
+  "prior_replay_sha256": "297d31c7c279ca635018897f87631a7ab8b07cdfb0567af5cb9f66f89998f049",
+  "prior_source_outcome_sha256": "f5dd81904a83b7e862158327344d595d87fff4b91d740a0d2839cb51f53900bf",
+  "qualified_scope": {
+    "A": 6,
+    "B": 6,
+    "new_fetches": 0,
+    "same_candidate_projection": true
+  },
+  "qualified_source_capture_sha256": "d6a861a93e4cb98ac63e1d6f6c40082e6873d28b8ad735bec17aff5c2993706c",
+  "release": "4f21b4e69f41bff64eb81ef56cdfb1075188c7cbad98860f15cec3e19eeb7c99",
+  "replay_sha256": "acd6c5d09070a0693cf091112e0ae52cdefe6903fcea7a3f7f3deba72c5d7353",
+  "source_archive_sha256": "646cb6a4076c0a9cc5c32350b81e8bbf1b08a1f9c7e5807fc0c69383473d9feb"
+}

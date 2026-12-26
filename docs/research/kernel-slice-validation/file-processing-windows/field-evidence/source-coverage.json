@@ -1,0 +1,214 @@
+{
+  "protocol_sha256": "2446e32538a7ab0b6d2ed86dbd0fa149a1a9b361223a3dd523b6d6c51e7a0d75",
+  "release": "7312df538992b39218d6c66034474f65f0eca5d0685fa1f78c7bb96019560699",
+  "windows": {
+    "A": {
+      "sealed_source_index_sha256": "4c25ecc152763ca1141a3dbe17f1a0221b18eda0259e8162c8b1b7379c65e666",
+      "sealed_members": 6,
+      "matching_native_index_captures": 2,
+      "full_visibility_all_matching_captures": true,
+      "authenticated_exact_index_reads": [
+        {
+          "node": "mac",
+          "step": "plan",
+          "capture_sha256": "4c25ecc152763ca1141a3dbe17f1a0221b18eda0259e8162c8b1b7379c65e666",
+          "receipt_sha256": "362f61d312a1a4672c71ee68292a3dcc8eb7951dc3d68107dc3b385d8991afd6",
+          "worker_sha256": "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990",
+          "presentation": "github_frozen_issue_index_v1",
+          "raw_members": 6,
+          "projected_members": 6,
+          "omitted_members": 0,
+          "matching_preseal_in_order": true,
+          "projected_members_sha256": [
+            "1324a4d45f2e417b809a15c418b3300c966fa09e3978215b1107a63211905dd2",
+            "2850e25749ac9f3331bcd4dc750bdb400f177de697f2c6f8b55f4fc2f9c4fc1d",
+            "ae0fe51a376176a5986d92fe79201cc80322b9f9c5a1c63c92c77457486c1ec5",
+            "98555857de7410def9cf695e50bb17959a8c014f19e8ef320b48d8ae9466ce55",
+            "d9d3dfdbbf210d67e79a79ba7b1f91fcf00a4ad68dd6e013d23670d8f94f67a3",
+            "60f1da302cce287d5dc450d72a34c9ca85ed1e3702be725f644392dff54f67c6"
+          ],
+          "handoff_identities_sha256": [
+            "1324a4d45f2e417b809a15c418b3300c966fa09e3978215b1107a63211905dd2",
+            "2850e25749ac9f3331bcd4dc750bdb400f177de697f2c6f8b55f4fc2f9c4fc1d",
+            "60f1da302cce287d5dc450d72a34c9ca85ed1e3702be725f644392dff54f67c6",
+            "98555857de7410def9cf695e50bb17959a8c014f19e8ef320b48d8ae9466ce55",
+            "ae0fe51a376176a5986d92fe79201cc80322b9f9c5a1c63c92c77457486c1ec5",
+            "d9d3dfdbbf210d67e79a79ba7b1f91fcf00a4ad68dd6e013d23670d8f94f67a3"
+          ],
+          "authenticated_handoff_count": 1
+        },
+        {
+          "node": "mac",
+          "step": "plan",
+          "capture_sha256": "4c25ecc152763ca1141a3dbe17f1a0221b18eda0259e8162c8b1b7379c65e666",
+          "receipt_sha256": "403f1474ddf69dfe2fecadb7842163482e01ac7024cd930c52cf0366037cbcac",
+          "worker_sha256": "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990",
+          "presentation": "github_frozen_issue_index_v1",
+          "raw_members": 6,
+          "projected_members": 6,
+          "omitted_members": 0,
+          "matching_preseal_in_order": true,
+          "projected_members_sha256": [
+            "1324a4d45f2e417b809a15c418b3300c966fa09e3978215b1107a63211905dd2",
+            "2850e25749ac9f3331bcd4dc750bdb400f177de697f2c6f8b55f4fc2f9c4fc1d",
+            "ae0fe51a376176a5986d92fe79201cc80322b9f9c5a1c63c92c77457486c1ec5",
+            "98555857de7410def9cf695e50bb17959a8c014f19e8ef320b48d8ae9466ce55",
+            "d9d3dfdbbf210d67e79a79ba7b1f91fcf00a4ad68dd6e013d23670d8f94f67a3",
+            "60f1da302cce287d5dc450d72a34c9ca85ed1e3702be725f644392dff54f67c6"
+          ],
+          "handoff_identities_sha256": [
+            "1324a4d45f2e417b809a15c418b3300c966fa09e3978215b1107a63211905dd2",
+            "2850e25749ac9f3331bcd4dc750bdb400f177de697f2c6f8b55f4fc2f9c4fc1d",
+            "60f1da302cce287d5dc450d72a34c9ca85ed1e3702be725f644392dff54f67c6",
+            "98555857de7410def9cf695e50bb17959a8c014f19e8ef320b48d8ae9466ce55",
+            "ae0fe51a376176a5986d92fe79201cc80322b9f9c5a1c63c92c77457486c1ec5",
+            "d9d3dfdbbf210d67e79a79ba7b1f91fcf00a4ad68dd6e013d23670d8f94f67a3"
+          ],
+          "authenticated_handoff_count": 1
+        }
+      ],
+      "rounds": [
+        {
+          "mission": "season-private-test-fd16ccf278b0738b",
+          "verified_round_sha256": "ce45b60af5ade2aa0ab4479f179250c9bbb4203a62a24f6e0fb354db507fe2b5",
+          "planning_index_views": [
+            {
+              "index_sha256": "4c25ecc152763ca1141a3dbe17f1a0221b18eda0259e8162c8b1b7379c65e666",
+              "projected_members": 6,
+              "raw_members": 6,
+              "omitted_members": 0,
+              "visible_sha256": [
+                "1324a4d45f2e417b809a15c418b3300c966fa09e3978215b1107a63211905dd2",
+                "2850e25749ac9f3331bcd4dc750bdb400f177de697f2c6f8b55f4fc2f9c4fc1d",
+                "ae0fe51a376176a5986d92fe79201cc80322b9f9c5a1c63c92c77457486c1ec5",
+                "98555857de7410def9cf695e50bb17959a8c014f19e8ef320b48d8ae9466ce55",
+                "d9d3dfdbbf210d67e79a79ba7b1f91fcf00a4ad68dd6e013d23670d8f94f67a3",
+                "60f1da302cce287d5dc450d72a34c9ca85ed1e3702be725f644392dff54f67c6"
+              ]
+            }
+          ]
+        },
+        {
+          "mission": "season-private-test-fd16ccf278b0738b.r1",
+          "verified_round_sha256": "bc7c100a12468d477b879fed8e930a998036e6a1a74d1b22786f70395bcee6f6",
+          "planning_index_views": [
+            {
+              "index_sha256": "4c25ecc152763ca1141a3dbe17f1a0221b18eda0259e8162c8b1b7379c65e666",
+              "projected_members": 6,
+              "raw_members": 6,
+              "omitted_members": 0,
+              "visible_sha256": [
+                "1324a4d45f2e417b809a15c418b3300c966fa09e3978215b1107a63211905dd2",
+                "2850e25749ac9f3331bcd4dc750bdb400f177de697f2c6f8b55f4fc2f9c4fc1d",
+                "ae0fe51a376176a5986d92fe79201cc80322b9f9c5a1c63c92c77457486c1ec5",
+                "98555857de7410def9cf695e50bb17959a8c014f19e8ef320b48d8ae9466ce55",
+                "d9d3dfdbbf210d67e79a79ba7b1f91fcf00a4ad68dd6e013d23670d8f94f67a3",
+                "60f1da302cce287d5dc450d72a34c9ca85ed1e3702be725f644392dff54f67c6"
+              ]
+            }
+          ]
+        },
+        {
+          "mission": "season-private-test-fd16ccf278b0738b.r2",
+          "verified_round_sha256": "99131123b01fb5aa7a1de2f467e60ee1955cc974f03eb2f273146a92cffc487e",
+          "planning_index_views": []
+        }
+      ],
+      "individual_sealed_member_read_count": 3,
+      "successful_individual_reads_by_identity_sha256": [
+        [
+          "60f1da302cce287d5dc450d72a34c9ca85ed1e3702be725f644392dff54f67c6",
+          6
+        ],
+        [
+          "98555857de7410def9cf695e50bb17959a8c014f19e8ef320b48d8ae9466ce55",
+          1
+        ],
+        [
+          "d9d3dfdbbf210d67e79a79ba7b1f91fcf00a4ad68dd6e013d23670d8f94f67a3",
+          1
+        ]
+      ]
+    },
+    "B": {
+      "sealed_source_index_sha256": "c3c2898d7a70a54a581e707118893c79972dbde5e7e21b2cdf0dd8db331fa7e4",
+      "sealed_members": 6,
+      "matching_native_index_captures": 1,
+      "full_visibility_all_matching_captures": true,
+      "authenticated_exact_index_reads": [
+        {
+          "node": "mac",
+          "step": "plan",
+          "capture_sha256": "ae78b2bd940927ed3f8e4e1a56463aa84e23a90478b7326ec9d88c4ee7babc9a",
+          "receipt_sha256": "241e276e28bc1221e687000e6823305fb2aafb2eae613d4c8cb1233b8d837580",
+          "worker_sha256": "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990",
+          "presentation": "stackexchange_question_index",
+          "raw_members": 6,
+          "projected_members": 6,
+          "omitted_members": 0,
+          "matching_preseal_in_order": true,
+          "projected_members_sha256": [
+            "7efde65972a60295638cc2b217b533fed8f9cab4400aae9b8cb5eb791e780a9c",
+            "c1a9793e4f14df03c25fdba53aa2d01d4d59158676e83b9a531a6a3e3ad4c6fe",
+            "56fcbad17a3e820709857af2f5cd66b13331ecfbf90eaa23e4bd06b7efcaeb08",
+            "7012bc670eedbee9f797a08e9ba79bc8565f2d6cf366422bc564f649a54bc5ae",
+            "fb03286ac98aa4328de0a5224cabe3e0c1d0b378b503a1ab2951349698bfdd3a",
+            "5c5e00e541d186c17bc4fc92a0efa3c00639f4cbca81b81c5cbba15c2258865a"
+          ],
+          "handoff_identities_sha256": [
+            "56fcbad17a3e820709857af2f5cd66b13331ecfbf90eaa23e4bd06b7efcaeb08",
+            "5c5e00e541d186c17bc4fc92a0efa3c00639f4cbca81b81c5cbba15c2258865a",
+            "7012bc670eedbee9f797a08e9ba79bc8565f2d6cf366422bc564f649a54bc5ae",
+            "7efde65972a60295638cc2b217b533fed8f9cab4400aae9b8cb5eb791e780a9c",
+            "c1a9793e4f14df03c25fdba53aa2d01d4d59158676e83b9a531a6a3e3ad4c6fe",
+            "fb03286ac98aa4328de0a5224cabe3e0c1d0b378b503a1ab2951349698bfdd3a"
+          ],
+          "authenticated_handoff_count": 1
+        }
+      ],
+      "rounds": [
+        {
+          "mission": "season-private-test-12f306175374184e",
+          "verified_round_sha256": "d8b7aa942dc39ef59ff724d38853ac4f1cf7f665d8e6b42524567db48c04b26c",
+          "planning_index_views": [
+            {
+              "index_sha256": "ae78b2bd940927ed3f8e4e1a56463aa84e23a90478b7326ec9d88c4ee7babc9a",
+              "projected_members": 6,
+              "raw_members": 6,
+              "omitted_members": 0,
+              "visible_sha256": [
+                "7efde65972a60295638cc2b217b533fed8f9cab4400aae9b8cb5eb791e780a9c",
+                "c1a9793e4f14df03c25fdba53aa2d01d4d59158676e83b9a531a6a3e3ad4c6fe",
+                "56fcbad17a3e820709857af2f5cd66b13331ecfbf90eaa23e4bd06b7efcaeb08",
+                "7012bc670eedbee9f797a08e9ba79bc8565f2d6cf366422bc564f649a54bc5ae",
+                "fb03286ac98aa4328de0a5224cabe3e0c1d0b378b503a1ab2951349698bfdd3a",
+                "5c5e00e541d186c17bc4fc92a0efa3c00639f4cbca81b81c5cbba15c2258865a"
+              ]
+            }
+          ]
+        },
+        {
+          "mission": "season-private-test-12f306175374184e.r1",
+          "verified_round_sha256": "eec6bb20a88cd4a30364f788416b19e10a0e9f9d3a6ab864473b5194ca168de9",
+          "planning_index_views": []
+        },
+        {
+          "mission": "season-private-test-12f306175374184e.r2",
+          "verified_round_sha256": "4ed20e91dbefd6b594aec1dfd730258be38c5e9e629fb60cee609b813fe0af1d",
+          "planning_index_views": []
+        }
+      ],
+      "individual_sealed_member_read_count": 2,
+      "successful_individual_reads_by_identity_sha256": [
+        [
+          "7012bc670eedbee9f797a08e9ba79bc8565f2d6cf366422bc564f649a54bc5ae",
+          4
+        ],
+        [
+          "fb03286ac98aa4328de0a5224cabe3e0c1d0b378b503a1ab2951349698bfdd3a",
+          4
+        ]
+      ]
+    }
+  }
+}

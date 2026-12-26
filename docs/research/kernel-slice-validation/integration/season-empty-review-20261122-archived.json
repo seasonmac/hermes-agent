@@ -1,0 +1,80 @@
+{
+  "mission": "season-private-test-ef0ba3ca2c6f1ffd",
+  "original_contract_sha256": "087eeccac18a42a9fd0460ee863837559e47f782bfdd23c8b39e578ca3e644f0",
+  "eligible_rounds": [
+    false,
+    false,
+    true
+  ],
+  "bound_originals": [
+    {
+      "step": "plan",
+      "node": "mac",
+      "submission_sha256": "1a81077acba1b715d4a96891c39dde48b4bb47e90f778fa3172ec31cd0b977eb"
+    },
+    {
+      "step": "proposal",
+      "node": "ubuntu",
+      "submission_sha256": "ddc8e8c7e3253a7247ec852ab7ba8bb038563fdff5deaf946577a9ccdb6b4d7f"
+    },
+    {
+      "step": "independent-review",
+      "node": "mac",
+      "submission_sha256": "052ecb9d26cb360b57f47c46a0d946af1def11e69d6a10c3839d92bad409aafb"
+    }
+  ],
+  "original_failure": {
+    "native_status": "failed",
+    "http_status": 200,
+    "visible_bytes": 0,
+    "model_requests": 1,
+    "known_reconciliation_failures": 6
+  },
+  "prospective_replay": {
+    "original_inputs_byte_equivalent": true,
+    "reviewer": "mac",
+    "same_review_payload": true,
+    "additional_review_attempts": 1,
+    "retry_response": "offline empty-response fixture",
+    "verified_technical_stop": "Mission season-private-test-ef0ba3ca2c6f1ffd.r2：候选 1，独立评审重试仍返回空响应，未取得独立意见，研发未启动。研发启动 0 次，私有预检通过 0 个。",
+    "reason": "retry_empty",
+    "registered_counts": {
+      "native_review_decisions": 0,
+      "native_development_attempts": 0,
+      "release_candidates": 0,
+      "release_acceptance": 0
+    },
+    "resume_same_result": true
+  },
+  "external_model_requests": 0,
+  "group_sends": 0,
+  "release": "39b8a35542e5d7e00198e1f8ff11ef49c2cc72977d82de2b76ea31b01fba74aa",
+  "dispatch_boundary_cold_replay": [
+    {
+      "archived_readbacks": 2,
+      "development": 0,
+      "original_state": "unknown",
+      "outcome": "original_failed",
+      "prospective_flag": false,
+      "registered_decisions": 0,
+      "release_acceptance": 0,
+      "release_candidates": 0,
+      "restart_readbacks": 0,
+      "same_reviewer_and_payload": false,
+      "successor_boundaries": 0
+    },
+    {
+      "archived_readbacks": 4,
+      "development": 0,
+      "original_state": "failed",
+      "outcome": "new_reviewer_dispatch_boundary",
+      "prospective_flag": true,
+      "registered_decisions": 0,
+      "release_acceptance": 0,
+      "release_candidates": 0,
+      "restart_readbacks": 1,
+      "same_reviewer_and_payload": true,
+      "successor_boundaries": 1
+    }
+  ]
+}

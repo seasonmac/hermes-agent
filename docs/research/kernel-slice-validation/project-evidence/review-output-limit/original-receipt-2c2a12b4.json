@@ -1,0 +1,15 @@
+{
+  "actual_new_model_requests": 0,
+  "actual_original_provider_requests": 1,
+  "bound_native_receipt": true,
+  "external_gets": 0,
+  "external_sends": 0,
+  "original_receipt_sha256": "de54b5a61e4d2d00ffd09318ce601b88916896d1c6ecdf13613ac2288e386d2d",
+  "release": "2c2a12b4a15cedf73f7160b967db0195d5f71b91d8e98da9356a23af37c11197",
+  "repeated_same_technical_outcome": true,
+  "retry_eligible": true,
+  "simulated_retry_readbacks": 1,
+  "simulated_retry_submissions": 1,
+  "test_outcome": "retry_failed",
+  "zero_admissions_development_candidates": true
+}

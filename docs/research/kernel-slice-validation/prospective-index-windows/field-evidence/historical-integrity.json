@@ -1,0 +1,20 @@
+{
+  "protocol_sha256": "c42533e800df57e7d4c246d575d7ddf009b5dd22c6f538bf2372c3dbf0a4a239",
+  "historical_missions": 19,
+  "historical_state_files_unchanged": 756,
+  "historical_jobs_unchanged": true,
+  "shared": {
+    "tables": 33,
+    "old_rows_unchanged": 668,
+    "new_rows": 54
+  },
+  "gateway": {
+    "tables": 6,
+    "old_rows_unchanged": 47,
+    "new_rows": 2
+  },
+  "new_missions": 2,
+  "controller_and_rollback_verified": true,
+  "original_replies": 2,
+  "operator_redrives": 0
+}

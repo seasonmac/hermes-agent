@@ -1,0 +1,79 @@
+{
+  "schema": "hermes-e3-resident-owner-local-v1",
+  "verified_at_utc": "2026-11-24T05:53:32Z",
+  "candidate": {
+    "base_release": "4f21b4e69f41bff64eb81ef56cdfb1075188c7cbad98860f15cec3e19eeb7c99",
+    "collab_runtime/store.py_sha256": "87496391c33f3bc690a827a359c8a51f6858a5f2515d26d4f29d678847541a1d",
+    "files": 98,
+    "independent_rebuilds": 2,
+    "native_generation_worker.py_sha256": "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046",
+    "native_mission_worker.py_sha256": "80943596402b721aaa33a8e1366440ea5d8600b9778605f0ffbf3f033ae48d36",
+    "overlay": {
+      "private_feishu_service.py": "ac021b965be3d96435a571310f66b38d3dc691adc3715e1f0e69c9e0df45be98",
+      "private_field_admission.py": "57777873df8f048ff3bdd939b708727e87e26273378ee5822673ca980c6c225c",
+      "private_resident_witness.py": "483d91d1eb41ff4a2441bec8b8e1ca29a42ccc9aab3f5ca7d833517d6ab6764a"
+    },
+    "production_approved": false,
+    "release": "e0a0ed92b7c5832c18790c636182bc1bb19d097b514b9d992b458297dfee91e5",
+    "source_archive": "source-49b2d8f4acefb4ef1a2994a3cbd6f79814a53431a8fd11c9842d0f9a840bb3e3.zip",
+    "source_archive_sha256": "49b2d8f4acefb4ef1a2994a3cbd6f79814a53431a8fd11c9842d0f9a840bb3e3",
+    "source_lock_sha256": "1772cb5d045803bb619a7eec61d52f31276ec79821ae2fc025acd305549527d6",
+    "path": "../../reproducibility/releases/e0a0ed92"
+  },
+  "operator_and_test_sha256": {
+    "field_resident_release.py": "2cceab5d9283fa78f83a14e386c2bfafcafa82239dd830aa0e23f33c08b4c62d",
+    "field_resident_process.py": "6e9fb2d6a8438b5aab25f4c8f9577269db6600f3233040ae48fa748e2e8956a3",
+    "field_resident_launch.py": "d5aa1592461e85976bceecb7200519aad8e0ee202415cfdce8e0995c1f0676e7",
+    "field_resident_readiness.py": "22b57e842679dc240f49c14dbb169f7be70260a95755e9b9cc1b1ed00637f3b7",
+    "field_resident_schema.py": "ae4ffb139eeec2bf39d0a0ff8cf213c7841a003e6b9c0f2156f7b527193dcdb7",
+    "test_field_resident_process.py": "801cd79e37370957116a5ce9374bdc07c547edb9aa57773aaa1fce55b3cb76ad",
+    "test_field_resident_release.py": "0d585ef5c76e2a130a9c5239d153bcb1e62450dadcaaa55c9cee29eb48871d68",
+    "test_field_resident_launch.py": "b9331b95dcb1ec5d5f136ba77b3d138c4384c11fbeba945c93f46e62bbde4d90",
+    "test_field_resident_readiness.py": "aa2e2473903892e98b0a8e32cd0cab92e66bdd2251ccd1c1f44f57d39a5878fc",
+    "test_field_resident_schema.py": "3080a4782a2c6a2044f8dc0d056c8fb842cb06b996778aa1e4a88cf1617b5cf1",
+    "test_private_resident_witness.py": "e517d3a3d99fa721152578172277eb9fa902ec87981d4d68451ba2cd08937103"
+  },
+  "process_witness": {
+    "verified_normal_serve_from_independent_archive_rebuild": true,
+    "initiating_owner_role": "mac",
+    "confirming_peer_role": "ubuntu",
+    "request_and_response_prove_role_without_bearer_exchange": true,
+    "startup_database_inode_and_open_sqlite_descriptor_checked": true,
+    "same_byte_database_replacement_refused": true,
+    "approved_registration_and_loaded_settings_scope_fixture": true,
+    "independent_live_launchd_registration_readback": false,
+    "host": "darwin"
+  },
+  "locked_window": {
+    "same_lock_and_approved_activated_checkpoint_fixture": true,
+    "expired_wrong_or_unsettled_candidate_refused_before_go": true,
+    "b_waits_for_a_original_delivered_reply": true,
+    "lost_ack_resolves_original_projection_only": true,
+    "two_node_worker_model_and_feishu_binding_fixture": true,
+    "live_two_node_sender_binding": false
+  },
+  "schema_rehearsal": {
+    "proof_path": "resident-schema-exact-candidate-20261124.json",
+    "proof_sha256": "86384e3c8010bfb346d285160551c9261d09b86085ef99ef7cc9c25884727c38",
+    "scope": "synthetic standalone source and synthetic constructor inputs, exact sealed release bytes",
+    "empty_gate_table": true,
+    "original_ledger_unchanged": true,
+    "actual_production_schema_writes": 0
+  },
+  "regression": {
+    "files": 33,
+    "passed": 419,
+    "failed": 0,
+    "log_sha256": "8d4b2a64a98eab7c1cfd25c656ed4c00bb7793b6a49f569115be876219c70aef",
+    "initial_sealed_loopback_log_sha256": "5471eac14aa50c12d55e08bf21560764ded6a18bb975d379e5e82a680a843566"
+  },
+  "field": {
+    "deployed": false,
+    "external_messages_sent": 0,
+    "paid_model_calls": 0,
+    "new_real_missions": 0,
+    "historical_original_terminal_receipt_recovered": false,
+    "confirmed_qualifying_deliveries": 0,
+    "observed_historical_windows": 12
+  }
+}

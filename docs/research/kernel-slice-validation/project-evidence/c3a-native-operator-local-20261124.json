@@ -1,0 +1,54 @@
+{
+  "schema": "hermes-c3a-native-operator-local-v1",
+  "observed_utc": "2026-11-24T03:43:57Z",
+  "scope": "ordinary v6 Mission on a dedicated isolated macOS Gateway owner with a loopback model fixture",
+  "sources": {
+    "c3_gateway_operator.py": "fbe224737d7c33d11bf5f997baa23b9d79728eca8af179e70d30ece6ae767a02",
+    "test_c3_gateway_operator.py": "89ee31bc5f89fdc703d577c3f80478c36a3ec679344e7cd6532baf5e095a4026",
+    "gateway/session_controls.py": "bd4de4b7780bdeb442a76f231e8f8754b0b11b0a854d1a9c72ed6f7144a63cf0",
+    "gateway/session_admission_lookup.py": "5ff2b50a1a1d60f5b8cfb1acf1b55ab5fb9516a1086f1eb9e87c2bfa47dabb56",
+    "collab_runtime/native.py": "2593f7a434eb79c1a633474b08738668390790b7f5c3a054e669c97e9b0ad52f",
+    "collab_runtime/runner.py": "9825d09dc0094751d62db04026a72d3638c0989b4433037a7e3778863aaf39a9",
+    "independent_lab_driver_sha256": "3ee253e9dab98478ab4f57b77c93c392efb84b1c4c149402db64dd82f8317a17"
+  },
+  "gateway_probe": {
+    "raw_stdout_sha256": "3ab1db2287146774bfd4ef27f9a8f89cedc03881f4d511738c4109a5ccefaeb9",
+    "cold_recovery_after_gateway_process_replacement": true,
+    "dispatch_after_lost_reply": {"outcome": "unknown"},
+    "first_recovery_recovered_original_admission": true,
+    "identity_lookup_calls": 2,
+    "original_gateway_admissions": 1,
+    "original_gateway_submit_requests": 1,
+    "recovery_session_resumes": 0,
+    "recovery_submissions": 0,
+    "same_terminal_native_admission": true,
+    "terminal_events": 1,
+    "loopback_model_requests": 1,
+    "paid_model_calls": 0,
+    "external_messages": 0
+  },
+  "regressions": {
+    "targeted_red_log_sha256": "2464deb2fd36fe29f7195787b7027ef22c3bbc5a1e551a19ce33eebb2001efed",
+    "targeted_red_failures": 4,
+    "claim_order_red_log_sha256": "1d98c841e58960eafc52893bd4d49db8e7320e76a1b43009113579ae09e6962a",
+    "claim_order_red_failures": 3,
+    "combined_green_log_sha256": "632e6c48d5d4b6f72e865fc6a8b63a9e39df3e831816e00750666392134766be",
+    "combined_files": 4,
+    "combined_passed": 52,
+    "combined_failed": 0
+  },
+  "sealed_cross_host_base_retest": {
+    "observed_utc": "2026-11-24T03:51:49Z",
+    "base_tree_sha256": "29c667ed8bb8de85807c8e499b865281ea636c199fbbe9956bb7765121004664",
+    "base_files_preserved": 4592,
+    "operator_loaded_from_separate_local_staging": true,
+    "byte_identical_stdout_to_original_probe": true,
+    "raw_stdout_sha256": "3ab1db2287146774bfd4ef27f9a8f89cedc03881f4d511738c4109a5ccefaeb9",
+    "retest_host": "Darwin"
+  },
+  "field": {
+    "c3a_production_entry_verified": false,
+    "production_updates": 0,
+    "remote_operations": 0
+  }
+}

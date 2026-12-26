@@ -1,0 +1,16 @@
+{
+  "day1_verified": true,
+  "day2_windows": 0,
+  "launchd": {
+    "last_exit": null,
+    "registration": "com.hermes.d5-source-capture.268435471",
+    "runs": 0,
+    "state": "not running"
+  },
+  "observed_at_utc": "2026-11-23T03:06:21Z",
+  "plist_sha256": "01e1ddd50fe05c482dd7a7e06ac5ba4035da43e530c9a5fe08007c98256d4752",
+  "reason": "before_calendar",
+  "scheduled_utc": "2026-11-24T01:58:00Z",
+  "state": "pending",
+  "trigger": "unobserved"
+}

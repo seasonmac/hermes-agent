@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "status": "preregistered_without_source_retrieval",
+  "experiment": "season-p0-assigned-read-windows-20261123",
+  "registered_utc": "2026-11-23T04:36:42.070604+00:00",
+  "controller_candidate_release": "67708046068cc9a65bd030e1742305d7265907062e35edfb545413391181b7db",
+  "previous_controller_release": "c7ffb979523c3ce9e30f9bece66ae56b985a89aff9eb89ef06e9b9c1313c5b5f",
+  "candidate_rebuild_evidence_sha256": "aa4a6900aa7478226636d9bd74a14ed74db8601b9848ba7dd949cc4fd15dd02a",
+  "candidate_source_archive_sha256": "db5f729322d1bf208268a643bf67fd95752000e4d4efde28a548334c103393ef",
+  "historical_route_example_sha256": "7bf11a453629b6da804ec8930b36aa5cb1dd9e16344db836c726da1f0f09f951",
+  "marked_objective_sha256": "4b3d66f29ae5e8ceaf7a5a2e64e9a9e38f23b858dfc8a32e44ac711f85f0371e",
+  "policy": {
+    "cohort": "first source-ordered page, all six members required in both windows",
+    "no_replacement": true,
+    "no_extra_offer": true,
+    "each_window_max_original_starts": 1,
+    "staged_sequentially": true,
+    "previously_sealed_members_forbidden": true,
+    "previously_identified_primary_requests_forbidden": true,
+    "separate_send_review_required": true
+  },
+  "proposed_window_optins": {
+    "group_proposer_assigned_reads_v1": true,
+    "private_file_acceptance_v1": true
+  },
+  "expected_route_pins": {
+    "mac": {
+      "provider": "custom",
+      "model": "glm-5.3",
+      "historical_public_worker_sha256": "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990",
+      "candidate_public_worker_sha256": "aab95e07b6785a12fc1ef9a1f82b6abce3f17ff3b71ee75f573e2f550bb6ec5f",
+      "closed_worker_sha256": "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046",
+      "gateway_sha256": "af7a9224dbf694e575f454a787aab75b6d1155dae46a159694d1be5b2d3a8c33"
+    },
+    "ubuntu": {
+      "provider": "alibaba-cn",
+      "model": "glm-5.2",
+      "historical_public_worker_sha256": "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990",
+      "candidate_public_worker_sha256": "aab95e07b6785a12fc1ef9a1f82b6abce3f17ff3b71ee75f573e2f550bb6ec5f",
+      "closed_worker_sha256": "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046",
+      "gateway_sha256": "af7a9224dbf694e575f454a787aab75b6d1155dae46a159694d1be5b2d3a8c33"
+    }
+  },
+  "prior_seals": {
+    "source-windows/protocol.json": "17acddcba2e053a508e0d3a28a2b082cfe781e9a2f2100a9eb89923f238dd325",
+    "source-windows/membership.json": "9e3717fe9bf203051dc6935f4919e1c9b8ca9a4903532cf940295c2a02814848",
+    "fresh-source-windows/protocol.json": "f425614884edd48c4ca41aee640983a0dfa3c95340ae60c45f69c117cb0ace9d",
+    "fresh-source-windows/membership.json": "7633fef4231ff0b42390c8e563c2966f79140b810f20e468ba8cd39eaf5bce2a",
+    "prospective-index-windows/protocol.json": "c42533e800df57e7d4c246d575d7ddf009b5dd22c6f538bf2372c3dbf0a4a239",
+    "prospective-index-windows/membership.json": "3b244631c96ca9c876db339e75c69cfd20e5896e99599bf7f192bc70944160b2",
+    "capability-filtered-2024-windows/protocol.json": "a2869141b0b5dc93fca3b9a287b7ff30d86bbae1e33d36da3d6f5b253a7e384f",
+    "capability-filtered-2024-windows/membership.json": "12c372962c1a01bb47e380cdec7222809d581a3deea48b01371842f0a589bfb5",
+    "file-processing-windows/protocol.json": "2446e32538a7ab0b6d2ed86dbd0fa149a1a9b361223a3dd523b6d6c51e7a0d75",
+    "file-processing-windows/membership.json": "0b628b581e28e794160210e3a958e139641ab02590638b33d3ec75fe9974da6c",
+    "unseen-text-windows/protocol.json": "c7a8087fd1e791f1048ffae047c0b68a511c02c8853371ee3d7bd602646f726c",
+    "unseen-text-windows/membership.json": "1f954f2fa0570b99ac650e76148f194d598dae7268da230897f6edefb8396285",
+    "capability-filtered-2024-windows/field-evidence/prior-empty-window-sampling.json": "14116ece2689998401fe5c2919ae077f2a7efb2fe2db442b7901776edd8e11df",
+    "capability-filtered-2024-windows/field-evidence/prior-empty-window-preflight.json": "8e092a3d7b86aebd8691b951c209d419a56d39dd84ba306afe7b57505e6ec831"
+  },
+  "windows": [
+    {
+      "id": "A",
+      "source": "github",
+      "start_date": "2026-10-01",
+      "end_date": "2026-10-31",
+      "query_term": "plain text",
+      "index": "https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+is%3Apublic+label%3Aenhancement+%22plain+text%22+in%3Atitle%2Cbody+created%3A2026-10-01..2026-10-31&sort=created&order=desc&per_page=6"
+    },
+    {
+      "id": "B",
+      "source": "software_recommendations",
+      "start_date": "2026-11-01",
+      "end_date": "2026-11-22",
+      "title_term": "text",
+      "index": "https://api.stackexchange.com/2.3/search/advanced?site=softwarerecs&title=text&closed=false&accepted=false&fromdate=1793491200&todate=1795391999&sort=creation&order=desc&pagesize=6&filter=withbody"
+    }
+  ],
+  "selection_basis": "Recent pairwise disjoint complete UTC slices: GitHub first full unused month after 2026-09-30; Software Recommendations through the previous complete day after the 2026-10-31 no-run fence. Filters inherited from the most recent 6/6 audit. No source coverage or membership has been observed."
+}

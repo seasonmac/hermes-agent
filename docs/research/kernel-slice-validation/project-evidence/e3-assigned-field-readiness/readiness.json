@@ -1,0 +1,16 @@
+{
+  "preregistration_sha256": "9f39faec30583a780ab64d440ea0e1ba1b6e9ed57e5d7e926242c1523e68bb9e",
+  "controller_candidate_release": "67708046068cc9a65bd030e1742305d7265907062e35edfb545413391181b7db",
+  "previous_seals": 14,
+  "excluded_presealed_members": 78,
+  "expected_worker_pins_checked_against_local_archive": true,
+  "past_roster_expectations_match": true,
+  "actual_live_roster_verified": false,
+  "member_non_overlap_verified": false,
+  "fetches": 0,
+  "field_missions_started": 0,
+  "source_status": "not_captured_for_this_check",
+  "send_ready": false,
+  "archived_primary_identity_count": 16,
+  "archived_primary_set_sha256": "696626e8517e2d55a78c52fb478c1ff1a8b00fb7226e69311d0481dd645e072a"
+}

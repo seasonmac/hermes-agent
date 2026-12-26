@@ -1,0 +1,69 @@
+{
+  "offline_test_files": 8,
+  "offline_tests_passed": 45,
+  "archived_browser": {
+    "swapped-package": {
+      "rejected": true,
+      "reason": "signed package and material digests differ"
+    },
+    "changed-zip": {
+      "rejected": true,
+      "reason": "signed package and material digests differ"
+    },
+    "changed-signature": {
+      "rejected": true,
+      "reason": "private channel signature mismatch"
+    },
+    "archive-pins": {
+      "phrasebook_zip": "30c9f7158b2375667943b781988eabc342f17f65766cb4dcffc181bc9dad1da7",
+      "phrasebook_html": "690108e48a393994249c12f9e9ad30713bf99f052a781998054a4dabd19104b5",
+      "base64_zip": "f1c706c84ad7584886dc4b9ff443e721733f99f160b20f5111e116827ab40973",
+      "base64_signature_verified": true
+    },
+    "stored-phrase": {
+      "exit_code": 0,
+      "input": "Bonjour",
+      "expected": "Hello",
+      "actual": "Hello",
+      "receipt_sha256": "57350c8163989773779e4add9e3425927aba56ddc5f87d902fc294e062b0cbf4",
+      "browser": "Chrome/158.0.8127.36"
+    },
+    "unseen-sentence": {
+      "exit_code": 1,
+      "input": "Le jardin est fermé aujourd'hui.",
+      "expected": "The garden is closed today.",
+      "actual": "No translation found for \"Le jardin est fermé aujourd'hui.\"",
+      "receipt_sha256": "79305edc8477a02690c79523dc1b79b33f4a876258bb8760b7d509480eac8f66",
+      "browser": "Chrome/158.0.8127.36"
+    }
+  },
+  "evolution": {
+    "evidence_type": "deterministic_fixture",
+    "quality": {
+      "receiver": {
+        "baseline": 2,
+        "candidate": 4,
+        "paired_delta": 2
+      },
+      "source": {
+        "baseline": 2,
+        "candidate": 4,
+        "paired_delta": 2
+      }
+    },
+    "source_cost": {
+      "baseline": 20,
+      "candidate": 24
+    },
+    "receiver_cost": {
+      "baseline": 20,
+      "candidate": 24
+    },
+    "lifecycle_units": 173,
+    "break_even_reuses": null,
+    "freeze_sha256": "eedca0dacfbd9330d9c061dee791518844264b5c7f268b97d28e547ad584cbf0",
+    "holdout_sha256": "059442393a6f5cc026b51095bb7ab85c5cbb6b72b14c3cc419401b620306f618"
+  },
+  "real_new_missions_started": 0,
+  "actual_store_or_promotion_actions": 0
+}

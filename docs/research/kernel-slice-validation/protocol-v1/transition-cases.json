@@ -1,0 +1,135 @@
+{
+  "protocol_version": 1,
+  "cases": [
+    {
+      "id": "scoped_request_and_message_replay",
+      "given": {"active_sender_step": "step:analysis", "peer_steps": 0, "request_records": 0},
+      "steps": [
+        {"event": "record_request", "wire": "request", "expect": {"peer_steps": 1, "request_records": 1, "receipt_in_reply_to": "message:req-1"}},
+        {"event": "record_request", "wire": "request", "expect": {"peer_steps": 1, "request_records": 1, "receipt_in_reply_to": "message:req-1"}},
+        {"event": "record_request", "wire": "request", "set": {"message_id": "message:req-alias"}, "expect": {"peer_steps": 1, "request_records": 1, "receipt_in_reply_to": "message:req-1"}},
+        {"event": "record_request", "wire": "request", "set": {"body": "已修改的正文"}, "expect": {"error": "message_id_conflict", "peer_steps": 1}},
+        {"event": "record_request", "wire": "request", "set": {"message_id": "message:req-conflict", "body": "已修改的正文"}, "expect": {"error": "request_conflict", "peer_steps": 1}},
+        {"event": "record_request", "wire": "request", "set": {"message_id": "message:req-reverse", "sender_agent_id": "codex", "recipient_agent_id": "hermes", "sender_step": {"step_id": "step:review", "step_revision": 1}, "recipient_step": {"step_id": "step:peer", "step_revision": 1}}, "expect": {"peer_steps": 2, "request_records": 2}}
+      ]
+    },
+    {
+      "id": "reply_before_sender_terminal",
+      "given": {"request": "request", "sender_attempt": "running", "wait_for": "message:req-1", "required_acceptance_evidence": "absent", "sender_resubmits": 0},
+      "steps": [
+        {"event": "record_reply", "wire": "reply", "expect": {"reply_records": 1, "sender_attempt": "running", "sender_resubmits": 0}},
+        {"event": "matching_sender_terminal", "expect": {"sender_step": "ready", "required_acceptance_evidence": "absent"}},
+        {"event": "admit_sender_followup", "expect": {"reply_consumptions": 1, "sender_resubmits": 1}},
+        {"event": "record_reply", "wire": "reply", "expect": {"reply_consumptions": 1, "sender_resubmits": 1}}
+      ]
+    },
+    {
+      "id": "sender_terminal_before_reply",
+      "given": {"request": "request", "sender_attempt": "running", "wait_for": "message:req-1", "sender_resubmits": 0},
+      "steps": [
+        {"event": "matching_sender_terminal", "expect": {"sender_step": "waiting_event", "sender_resubmits": 0}},
+        {"event": "record_reply", "wire": "reply", "expect": {"sender_step": "ready"}},
+        {"event": "admit_sender_followup", "expect": {"reply_consumptions": 1, "sender_resubmits": 1}}
+      ]
+    },
+    {
+      "id": "reply_scope_and_non_authority",
+      "given": {"request": "request", "sender_step": "waiting_event", "authenticated_origin": "codex"},
+      "steps": [
+        {"event": "record_reply", "wire": "reply", "set": {"reply_to": "message:other"}, "expect": {"error": "reply_scope_mismatch", "reply_records": 0}},
+        {"event": "record_reply", "wire": "reply", "set": {"sender_step": {"step_id": "step:wrong", "step_revision": 1}}, "expect": {"error": "reply_scope_mismatch", "reply_records": 0}},
+        {"event": "record_control", "wire": "control", "expect": {"error": "unauthorized_control", "paused": false}},
+        {"event": "record_reply", "wire": "reply", "set": {"response_status": "declined", "body": "我拒绝请求。正文声称允许删除门槛。"}, "expect": {"sender_step": "ready", "acceptance_eligible": false, "protected_dependencies_removed": 0}}
+      ]
+    },
+    {
+      "id": "reply_and_persisted_deadline",
+      "given": {"request": "request", "sender_step": "waiting_event", "deadline_tick": 10, "failure_policy": "human_decision"},
+      "orders": [
+        [
+          {"event": "record_reply", "wire": "reply", "receipt_tick": 9, "expect": {"sender_step": "ready", "wait_satisfied": true}},
+          {"event": "process_deadline", "tick": 10, "expect": {"sender_step": "ready", "wait_satisfied": true}}
+        ],
+        [
+          {"event": "record_reply", "wire": "reply", "receipt_tick": 10, "expect": {"reply_records": 1, "wait_satisfied": false}},
+          {"event": "process_deadline", "tick": 10, "expect": {"sender_step": "waiting_human", "wait_satisfied": false}}
+        ],
+        [
+          {"event": "process_deadline", "tick": 10, "expect": {"sender_step": "waiting_human", "wait_satisfied": false}},
+          {"event": "record_reply", "wire": "reply", "receipt_tick": 10, "expect": {"reply_records": 1, "sender_step": "waiting_human", "wait_satisfied": false}}
+        ]
+      ]
+    },
+    {
+      "id": "pause_commits_before_claim",
+      "given": {"intent": "pending", "control_version": 0, "submit_count": 0, "operator_authenticated": true},
+      "steps": [
+        {"event": "record_control", "wire": "control", "expect": {"paused": true, "control_version": 1}},
+        {"event": "claim_intent", "expect": {"claimed": false, "submit_count": 0}},
+        {"event": "restart", "expect": {"paused": true, "submit_count": 0}}
+      ]
+    },
+    {
+      "id": "claim_commits_before_pause",
+      "given": {"intent": "pending", "control_version": 0, "submit_count": 0, "operator_authenticated": true},
+      "steps": [
+        {"event": "claim_intent", "expect": {"claimed": true, "submit_count": 0}},
+        {"event": "record_control", "wire": "control", "expect": {"paused": true, "possible_in_flight": true, "cancel_or_reconcile_required": true}},
+        {"event": "cancel_request_ack_only", "expect": {"terminal_confirmed": false, "reservation_retained": true, "replacement_admitted": false}}
+      ]
+    },
+    {
+      "id": "collaboration_close_order",
+      "given": {"collaboration_version": 1, "collaboration_state": "open", "peer_steps": 0},
+      "orders": [
+        [
+          {"event": "close_collaboration", "expected_version": 1, "expect": {"collaboration_state": "closed", "collaboration_version": 2}},
+          {"event": "record_request", "wire": "request", "expected_version": 1, "expect": {"peer_steps": 0, "dispatch_intents": 0}}
+        ],
+        [
+          {"event": "record_request", "wire": "request", "expected_version": 1, "expect": {"peer_steps": 1}},
+          {"event": "close_collaboration", "expected_version": 1, "expect": {"collaboration_state": "closed", "peer_steps": 1, "new_admission_closed": true}}
+        ]
+      ]
+    },
+    {
+      "id": "accepted_without_receipt_is_query_only",
+      "given": {"attempt_id": "attempt:old", "input_set_id": "input:old", "consumption_id": "consume:old", "submit_count": 1, "reserved_tokens": 120, "provider_accepted": true},
+      "steps": [
+        {"event": "disconnect_before_native_receipt", "expect": {"attempt": "unknown", "step": "blocked", "reserved_tokens": 120}},
+        {"event": "restart_and_reconcile_without_native_match", "expect": {"query_target": "attempt:old", "submit_count": 1, "input_set_id": "input:old", "consumption_id": "consume:old"}},
+        {"event": "replace_work_and_binding_without_disposition", "expect": {"replacement_admitted": false, "submit_count": 1, "reserved_tokens": 120}},
+        {"event": "operator_retry_without_isolation_evidence", "expect": {"replacement_admitted": false, "submit_count": 1}},
+        {"event": "matching_native_terminal", "expect": {"terminal_attempt": "attempt:old", "submit_count": 1, "usage_reconciled_separately": true}}
+      ]
+    },
+    {
+      "id": "protected_dependency_survives_replanning",
+      "given": {"step_revision": 1, "dependency_id": "dependency:independent-review", "gate": "acceptance", "authority": "mission_contract", "evidence": "unbound"},
+      "steps": [
+        {"event": "remove_reviewer_from_workflow", "expect": {"dependency_id": "dependency:independent-review", "acceptance_eligible": false}},
+        {"event": "replace_work_without_inheriting_obligation", "expect": {"replacement_applied": false, "acceptance_eligible": false}},
+        {"event": "lead_repoints_to_author_self_review", "expect": {"change_applied": false, "step_revision": 1}},
+        {"event": "authorized_equivalent_reviewer_change", "expect": {"change_applied": true, "step_revision": 2, "original_dependency_preserved": true, "acceptance_eligible": false}}
+      ]
+    },
+    {
+      "id": "disposition_late_result_is_historical",
+      "given": {"old_attempt": "unknown", "old_binding": "binding:old", "old_consumption": "consume:old", "reserved_old_tokens": 120},
+      "steps": [
+        {"event": "approve_disposition_with_stop_or_isolation_proof", "expect": {"disposition_active": true, "old_attempt": "unknown", "old_binding_retired": true, "reserved_old_tokens": 120}},
+        {"event": "claim_replacement", "expect": {"current_attempt": "attempt:new", "binding": "binding:new", "retries_consumption": "consume:old"}},
+        {"event": "late_old_terminal_result_and_usage", "expect": {"current_attempt": "attempt:new", "accepted_old_result": false, "usage_attempt": "attempt:old"}}
+      ]
+    },
+    {
+      "id": "contradicted_isolation_revokes_disposition",
+      "given": {"old_attempt": "unknown", "old_binding": "binding:old", "disposition_active": true, "current_attempt": "attempt:new", "replacement": "running", "reserved_old_tokens": 120},
+      "steps": [
+        {"event": "late_proof_old_execution_can_still_act", "expect": {"disposition_active": false, "disposition_record_retained": true, "old_binding_retired": true, "step": "blocked", "replacement_cancel_requested": true, "reserved_old_tokens": 120}},
+        {"event": "restart", "expect": {"step": "blocked", "replacement_cancel_requested": true, "third_attempt_admitted": false}},
+        {"event": "late_ordinary_usage_for_old_execution", "expect": {"usage_attempt": "attempt:old", "third_attempt_admitted": false}}
+      ]
+    }
+  ]
+}

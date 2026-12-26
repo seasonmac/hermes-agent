@@ -1,0 +1,64 @@
+{
+  "recorded_at_utc": "2026-11-23T15:50:18.101250+00:00",
+  "scope": "Read-only prior Mac rollout backups, current exact core request lookup, and separate synthetic reproduction. No native terminal or settlement was created.",
+  "legacy_snapshot_result": {
+    "schema": "hermes-legacy-feishu-reconciliation-audit-v1",
+    "status": "unresolved",
+    "reason": "gateway_result_missing",
+    "mission_sha256": "137a11df01ac43532680d6d6669ad8801a553bd13859d2fbce28a45c3e4f4c49",
+    "attempt_sha256": "78ddc5f1509ee278d6c82d8351ce4508db294320f0933a5b43fca97ff9e04572",
+    "trigger_sha256": "971d38a044b99df55cbb6185bd3d11a54bbb39c6f9bb2c1146c2055936d6e79a",
+    "controller": {
+      "state": "claimed",
+      "native_id_present": false
+    },
+    "gateway": {
+      "callback_retained": true,
+      "turn_retained": true,
+      "native_turn_bound": false,
+      "registered": false
+    },
+    "usage": {
+      "reserve_units": 5000,
+      "recorded_units": 0,
+      "coverage_verified": false,
+      "held_units": 5000
+    },
+    "source_sha256": {
+      "controller": "49833ee01dea60675581602f6b617a3debc3e9221ac1391008404df367c90918",
+      "gateway": "fd0c85ed424197e05f345e9d81477203b411bdea9213597e87c0c9e9cb7c9df4",
+      "roster": "072072381a00499e8ebb357f2beec2f67f0f7ae42be7e64e14dcd4f949e0837b"
+    },
+    "checked_at_utc": "2026-11-23T15:48:50.864138+00:00",
+    "source_scope": "independently selected 2026-11-20 pre-rollout snapshots and pinned Mac roster; rendered identity hashes are canonical JSON SHA-256"
+  },
+  "core_exact_request_lookup": {
+    "checked_at_utc": "2026-11-23T15:42:52.017343+00:00",
+    "scope": "read-only exact native core request ID and tombstones",
+    "archived_callback_digest_verified": true,
+    "original_attempt_sha256": "8ad6a1afa8c4d78ba85efe124d03365447565e5df9dd2ea7edaa08be7eebbe38",
+    "original_trigger_sha256": "70d30cb1f71811fec071e81ca8647f665cff19594c637ca29be434985ae13aa5",
+    "session_admission_request_rows": 0,
+    "terminal_request_tombstones": 0,
+    "matching_records": [],
+    "writes": 0
+  },
+  "source_sha256": {
+    "field_legacy_reconciliation.py": "67e45f23376c72bf45b69f1b06122522e07ed7a9a76280952b2c92df009506fa",
+    "test_field_legacy_reconciliation.py": "106b4cfc0fa3141ee3c1ecb71c63c78b073a2c0654d6c182b2c3a2d544310b88"
+  },
+  "reproductions": {
+    "files": 1,
+    "passed": 5,
+    "failed": 0,
+    "log_sha256": "c7579fadcba88da8c1c4d0c00f192166d80b8f83a8e2ac053d6119d222178f2d",
+    "test_sha256": "dd71bcc703bc272c606ad281ecc036e53a0570ea32c1e76c593baf9d45f6121a",
+    "legacy_native_funnel": "The frozen reproduction can produce a claimed original after the input hook but before a core admission refusal. This does not establish the actual historical cause.",
+    "e3_independent_funnel": "The frozen private E3 intake bypasses a classic continuation. One isolated confirmed parent worker failure settled the worker attempt and blocked the parent queue without a group reply."
+  },
+  "historical_outcome_known": false,
+  "reservation_released": false,
+  "live_writes": 0,
+  "native_replays": 0,
+  "candidate_switches": 0
+}

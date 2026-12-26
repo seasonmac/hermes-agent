@@ -382,15 +382,20 @@ def _owned_by(db, session_id, current):
 def _owner(runner, event, authority):
     from gateway.session_detached import route_entry
     route = event.metadata.get('gateway_session_key') or runner.session_store._generate_session_key(event.source)
+    exact = event.metadata.get('gateway_session_strict') is True
     entry = route_entry(authority, route)
     if entry is None or entry.suspended:
-        raise RuntimeStoreError('not_found')
+        raise RuntimeStoreError('admission_conflict' if exact else 'not_found')
     if runner.session_store._generate_session_key(event.source) != route:
         raise RuntimeStoreError('admission_conflict')
     expected = event.metadata.get('gateway_session_id')
     # A completed child may follow compression, and a process a subagent started its parent
     # conversation, but never /new or an unrelated resume.
-    if not expected or not _owned_by(authority.db, expected, entry.session_id):
+    if exact:
+        owns = expected == entry.session_id
+    else:
+        owns = expected and _owned_by(authority.db, expected, entry.session_id)
+    if not owns:
         raise RuntimeStoreError('admission_conflict')
     return entry
 
@@ -426,7 +431,7 @@ def automation_display_metadata(metadata):
 # classic resolver (802fd5782f3, fd4e277c849). They are accepted and not persisted (a sibling set in the
 # fingerprint would make the same completion's retry a new identity); execute_admission re-stamps the
 # proof at execution from the target the pre-claim check validated, and the turn's resolver reads it.
-_AUTOMATION_METADATA = frozenset({'gateway_session_key', 'gateway_session_id', 'automation_identities',
+_AUTOMATION_METADATA = frozenset({'gateway_session_key', 'gateway_session_id', 'gateway_session_strict', 'automation_identities',
     'turn_author', 'notification_origin', 'original_trigger_message_id', 'notification_category',
     'display_kind', 'display_text', 'gateway_proven_session_id', 'gateway_completion_ids', 'heartbeat_tick',
     'completion_wakes_parent', 'completion_resumes_parent', 'requester_user_id'})
@@ -552,12 +557,20 @@ def snapshot_automation(authority, adapter, event, identity):
     notification = (automation_notification_metadata(event.metadata) | automation_display_metadata(event.metadata)
                     | _tick_metadata(event.metadata))
     entry = _owner(runner, event, authority)
+    exact = event.metadata.get('gateway_session_strict') is True
     from gateway.session_detached import detached_route_of
     if event.source.platform == Platform.LOCAL or detached_route_of(event.source):
+        if exact:
+            raise RuntimeStoreError('invalid_params')
         return snapshot_local_automation(authority, adapter, event, identity, entry)
     from gateway.session_envelope import restore_native
     owner = authority.logical_owner(entry.session_id)
-    envelope = wake_route_envelope(authority, entry, event.metadata.get('requester_user_id'))
+    if exact:
+        if not event.source.user_id:
+            raise RuntimeStoreError('permission_denied')
+        envelope = committed_route_envelope(authority, entry, human_only=True, user_id=event.source.user_id)
+    else:
+        envelope = wake_route_envelope(authority, entry, event.metadata.get('requester_user_id'))
     if envelope is None:
         raise RuntimeStoreError('not_found')
     # Persisted origins deliberately omit relay trust. Borrow only an exact
@@ -571,6 +584,9 @@ def snapshot_automation(authority, adapter, event, identity):
     if (runner.session_store._generate_session_key(restored.source) != entry.session_key
             or runner._adapter_for_source(restored.source) is not adapter):
         raise RuntimeStoreError('admission_conflict')
+    if exact and (restored.source.is_bot or not runner._is_user_authorized_for_source(
+            restored.source, allow_adapter_delegation=False)):
+        raise RuntimeStoreError('permission_denied')
     provenance = deepcopy(envelope['provenance'])
     source = deepcopy(envelope['source'])
     # Never anchor the wake to the stale human message; ``to_dict`` already omits a null anchor.
@@ -585,6 +601,8 @@ def snapshot_automation(authority, adapter, event, identity):
         'timestamp': datetime.fromtimestamp(0, UTC).isoformat(),
         'event': {'message_id': identity}, 'provenance': provenance,
         'automation': {'identity': identity, 'owner': owner}}
+    if exact:
+        envelope['automation']['expected_session_id'] = event.metadata['gateway_session_id']
     envelope['automation'].update(notification)
     if getattr(event, '_heartbeat_session_id', None):
         envelope['automation']['heartbeat'] = event._heartbeat_session_id
@@ -608,7 +626,18 @@ def check_automation_route(runner, payload, session_id, available_source, adapte
             or runner.session_store._generate_session_key(available_source) != entry.session_key
             or adapter is None or runner._adapter_for_source(event.source) is not adapter):
         raise RuntimeStoreError('admission_conflict')
+    if event.metadata.get('gateway_session_strict') and not runner._is_user_authorized_for_source(
+            event.source, allow_adapter_delegation=False):
+        raise RuntimeStoreError('admission_conflict')
     return event.source, entry.session_key
+
+
+def expired_exact_automation(payload, target):
+    """Whether a native producer's exact transcript is no longer the FIFO's active tip."""
+    native = payload.get('native_text_v1')
+    automation = native.get('automation') if isinstance(native, dict) else None
+    expected = automation.get('expected_session_id') if isinstance(automation, dict) else None
+    return isinstance(expected, str) and bool(expected) and expected != target
 
 
 def _local_automation_owner(authority, adapter, event, entry):
@@ -699,6 +728,18 @@ def restore_local_automation(authority, ref, row):
     return event
 
 
+def _exact_route_write_guard(store, route, expected, authorize):
+    def guard(conn):
+        # The snapshot loaded the live routing index. Read its current entry directly to avoid
+        # acquiring the store lock after the database writer, the inverse of route persistence.
+        entry = store._entries.get(route)
+        if entry is None or entry.suspended or entry.session_id != expected:
+            raise RuntimeStoreError('admission_conflict')
+        if authorize is not None:
+            authorize(conn)
+    return guard
+
+
 async def admit_automation(authority, adapter, event, identity, replaces=None, fold=None):
     """``replaces``: a queued automation row of the same session this input supersedes (a liveness
     tick carrying the output of the one still waiting). Its cancellation commits in this admission's
@@ -724,12 +765,15 @@ async def admit_automation(authority, adapter, event, identity, replaces=None, f
             if replaced:  # the guard ran in the committed write; an exact replay runs no guard
                 authority._settle_cancelled(ref, replaces)
             return admitted(row)
+    authorize = None if replaces is None else (
+        _replace_queued(replaces, ref.session_id, replaced) if fold is None
+        else _fold_queued(replaces, ref.session_id, replaced, fold))
+    if envelope is not None and (expected := envelope['automation'].get('expected_session_id')) is not None:
+        authorize = _exact_route_write_guard(authority.runner.session_store, entry.session_key, expected, authorize)
     return await tracked_write(authority, partial(
         admit_session_input, authority.db, epoch=authority.epoch, principal_id='automation:' + entry.session_key,
         session_id=ref.session_id, request_id=identity, payload=deepcopy(payload),
-        _authorize_write=authority._admission_gate(replaces and (
-            _replace_queued(replaces, ref.session_id, replaced) if fold is None
-            else _fold_queued(replaces, ref.session_id, replaced, fold)))),
+        _authorize_write=authority._admission_gate(authorize)),
         then=admitted, ordered=True, after=partial(authority._schedule_admitted, ref))
 
 

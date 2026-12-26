@@ -1,0 +1,44 @@
+{
+  "sampling_sha256": "c94e8e9be3e718865f14e2d637b566eefcaaee1789853a13c1702c89f54ed96d",
+  "prior_primary_identity_count": 8,
+  "prior_primary_sha256": [
+    "2fcb7edba1782e9947eb2898dc2e219fa3e449b5863c499cbfd08486dba723af",
+    "30e23fbad0ca7025c452ed0ef379e9522640efcd6b1fb008ecd7707b203dcc49",
+    "4b0df5ed433a97e7dfadc53ff17107b7eeb6209d90316e1497a87f267600da66",
+    "4f41a5448126715cc7cce6c59b04a7446e6cc0119b420d532092ed7a5f164a4b",
+    "94f5cb79fd08af47c23f74d1613694167b25773598dbcbd1a5ce97c624a00901",
+    "c560d6da671b94345e86024d40a344e05995c38995d477decfb8c1d537bca4fe",
+    "cbeb5f0cd551a8c16000a8a2d2ec3abf07e4eb81a05f1b170bd78c2909135b4f",
+    "d5418e107db43bb9bdf27c55ece5be1187c0f7467c72e2412597783fc1360c2b"
+  ],
+  "windows": {
+    "A": {
+      "retrieved_utc": "2026-11-22T14:40:43.134372+00:00",
+      "body_sha256": "a4ebd6d619b6d5da5d3c20e6e8eafd19d060ca4f6be23484c4b3266a78d22998",
+      "members_sha256": [
+        "7189297e7e0ee5fcaa15dea064a909c240567bb3d09e7a7c684663f3c70c2b0c",
+        "59519cc8e895326bb7dab508107622392a12f117de2b2aed72898e6f4b71ede2",
+        "810d0c12fb1bc3c9b01989b18fe4528e4bb910ae701edfbdf0484b6af8efbbe8",
+        "1de8f826f0f2c84402351b8c0576bf3572f00b0aad23fbd89532b88a46e58f1c",
+        "e399de80fd3a3d6b5d2f1dd70a206853169c81285f5797fb61aea5ea458beeba",
+        "80f1c8187a11fb9c869bc601e72501aef3d008a9b8b6373b9267dcea83adfe7e"
+      ],
+      "previously_proposed_count": 0,
+      "previously_sampled_count": 0
+    },
+    "B": {
+      "retrieved_utc": "2026-11-22T14:40:45.937274+00:00",
+      "body_sha256": "14b556822a32218174ff4453c9dabd989abdf9997e6ef22da43f689bbe7dda38",
+      "members_sha256": [
+        "3b202a24bf2ca18c5996edf447e6699fa2259e6d3b1ec89d91dd723d841039ef",
+        "5608b431c1438e93128783fec57106d8725fed78000cf6e499fec506cd1927e7",
+        "2dd28763882970d0dc6c74ac293d5098a61b813e71ae93c41d65b304c16393d9",
+        "9f600236c68c431405624d24a7248b3fc5d828b9fd28a8b506d234b49fb3dcf2",
+        "80bd16622678e2dfbe61a8157ded2003ef5d482c372da84b46eb4793e4dbe594",
+        "2fe1dba27100f0ac91711cab4a63b4b3ba4ff5bbb0a67c9b4b20832c21befc67"
+      ],
+      "previously_proposed_count": 0,
+      "previously_sampled_count": 0
+    }
+  }
+}

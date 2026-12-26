@@ -1,0 +1,16 @@
+{
+  "release": "bcceea8147759ad2888e0e5d8009cc0c8ce06aac58373b6da88cdfa4aaaea073",
+  "stable_archived_input_files": 1117,
+  "original_missions": 27,
+  "previous_original_missions_unchanged": 25,
+  "new_real_missions": 2,
+  "byte_identical_two_cold_replays": true,
+  "release_files": 95,
+  "fixture_sha256": "e71bfa8b9a777083ac2d390382e82687c45401f3893be1c816f340d9e319da98",
+  "replay_sha256": "5e205340eceb525174c67140052e6e4b0b1baa8cd02669c92c84e0b80de2a805",
+  "forbidden_events": [],
+  "new_group_sends": 0,
+  "new_provider_or_native_requests": 0,
+  "new_private_dispatches": 0,
+  "field_settlement_sha256": "2dd4a470e0d0a18d00c90c9478ac85c49c12c351c1c36a5aea31be9bb08e1ca2"
+}

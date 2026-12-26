@@ -1,0 +1,118 @@
+{
+  "browser": {
+    "driver_and_historical_snapshots": {
+      "browser-driver-history/8748d48246333ee75970f4d68244e045c488149f4d17d30f4fe3b8b31bd0173f.py.snapshot": "8748d48246333ee75970f4d68244e045c488149f4d17d30f4fe3b8b31bd0173f",
+      "browser-driver-history/8e62fcebbbba956ad0fbbc98a58ecf775a58b4e860ebc6b74af0e9243552fe9a.py.snapshot": "8e62fcebbbba956ad0fbbc98a58ecf775a58b4e860ebc6b74af0e9243552fe9a",
+      "private_html_smoke.py": "7882c4a3f68ca057b885dba20e79a9268e5511e5fa68021166a948b5165cc0de"
+    },
+    "observation": "Installed browser inventory at capture; not a fresh browser run or a historical browser binary attestation.",
+    "os": "Darwin arm64",
+    "product": "Chrome",
+    "sha256": {
+      "framework": "947b51bdb64056a2f38b301e88eb4654efe5a8196571c082407745be1e7906b2",
+      "launcher": "ba610ca993caeb4327b2a397b8ddeeb781671744190332f3cc2e4b640db903a6"
+    },
+    "version": "158.0.8127.36"
+  },
+  "clean_replay_runtime": {
+    "arch": "arm64",
+    "executable_sha256": "730fbff2fe399b155105ad3d31b5ed7042c74f97720e0677b0bdf3eca440b784",
+    "implementation": "CPython",
+    "openssl": "OpenSSL 3.5.9 29 Sep 2026",
+    "os": "Darwin",
+    "os_version": "27.2.1",
+    "python": "3.14.9",
+    "soabi": "cpython-314-darwin",
+    "sqlite": "3.53.1",
+    "version": "3.14.9 (main, Oct 21 2026, 17:47:42) [Clang 23.1.3 ]"
+  },
+  "collection_date_local": "2026-11-22",
+  "contract": {
+    "note": "Host-specific values replaced; all other template fields retained verbatim. Historical missions retain their own contracts.",
+    "portable_binding_fields": [
+      "browser_python",
+      "nodes.{mac,ubuntu}.{hostname,python,repo,state,worker,ssh?}",
+      "closed_nodes.{mac,ubuntu}.{hostname,python,repo,state,worker,ssh?}",
+      "private_release_channel.{directory,signing_key}"
+    ],
+    "portable_template_sha256": "fefb3bae8a16266b5ca9d67d61d6a17baac62c54264b86bf277e7debfd5174e8",
+    "source_template_raw_sha256": "754fef79b87bb3d6699f71f1ed542f6168078d015b9abb3c7553c159cef106e5"
+  },
+  "controller_runtime": {
+    "arch": "arm64",
+    "executable_sha256": "51504e3c551bf50ebff1f4d88aa68ec1a1cb8c742f9b8bd3baccd6c3991141b7",
+    "implementation": "CPython",
+    "openssl": "OpenSSL 3.5.9 29 Sep 2026",
+    "os": "Darwin",
+    "os_version": "27.2.1",
+    "python": "3.14.9",
+    "soabi": "cpython-314-darwin",
+    "sqlite": "3.53.1",
+    "version": "3.14.9 (main, Oct 21 2026, 17:47:42) [Clang 23.1.3 ]"
+  },
+  "dependencies": {
+    "clean_replay_wheels_sha256": {
+      "cffi-2.1.1-cp314-cp314-macosx_11_0_arm64.whl": "661c298b4821edebead0c91edd2b00374d67ad7c5a1f7a91d4442633b79d6a72",
+      "cryptography-50.0.2-cp311-abi3-macosx_11_0_arm64.whl": "fa8f5efb344d6908a1ce62f4a24e2e5780f825d6f53f5f50ec5ffacac72936cb",
+      "pycparser-3.11-py3-none-any.whl": "51d5a8ba2be0bbe440b99d2112604c95bbbc3c2748a64260186c541e1729cd80"
+    },
+    "hermes_uv_lock_sha256": "d0ae8bfd20db7a8ca0e75418df718315c58088b120366227cc62ee8fe25d4274",
+    "live_controller_direct_and_native_dependencies": {
+      "cffi": "2.1.1",
+      "cryptography": "50.0.2",
+      "hermes-agent": "0.0.0",
+      "httpx": "0.28.1",
+      "lark-oapi": "1.7.5",
+      "pycparser": "3.11",
+      "python-dotenv": "1.2.4"
+    },
+    "local_host_distribution_inventories": {
+      "counts": {
+        "browser": 112,
+        "controller": 108,
+        "mac_closed_worker": 112,
+        "mac_research_worker": 112
+      },
+      "filename": "host-distributions.json",
+      "sha256": "0ed5b58ae3d1870d5987a7872919f3c0c036ce2f817586099abc355e3f634fe4"
+    }
+  },
+  "qa_runtime": {
+    "arch": "arm64",
+    "executable_sha256": "51504e3c551bf50ebff1f4d88aa68ec1a1cb8c742f9b8bd3baccd6c3991141b7",
+    "implementation": "CPython",
+    "openssl": "OpenSSL 3.5.9 29 Sep 2026",
+    "os": "Darwin",
+    "os_version": "27.2.1",
+    "python": "3.14.9",
+    "soabi": "cpython-314-darwin",
+    "sqlite": "3.53.1",
+    "version": "3.14.9 (main, Oct 21 2026, 17:47:42) [Clang 23.1.3 ]"
+  },
+  "release_tree_sha256": "ecffc4cf05c2a764f45956fbaeab1441126f54f4dcd015c90d8a3bf53577ce29",
+  "source_archive_sha256": "644f695ca66d257990ecdb53fc22a11c5d8c1faf37fd17efd18c93d516d88909",
+  "source_inputs": {
+    "hermes_input_status": "integration source files untracked at capture",
+    "hermes_parent_commit": "eb57ec50318eab4f3903fc362254d3b8f794a054",
+    "historical_builder_sha256": "b81fd7708b147b3b8b4cfd2a66baf18a07c53b388d8eaedd34455384a209eb3b",
+    "historical_release_operator_sha256": "01d66e14d835e3b7a9ab4d713f0ad43e936094ab570656f947a77e7048173d70",
+    "sibling_runtime_status": "unversioned authoring directory, selected files pinned individually in source-lock.json"
+  },
+  "workers": {
+    "both_roles_prior_health_receipt_sha256": "dc1410aba69e0d05f1f4db8aee537a7816997a12419514017818246a66cbe20a",
+    "frozen_template_sha256": "754fef79b87bb3d6699f71f1ed542f6168078d015b9abb3c7553c159cef106e5",
+    "mac_deployed_bytes_checked": true,
+    "portable_template_sha256": "fefb3bae8a16266b5ca9d67d61d6a17baac62c54264b86bf277e7debfd5174e8",
+    "remote_rechecked_in_this_rebuild": false,
+    "roles": {
+      "mac": {
+        "closed_generation": "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046",
+        "public_research": "c8f02ad4d2849ecdeb146bccb2e2c7199a1562abd3a81e5e6d39d6383669fa69"
+      },
+      "ubuntu": {
+        "closed_generation": "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046",
+        "public_research": "c8f02ad4d2849ecdeb146bccb2e2c7199a1562abd3a81e5e6d39d6383669fa69"
+      }
+    }
+  }
+}

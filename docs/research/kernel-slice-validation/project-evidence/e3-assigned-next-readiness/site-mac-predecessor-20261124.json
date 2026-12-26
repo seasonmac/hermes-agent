@@ -1,0 +1,173 @@
+{
+  "checked_at_utc": "2026-11-24T06:08:04.113446+00:00",
+  "config_enables_field_admission_v1": false,
+  "controller_sqlite": {
+    "device_inode_sha256": "f1fa3ecdb9f4681842620d28ed950e89378880b5f027494ddceb1684146f7ab1",
+    "field_admission_table_present": false,
+    "header_rw_version": [
+      1,
+      1
+    ],
+    "header_user_version": 5,
+    "mode": "0o600",
+    "owner_matches": true,
+    "parent": {
+      "mode": "0o700",
+      "owner_matches": true
+    },
+    "path_sha256": "7180b3fc3d4c6288bab7d8fe3dc6b8d9ff7c153f61128bef39da449068c0eb8f",
+    "schema_sha256": "9994dfea9053e7ce498fd518953b1a86e83b5cf18cfd05ed5fa0d50536f515e5",
+    "sidecars": {
+      "journal": false,
+      "shm": false,
+      "wal": false
+    },
+    "size_bytes": 1032192,
+    "sql_journal_mode": "delete",
+    "sql_query_only": true,
+    "sql_schema_version": 48,
+    "sql_user_version": 5
+  },
+  "effects": {
+    "messages_sent": 0,
+    "model_requests": 0,
+    "network_requests": 0,
+    "production_writes": 0
+  },
+  "fresh_controller_endpoint_authentication": false,
+  "history": {
+    "active_reservations": 5000,
+    "inflight_controller_jobs": 1,
+    "private_jobs": 27,
+    "private_replied": 23,
+    "private_terminal_unreplied": 4,
+    "unacknowledged_projections": 0,
+    "unconsumed_current_human_grants": 0,
+    "windows": {
+      "A": {
+        "blocked": false,
+        "queued": false,
+        "replied": false
+      },
+      "B": {
+        "blocked": false,
+        "queued": false,
+        "replied": false
+      }
+    }
+  },
+  "launchd": {
+    "loopback_listener_owned_by_registered_pid": true,
+    "pid": 68670,
+    "state": "running"
+  },
+  "mac_worker_sha256": [
+    "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990",
+    "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046"
+  ],
+  "native_pending": {
+    "accepted_work_pending": 0,
+    "outbox_unrecorded": 0,
+    "terminal_results_unregistered": 0
+  },
+  "native_sqlite": {
+    "device_inode_sha256": "ec90625d14fa6892929a63f503cc0515a4cebbe380a22bf3f728b16386bc68dc",
+    "header_rw_version": [
+      1,
+      1
+    ],
+    "header_user_version": 0,
+    "mode": "0o600",
+    "owner_matches": true,
+    "parent": {
+      "mode": "0o700",
+      "owner_matches": true
+    },
+    "path_sha256": "2b39611b5d362ad61c8c56222e629a6d0463415d03188c9e5224a6a0f5229472",
+    "schema_sha256": "f9009f17d2e643a32222c6ddd76896bac82b86aa2512641c7b3a3f2b801af6d5",
+    "sidecars": {
+      "journal": false,
+      "shm": false,
+      "wal": false
+    },
+    "size_bytes": 196608,
+    "sql_journal_mode": "delete",
+    "sql_query_only": true,
+    "sql_schema_version": 6,
+    "sql_user_version": 0
+  },
+  "original": {
+    "native": {
+      "callback_retained": true,
+      "native_turn_bound": false,
+      "registered": false,
+      "turn_retained": true
+    },
+    "native_id_present": false,
+    "reason": "gateway_result_missing",
+    "state": "claimed",
+    "terminal": false,
+    "usage": {
+      "coverage_verified": false,
+      "held_units": 5000,
+      "recorded_units": 0,
+      "reserve_units": 5000
+    }
+  },
+  "predecessor_files": {
+    "controller_config": {
+      "mode": "0o600",
+      "owner_matches": true,
+      "sha256": "d74a57add7b2477f31f93892c16a7f462509e067f5645cde1e1ce2deb6140336"
+    },
+    "default_template": {
+      "mode": "0o600",
+      "owner_matches": true,
+      "sha256": "156373e2b43e3a1332226039ad75f93603dfcf12333cf7904fcc9680da5325c2"
+    },
+    "launch_plist": {
+      "mode": "0o600",
+      "owner_matches": true,
+      "sha256": "3cb8682f3e0527ec4d51c1c9c5eae945f909c5f7b238e662af4fd4ff05709504"
+    },
+    "policy": {
+      "mode": "0o600",
+      "owner_matches": true,
+      "sha256": "7383ec66398a93fc84af6e0fab6554b850436f074985ac468d4ac0af772bf43e"
+    }
+  },
+  "predecessor_source": {
+    "directories": 2,
+    "directories_writable": 2,
+    "directory_modes": {
+      "0o700": 2
+    },
+    "file_modes": {
+      "0o600": 96
+    },
+    "files": 96,
+    "files_writable": 96,
+    "not_owner_private": 0,
+    "owner_mismatches": 0,
+    "root": {
+      "mode": "0o700",
+      "owner_matches": true
+    },
+    "service": {
+      "mode": "0o600",
+      "owner_matches": true
+    }
+  },
+  "registered_interpreter": {
+    "pid_and_start_time_sha256": "d7a004d993a108d0c2a28bbb0d4119be8da03bbe55ed3dba6c317ac6fbcfb6b8",
+    "psutil": "7.2.2",
+    "psutil_macos": true,
+    "python": [
+      3,
+      14,
+      9
+    ]
+  },
+  "release": "c7ffb979523c3ce9e30f9bece66ae56b985a89aff9eb89ef06e9b9c1313c5b5f",
+  "schema": "hermes-e3-mac-predecessor-readback-v1"
+}

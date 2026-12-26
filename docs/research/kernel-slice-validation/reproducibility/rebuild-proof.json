@@ -1,0 +1,44 @@
+{
+  "build_inputs_by_root": {
+    "collaboration-runtime": 28,
+    "hermes-agent": 62
+  },
+  "deployed_pairwise_equal_files": 90,
+  "git_bundle_bytes": 311674,
+  "git_bundle_requires_prior_objects": false,
+  "git_bundle_sha256": "f2557c3f11d01bedd62b1d1fb7c3677ab88e3924164938ee8edde812f586b75b",
+  "git_checkout_clean_after_build_and_replay": true,
+  "git_checkout_commit": "2d9765e6832212064733a96d3bedb8a7f2cdd18c",
+  "git_checkout_tree": "2dc4be1d453d5b9167929aacba0996ad43befec1",
+  "imports": {
+    "all_local_import_origins_verified": true,
+    "ed25519_sign_verify": true,
+    "files": 90,
+    "machine": "arm64",
+    "os": "Darwin",
+    "python": "3.14.9",
+    "python_modules_imported": 85,
+    "sqlite": "3.53.1",
+    "tree_sha256": "ecffc4cf05c2a764f45956fbaeab1441126f54f4dcd015c90d8a3bf53577ce29",
+    "venv_distributions": {
+      "cffi": "2.1.1",
+      "cryptography": "50.0.2",
+      "pip": "26.2.2",
+      "pycparser": "3.11"
+    }
+  },
+  "interpreter": "Fresh copied CPython venv from a standalone base outside Hermes; same macOS host as deployed service.",
+  "pip_check": "No broken requirements found.",
+  "replay": {
+    "fixture_sha256": "8142a80d05a08481b7878cd681bc575df47c9911e793481ac2d5f6422f3c1029",
+    "forbidden_events": [],
+    "missions": 15,
+    "persistent_fixture_replay_byte_equal_to_independent_result": true,
+    "reference_sha256": "706c430fb49f0e61f66a272061e6b292fc5b9ea3f54d62a655b47c9bc518c0ea",
+    "result_sha256": "de538554148e3a133a97d4fd9d95785830377239ab7946df86451f6392f81f02",
+    "stable_input_files": 561,
+    "stable_release_files": 90
+  },
+  "source_archive_sha256": "644f695ca66d257990ecdb53fc22a11c5d8c1faf37fd17efd18c93d516d88909",
+  "verified_utc": "2026-11-22T13:25:28.289156+00:00"
+}

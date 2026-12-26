@@ -1,0 +1,31 @@
+{
+  "control_version": 2,
+  "external_messages": 0,
+  "inflight_native_id_retained": true,
+  "new_gateway_process": true,
+  "original_gateway_status": {
+    "inflight": "unknown",
+    "unseen-terminal": "terminal"
+  },
+  "original_input_hashes_retained": true,
+  "outcomes": {
+    "before-submit": "unknown",
+    "inflight": "unknown",
+    "terminal": "completed",
+    "unseen-terminal": "completed"
+  },
+  "paid_model_calls": 0,
+  "paused": true,
+  "recovery_rpc_methods": [
+    "prompt.lookup_receipt",
+    "prompt.lookup_receipt",
+    "prompt.receipt",
+    "prompt.lookup_receipt",
+    "prompt.lookup_receipt",
+    "prompt.receipt"
+  ],
+  "recovery_submissions": 0,
+  "synthetic_provider_requests": 3,
+  "synthetic_reservation_retained": 90,
+  "synthetic_usage_recorded_once": 30
+}

@@ -1,0 +1,23 @@
+{
+  "release": "7312df538992b39218d6c66034474f65f0eca5d0685fa1f78c7bb96019560699",
+  "exact_private_receipts": true,
+  "windows": {
+    "A": {
+      "source_rechecks": [],
+      "firsthand_primary_records": [
+        {
+          "round": "main",
+          "supported_primary_binding": true,
+          "primary_endpoint_sha256": "2c6c58ddb9af3c7aec9a95b3364a06e385941679d7c628586362f4278d435b5f",
+          "exact_primary_read": true,
+          "source_bytes_verify_identity": true,
+          "original_exact_primary_reads": 1,
+          "recheck_exact_primary_reads": 0,
+          "primary_read_receipt_sha256": [
+            "d1200e38dcff8e3adfbbbe0f09d1504cedce96c10f6234f90a511dbc167418fc"
+          ]
+        }
+      ]
+    }
+  }
+}

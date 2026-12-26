@@ -1,0 +1,114 @@
+{
+  "snapshot_sha256": "aac7cb4db29b229b021317e839ec73163ebe80000f55df8fdabccc3310e51a59",
+  "rule_sha256": "0063a49708d4a001a6ee193f61022d45b2f2efd02f04787d1095bff628f8ccfe",
+  "source": "https://api.github.com/repos/laurent22/joplin/issues?state=open&labels=enhancement&sort=created&direction=asc&per_page=100&page=1",
+  "cohort_size": 100,
+  "raw_sha256": "7c18e1a01bc3d6f0ecb9d31eead5f58ae8388ae9e286eca1bac68e7a389aa6c2",
+  "raw_verified": true,
+  "captured_at": "2026-11-19T15:57:57Z",
+  "opportunities": [
+    {
+      "mission": "intake-github-278123397",
+      "number": 15,
+      "title": "F-Droid",
+      "url": "https://github.com/laurent22/joplin/issues/15",
+      "plus_one": 129,
+      "decision": {
+        "mission": "intake-github-278123397",
+        "opportunity": "github-278123397",
+        "protocol_version": 1,
+        "evidence_version": 1,
+        "decision_version": 1,
+        "source_rule": "0063a49708d4a001a6ee193f61022d45b2f2efd02f04787d1095bff628f8ccfe",
+        "source_snapshot": "aac7cb4db29b229b021317e839ec73163ebe80000f55df8fdabccc3310e51a59",
+        "evidence_hash": "7714dcad44b3c422465a41b2bcc568588f4d0db1f056a4541d81423762b46a71",
+        "observed_at": "2026-11-19T15:57:57.000000+00:00",
+        "reviewer": "github-maintainer-checklist-review-v2",
+        "min_upvotes": 3,
+        "accepted_task": null,
+        "issue_url": "https://github.com/laurent22/joplin/issues/15",
+        "issue_title": "F-Droid",
+        "evidence_ref": "sha256:aac7cb4db29b229b021317e839ec73163ebe80000f55df8fdabccc3310e51a59#github-issue-278123397",
+        "verdict": "HOLD",
+        "reasons": [
+          "repository_affiliation_required",
+          "unfinished_task_required"
+        ],
+        "decision_id": "a4b99a51d90f91cedcbc23c0141f77037cd4bb9e0c21c402dcc1f112f3c44999"
+      },
+      "admission": "opportunity_pass_required",
+      "development_state": "archived",
+      "attempt_count": 0,
+      "build_starts": 0,
+      "build_starts_for_decision": 0,
+      "builds": []
+    },
+    {
+      "mission": "intake-github-2436446773",
+      "number": 10795,
+      "title": "Accessibility: Comply with WCAG 2.2",
+      "url": "https://github.com/laurent22/joplin/issues/10795",
+      "plus_one": 4,
+      "decision": {
+        "mission": "intake-github-2436446773",
+        "opportunity": "github-2436446773",
+        "protocol_version": 1,
+        "evidence_version": 1,
+        "decision_version": 1,
+        "source_rule": "0063a49708d4a001a6ee193f61022d45b2f2efd02f04787d1095bff628f8ccfe",
+        "source_snapshot": "aac7cb4db29b229b021317e839ec73163ebe80000f55df8fdabccc3310e51a59",
+        "evidence_hash": "d9e849497dbc221ee31c1e2917f1e94988bbb5722c14804f70e76e05f432fcfa",
+        "observed_at": "2026-11-19T15:57:57.000000+00:00",
+        "reviewer": "github-maintainer-checklist-review-v2",
+        "min_upvotes": 3,
+        "accepted_task": "Find existing accessibility issues & link them to this task.",
+        "issue_url": "https://github.com/laurent22/joplin/issues/10795",
+        "issue_title": "Accessibility: Comply with WCAG 2.2",
+        "evidence_ref": "sha256:aac7cb4db29b229b021317e839ec73163ebe80000f55df8fdabccc3310e51a59#github-issue-2436446773",
+        "verdict": "PASS",
+        "reasons": [],
+        "decision_id": "748e47e7acb6d219b27c3ce9151f8d9a42e1c6ba183b4cf743b4c0bdb63fe7db"
+      },
+      "admission": "admitted",
+      "development_state": "completed",
+      "attempt_count": 1,
+      "build_starts": 1,
+      "build_starts_for_decision": 1,
+      "builds": [
+        {
+          "attempt_id": "prototype:1bd6132cfeefbc08be00a022a6888fc9324268da76e71f12c34282c472df45c6",
+          "decision_id": "748e47e7acb6d219b27c3ce9151f8d9a42e1c6ba183b4cf743b4c0bdb63fe7db",
+          "state": "completed",
+          "result": {
+            "artifact": "f3edf759bcd936fc8ce03b6ef1e6bfd8b2b997d461769efd214c901f276ba051/development.pyz",
+            "related": {
+              "candidate_links": [
+                {
+                  "title": "[Feature Request] Add keyboard shortcuts to icon and menu tooltips",
+                  "url": "https://github.com/laurent22/joplin/issues/3491"
+                },
+                {
+                  "title": "New Update popup jumps into focus when Joplin is in the background",
+                  "url": "https://github.com/laurent22/joplin/issues/3596"
+                },
+                {
+                  "title": "Keyboard shortcuts doesn't work on Android",
+                  "url": "https://github.com/laurent22/joplin/issues/3736"
+                },
+                {
+                  "title": "allow jumping to notes or notebooks by typing the initial letter",
+                  "url": "https://github.com/laurent22/joplin/issues/13185"
+                }
+              ],
+              "query": "Accessibility, WCAG, screen reader, keyboard or focus in the title or labels",
+              "scope": "Candidate links within the captured cohort for engineering review",
+              "snapshot_sha256": "aac7cb4db29b229b021317e839ec73163ebe80000f55df8fdabccc3310e51a59"
+            },
+            "sha256": "5d92cf54589f8a2dbe2dc33bf25f59b949a57a95308f610ff66fb1de33a49154",
+            "smoke": "packaged work item matches admitted input"
+          }
+        }
+      ]
+    }
+  ]
+}

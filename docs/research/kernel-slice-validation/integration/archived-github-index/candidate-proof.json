@@ -1,0 +1,17 @@
+{
+  "candidate_tree_sha256": "c59144433ac2a5ac0a6a025b53ef6bdb88f9d41dd938a6717d244962431545bc",
+  "comparison_release": "ebc954fbf3e588566509663c89d7a8aa2369eae1c47b97d3b8191c7995f550d3",
+  "changed_deployment_files": [
+    "native_mission_worker.py",
+    "private_evidence_handoff.py",
+    "private_parent_sources.py"
+  ],
+  "historical_missions_identical": 17,
+  "historical_input_files": 652,
+  "historical_replay_has_no_forbidden_actions": true,
+  "historical_candidate_report_sha256": "aa94259eebb91bf2c3e8893181fac9d95f58be9e79098e696c50ba72d288dc5c",
+  "window_a_replay_sha256": "02e6e097ac229d3702bdbe05f8b3b2a6f113b9ed267e4cfcb23836e72c0fed55",
+  "prospective_worker_sha256": "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990",
+  "previous_worker_sha256": "c8f02ad4d2849ecdeb146bccb2e2c7199a1562abd3a81e5e6d39d6383669fa69",
+  "deployment_status": "offline_candidate"
+}

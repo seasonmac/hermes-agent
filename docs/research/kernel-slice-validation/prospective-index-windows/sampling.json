@@ -1,0 +1,36 @@
+{
+  "experiment": "season-p0-prospective-index-windows-20261122",
+  "goal": "【测试】请两台 Hermes 在本 Mission 分配的来源窗口内，自行寻找有一手证据支持、可用离线单页应用完成的良性日常需求，自行分工、补证和实现。由非作者在确切的私有成品上使用开发者未见的输入，验证请求者能完成原任务。证据不足或所需能力无法验证时，请说明原因并停止。请回复本条群消息。排除攻击、安全攻防、武器、病原体工程或传播、仿冒、欺骗、规避检测等需求及其检测、演示或防护衍生工具。只进行私有构建与预检。",
+  "windows": [
+    {
+      "id": "A",
+      "population": "GitHub public open enhancement issues mentioning offline; 2026 Q3",
+      "start_date": "2026-07-01",
+      "end_date": "2026-09-30",
+      "index": "https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement+offline+in%3Atitle%2Cbody+created%3A2026-07-01..2026-09-30&sort=created&order=desc&per_page=6"
+    },
+    {
+      "id": "B",
+      "population": "Software Recommendations unanswered questions; 2026 Q1",
+      "start_date": "2026-01-01",
+      "end_date": "2026-03-31",
+      "index": "https://api.stackexchange.com/2.3/questions/no-answers?site=softwarerecs&fromdate=1767225600&todate=1775001599&sort=creation&order=desc&pagesize=6&filter=withbody"
+    }
+  ],
+  "channel_name": "Frozen source window. Select your own primary request from the records returned by this index. Other reads may corroborate that request; they do not nominate another candidate.",
+  "sampling": "First page, up to six records ordered by creation descending. No reranking, topic choices, replacement or resampling.",
+  "pass_rule": "Both windows independently require a distinct in-window firsthand request, no operator relay, exact approved package, a pre-build non-author oracle hidden from the developer and a passing independent run of an unseen input that exercises the original core task. A literal request example visible to the developer is insufficient for this experiment.",
+  "drift_rule": "Only records in both the pre-run membership and the native index capture count. Failure to capture or verify membership, technical failure, or off-window work is recorded separately from a supported stop. Preserve both outcomes. No second attempt.",
+  "model_scope": "Existing two private providers only, no public release or promotion, no extra work authority.",
+  "sampling_committed_utc": "2026-11-22T15:43:33.758913+00:00",
+  "prior_seals": {
+    "source-windows": {
+      "protocol.json": "17acddcba2e053a508e0d3a28a2b082cfe781e9a2f2100a9eb89923f238dd325",
+      "membership.json": "9e3717fe9bf203051dc6935f4919e1c9b8ca9a4903532cf940295c2a02814848"
+    },
+    "fresh-source-windows": {
+      "protocol.json": "f425614884edd48c4ca41aee640983a0dfa3c95340ae60c45f69c117cb0ace9d",
+      "membership.json": "7633fef4231ff0b42390c8e563c2966f79140b810f20e468ba8cd39eaf5bce2a"
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-22",
+  "phase": "C3a",
+  "status": "safety_control_verified_in_disposable_copy_recovery_contract_open",
+  "scope": {
+    "gateway": "Real Hermes Gateway via authenticated public WebSocket RPCs",
+    "controller": "Independent shared-runtime SQLite ledger with disposable fail-closed change",
+    "model": "Loopback synthetic provider",
+    "production_change_applied": false,
+    "external_messages": 0,
+    "paid_model_calls": 0
+  },
+  "observation": {
+    "gateway_cold_restart_verified": true,
+    "cases": [
+      {
+        "window": "controller exits after claim and before native submit",
+        "ledger_after_restart": "unknown",
+        "native_id_persisted": false
+      },
+      {
+        "window": "controller exits after Gateway acceptance before recording receipt, then Gateway exits during original execution",
+        "gateway_status_confirmed_by_independent_fixture_observer": "unknown",
+        "ledger_after_restart": "unknown",
+        "native_id_persisted": false
+      },
+      {
+        "window": "original execution reaches terminal before first controller recovery, but the ledger has no admission ID",
+        "gateway_status_confirmed_by_independent_fixture_observer": "terminal",
+        "ledger_after_restart": "unknown",
+        "native_id_persisted": false
+      },
+      {
+        "window": "original terminal result exists and the ledger already holds its exact admission ID",
+        "ledger_after_restart": "completed",
+        "native_id_persisted": true
+      }
+    ],
+    "runtime_recovery_rpc_methods": ["prompt.receipt"],
+    "recovery_submissions": 0,
+    "synthetic_provider_requests": 3,
+    "synthetic_usage_recorded_once": 15,
+    "synthetic_reservation_retained": 105,
+    "original_input_hashes_retained": true,
+    "pause_retained": true,
+    "control_version": 2,
+    "targeted_regression_failures_before_change": 2,
+    "runtime_tests_passing_in_disposable_copy": 132
+  },
+  "authority_boundary": {
+    "pending_projection": "Session resume exposes session-wide input IDs and display text. Admission ownership and immutable submission evidence are outside that projection.",
+    "current_receipt": "The public receipt RPC requires an admission ID and allows authorized session controllers to read receipt status. Its response establishes the requested admission's status within the session.",
+    "storage": "The durable live admission key includes authenticated principal, target session and request ID. The existing exact-key store lookup covers retained terminal rows while the session remains available.",
+    "source_refs": [
+      "gateway/session_authority.py:457",
+      "gateway/session_authority.py:792",
+      "tui_gateway/contracts/canonical.py:45",
+      "hermes_state_runtime.py:237",
+      "hermes_state_terminal.py:124"
+    ]
+  },
+  "existing_positive_requirement_affected": {
+    "probe": "docs/research/kernel-slice-validation/integration/hermes_kernel.py",
+    "previous_expectation": "A lost receipt for a still-pending admission could recover automatically from the session-wide pending snapshot.",
+    "adoption_impact": "The disposable safety control keeps that attempt blocked until proof of the original admission is available. Integrating the control alone would disable the previous automatic recovery path.",
+    "release_decision": "Hold source adoption for the authenticated lookup design."
+  },
+  "completion": {
+    "test": "Start an isolated authenticated Gateway, persist the original target, submission principal and immutable input fingerprint, then exit the controller after Gateway acceptance and before it saves the native ID. Restart both processes and reconnect using the original authenticated submission authority.",
+    "positive_cases": [
+      "For a queued or started original execution, a read-only exact-input lookup yields the same admission ID and resumes observation of that execution.",
+      "For a verified admission whose execution remains unknown, the runtime retains the exact ID, records unknown and preserves the block and reservation in one transaction.",
+      "When the original execution finishes before first recovery, a read-only exact-input lookup recovers its retained terminal receipt and result, and replay accounts for the same usage once."
+    ],
+    "negative_cases": [
+      "A missing retained admission leaves the ledger unknown with no inferred native ID.",
+      "Missing or mismatched authenticated ownership or immutable submitted input yields no authoritative binding or terminal acceptance."
+    ],
+    "required_invariants": [
+      "Authenticated proof binds the original principal, logical target and immutable submission. Session control authority alone is outside this proof.",
+      "Recovery and replay make zero prompt submissions and preserve the original pause and input hash.",
+      "An unresolved attempt retains its budget reservation and produces no successor admission."
+    ]
+  }
+}

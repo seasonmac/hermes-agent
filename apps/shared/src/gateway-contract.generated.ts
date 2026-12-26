@@ -4788,6 +4788,16 @@ export interface CanonicalSessionRef {
   profile_id: string
   session_id: string
 }
+export interface PromptLookupReceiptParams {
+  session_id: string
+  request_id: string
+  principal_id: string
+  input_digest: string
+  include_result?: boolean | null
+}
+export interface PromptLookupReceiptResult {
+  receipt: PromptReceiptResult | null
+}
 export interface PromptCancelParams {
   session_id: string
   admission_id: string
@@ -5404,6 +5414,7 @@ export interface CanonicalSubmitParams {
   text: string
   submission_id?: string | null
   input_id?: string | null
+  submission_principal?: string | null
   queued?: boolean
   attachments?: CanonicalAttachment[] | null
   finite?: boolean
@@ -7174,6 +7185,8 @@ export interface CanonicalRpcMethods {
   'profiles.list': { params: CanonicalProfilesParams; result: CanonicalProfilesResult }
   /** Retire a queued admission; a started one is interrupted in the same call. */
   'prompt.cancel': { params: PromptCancelParams; result: AdmissionStatus }
+  /** Read a retained plain prompt's receipt using its original authenticated principal, target, request ID and SHA-256 of the exact submitted text. */
+  'prompt.lookup_receipt': { params: PromptLookupReceiptParams; result: PromptLookupReceiptResult }
   /** Current receipt of one admission the caller submitted (or controls). */
   'prompt.receipt': { params: PromptReceiptParams; result: PromptReceiptResult }
   /** Cancel a still-queued admission and admit the edited prompt as a new admission at the back of the FIFO, in one write bound to the replaced admission. Refusals: admission_started, admission_conflict (the submission_id replaced another admission), queue_full, unsupported_control, not_found. */
@@ -7250,6 +7263,7 @@ export const CANONICAL_RPC_METHODS = [
   'kanban.run',
   'profiles.list',
   'prompt.cancel',
+  'prompt.lookup_receipt',
   'prompt.receipt',
   'prompt.replace_queued',
   'prompt.resolve_unknown',

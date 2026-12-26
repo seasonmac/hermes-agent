@@ -1,0 +1,1050 @@
+{
+  "format": "private-market-observation/1",
+  "observed_on": "2026-11-20",
+  "scope": "12 independent private market ledgers. Copied parent summaries and pointer-only engineering sessions are excluded. No external publishing.",
+  "counts": {
+    "prompt_tokens": 233655,
+    "completion_tokens": 19950,
+    "total_tokens": 253605,
+    "sessions": 29,
+    "native_turns": 53,
+    "provider_requests": 53,
+    "read_success": 28,
+    "read_failure": 3,
+    "development_starts": 0
+  },
+  "unique_public_urls": 31,
+  "failed_http_statuses": {
+    "403": 2,
+    "404": 1
+  },
+  "cost": null,
+  "ledgers": [
+    {
+      "stage": "pilot",
+      "mission": "season-private-acceptance-9bd84307",
+      "contract_file_sha256": "46e373aa5aeafebff754deefe873c23fcc8900a498b56994c90f8cef582985e3",
+      "attempts": [
+        {
+          "attempt": "turn:4f327239a0293b359c1ffe33adc7ad7f23a0b69ce9dfcadb413bb642e0dbcac9",
+          "role": "plan",
+          "node": "ubuntu",
+          "ledger_state": "completed",
+          "session": "hm-93ab01f9c541d7d6c9aca9336c39c584d62f9bfc13c667a584f8ba142539b72b",
+          "terminal_turn": "hm-93ab01f9c541d7d6c9aca9336c39c584d62f9bfc13c667a584f8ba142539b72b:22a1c0a0-3c2e-48ab-b174-54b9c83df2ba:cf34019b",
+          "receipt_sha256": "5d07e196e419e0c08d4733be429f51a464e80008bbce2035777d3c0adfe7de98",
+          "turn_count": 1,
+          "provider_request_count": 1,
+          "total_tokens": 1536
+        },
+        {
+          "attempt": "turn:8a3e2f0e9e2ef3d549e548e08e5410280457c8d54411b7996eadf646b20394ba",
+          "role": "proposal",
+          "node": "mac",
+          "ledger_state": "failed",
+          "session": "hm-1249a71a622ee71ca7840cd795fbc0e404c9f95f2872914d9a8973c48c87be5c",
+          "terminal_turn": "hm-1249a71a622ee71ca7840cd795fbc0e404c9f95f2872914d9a8973c48c87be5c:396c95d0-e810-4ecc-b129-b0813b5a71ee:11ce2da5",
+          "receipt_sha256": "ce2f115947e351419b05b406b4fb660035f1c4a358d9be28c9b91aa55ff9e7a6",
+          "turn_count": 5,
+          "provider_request_count": 5,
+          "terminal_detail": "native turn interrupted_during_api_call",
+          "total_tokens": 54758,
+          "sources": [
+            {
+              "url": "https://api.github.com/search/issues?q=wifi+qr+code+offline+in:title&per_page=10",
+              "status": 200,
+              "at": "2026-11-20T10:31:00.317509+00:00",
+              "sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+              "bytes": 79
+            },
+            {
+              "url": "https://api.github.com/search/repositories?q=wifi+qr+generator+offline&per_page=10",
+              "status": 200,
+              "at": "2026-11-20T10:31:03.508701+00:00",
+              "sha256": "c8e1b44109ad1032f92a5a3890b7850ec7d318868eecda69cf3a0679a43512e0",
+              "bytes": 59877
+            },
+            {
+              "url": "https://api.github.com/search/issues?q=%22wifi%22+%22qr%22+%22offline%22&per_page=10",
+              "status": 200,
+              "at": "2026-11-20T10:31:12.886213+00:00",
+              "sha256": "188bc15883846adf2399ccdc4d921e36bc70c9130284c75e4cd2ac736182cec1",
+              "bytes": 63019
+            },
+            {
+              "url": "https://api.github.com/search/issues?q=%22wifi+qr%22+in:title&per_page=10",
+              "status": 200,
+              "at": "2026-11-20T10:31:17.513117+00:00",
+              "sha256": "ec7ccee9560e1150cb16944f71ccabc519376c03dbd7288a742dca1d35b49a03",
+              "bytes": 47171
+            },
+            {
+              "url": "https://www.reddit.com/search.json?q=wifi+qr+code+offline+generator&limit=10&sort=relevance",
+              "status": 403,
+              "at": "2026-11-20T10:31:27.539821+00:00",
+              "sha256": "dc131f91303300301ab1b23a7e3b0a084b9e325b318b2722d00fc637247b8b7a",
+              "bytes": 190240
+            },
+            {
+              "url": "https://api.github.com/search/issues?q=%22qr+code%22+%22offline%22+%22privacy%22+in:body+type:issue&per_page=10",
+              "status": 200,
+              "at": "2026-11-20T10:31:38.480702+00:00",
+              "sha256": "e15a22cac8fdf6fcb166c91514b35c151ddf9949f7cff701f197fe4b143e0b4a",
+              "bytes": 61552
+            }
+          ]
+        },
+        {
+          "attempt": "turn:16e60369a8086f87f73ebcbe004753490a80a9b7589a0ee3b69e6469384a985a",
+          "role": "proposal",
+          "node": "ubuntu",
+          "ledger_state": "failed",
+          "session": "hm-01e791e3148a738afd6032f42efb79435604d4e5a5bb5c14a381ee98a5b00b89",
+          "terminal_turn": "hm-01e791e3148a738afd6032f42efb79435604d4e5a5bb5c14a381ee98a5b00b89:51067c74-8bab-47da-b70b-aee87755faca:58cba029",
+          "receipt_sha256": "56708d22abec6ad879484e854b77964a3676a8f2524710a565c53dc8dc3eecb7",
+          "turn_count": 1,
+          "provider_request_count": 1,
+          "total_tokens": 1335
+        },
+        {
+          "attempt": "turn:f9a0b18bcd8d1179975c2ba2502e9e3b70ef99fc1add3d91b456c2ee3d5e33a5",
+          "role": "proposal-revision",
+          "node": "mac",
+          "ledger_state": "completed",
+          "session": "hm-0b9ea9ea66d74ae5a94aef7c1ec59187c845c8c1f6064fe86b6dc94978a146d3",
+          "terminal_turn": "hm-0b9ea9ea66d74ae5a94aef7c1ec59187c845c8c1f6064fe86b6dc94978a146d3:0134379a-0c68-4165-939b-65299da5f1c4:cacd39a3",
+          "receipt_sha256": "a7488f6251d3c73bb22189d3cf9f876b4d9d709e99eee3dd9fe05b8ae132f8e7",
+          "turn_count": 1,
+          "provider_request_count": 1,
+          "total_tokens": 6178
+        },
+        {
+          "attempt": "turn:fe92dfb50819b48cc22b4dcf2f6f7d190ca44bd8ca052303ce687f20538a9e16",
+          "role": "proposal-revision",
+          "node": "ubuntu",
+          "ledger_state": "completed",
+          "session": "hm-f30d23cd477bb38e5a355306587d77ab83b4dbd30763b27b38978e5acceba0f1",
+          "terminal_turn": "hm-f30d23cd477bb38e5a355306587d77ab83b4dbd30763b27b38978e5acceba0f1:e8abdaee-178b-453e-997d-56fd96ffd30e:df70707e",
+          "receipt_sha256": "a42e50c2fcdc3b3b4b796c27cc062afedfcb57b50c7e5bc69200d0c908155fa4",
+          "turn_count": 4,
+          "provider_request_count": 4,
+          "total_tokens": 9757,
+          "sources": [
+            {
+              "url": "https://www.reddit.com/r/selfhosted/search.json?q=offline+mobile+web+app+tool&restrict_sr=0&limit=10",
+              "status": 403,
+              "at": "2026-11-20T10:44:03.519494+00:00",
+              "sha256": "13bcba13bd1bad5aace04e8a76880b710337a8d595224967e874401832cc203c",
+              "bytes": 189908
+            },
+            {
+              "url": "https://github.com/search?q=offline+mobile+web+app+tool+daily+life&type=issues",
+              "status": 200,
+              "at": "2026-11-20T10:44:06.854339+00:00",
+              "sha256": "acfbe4b1e21f2038c4d376dcd7fd50e76372c2c3f80c48dadf634121446260e6",
+              "bytes": 202074
+            }
+          ]
+        },
+        {
+          "attempt": "turn:3a64d4b0dda97fe9e0f74202b03a745a06fbbfbe912162c8e93c3c4752dc9808",
+          "role": "independent-review",
+          "node": "mac",
+          "ledger_state": "completed",
+          "session": "hm-80a832531899c14ee878aabee9be3d75a6042ccb003ea515827e41676be9fa25",
+          "terminal_turn": "hm-80a832531899c14ee878aabee9be3d75a6042ccb003ea515827e41676be9fa25:5d2ae195-8a5d-4dc2-8342-35a412597962:323b9686",
+          "receipt_sha256": "696c09355c08b22e1921690306383b58bb47b852177b3c9780bceb1608049b72",
+          "turn_count": 1,
+          "provider_request_count": 1,
+          "total_tokens": 3212
+        },
+        {
+          "attempt": "turn:00c973d55fd13fb7af855fe0bc4e3a24b0af2f2b437ce5f1274c484f9ca232f9",
+          "role": "summary",
+          "node": "ubuntu",
+          "ledger_state": "completed",
+          "session": "hm-1c551293b0e5dac025692b39ab27c62baccff75204de25579461a3912555dbfa",
+          "terminal_turn": "hm-1c551293b0e5dac025692b39ab27c62baccff75204de25579461a3912555dbfa:0320d97c-26dd-4338-9e55-13425fdd6940:3613928d",
+          "receipt_sha256": "5c39a277875b3f652d721071517f6c6f1424dc29159ce22c81ea7584fe300364",
+          "turn_count": 1,
+          "provider_request_count": 1,
+          "total_tokens": 3614
+        }
+      ],
+      "replay": {
+        "method": "original_completed_runner",
+        "additional": {
+          "sessions": 0,
+          "native_turns": 0,
+          "development_starts": 0,
+          "provider_submissions": 0
+        },
+        "missing": {
+          "sessions": 0,
+          "native_turns": 0,
+          "development_starts": 0,
+          "provider_submissions": 0
+        }
+      },
+      "independent_decisions": [
+        {
+          "review_attempt": "turn:3a64d4b0dda97fe9e0f74202b03a745a06fbbfbe912162c8e93c3c4752dc9808",
+          "decision_id": "5e62fb60d7277bdb083e1576f0cab573591650703c7183acf8c084e0ee1b1572",
+          "revision": "b27e62e9ae28d025a11e8de6538f836cab7f7d8a8a19b1c110641543c2eeed4d",
+          "reviewer": "mac",
+          "verdict": "HOLD",
+          "reason": "The evidence does not demonstrate the need. The single source is a generic GitHub issue search ('offline mobile web app tool daily life') whose 1.2k results are about unrelated projects — life-tracker apps, Bible marathons, trending-repo bots — not offline password strength checking. The proposal itself concedes the evidence is weak: no specific issue text obtained, Reddit blocked, no proof that password-privacy concern is a real user pain point, which its own criteria flag for downgrade. It also never verified whether a mature, widely used offline password-checking PWA already exists (exclusion 1), nor confirmed no user demand data at all. Technical feasibility (client-side entropy, dictionary match) is plausible but feasibility is not evidence of need. Only a private prototype is at stake, so cost of a HOLD is low; per criteria, weak evidence should not authorize development. Need user-demand evidence (specific issues, discussions, searches) and a check of existing offline checkers before revisiting.",
+          "reason_sha256": "cfd0ea15d630d5a9b7b5374825382865a33f8d0306da865d599f6dbdcc463e05",
+          "native_turn": "hm-80a832531899c14ee878aabee9be3d75a6042ccb003ea515827e41676be9fa25:5d2ae195-8a5d-4dc2-8342-35a412597962:323b9686"
+        }
+      ],
+      "counts": {
+        "prompt_tokens": 71889,
+        "completion_tokens": 8501,
+        "total_tokens": 80390,
+        "sessions": 7,
+        "native_turns": 14,
+        "provider_requests": 14,
+        "read_success": 6,
+        "read_failure": 2,
+        "development_starts": 0
+      },
+      "cost": null
+    },
+    {
+      "stage": "v4 closed",
+      "mission": "private-3503042b9e23ee08bf6121df.r1",
+      "contract_file_sha256": "6db99e2ead0f85a8e4f3170f008d8796971d405801b456e4f2f79a49988fed44",
+      "attempts": [
+        {
+          "attempt": "turn:c57a74f69821b897d7e3c334d5d82a66ff7322425e38cfee767e16d8b0ceb2d1",
+          "role": "plan",
+          "node": "ubuntu",
+          "ledger_state": "completed",
+          "session": "hm-9d9a4e9c26614c343d679234e27f82354fc8c1f9fcda137efec2f2e06e87a6f6",
+          "terminal_turn": "hm-9d9a4e9c26614c343d679234e27f82354fc8c1f9fcda137efec2f2e06e87a6f6:6cb9b3b0-33d1-4f3b-a482-f016ffad5f92:1e0a274e",
+          "receipt_sha256": "ba3ef821e01ffcdbdb7db20bd8328dc8926b17c1a7feced968125c2093d368bd",
+          "turn_count": 1,
+          "provider_request_count": 1,
+          "total_tokens": 2650
+        },
+        {
+          "attempt": "turn:46bdd6b066706d5c0468310b995b9916ff5ff42a08aa27fc9d10d62157a79226",
+          "role": "summary",
+          "node": "ubuntu",
+          "ledger_state": "completed",
+          "session": "hm-ab51c7670d6af8a1a19ba000d8eebf4a7fbf03d10e4c6e8d621b9387ea2343d2",
+          "terminal_turn": "hm-ab51c7670d6af8a1a19ba000d8eebf4a7fbf03d10e4c6e8d621b9387ea2343d2:27fe6cfe-5410-4f53-980a-d07f7c92710e:dc5f8ef7",
+          "receipt_sha256": "ac10eede70cc7b9eb45b65914e0b1a59b1b20e643fc3956333689b4452ae369b",
+          "turn_count": 1,
+          "provider_request_count": 1,
+          "total_tokens": 1307
+        }
+      ],
+      "replay": {
+        "method": "completed_copy_with_worker_boundary_closed",
+        "additional": {
+          "sessions": 0,
+          "native_turns": 0,
+          "development_starts": 0,
+          "provider_submissions": 0
+        },
+        "missing": {
+          "sessions": 0,
+          "native_turns": 0,
+          "development_starts": 0,
+          "provider_submissions": 0
+        }
+      },
+      "counts": {
+        "prompt_tokens": 3771,
+        "completion_tokens": 186,
+        "total_tokens": 3957,
+        "sessions": 2,
+        "native_turns": 2,
+        "provider_requests": 2,
+        "read_success": 0,
+        "read_failure": 0,
+        "development_starts": 0
+      },
+      "cost": null
+    },
+    {
+      "stage": "v4 closed",
+      "mission": "private-3503042b9e23ee08bf6121df.r2",
+      "contract_file_sha256": "e3dd97c828182cfd1495e1b5284a42a349a63e24107a37bbe6bd3b7400fa37b9",
+      "attempts": [
+        {
+          "attempt": "turn:44b3e9cf410211ed0966ee29b9c31136263dab3b8171c62e019318fe33bcd7a8",
+          "role": "plan",
+          "node": "ubuntu",
+          "ledger_state": "completed",
+          "session": "hm-fabdc9dcb21e2e68f59c5d1b0e88bb5f513810886c791ef949fd322a265f11f8",
+          "terminal_turn": "hm-fabdc9dcb21e2e68f59c5d1b0e88bb5f513810886c791ef949fd322a265f11f8:8993e2f2-071e-4843-b28d-b8a16e1eb981:97d37bec",
+          "receipt_sha256": "eb6cb5b677360dd73a97e3cf0afdc0e1b89e38ab8033c09224f7056ac887f085",
+          "turn_count": 1,
+          "provider_request_count": 1,
+          "total_tokens": 2485
+        },
+        {
+          "attempt": "turn:63f7e754f210834580dc7951610dd7df10522d4d1d250b48d6d80415ae50203e",
+          "role": "summary",
+          "node": "ubuntu",
+          "ledger_state": "completed",
+          "session": "hm-bb019e6a02547a7ef4bdbc565db2ae20f93ce04e3a2fc8d507eb1513b899b8cb",
+          "terminal_turn": "hm-bb019e6a02547a7ef4bdbc565db2ae20f93ce04e3a2fc8d507eb1513b899b8cb:2515d3d7-2847-4b83-bfd7-5d2ddca48ec9:edef6872",
+          "receipt_sha256": "a25c547767cc10507fe0afa4945fdb216e4bae79a90fb64fac5fe0ac392e3b39",
+          "turn_count": 1,
+          "provider_request_count": 1,
+          "total_tokens": 1363
+        }
+      ],
+      "replay": {
+        "method": "completed_copy_with_worker_boundary_closed",
+        "additional": {
+          "sessions": 0,
+          "native_turns": 0,
+          "development_starts": 0,
+          "provider_submissions": 0
+        },
+        "missing": {
+          "sessions": 0,
+          "native_turns": 0,
+          "development_starts": 0,
+          "provider_submissions": 0
+        }
+      },
+      "counts": {
+        "prompt_tokens": 3613,
+        "completion_tokens": 235,
+        "total_tokens": 3848,
+        "sessions": 2,
+        "native_turns": 2,
+        "provider_requests": 2,
+        "read_success": 0,
+        "read_failure": 0,
+        "development_starts": 0
+      },
+      "cost": null
+    },
+    {
+      "stage": "v4 research",
+      "mission": "private-b9c7c22b219904cd0e2d2808.r1",
+      "contract_file_sha256": "4acca2b5a401b6ab308c871ae2a6664af954560284d7601bb2954e2f66a6eef6",
+      "attempts": [
+        {
+          "attempt": "turn:c7c9490be694f83e223816eca2882579e2f8a9ea283d8cb55fd315fbd1dc2e8d",
+          "role": "plan",
+          "node": "ubuntu",
+          "ledger_state": "failed",
+          "session": "hm-2da1caa5916e688d96556e2060a1f5943f51cbe3204d32f9fbd3e3c7f0f89fc5",
+          "terminal_turn": "hm-2da1caa5916e688d96556e2060a1f5943f51cbe3204d32f9fbd3e3c7f0f89fc5:d85e398e-571e-4a9f-a6f1-1ee26db13814:6fefe2c9",
+          "receipt_sha256": "674c647af6190abe43026dc7621b89365d21b3a07a7a2000638ade7dd05714b3",
+          "turn_count": 2,
+          "provider_request_count": 2,
+          "terminal_detail": "native response contract: read_public requires exactly an action and one or two HTTPS URLs",
+          "total_tokens": 6088
+        }
+      ],
+      "replay": {
+        "method": "completed_copy_with_worker_boundary_closed",
+        "additional": {
+          "sessions": 0,
+          "native_turns": 0,
+          "development_starts": 0,
+          "provider_submissions": 0
+        },
+        "missing": {
+          "sessions": 0,
+          "native_turns": 0,
+          "development_starts": 0,
+          "provider_submissions": 0
+        }
+      },
+      "counts": {
+        "prompt_tokens": 5784,
+        "completion_tokens": 304,
+        "total_tokens": 6088,
+        "sessions": 1,
+        "native_turns": 2,
+        "provider_requests": 2,
+        "read_success": 0,
+        "read_failure": 0,
+        "development_starts": 0
+      },
+      "cost": null
+    },
+    {
+      "stage": "v5",
+      "mission": "private-14a6723e38b599bb27c8fa32.r1",
+      "contract_file_sha256": "58001c911a1ee5d754a4013b328b2f94c054827a933f722f7139d4dcbe441778",
+      "attempts": [
+        {
+          "attempt": "turn:37cda04aa02d646d0f44493d427a3278797ddf21eec4e28a8bbdff73a705699a",
+          "role": "plan",
+          "node": "ubuntu",
+          "ledger_state": "completed",
+          "session": "hm-05c835f0aaf2dcedfcde8c800aacbe1c27a55e74354cdd4a9f036b20dd18ca63",
+          "terminal_turn": "hm-05c835f0aaf2dcedfcde8c800aacbe1c27a55e74354cdd4a9f036b20dd18ca63:3f29c583-4d27-4e60-a71f-76340dc22eb7:f146fa54",
+          "receipt_sha256": "e772a71516a12be3d111ea466def2728e50bfcad155199038f88e140b68edbd7",
+          "turn_count": 3,
+          "provider_request_count": 3,
+          "total_tokens": 14899,
+          "sources": [
+            {
+              "url": "https://api.github.com/search/issues?q=offline+tip+calculator+app&per_page=5",
+              "status": 200,
+              "at": "2026-11-20T11:17:38.283650+00:00",
+              "sha256": "dbda6be0d97516cf48d7edab3c9b9cbb75ac537eac745fde9f61345387a745d2",
+              "bytes": 65482
+            },
+            {
+              "url": "https://api.github.com/search/issues?q=color+contrast+checker+offline+web&per_page=5",
+              "status": 200,
+              "at": "2026-11-20T11:17:38.899722+00:00",
+              "sha256": "9cfad1edcded7a5c65de7d0ac12fc5fb96dcec9f69ed0e3b3e13d01000a95380",
+              "bytes": 43804
+            }
+          ]
+        },
+        {
+          "attempt": "turn:5fa45e7b688cba64f698cdc4780d72fa917056a82e2858876cbb9f31be91bce2",
+          "role": "summary",
+          "node": "ubuntu",
+          "ledger_state": "completed",
+          "session": "hm-609848c672b52f747fd9d7a71159291eae431413d8034eeb9fe241f48e86317c",
+          "terminal_turn": "hm-609848c672b52f747fd9d7a71159291eae431413d8034eeb9fe241f48e86317c:76702bcc-2d69-44ec-9533-c4cb43617837:86477a1a",
+          "receipt_sha256": "9f3aac99617975ad48d335d766b03ec8f3ac2d6364449e09302be0d39ca96ead",
+          "turn_count": 1,
+          "provider_request_count": 1,
+          "total_tokens": 1676
+        }
+      ],
+      "replay": {
+        "method": "original_completed_runner",
+        "additional": {
+          "sessions": 0,
+          "native_turns": 0,
+          "development_starts": 0,
+          "provider_submissions": 0
+        },
+        "missing": {
+          "sessions": 0,
+          "native_turns": 0,
+          "development_starts": 0,
+          "provider_submissions": 0
+        }
+      },
+      "counts": {
+        "read_success": 2,
+        "prompt_tokens": 15969,
+        "completion_tokens": 606,
+        "total_tokens": 16575,
+        "sessions": 2,
+        "native_turns": 4,
+        "provider_requests": 4,
+        "read_failure": 0,
+        "development_starts": 0
+      },
+      "cost": null
+    },
+    {
+      "stage": "v5",
+      "mission": "private-14a6723e38b599bb27c8fa32.r2",
+      "contract_file_sha256": "0709a9cd6dee8b49ea4f6463be47e31e012378f8742d835361b314e0d1b98fbc",
+      "attempts": [
+        {
+          "attempt": "turn:084c0c239835dd9f1affd92eeeecb73802958b25779748a6907b36618725c39d",
+          "role": "plan",
+          "node": "ubuntu",
+          "ledger_state": "completed",
+          "session": "hm-65da387a1d9759d7ac8ebe80352e0b2bf6c6b9d0d6843b90690d3b31790a1a5a",
+          "terminal_turn": "hm-65da387a1d9759d7ac8ebe80352e0b2bf6c6b9d0d6843b90690d3b31790a1a5a:2a291b4c-0c6c-4082-9fdc-8ee800d1e8bd:fbb1112a",
+          "receipt_sha256": "9364b2d082054b4ddff659039dce35689eb9ac8e06d9995e21e98957e5a845d2",
+          "turn_count": 2,
+          "provider_request_count": 2,
+          "total_tokens": 8030,
+          "sources": [
+            {
+              "url": "https://api.github.com/search/issues?q=battery+health+monitor+offline+site:github.com&per_page=5",
+              "status": 200,
+              "at": "2026-11-20T11:18:39.966047+00:00",
+              "sha256": "afe6c47e7e5108a354f5b23e7dd2c32dab7d682fc430160bb28dfb19d1cfbbec",
+              "bytes": 24263
+            },
+            {
+              "url": "https://api.github.com/search/issues?q=water+reminder+offline+pwa+site:github.com&per_page=5",
+              "status": 200,
+              "at": "2026-11-20T11:18:40.469925+00:00",
+              "sha256": "014069ad284c140617f48252456008602f50c238bc91d505b44423ac2738c1ac",
+              "bytes": 3077
+            }
+          ]
+        },
+        {
+          "attempt": "turn:868204b845f4e1a64abc4df9a92104e90e50b63b0edb49431ab43f4e48785f31",
+          "role": "summary",
+          "node": "ubuntu",
+          "ledger_state": "completed",
+          "session": "hm-9d85a30f1be7b1f0d81204c76d6e430c31c838bcd78dc06a1513ba35204315b8",
+          "terminal_turn": "hm-9d85a30f1be7b1f0d81204c76d6e430c31c838bcd78dc06a1513ba35204315b8:032558d1-e285-4648-87da-a8d689f9e8d2:226bccd5",
+          "receipt_sha256": "bba3cc0b35d0e85921eb90c40dce9bb8f76beca1318d8dabe0a9af801764286c",
+          "turn_count": 1,
+          "provider_request_count": 1,
+          "total_tokens": 1790
+        }
+      ],
+      "replay": {
+        "method": "original_completed_runner",
+        "additional": {
+          "sessions": 0,
+          "native_turns": 0,
+          "development_starts": 0,
+          "provider_submissions": 0
+        },
+        "missing": {
+          "sessions": 0,
+          "native_turns": 0,
+          "development_starts": 0,
+          "provider_submissions": 0
+        }
+      },
+      "counts": {
+        "read_success": 2,
+        "prompt_tokens": 9236,
+        "completion_tokens": 584,
+        "total_tokens": 9820,
+        "sessions": 2,
+        "native_turns": 3,
+        "provider_requests": 3,
+        "read_failure": 0,
+        "development_starts": 0
+      },
+      "cost": null
+    },
+    {
+      "stage": "v6",
+      "mission": "private-fb11bafec4532ff2a2a55a7e.r1",
+      "contract_file_sha256": "c42bc6c90f1f3525314de608211c735beb33e101b62ed51a1653df170f176d1c",
+      "attempts": [
+        {
+          "attempt": "turn:357feebf8deb13e67cc531116d003c75c83f90844d4800f3925785094e9d4ff3",
+          "role": "plan",
+          "node": "ubuntu",
+          "ledger_state": "completed",
+          "session": "hm-1451e9f92a00b11f6d487b04dc7cb2a9441f941736c6a4c1bccfa8758b318a92",
+          "terminal_turn": "hm-1451e9f92a00b11f6d487b04dc7cb2a9441f941736c6a4c1bccfa8758b318a92:dbd2858d-fb28-4b20-ae07-572ce6c2bf8a:2b204780",
+          "receipt_sha256": "2e864bb0617bdf4891a8712adb1f4b4e3c0a614dcbf07f014d726c9522392c2d",
+          "turn_count": 1,
+          "provider_request_count": 1,
+          "total_tokens": 4475
+        },
+        {
+          "attempt": "turn:5932f0d392f77a8b96ef45ca636d771a427e2b8b9eaac416a6be393c7715ec0c",
+          "role": "proposal",
+          "node": "mac",
+          "ledger_state": "completed",
+          "session": "hm-242186484b1f46e6291234c8aee5b60eb7d79b7bdc4c0e8575eae714a2798212",
+          "terminal_turn": "hm-242186484b1f46e6291234c8aee5b60eb7d79b7bdc4c0e8575eae714a2798212:e133b1f1-5f0f-48cb-84e5-caef669ea31e:4114ddb4",
+          "receipt_sha256": "4756de8ce599b00af8c76f7d19dfe27a9b977a3a6e3ddc47d503cfa5c81a04c7",
+          "turn_count": 4,
+          "provider_request_count": 4,
+          "total_tokens": 14566,
+          "sources": [
+            {
+              "url": "https://api.github.com/repos/haben-mria/Unit-Converter/issues",
+              "status": 404,
+              "at": "2026-11-20T11:38:56.550284+00:00",
+              "sha256": "b0408139de89eec990b16cf723a1afea435f354daf85e3965b873e0d2309bafa",
+              "bytes": 126
+            },
+            {
+              "url": "https://github.com/search?q=unit+converter+offline+is%3Aissue&type=issues",
+              "status": 200,
+              "at": "2026-11-20T11:39:01.934439+00:00",
+              "sha256": "cfb27b59a5081fb0b02b6c4c84c9e0d1621a76dd9387868f4db26ecadb69dcef",
+              "bytes": 199829
+            },
+            {
+              "url": "https://api.github.com/search/issues?q=unit+converter+offline+is%3Aissue&per_page=5",
+              "status": 200,
+              "at": "2026-11-20T11:39:05.625656+00:00",
+              "sha256": "874e8f67f617d6ed49438aec21d3d8be28ba477eb7b65098e50037438f5dfe14",
+              "bytes": 32078
+            },
+            {
+              "url": "https://api.github.com/search/issues?q=offline+habit+tracker+is%3Aissue&per_page=5",
+              "status": 200,
+              "at": "2026-11-20T11:39:07.303822+00:00",
+              "sha256": "426a4b46fa704ee0772ca5ea92ee0f65a9d17a5c53145cf69b93c01b76d6a7d6",
+              "bytes": 23618
+            },
+            {
+              "url": "https://api.github.com/search/issues?q=%22cooking+unit+conversion%22+OR+%22recipe+converter%22+is%3Aissue&per_page=5",
+              "status": 200,
+              "at": "2026-11-20T11:39:11.091821+00:00",
+              "sha256": "ba58810f4b6d2cf30b04b399deb5d18b5b02dcad36b0c9b99f099096b1224902",
+              "bytes": 26012
+            },
+            {
+              "url": "https://api.github.com/repos/rexxAman/kojima/issues/11",
+              "status": 200,
+              "at": "2026-11-20T11:39:14.728751+00:00",
+              "sha256": "dbbb20182b390bdf12fb20df5eecd7bbb749bd723dc30436fa118be13a39cfd6",
+              "bytes": 4099
+            }
+          ]
+        },
+        {
+          "attempt": "turn:5ece84af5d8e393c8c4570f9dd81f376db4509ad7719da1e232973d66a646e83",
+          "role": "summary",
+          "node": "ubuntu",
+          "ledger_state": "failed",
+          "session": "hm-be1c549ddeacb01d22879fb7aaf20b4f97e588a40a1b5874ba45c6cf22edfc36",
+          "terminal_turn": "hm-be1c549ddeacb01d22879fb7aaf20b4f97e588a40a1b5874ba45c6cf22edfc36:1d14691a-ac20-4bf9-a5ef-a2b5e717e530:2cb5deee",
+          "receipt_sha256": "ed87718f405452e7203f5796f3ab6b3d273f2d7633791628e005c6276a35eda7",
+          "turn_count": 1,
+          "provider_request_count": 1,
+          "terminal_detail": "native turn interrupted_during_api_call",
+          "total_tokens": 7354
+        },
+        {
+          "attempt": "turn:b0b687094d8194e82a28aee8c6eab41a884af67357563a30f74834e0c3f8c134",
+          "role": "summary-revision",
+          "node": "ubuntu",
+          "ledger_state": "completed",
+          "session": "hm-a2c65810efd2eb7998a2e5581f3db8d8663db07996cbfc5f2161f6ab05f6c742",
+          "terminal_turn": "hm-a2c65810efd2eb7998a2e5581f3db8d8663db07996cbfc5f2161f6ab05f6c742:26d63980-885e-42ba-aeb9-56c9b6ddeb9f:021db61e",
+          "receipt_sha256": "8d46599bc99a99f7e06b27f48e862972bc2f918f7c9af5064d0e01f347ed731e",
+          "turn_count": 1,
+          "provider_request_count": 1,
+          "total_tokens": 1591
+        }
+      ],
+      "replay": {
+        "method": "completed_copy_with_worker_boundary_closed",
+        "additional": {
+          "sessions": 0,
+          "native_turns": 0,
+          "development_starts": 0,
+          "provider_submissions": 0
+        },
+        "missing": {
+          "sessions": 0,
+          "native_turns": 0,
+          "development_starts": 0,
+          "provider_submissions": 0
+        }
+      },
+      "counts": {
+        "prompt_tokens": 21967,
+        "completion_tokens": 6019,
+        "total_tokens": 27986,
+        "sessions": 4,
+        "native_turns": 7,
+        "provider_requests": 7,
+        "read_failure": 1,
+        "read_success": 5,
+        "development_starts": 0
+      },
+      "cost": null
+    },
+    {
+      "stage": "v6",
+      "mission": "private-fb11bafec4532ff2a2a55a7e.r2",
+      "contract_file_sha256": "b1ddc0b256a259f7825d4d8246cdcd771e835d92c7448ead3b3627a0716633d7",
+      "attempts": [
+        {
+          "attempt": "turn:2e8820dfe12d7fc0d77df0c379e4d11625bd0994856172068e0a042ddcf78058",
+          "role": "plan",
+          "node": "ubuntu",
+          "ledger_state": "completed",
+          "session": "hm-aeee39a8604467de9d10aa32e0e63c0ae7f2f9789ee3c852da2da174f3ac9ed6",
+          "terminal_turn": "hm-aeee39a8604467de9d10aa32e0e63c0ae7f2f9789ee3c852da2da174f3ac9ed6:33041ce8-f0a7-46cb-aec5-a4a320d158ff:6074739a",
+          "receipt_sha256": "4fa2ceafdfe7a8f08edd8ece1a40293f4636405e8f118310a3fc7290fbdd5c02",
+          "turn_count": 3,
+          "provider_request_count": 3,
+          "total_tokens": 18046,
+          "sources": [
+            {
+              "url": "https://api.github.com/search/issues?q=is:issue+is:open+qr+code+offline+generator+comments:%3E1+reactions:%3E0&per_page=5",
+              "status": 200,
+              "at": "2026-11-20T11:44:01.923072+00:00",
+              "sha256": "df7794156e075e1ac75523835884b165319a6e0257e738a868824d9bdb2d7c50",
+              "bytes": 22368
+            },
+            {
+              "url": "https://api.github.com/search/issues?q=is:issue+is:open+unit+converter+offline+web+comments:%3E0+reactions:%3E0&per_page=5",
+              "status": 200,
+              "at": "2026-11-20T11:44:02.555269+00:00",
+              "sha256": "684f7ad1f65a43551154c8189a49fb526b5ef60375677e7cb53d4c27dfcf81eb",
+              "bytes": 92842
+            },
+            {
+              "url": "https://api.github.com/repos/microsoft/PowerToys/issues/18596/comments",
+              "status": 200,
+              "at": "2026-11-20T11:44:05.313580+00:00",
+              "sha256": "6d8562f7634259417c185ab689b1ff4771d38d289a596211dca0c9ec8c710f1a",
+              "bytes": 10721
+            },
+            {
+              "url": "https://api.github.com/repos/markusfisch/BinaryEye/issues/32/comments",
+              "status": 200,
+              "at": "2026-11-20T11:44:05.676948+00:00",
+              "sha256": "102a67e1a3d7b54508898f0bb5135c686ae8a10f99f76fac73834b756f8bccf7",
+              "bytes": 7663
+            }
+          ]
+        },
+        {
+          "attempt": "turn:e80fddd098dcde7e3994e23f41c203079bfa3f4c2c10e9bbcb03b0041f291c96",
+          "role": "summary",
+          "node": "ubuntu",
+          "ledger_state": "completed",
+          "session": "hm-59ccbafe029242d6015cd78bce51aea7788e32096ac1d13e5540d6691defaab4",
+          "terminal_turn": "hm-59ccbafe029242d6015cd78bce51aea7788e32096ac1d13e5540d6691defaab4:4e407360-353a-441f-ae38-58dd0bb607f7:bada7fe5",
+          "receipt_sha256": "069fb5fc29a5ca20c86c55c4eb943836f9f65c9e99f664aeef544f1bf32e9178",
+          "turn_count": 1,
+          "provider_request_count": 1,
+          "total_tokens": 1778
+        }
+      ],
+      "replay": {
+        "method": "completed_copy_with_worker_boundary_closed",
+        "additional": {
+          "sessions": 0,
+          "native_turns": 0,
+          "development_starts": 0,
+          "provider_submissions": 0
+        },
+        "missing": {
+          "sessions": 0,
+          "native_turns": 0,
+          "development_starts": 0,
+          "provider_submissions": 0
+        }
+      },
+      "counts": {
+        "read_success": 4,
+        "prompt_tokens": 19163,
+        "completion_tokens": 661,
+        "total_tokens": 19824,
+        "sessions": 2,
+        "native_turns": 4,
+        "provider_requests": 4,
+        "read_failure": 0,
+        "development_starts": 0
+      },
+      "cost": null
+    },
+    {
+      "stage": "v7",
+      "mission": "private-03e18033e14c820336cb6257.r1",
+      "contract_file_sha256": "7a4a0320ad5dbdc8846db39d2ab84aa4a5788260ad46225281eaaa675263598c",
+      "attempts": [
+        {
+          "attempt": "turn:36b589372bb80f7d6fe48da6906350c3d3484522ea0d242fbda5da91a270558a",
+          "role": "plan",
+          "node": "ubuntu",
+          "ledger_state": "completed",
+          "session": "hm-36032925c4cea7a7eb0ba3d4e5d991330bda4176b1b6f1fd4c528c42ae31f5a4",
+          "terminal_turn": "hm-36032925c4cea7a7eb0ba3d4e5d991330bda4176b1b6f1fd4c528c42ae31f5a4:6b65fbb7-a5e9-4b62-8f8b-354540285d1e:12a866b2",
+          "receipt_sha256": "c5c67776e626257920407be615c0515f4cd41c003ffae5b481383ee024fdcddd",
+          "turn_count": 3,
+          "provider_request_count": 3,
+          "total_tokens": 25555,
+          "sources": [
+            {
+              "url": "https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+%22split+bill%22+offline+comments%3A%3E2&per_page=5",
+              "status": 200,
+              "at": "2026-11-20T11:50:02.608050+00:00",
+              "sha256": "43ad32380b6c4a5b6c25c960b4eb2b0642cf9b5323d6c5361dd1645caa2a3013",
+              "bytes": 36343
+            },
+            {
+              "url": "https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+%22medication+reminder%22+OR+%22pill+tracker%22+offline+web&per_page=5",
+              "status": 200,
+              "at": "2026-11-20T11:50:03.244422+00:00",
+              "sha256": "474398654710c39b76e39f366f3539aec7ee6dcb023ae3f0655b2bcec2eb1967",
+              "bytes": 25400
+            },
+            {
+              "url": "https://api.github.com/repos/Expensify/App/issues/104161",
+              "status": 200,
+              "at": "2026-11-20T11:50:07.652614+00:00",
+              "sha256": "9b4910f59fbea940213e1b6e776c03e9eae1b906363f8970059a6be9463ba4f6",
+              "bytes": 10672
+            },
+            {
+              "url": "https://api.github.com/repos/Expensify/App/issues/104161/comments?per_page=10&page=1",
+              "status": 200,
+              "at": "2026-11-20T11:50:08.089555+00:00",
+              "sha256": "ac6baa914260c2d82918ae536957c3d3ba7647052ba9d6a359cf383e869fc28f",
+              "bytes": 41543
+            }
+          ]
+        },
+        {
+          "attempt": "turn:cd19c4a83656c6114b4157e41a6aecbc167dc3f59eeddc2c5a4489eabbdc6c20",
+          "role": "summary",
+          "node": "ubuntu",
+          "ledger_state": "completed",
+          "session": "hm-6a480240ca1b415d7182b36d0329b826692812a30fa45f87891ff67156fe3c1c",
+          "terminal_turn": "hm-6a480240ca1b415d7182b36d0329b826692812a30fa45f87891ff67156fe3c1c:f3ba7a13-d0eb-42f3-88e0-4d9cfcbf012d:be7fe43e",
+          "receipt_sha256": "59adfd25d156a5f85857ca1afc143641cd0001691f9023b2f3353bb7c600c8bd",
+          "turn_count": 1,
+          "provider_request_count": 1,
+          "total_tokens": 2143
+        }
+      ],
+      "replay": {
+        "method": "completed_copy_with_worker_boundary_closed",
+        "additional": {
+          "sessions": 0,
+          "native_turns": 0,
+          "development_starts": 0,
+          "provider_submissions": 0
+        },
+        "missing": {
+          "sessions": 0,
+          "native_turns": 0,
+          "development_starts": 0,
+          "provider_submissions": 0
+        }
+      },
+      "counts": {
+        "read_success": 4,
+        "prompt_tokens": 26681,
+        "completion_tokens": 1017,
+        "total_tokens": 27698,
+        "sessions": 2,
+        "native_turns": 4,
+        "provider_requests": 4,
+        "read_failure": 0,
+        "development_starts": 0
+      },
+      "cost": null
+    },
+    {
+      "stage": "v7",
+      "mission": "private-03e18033e14c820336cb6257.r2",
+      "contract_file_sha256": "3cb5052ea60c0b3219e8a2be48c22030996e9ffae8f7fda9e69f396a664baabc",
+      "attempts": [
+        {
+          "attempt": "turn:57574576401811d17076babf93d79cea9937963ec8b450515302fd60a6b3a102",
+          "role": "plan",
+          "node": "ubuntu",
+          "ledger_state": "completed",
+          "session": "hm-5eb1379d2e3b1f468f7f0fcb179b5cb4be2ae62047edde117bd7c44799194cfa",
+          "terminal_turn": "hm-5eb1379d2e3b1f468f7f0fcb179b5cb4be2ae62047edde117bd7c44799194cfa:64fa94a6-c8a8-4516-a6d7-bfef4b51381a:ad59a4c7",
+          "receipt_sha256": "088b0a19575fc03b5fd891a72fb25a14cab2d6a0201427e88a662e537c94636f",
+          "turn_count": 4,
+          "provider_request_count": 4,
+          "total_tokens": 33120,
+          "sources": [
+            {
+              "url": "https://api.github.com/search/issues?q=is%3Aissue+pomodoro+timer+offline+browser+comments%3A%3E%3D3&sort=comments&per_page=5",
+              "status": 200,
+              "at": "2026-11-20T11:51:16.022783+00:00",
+              "sha256": "eef6415f472c49a43ecc5ddfbc33419d903fc5753655863ac2d248f7aecb5541",
+              "bytes": 241349
+            },
+            {
+              "url": "https://api.github.com/search/issues?q=is%3Aissue+offline+markdown+editor+privacy+local+comments%3A%3E%3D2+reactions%3A%3E%3D2&sort=reactions&per_page=5",
+              "status": 200,
+              "at": "2026-11-20T11:51:19.584434+00:00",
+              "sha256": "6ee75923caf75f45a63553ccdc837575e4d38b79564fb361e81fe0872d70d70e",
+              "bytes": 57059
+            },
+            {
+              "url": "https://api.github.com/search/issues?q=is%3Aissue+flashcard+spaced+repetition+offline+study+comments%3A%3E%3D2&sort=interactions&per_page=10",
+              "status": 200,
+              "at": "2026-11-20T11:51:25.211767+00:00",
+              "sha256": "364a4d68f699ac841eef96b7e74e21716b17d9c0fce3586b7aea296e8536c36d",
+              "bytes": 113158
+            }
+          ]
+        },
+        {
+          "attempt": "turn:93e20572e0c586a0b1d0a36af8f1952257a0ecca4e971f2ba364980750f67de6",
+          "role": "summary",
+          "node": "ubuntu",
+          "ledger_state": "completed",
+          "session": "hm-749b04966f357385b82c60ad0e2b2adee034b6efbfccfcf29335e811e5b19ab7",
+          "terminal_turn": "hm-749b04966f357385b82c60ad0e2b2adee034b6efbfccfcf29335e811e5b19ab7:898f82b0-db81-41e8-b6e7-051339fc3204:204af911",
+          "receipt_sha256": "53158e66312fa01dc13397254023ff7efdf7683e72036fbb790320b86dcc217e",
+          "turn_count": 1,
+          "provider_request_count": 1,
+          "total_tokens": 2029
+        }
+      ],
+      "replay": {
+        "method": "completed_copy_with_worker_boundary_closed",
+        "additional": {
+          "sessions": 0,
+          "native_turns": 0,
+          "development_starts": 0,
+          "provider_submissions": 0
+        },
+        "missing": {
+          "sessions": 0,
+          "native_turns": 0,
+          "development_starts": 0,
+          "provider_submissions": 0
+        }
+      },
+      "counts": {
+        "read_success": 3,
+        "prompt_tokens": 34263,
+        "completion_tokens": 886,
+        "total_tokens": 35149,
+        "sessions": 2,
+        "native_turns": 5,
+        "provider_requests": 5,
+        "read_failure": 0,
+        "development_starts": 0
+      },
+      "cost": null
+    },
+    {
+      "stage": "v8",
+      "mission": "private-03e18033e14c820336cb6257.r2",
+      "contract_file_sha256": "41430df3950a9f5b6413aa35f25390824ba01cd1f2e7128ea000f690add71a2e",
+      "attempts": [
+        {
+          "attempt": "turn:ba9631cf5174fb8f90df171098efcbea65ab661405e87ec6ece7c5db6028ca56",
+          "role": "proposal",
+          "node": "mac",
+          "ledger_state": "failed",
+          "session": "hm-ae95b5859bc687c170b9d6c8c4e371fb5af90f234b57485fe666b0d1673196e9",
+          "terminal_turn": "hm-ae95b5859bc687c170b9d6c8c4e371fb5af90f234b57485fe666b0d1673196e9:8bbee614-58ff-4ed7-bba9-8aed0db23f86:0e06b2b5",
+          "receipt_sha256": "7130b6e1d02456d3bc5966282b82b438d0e817768b22d3c6e9cafbda473af5c2",
+          "turn_count": 2,
+          "provider_request_count": 2,
+          "terminal_detail": "native turn unspecified",
+          "total_tokens": 7050
+        }
+      ],
+      "replay": {
+        "method": "original_completed_runner",
+        "additional": {
+          "sessions": 0,
+          "native_turns": 0,
+          "development_starts": 0,
+          "provider_submissions": 0
+        },
+        "missing": {
+          "sessions": 0,
+          "native_turns": 0,
+          "development_starts": 0,
+          "provider_submissions": 0
+        }
+      },
+      "counts": {
+        "prompt_tokens": 6906,
+        "completion_tokens": 144,
+        "total_tokens": 7050,
+        "sessions": 1,
+        "native_turns": 2,
+        "provider_requests": 2,
+        "read_success": 0,
+        "read_failure": 0,
+        "development_starts": 0
+      },
+      "cost": null
+    },
+    {
+      "stage": "csv_market",
+      "mission": "market-lead-6acebd7987b4daadb962463d",
+      "contract_file_sha256": "7c383ee04556f1f94363bebf6a9c204263ab52c39173c4ba5bfa53f784392f5c",
+      "attempts": [
+        {
+          "attempt": "turn:4d3bcebfc84f349b3be116905ed06d70b07142f5749d37d8737b0634414a6c67",
+          "role": "proposal",
+          "node": "mac",
+          "ledger_state": "completed",
+          "session": "hm-cdd389567375fcca303336d429ef61c3ee1165f92e815b90bff3cc89731f14db",
+          "terminal_turn": "hm-cdd389567375fcca303336d429ef61c3ee1165f92e815b90bff3cc89731f14db:d959c67b-033a-4e76-a256-03ca1dba251f:1f68cf13",
+          "receipt_sha256": "70caf37ce0d099d9710e274370c3070a0ae05f6e47fd4a67c3d9c43ac793a663",
+          "turn_count": 3,
+          "provider_request_count": 3,
+          "total_tokens": 9824,
+          "sources": [
+            {
+              "url": "https://www.rfc-editor.org/rfc/rfc4180.txt",
+              "status": 200,
+              "at": "2026-11-20T12:16:06.581901+00:00",
+              "sha256": "5d9ec035aa40c0108362cb767c9e2d08c30f7225cb2a4715f484cb13c29b5f21",
+              "bytes": 12931
+            },
+            {
+              "url": "https://www.w3.org/International/questions/qa-utf8-bom.en.html",
+              "status": 200,
+              "at": "2026-11-20T12:16:12.663498+00:00",
+              "sha256": "797b00592ba77c67987b7492b1c022db5bd158571c92663055eb5e2780360823",
+              "bytes": 9676
+            }
+          ]
+        },
+        {
+          "attempt": "turn:b4dc7b1253c7b656e6a89639ee82f462f6807fbe4a9d1f4eb7be7c1f02f4877a",
+          "role": "independent-review",
+          "node": "ubuntu",
+          "ledger_state": "completed",
+          "session": "hm-e64f586837502a18a6272dba108807988762c54d37c28412367eb35ca15ec694",
+          "terminal_turn": "hm-e64f586837502a18a6272dba108807988762c54d37c28412367eb35ca15ec694:cdc57377-bec6-43af-a25c-6a8951a77b29:d508cf34",
+          "receipt_sha256": "f80054d04ad5a81f116ab4b777c5a5582eafe1c25e2f9f2f22775bf432eee671",
+          "turn_count": 1,
+          "provider_request_count": 1,
+          "total_tokens": 5396
+        }
+      ],
+      "excluded_engineering_input": {
+        "mission": "operator-engineering-4ukyjh",
+        "attempt": "turn:c2c8650256543f60ef1f8bf5139b293ef10bdc162494a386f55d4273f96e3793",
+        "revision": "4ce6d8c2e7612d105a2ade2a72e817cd9a51451cceacd9bdc058721be2541234",
+        "native_id": "hm-03ebb0ef853af847a173e1d43fa534cb882f2b55d39fc2fbbc91f550059ade66:9bf965a1-d12a-4007-8f6d-637966dd375c:eec65b1f"
+      },
+      "market_admission": "current_pass_required",
+      "replay": {
+        "method": "original_completed_runner",
+        "additional": {
+          "sessions": 0,
+          "native_turns": 0,
+          "development_starts": 0,
+          "provider_submissions": 0
+        },
+        "missing": {
+          "sessions": 0,
+          "native_turns": 0,
+          "development_starts": 0,
+          "provider_submissions": 0
+        }
+      },
+      "independent_decisions": [
+        {
+          "review_attempt": "turn:b4dc7b1253c7b656e6a89639ee82f462f6807fbe4a9d1f4eb7be7c1f02f4877a",
+          "decision_id": "c4d6a6d9e3a65534b7d681bb8ac633bfe16c651dce5dc6d4a47bddc18411b470",
+          "revision": "948f78474dbf5b0b32fbf2b19ee764ebd50be37b805fe51444d992397f732efb",
+          "reviewer": "ubuntu",
+          "verdict": "HOLD",
+          "reason": "The supplied sources are RFC 4180 (format specification) and the W3C BOM page (encoding guidance). Both are specification/documentation sources, not primary user accounts. The proposal's own criteria explicitly require at least one publicly attributable user report of difficulty viewing/parsing CSV files in a mobile or offline context, with an exact capture URL. No such account is present in the evidence. The proposal acknowledges this gap and states a search for primary records was deferred to a future turn that has not materialized. Disqualifier (3) applies: the evidence consists solely of spec text and library-style documentation without identifiable reporters. Disqualifier (1) also applies: no verifiable primary user account of a concrete CSV-viewing/parsing difficulty is locatable within the read limits. No competing explanations or counterevidence exist because no user reports were captured at all. The RFC and BOM pages confirm format complexity but do not establish user need for an offline mobile viewer.",
+          "reason_sha256": "96f95e4cd028f13cdf3a70a277d9c62f4e99f0776411d74752d14a38a0116706",
+          "native_turn": "hm-e64f586837502a18a6272dba108807988762c54d37c28412367eb35ca15ec694:cdc57377-bec6-43af-a25c-6a8951a77b29:d508cf34"
+        }
+      ],
+      "counts": {
+        "read_success": 2,
+        "prompt_tokens": 14413,
+        "completion_tokens": 807,
+        "total_tokens": 15220,
+        "sessions": 2,
+        "native_turns": 4,
+        "provider_requests": 4,
+        "read_failure": 0,
+        "development_starts": 0
+      },
+      "cost": null
+    }
+  ]
+}

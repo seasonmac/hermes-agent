@@ -1,0 +1,58 @@
+{
+  "window": "B",
+  "mission": "season-private-test-bdfae0e00c68bb7b",
+  "release": "ebc954fbf3e588566509663c89d7a8aa2369eae1c47b97d3b8191c7995f550d3",
+  "trigger_sha256": "6cfc826ccc777217ffb9d93727090e59f71f73dcbfbba7f30ff11316121906ab",
+  "reply_sha256": "b0c9e25fa34766ae43f601bd91ba2493580364c8924c9da6e7eb0029cc86c179",
+  "registered_members": 6,
+  "in_authenticated_native_capture": 6,
+  "rounds": [
+    {
+      "mission": "season-private-test-bdfae0e00c68bb7b",
+      "verified_result_sha256": "72fb37e648d2e758e6dd66503cc6b0b0f4d130bfbdd646d14a0d531add0015b7",
+      "stop_peer": "independent_challenger_upheld_stop",
+      "stop_further_rounds": false,
+      "projects": []
+    },
+    {
+      "mission": "season-private-test-bdfae0e00c68bb7b.r1",
+      "verified_result_sha256": "248b8fe643bc8526a746ab20ba96132b5cea87ff9325eeeafed6e4b824d5349f",
+      "stop_peer": "independent_challenger_upheld_stop",
+      "stop_further_rounds": true,
+      "projects": []
+    },
+    {
+      "mission": "season-private-test-bdfae0e00c68bb7b.r2",
+      "verified_result_sha256": "e45dae5fd3fea185f28cfcb116432bd87562695318a16baeba02b32085a90a6b",
+      "stop_peer": "independent_challenger_upheld_stop",
+      "stop_further_rounds": true,
+      "projects": []
+    }
+  ],
+  "authenticated_seed_count": 1,
+  "original_reply_count": 1,
+  "operator_redrives": 0,
+  "cold_replay": {
+    "scope": "private copy of full shared SQLite with relocated lock directory",
+    "result": "ignore",
+    "redelivery_fresh_nonce": "ignore",
+    "same_sender_ack_replayed": true,
+    "same_sql_dump": true,
+    "new_private_dispatches": 0,
+    "new_group_sends": 0,
+    "new_native_or_provider_requests": 0
+  },
+  "elapsed_seconds": 199.528,
+  "native_private_preflight_passes": 0,
+  "original_task_verification": "no_artifact_for_unseen_input",
+  "credited_packages": [],
+  "totals": {
+    "provider_requests": 14,
+    "reported_tokens": 89603,
+    "native_gets": 8,
+    "development_starts": 0,
+    "private_packages": 0,
+    "external_delivery_intents": 0
+  },
+  "invoice_amount": null
+}

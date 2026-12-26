@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-18",
+  "local_commit": "eb57ec50318eab4f3903fc362254d3b8f794a054",
+  "inputs": [
+    {
+      "path": "docs/research/000-philosophy.md",
+      "sha256": "f948ffd5016d2f3b3408339dc221b113fffa96265a2b1d876a2502321ecffe14"
+    },
+    {
+      "path": "docs/research/001-domain.md",
+      "sha256": "9d7fc22fab7ef2260942cbc2b330e06a6b500184ebfae5baf9793618c0986f23"
+    },
+    {
+      "path": "docs/research/002-authorization.md",
+      "sha256": "38490ac2e4da964746dea844420f2ab3abf88fda26e19ab26b5bb81ccc913061"
+    },
+    {
+      "path": "docs/research/003-execution.md",
+      "sha256": "3400ee803ca2839040c527e84c91d0f993140eec55a355f499f9ffe2fe16985a"
+    },
+    {
+      "path": "docs/research/004-prompts.md",
+      "sha256": "75acc67eca27f3bc152c648b4c1b55c40416bdf48a36bdbfbf47cea5f2988b5b"
+    },
+    {
+      "path": "docs/research/005-panel.md",
+      "sha256": "6597697beab708c0d5ba966d95b96c211d0dc49e71e4e43e9ac1a95ff1a5c29b"
+    },
+    {
+      "path": "docs/research/006-deployment.md",
+      "sha256": "5df596ff31356843f41a1c3cdde2427c357f7c2e2d59901b1e6ba27cc6f99bf1"
+    },
+    {
+      "path": "docs/research/007-architecture.md",
+      "sha256": "166d4d0f6e954daf9e9b49fb2265480bbfbd2d3d399a6004e4c8708c72c84fad"
+    },
+    {
+      "path": "docs/research/008-cookbook.md",
+      "sha256": "af191c0f4e9325e907ebc693fcda57de7f4680f1abd0b9859b365e85d21f09b7"
+    }
+  ],
+  "skill_commit": "3be47a2a53cc35a411c587bca5231a08de57287a",
+  "skill_install_verification": [
+    {
+      "name": "paper-analyzer",
+      "path": "/Users/season/.codex/skills/paper-analyzer",
+      "mismatches": []
+    },
+    {
+      "name": "paper-comic",
+      "path": "/Users/season/.codex/skills/paper-comic",
+      "mismatches": []
+    },
+    {
+      "name": "paper-deck",
+      "path": "/Users/season/.codex/skills/paper-deck",
+      "mismatches": []
+    }
+  ]
+}

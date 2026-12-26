@@ -1,0 +1,138 @@
+{
+  "admission": {
+    "contract_sha256": "a98249a490c1255d777e0863aad167768230936db3a5b54782198bc993653fbb",
+    "mission": "season-private-test-bdfae0e00c68bb7b",
+    "pre_dispatch": true,
+    "prior_entries": 0,
+    "prior_rounds": 0,
+    "received_at": "2026-11-22T14:58:10.266373+00:00"
+  },
+  "service_restored": {
+    "original_plist": true,
+    "original_release": "ebc954fbf3e588566509663c89d7a8aa2369eae1c47b97d3b8191c7995f550d3",
+    "original_template": true,
+    "prior_private_contracts": 18,
+    "restored_at": "2026-11-22T14:58:11.213003+00:00"
+  },
+  "membership": {
+    "matching_index_captures": 1,
+    "mission": "season-private-test-bdfae0e00c68bb7b",
+    "native_exact_url_reads": [
+      {
+        "attempt": "turn:37b4c3a8a68a76ef6454c9d0e7253347e37dadb59034e0c0de03ebeca2d03123",
+        "bytes": 10590,
+        "capture_ordinal": 1,
+        "matching_members": true,
+        "members_sha256": [
+          "3b202a24bf2ca18c5996edf447e6699fa2259e6d3b1ec89d91dd723d841039ef",
+          "5608b431c1438e93128783fec57106d8725fed78000cf6e499fec506cd1927e7",
+          "2dd28763882970d0dc6c74ac293d5098a61b813e71ae93c41d65b304c16393d9",
+          "9f600236c68c431405624d24a7248b3fc5d828b9fd28a8b506d234b49fb3dcf2",
+          "80bd16622678e2dfbe61a8157ded2003ef5d482c372da84b46eb4793e4dbe594",
+          "2fe1dba27100f0ac91711cab4a63b4b3ba4ff5bbb0a67c9b4b20832c21befc67"
+        ],
+        "mission": "season-private-test-bdfae0e00c68bb7b",
+        "native_turn": "hm-9c03d824cac8178084e50588568da2a6683029f81e0dcda5682e0b8be96f4160:23c4da2d-9c42-44cd-a960-bfa4ca22535d:9948bc20",
+        "node": "mac",
+        "receipt_sha256": "4f8a474bcd275757d4b3715e16dadda7600885a0c71784b43a769bf32ff550ee",
+        "retrieved_at": "2026-11-22T14:58:18.422876+00:00",
+        "sha256": "c660b2e92b3cdf6430939ed641deec2c784971e61e84956d2ed71e52cf470348",
+        "status": 200,
+        "step": "plan",
+        "truncated": false
+      }
+    ],
+    "precommit_members": 6,
+    "window": "B"
+  },
+  "channel": {
+    "mission": "season-private-test-bdfae0e00c68bb7b",
+    "old_channel_rows_unchanged": true,
+    "signed_packages": {}
+  },
+  "native_mac": {
+    "authenticated_start_projection_count": 1,
+    "exact_reply_body_verified": true,
+    "exact_test_goal_verified": true,
+    "group_matches": true,
+    "live_feishu_get_count": 2,
+    "mission": "season-private-test-bdfae0e00c68bb7b",
+    "native_parent_matches": true,
+    "native_thread_count_available": false,
+    "operator_redrives": 0,
+    "original_reply_id_count": 1,
+    "reply_body_sha256": "c647b543085669fc2edf47bb2d5661c771424f5c2882d9c7094c60132dcff319",
+    "reply_sha256": "b0c9e25fa34766ae43f601bd91ba2493580364c8924c9da6e7eb0029cc86c179",
+    "replying_mac_app_verified": true,
+    "sender_ubuntu_app_verified": true,
+    "shared_transitions": {
+      "private_group_reply_delivered": 1,
+      "private_work_queued": 1,
+      "private_work_returned": 1
+    },
+    "trigger_sha256": "6cfc826ccc777217ffb9d93727090e59f71f73dcbfbba7f30ff11316121906ab"
+  },
+  "native_ubuntu": {
+    "body_hash": "c647b543085669fc2edf47bb2d5661c771424f5c2882d9c7094c60132dcff319",
+    "mission": "season-private-test-bdfae0e00c68bb7b",
+    "native_parent_verified": true,
+    "ubuntu_gateway_start_ack": 1,
+    "ubuntu_native_reads": 2,
+    "ubuntu_native_start_and_reply_verified": true
+  },
+  "ledger_readout": {
+    "mission": "season-private-test-bdfae0e00c68bb7b",
+    "rounds": [
+      {
+        "round_path": ".",
+        "review": [],
+        "effective_decisions": [],
+        "counts": {
+          "release_candidates": 0,
+          "release_acceptance": 0
+        }
+      },
+      {
+        "round_path": "opportunity-round-1",
+        "review": [],
+        "effective_decisions": [],
+        "counts": {
+          "release_candidates": 0,
+          "release_acceptance": 0
+        }
+      },
+      {
+        "round_path": "opportunity-round-1.stop-review",
+        "review": [],
+        "effective_decisions": [],
+        "counts": {
+          "release_candidates": 0,
+          "release_acceptance": 0
+        }
+      },
+      {
+        "round_path": "opportunity-round-2",
+        "review": [],
+        "effective_decisions": [],
+        "counts": {
+          "release_candidates": 0,
+          "release_acceptance": 0
+        }
+      },
+      {
+        "round_path": "opportunity-round-2.stop-review",
+        "review": [],
+        "effective_decisions": [],
+        "counts": {
+          "release_candidates": 0,
+          "release_acceptance": 0
+        }
+      }
+    ]
+  },
+  "hidden_input": {
+    "proof": {},
+    "signed_packages": 0,
+    "verified_count": 0
+  }
+}

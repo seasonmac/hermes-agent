@@ -1,0 +1,54 @@
+{
+  "schema": "hermes-d5-source-scope-audit-v1",
+  "channels_sha256": "ccaa9a40377ea9a57777362348ab61a2d04db495478795ba0e429fa7db832e5c",
+  "windows": [
+    {
+      "manifest_sha256": "a4533c88ab5f9b3ec74fca777b1c0b3838d7d47bfb06cdb91546fb17eb314f7b",
+      "observed_utc": "2026-11-23T01:58:54Z",
+      "github": {
+        "response_sha256": "208add729d3a12c44fcdad05bfc5a9a3bd0452a8c04a69634376af481bb7427a",
+        "first_page_records": 6,
+        "api_reported_total": 111,
+        "incomplete_results": false
+      },
+      "softwarerecs": {
+        "response_sha256": "f8369b1a8c7a3acc33f5812b65f61f8c8f3c45b0943ec4c9e8f61a90b343546a",
+        "first_page_records": 6,
+        "has_more": true,
+        "quota_remaining": 291,
+        "backoff": null,
+        "error_id": null
+      }
+    },
+    {
+      "manifest_sha256": "e8b879a48499fe354f388750a8199a3d7ea98e6bde87fb15e0f22cbec955fa74",
+      "observed_utc": "2026-11-24T01:58:03Z",
+      "github": {
+        "response_sha256": "49341ee2e247944f2bcaa0b9932f2a7b5334e2c2c7d7a8b4bc06e1d570970243",
+        "first_page_records": 6,
+        "api_reported_total": 115,
+        "incomplete_results": false,
+        "new_records": 4,
+        "repeated_records": 2
+      },
+      "softwarerecs": {
+        "response_sha256": "6581948ec50e3e4c468dfef8906dda8a2c8d3a458d299484eb21f8173ece4099",
+        "first_page_records": 6,
+        "has_more": true,
+        "quota_remaining": 299,
+        "backoff": null,
+        "error_id": null,
+        "new_records": 0,
+        "repeated_records": 6
+      }
+    }
+  ],
+  "record_scan": {
+    "observations_with_title_and_body": 24,
+    "distinct_native_identities": 16,
+    "observations_with_opposite_platform_links": 0,
+    "supported_original_attribution_declarations": 0,
+    "matching_normalized_cross_platform_title_and_body": 0,
+    "verified_cross_platform_republication": 0
+  }
+}

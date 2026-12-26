@@ -1,0 +1,54 @@
+{
+  "checked_at_utc": "2026-11-24T09:33:40.273481+00:00",
+  "effects": {
+    "external_sdk_requests": 0,
+    "field_transfers": 0,
+    "model_requests": 0,
+    "native_feishu_messages": 0
+  },
+  "evidence_limits": {
+    "candidate_delivery_lock_is_maintenance_lease": false,
+    "feishu_remote_idempotency_observed": false,
+    "production_exclusivity_proved": false
+  },
+  "inference": "Old sender does not enforce cross-process projection serialization; candidate serializes projection delivery but the lock is not a maintenance ownership lease.",
+  "local_process_replay_sha256": "8072fbf06b6dc41551fa83f7059e97cbecd25d5e63eae852f7932992c24e698c",
+  "results": {
+    "candidate": {
+      "concurrent_second_writer": {
+        "project_ack_attempts": 0,
+        "sdk_boundary_attempts": 0,
+        "status": "sqlite_busy"
+      },
+      "first_writer": {
+        "project_ack_attempts": 1,
+        "sdk_boundary_attempts": 1
+      },
+      "source_sha256": "48eefdec6cb2882154d18d0de3404c0b446818984f15cc275f251c16cbf06980",
+      "subsequent_cold_reader": {
+        "project_ack_attempts": 0,
+        "sdk_boundary_attempts": 0,
+        "status": "completed"
+      }
+    },
+    "predecessor": {
+      "concurrent_second_writer": {
+        "project_ack_attempts": 1,
+        "sdk_boundary_attempts": 1,
+        "status": "completed"
+      },
+      "first_writer": {
+        "project_ack_attempts": 1,
+        "sdk_boundary_attempts": 1
+      },
+      "source_sha256": "af7a9224dbf694e575f454a787aab75b6d1155dae46a159694d1be5b2d3a8c33",
+      "subsequent_cold_reader": {
+        "project_ack_attempts": 0,
+        "sdk_boundary_attempts": 0,
+        "status": "completed"
+      }
+    }
+  },
+  "schema": "hermes-e3-exact-sender-process-lock-replay-v1",
+  "scope": "two isolated processes over the same temporary outbox using exact archived source per version; injected local recorder for SDK and controller"
+}

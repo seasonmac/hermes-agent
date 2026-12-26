@@ -1,0 +1,47 @@
+{
+  "scope": "isolated Day 2 archive fixtures plus actual pre-calendar scheduler readback",
+  "source_sha256": {
+    "observe.py": "ac3df1da7d408e7b93a6854e49b4fffe3ffc8efd0534bcce72a0d181404bd527",
+    "test_observe.py": "c7684437c79a919058be5f2a850ebb62d68c1f05d1e0b236d3c4b082f67d3629"
+  },
+  "reproduced_cases": [
+    "later launch running",
+    "later launch failed",
+    "same job registered again with new launchd registration"
+  ],
+  "negative_cases": [
+    "conflicting report for the same timestamp",
+    "stored receipt timestamp differs from the archived capture"
+  ],
+  "red": {
+    "failed": 3,
+    "log_sha256": "a4968db3ffb0e848e318897a5943534010b387b43d223097c7a83fcc178eaa39"
+  },
+  "green": {
+    "files": 4,
+    "passed": 39,
+    "failed": 0,
+    "combined_log_sha256": "2f84e698537cee6c1a66d91da7f8dd16b3f0e09280de52d6b1cc37df5260efea"
+  },
+  "field_readback": {
+    "day1_verified": true,
+    "day2_windows": 0,
+    "launchd": {
+      "last_exit": null,
+      "registration": "com.hermes.d5-source-capture.268435471",
+      "runs": 0,
+      "state": "not running"
+    },
+    "observed_at_utc": "2026-11-23T15:53:15Z",
+    "plist_sha256": "01e1ddd50fe05c482dd7a7e06ac5ba4035da43e530c9a5fe08007c98256d4752",
+    "reason": "before_calendar",
+    "scheduled_utc": "2026-11-24T01:58:00Z",
+    "state": "pending",
+    "trigger": "unobserved"
+  },
+  "live_source_requests_from_this_verification": 0,
+  "same_day_reregistration_red": {
+    "failed": 1,
+    "log_sha256": "0f7a706b21b7a6e5b8b746dfed489e5b40df283e8c932ae225297cfc15c61a8b"
+  }
+}

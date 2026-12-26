@@ -1,0 +1,55 @@
+{
+  "recorded_at_utc": "2026-11-23T14:32:57.022359+00:00",
+  "scope": "Local gateway sender fix and Ubuntu prior-writer read-only baseline; no gateway rollout, candidate release, group start or positive field delivery.",
+  "e3_controller_candidate_sha256": "4f21b4e69f41bff64eb81ef56cdfb1075188c7cbad98860f15cec3e19eeb7c99",
+  "e3_public_worker_candidate_sha256": "80943596402b721aaa33a8e1366440ea5d8600b9778605f0ffbf3f033ae48d36",
+  "prepared_sender_candidate": {
+    "sha256": "48eefdec6cb2882154d18d0de3404c0b446818984f15cc275f251c16cbf06980",
+    "bytes": 37366,
+    "tests_sha256": "12ce6e90d0b6f396178cc1c641ef555acdf4f882b2d37a301f581d9ffe3687ca",
+    "new_binary_and_live_old_writer_mixed_is_unsafe": true,
+    "live_rollout_proved": false
+  },
+  "ubuntu_current_writer_readback": {
+    "checked_at_utc": "2026-11-23T14:31:20.115007+00:00",
+    "service": "hermes-gateway.service",
+    "active_and_connected": true,
+    "service_and_gateway_status_pid_match": true,
+    "main_pid": 2472373,
+    "previous_invocation_sha256": "e2ae6c6aab3f3657c3e92728f263c1b47f19717433a0d6445e39557e82b7b8f2",
+    "exec_main_start_timestamp_monotonic": 3375839914211,
+    "sender_plugin_file_sha256": "af7a9224dbf694e575f454a787aab75b6d1155dae46a159694d1be5b2d3a8c33",
+    "journal_rows": {
+      "accepted_work_pending": 0,
+      "terminal_results_unregistered": 0,
+      "outbox_unrecorded": 0
+    },
+    "scope": "read-only prior-process and journal baseline; no candidate activation, no SDK actions"
+  },
+  "established_local_delivery_behavior": [
+    "Fresh original projection must match its authenticated source outbox.",
+    "Targeted operator path leaves unrelated accepted work, terminal results and outbox entries untouched.",
+    "Ordinary and targeted delivery in the same candidate share a process lock and reread the original durable row.",
+    "An unknown ACK reuses the original native ID and does not call the SDK again."
+  ],
+  "approval_or_live_evidence_pending": [
+    "Ubuntu plugin rollout of the new candidate, stop and verify retirement of the old writer, then verify the new live daemon and CLI share the same candidate and private journal.",
+    "Exact previously staged controller and worker activation permission, fresh authenticated two-node route, and the separate original A/B GO entries.",
+    "Two independently qualified actual private product handoffs from the two original field windows."
+  ],
+  "projected_field_starts": 0,
+  "candidate_model_calls": 0,
+  "gateway_transfers": 0,
+  "remote_writes": 0,
+  "admission_source_sha256": {
+    "field_native_start.py": "c37210c8cebef16b81850c937fd82f60a2eb68623ad284bfbde2b222ff0d04ac",
+    "test_field_native_start.py": "26ee2ff056f5ad1ee5bc3aae874f0cee4762c86a94617f7cb97dc2fd01f3ee19"
+  },
+  "admission_scope": "Existing original A/B plan and GO scope plus independently pinned owner-private Ubuntu deployment and fresh current-writer/CLI readback, checked before marker. The field runtime and SDK bindings are trusted injection points verified with local fixtures only.",
+  "integration_tests": {
+    "files": 11,
+    "passed": 158,
+    "failed": 0,
+    "log_sha256": "eb4e153d23e98df008055e887592f8160baa2241b9f2a1b694403764790d452a"
+  }
+}

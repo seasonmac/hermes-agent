@@ -1,0 +1,57 @@
+{
+  "window": "B",
+  "controller_release": "8bd05353353f4180ea80e75de390cf335d21230390a058616f5c2af7d4b9b675",
+  "status": "technical_controller_terminal_without_reply",
+  "authenticated_starts": 1,
+  "original_replies": 0,
+  "operator_redrives": 0,
+  "controller_failures": 6,
+  "controller_error_class": "RuntimeError",
+  "final_reconcile_at_stop": true,
+  "start_registered_on_both_controller_projection_sides": true,
+  "trigger_sha256": "0827c09b1bae0f29303001e7600c69c69f46174f559c6e584fa5a416154bc51e",
+  "exact_source_reads": [
+    {
+      "index_capture_sha256": "ad6d7225735e93e3b465cbfbd59ebe60314e8c86a1ca02b339793af0315f9ed0",
+      "native_receipt_sha256": "92ea531243ad317088db3f3099959ccf9cf45d42e2261f7f25f6a3bce951b7ba",
+      "pinned_worker_sha256": "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990",
+      "source_rows": 6,
+      "shown_rows": 6,
+      "matching_precommit_in_order": true
+    }
+  ],
+  "failed_original_review": {
+    "native_receipt_sha256": "de54b5a61e4d2d00ffd09318ce601b88916896d1c6ecdf13613ac2288e386d2d",
+    "contract_sha256": "e4e7e54863a1ff0c56942faf7b5df414538dc7cf67347cf01461956c3b024b34",
+    "status": "failed",
+    "error": "RuntimeError",
+    "detail": "native turn interrupted_during_api_call",
+    "native_exit_reason": "interrupted_during_api_call",
+    "native_worker_sha256": "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046",
+    "final_response_present": false,
+    "format_repairs": 0,
+    "native_calls": 1,
+    "wire": {
+      "http_status": 200,
+      "finish_reason": "length",
+      "output_token_cap": 5200,
+      "provider_usage": {
+        "completion_tokens": 5200,
+        "prompt_tokens": 9914,
+        "total_tokens": 15114
+      },
+      "reasoning_tokens": 5199,
+      "visible_bytes": 0,
+      "visible_sha256": null,
+      "tool_calls": false
+    },
+    "empty_review_retry_enabled": true
+  },
+  "provider_requests": 12,
+  "reported_tokens": 74590,
+  "native_gets": 7,
+  "development_starts": 0,
+  "signed_private_packages": 0,
+  "exact_package_unseen_input_passes": 0,
+  "invoice_amount": null
+}

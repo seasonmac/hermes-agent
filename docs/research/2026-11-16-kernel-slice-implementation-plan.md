@@ -1,6 +1,6 @@
 # 第一个协作运行时内核切片 Implementation Plan
 
-> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking. 本次只交付计划；这些步骤尚未执行。后续建议单执行者顺序推进，避免每项任务重新装载全部研究上下文。
+> **For agentic workers:** Use superpowers:executing-plans for the implementation steps. Checkboxes distinguish recorded results from remaining work.
 
 **Goal:** 在独立模块中完成单机、一个 Mission/Collaboration、两个固定成员槽位的 Hermes ↔ Codex 协作，证明有界规划、直接质疑/回复、证据接受、人工控制和重启对账可共同工作。
 
@@ -8,13 +8,13 @@
 
 **Tech Stack:** 建议实现默认：独立 Python `>=3.11,<3.15` 包，`asyncio`、`sqlite3`、JSON/JSON-RPC、本地产物目录和 Unix domain socket；Hermes Gateway 使用 `websockets>=15.0.1,<16`（以已有探针的客户端行为为基线，T0 再核对安装版兼容性）。单元/契约验证用标准库 `unittest`，不先引入 Web 框架、ORM 或工作流引擎。实现语言、SQLite 和单控制实例仍是提案默认，不冒充已确认部署事实；更换语言不改变本计划的协议与验收。
 
-**Spec:** 已提交的 V3.2：`24371f8dbb`；证据迁移：`cec05f7746`。规范入口为 [000–008 九篇文档](README.md)，主要执行依据是 [003 Execution](003-execution.md)、[007 Architecture](007-architecture.md) 和 [006 Deployment](006-deployment.md)。本文件是任务分解，不建立第二套规范；冲突时先修订所属规范，不静默改变契约。
+**Spec:** 以 [V3.3 的 000–008 九篇文档](README.md)为规范入口，V3.3 已提交基线为 `eb57ec5031`。执行、适配和发布依次依据 [003 Execution](003-execution.md)、[007 Architecture](007-architecture.md) 和 [006 Deployment](006-deployment.md)。消息线格式与顺序用例见 [内核切片协议 v1](kernel-slice-validation/protocol-v1/README.md)。
 
-**Revision:** 2026-11-16 审查后修订。适配探针前移；Codex 采用显式 stdio 冷恢复路径；G-D 与协议内核分别决策；36 万预算按校准后的路径准入，三组使用相同评分额度；加入真实已接受、未对账窗口的恢复验证。以下全部仍是待执行计划。
+**Revision:** 2026-11-18，按 V3.3 冻结 P0 的持久消息格式，并为顺序、受保护依赖与隔离反证规定检查点。T0 静态基线已记录。T0-P 已有零付费的 Codex 终态后动态工具冷恢复及 Hermes 加载器、候选配置和合成身份样本。正常模型回合的有效权限和实际费用，以及真实在途恢复和 G-A～G-E，继续按各自证据要求验收。[T0 基线](kernel-slice-validation/adapter-preflight.md) · [T0-P 观察](kernel-slice-validation/preflight/README.md)
 
 ## Global Constraints
 
-以下引号内容直接沿用 V3.2；任务中的数字限制另标为本轮验证建议。
+以下执行约束沿用 V3.3。任务中的数字限制另标为本轮验证建议。
 
 - “当前文档在Hermes的`docs/research`维护，运行时仍通过外部适配层接入，不加入Hermes核心。”
 - “每个模型调用有Step/Attempt归属，包括路由、规划、评审、摘要和恢复。”
@@ -27,7 +27,7 @@
 - Hermes 会话内保持实际 system prompt、工具和 skills 前缀稳定；新增事实追加到输入，工具能力变化走新绑定，不修改 Hermes stock prompt/tools。
 - 首次执行前按实际 checkout/安装版本再读适用的 `AGENTS.md`。Hermes 如需另行获授权的产品改动，测试必须用 `scripts/run_tests.sh`；本计划不安排这类改动。
 - 所有历史实验、哈希清单、诊断脚本保持冻结。后续新样本另建目录；不运行会覆盖历史结果的旧汇总脚本。
-- 本次不创建产品仓库、不安装插件、不启动付费模型、不重启现有 Gateway，不提交或推送新计划。
+- 离线协议与内核验证使用隔离环境、合成响应和临时工作状态。真实模型探针、现有 Gateway 的操作与发布另按其授权和验收条件安排。
 
 ## Review Focus
 
@@ -35,20 +35,22 @@
 
 1. 同伴先回复、原 turn 后结束：保存回复但不同时启动第二 turn；T3、T7 检验。
 2. Hermes 压缩换 session、子 Agent 共享 conversation：不能认错作者，也不能回退到默认成员；T0/T0-P、T6 检验。
-3. 对端接受输入而本地没有 turn ID，或控制器退出带走 stdio 服务：保持 unknown，不能把改计划/换会话当作重发许可；T0-P、T3、T5、T8 检验。
-4. 已 verified 的依据静默变化或断链：保留历史验收，但阻止依赖旧依据的新派发和验收；T4、T8 检验。
+3. 对端接受输入而本地没有 turn ID，或控制器退出带走 stdio 服务：按原 Attempt 查询并保持 unknown，换计划、会话或人工恢复均沿旧执行对账；T3、T5、T8 检验。
+4. 移除独立审查节点、重指上游或改变依据版本：原验收和受保护义务留存，继续派发或验收必须核对当前有效证据；T4、T8 检验。
 5. usage 重复、重置、辅助调用未覆盖：不能少算、重复算或重启清零；T2、T5、T6、T8 检验。
+6. 迟到证据推翻旧执行隔离：撤回处置的接续授权，阻塞替代链，撤销未领取的重试并取消已领取的重试；原绑定保持退役，费用仍归原 Attempt；T8 检验。
 
 ---
 
 ## 1. 交付边界与先后顺序
 
-**先验证最短接入路径，再建设内核；质量筛查提前开展，但不作为协议内核的硬门控。** 保留 T0–T8 编号以便追溯，新增前置任务 T0-P。先验证风险较高的 Hermes 插件身份/用量，再验证 Codex 工具/恢复入口；正式适配器仍先 Codex、后 Hermes。
+P0 冻结可复用的协议与离线用例。持久内核可以用 fake adapter 验证执行不变量。接入真实 harness 前仍须分别证明实际身份、权限和费用边界。保留 T0–T8 与 T0-P 编号以便追溯；正式适配器仍先 Codex、后 Hermes。
 
 | 顺序 | 交付 | 继续的条件 |
 |---|---|---|
-| T0 | 两个适配器的静态能力清单，尤其 Hermes 身份/回执/usage 缺口 | 公共路径存在；无法满足的能力明确阻塞或降级，不用私有核心补洞 |
-| T0-P | 不依赖完整内核的两个最短兼容性探针；先无付费协议 fixture，再各一个短真实任务 | 正常工具回调身份、原始回执和费用总量可核对；失败先限制对应接入，不先实现阶段引擎 |
+| P0 | [协议 v1](kernel-slice-validation/protocol-v1/README.md) 已冻结线格式和顺序用例 | 离线验证器通过结构正反例，独立运行时可复用顺序用例 |
+| T0 | [两条适配路径的能力清单](kernel-slice-validation/adapter-preflight.md)已记录 | 公共路径存在，无法满足的能力保留阻塞或降级 |
+| T0-P | [零付费子集](kernel-slice-validation/preflight/README.md)已有观察；各一个真实短任务待验证 | 真实接入验收要求正常工具回调身份、原始回执和费用总量可核对 |
 | T1 / G-D | 校准后冻结一题三组、相同评分额度 | 报告有改善、无改善、题目饱和、预算内未完成或不可比；后三类均不自动阻断 T2–T8 |
 | T2–T3 | 最小持久账本、直接消息、准入/暂停及 fake harness 闭环 | 先让一条请求/回复有唯一执行和费用归属，不先建完整阶段功能 |
 | T5 → T6 | 将已验证路径接入真实内核，先 Codex 后 Hermes | 适配器复用 T0-P 协议证据；集成用 fixture，真实集成验收合并到 T7，不各重跑付费探针 |
@@ -56,7 +58,7 @@
 | T7 / G-A | Hermes＋Codex 的一个真实协作阶段 | 直接正文、平级工作、规划和证据接受在同一账本闭环 |
 | T8 / G-B | 控制进程重启及故障恢复 | 不盲重发、不丢暂停/预算/未知项；与 G-A 合成首个切片验收 |
 
-执行依赖是 `T0 → T0-P → T2 → T3 → T5 → T6 → T4 → T7 → T8`；T1 的题目准备可提前，付费筛查在 T0-P 校准后、完整内核建设前优先安排。T1 没有结论时停止该实验扩样，记录收益未知；协议链仍按既有需求、接入证据和剩余额度推进，不重新索取此前已给出的方向授权。若协作无额外收益，减少默认协作频率，不能删除双成员直接通信/暂停/计费/恢复验收。只有实际身份、权限、费用或接受边界不可安全处理，才阻断对应协议路径。三次小样本不是统计显著性证明。
+离线链以 `P0 → T2 → T3` 开始，并可先验证 T4 的依赖义务与 T8 的重启不变量。完整接入依赖 `T0 → T0-P` 的适配证据和 `T3 → T5 → T6 → T4 → T7 → T8` 的集成结果。T1 题目准备可提前，付费筛查须先完成实际费用校准。若质量筛查饱和、无收益或无结论，记录结果并停止扩样或调低默认协作频率。双成员直接通信、暂停、计费及恢复按各自契约继续验收。真实身份、权限、费用或接受边界存在缺口时，关闭对应的实接路径。三次小样本只能支撑筛查决策。
 
 首个可运行中间里程碑是 T2/T3/T5/T6 的“请求→原文回复→账本→暂停”，仍不叫完整内核切片。T4/T8 补齐后才能验收 G-A/B。自动“两个检查点无进展后调用诊断 Agent”的建议策略后移；本切片保留进展事实、下一验证、人工暂停和无事件零模型调用。
 
@@ -64,7 +66,7 @@
 
 ## 2. 文件与模块划分
 
-拟在后续实施时新建独立目录 `/Users/season/workspace/github/collaboration-runtime`，本文记作 `R/`；目前没有创建。仓库名只是工作默认，确定位置后统一替换 `R/`，不能把这些文件写进 Hermes 核心。Hermes 薄插件与适配器同仓维护，按公开插件机制安装到专用测试 profile。
+独立运行时的目标目录为 `/Users/season/workspace/github/collaboration-runtime`，本文记作 `R/`。下表是完整切片的模块划分，交付状态以各阶段证据为准。Hermes 薄插件与适配器同仓维护，按公开插件机制安装到专用测试 profile。
 
 | 计划文件，相对 R/ | 责任与边界 |
 |---|---|
@@ -96,11 +98,12 @@ T0-P 的一次性诊断文件先放本文旁的 `kernel-slice-validation/preflig
 |---|---|
 | `MissionContract / MemberSpec / ControlCommand / Principal` | 001/002 的合同、两成员能力、操作者认证来源及预期版本；Principal 来自受信入口，不接受正文自报 |
 | `WorkSpec / StepRef / PhaseProposal / ValidatedPhase / WorkerResult` | 稳定工作引用与 revision、有限动作/条件/依赖、Owner/门槛/限额、结构化结果和等待引用 |
-| `MessageDraft / MessageReceipt / ToolOrigin` | 007 消息字段；回执含原 request/message ID；ToolOrigin 含受信 binding/native IDs 和观测来源 |
+| `MessageDraft / MessageReceipt / ToolOrigin` | P0 线格式区分 sender_step、recipient_step 和原请求；回执关联持久消息；ToolOrigin 单独携带受信 binding、native IDs 与观测来源 |
 | `InputSet / Admission / DispatchClaim / SubmissionReceipt` | 不可变 payload/hash/消费引用、Attempt/预约/intent、领取版本、接受状态与原生 ID |
 | `BindingSpec / BindingReceipt / BindingRef / NativeEvent / NativeState / CancelReceipt` | 逻辑成员及实际配置、原生身份、事件键/epoch/游标、接受与终态证据；未知是显式状态 |
 | `UsageObservation / BudgetState` | 逐响应或累计模式、scope/epoch/sequence/baseline/coverage、实际/预约/未知额度；两种来源不重复相加 |
-| `EvidenceRef / DecisionDraft / DecisionRef / ContextPacket / Checkpoint / RecoveryReport` | 对象版本/hash/可用性、接受者及依据/条件、三层上下文、恢复事实与阻塞原因 |
+| `EvidenceRef / DecisionDraft / DecisionRef / ContextPacket / Checkpoint / RecoveryReport` | 对象版本/hash/可用性、接受者及依据/条件、依赖义务与实际证据绑定、三层上下文、恢复事实与阻塞原因 |
+| `AttemptDisposition` | 原 Attempt、Step 修订与替代链、旧绑定、查询与隔离证据、批准人、解除范围、残留风险、费用处理和反证记录 |
 | `CapabilityReport / RuntimeConfig` | 实际版本、模型/权限/skills/tools 指纹、supported/unsupported/unknown、来源证据级别；状态目录与测试配额 |
 
 `HarnessAdapter` 统一异步端口：`describe() -> CapabilityReport`、`ensure_binding(spec: BindingSpec) -> BindingReceipt`、`submit(claim: DispatchClaim, input_set: InputSet) -> SubmissionReceipt`、`observe(binding: BindingRef, cursor: str | None) -> AsyncIterator[NativeEvent]`、`query(binding: BindingRef) -> NativeState`、`cancel(binding: BindingRef, attempt_id: AttemptId) -> CancelReceipt`、`close(binding: BindingRef) -> NativeState`。缺原生身份的 binding 也可传入查询，结果允许 unknown，不能为了符合端口而重新创建。
@@ -112,7 +115,7 @@ T0-P 的一次性诊断文件先放本文旁的 `kernel-slice-validation/preflig
 1. 每次启动服务均先 `initialize` 并声明 `capabilities.experimentalApi=true`，完成初始化握手，再使用 `thread/start.dynamicTools`；不支持则报告 unsupported，不静默省略工具。字段及门控依据：[thread.rs](/Users/season/workspace/github/codex/codex-rs/app-server-protocol/src/protocol/v2/thread.rs:147)、[message_processor.rs](/Users/season/workspace/github/codex/codex-rs/app-server/src/message_processor.rs:1043)。冻结实际二进制与实验性 schema，不能只使用删去该字段的稳定 schema。
 2. stdio 断开可能触发单客户端服务退出，见 [lib.rs](/Users/season/workspace/github/codex/codex-rs/app-server/src/lib.rs:1241)。控制器重启先确认旧子进程已退出；若仍存活且无法重新接管 stdio，仅可停止可证明属于本运行时的隔离子进程并等候退出。无法证明进程归属/结束则阻塞，不同时启动第二个同状态目录的写者。
 3. 然后以原状态目录启动新服务、重新初始化，用已保存 `threadId` 调用 `thread/resume`，查询原 turn/历史和 usage。恢复历史不是 `turn/start`，不能自动重送旧 payload。已有 [Codex 冷恢复 fixture](g0-g2-2026-11-16/codex-dsh/README.md)仅证明局部历史恢复，不证明工具回调和在途计费全部可恢复。
-4. 核验恢复线程的工具可用性、配置/权限与回调归属，再允许新 turn。T0-P 用确定性 Responses fixture 验证原动态工具在新服务中仍能产生可识别回调；不能仅凭同 thread ID 宣称恢复成功。不支持保留工具时禁用该自动续跑路径，不靠新建 thread 绕过原 Attempt。
+4. 核验恢复线程的工具可用性、配置/权限与回调归属，再允许新 turn。T0-P 已用确定性 Responses fixture 证明终态后同目录重开 AppServer，只传 threadId 的恢复仍保有原动态工具及可识别回调。该观察限定在终态后和所测配置。未决 RPC、在途调用和真实费用按 T8 另验。
 5. 旧 turn 的终态、消息处置和费用分别对账。服务已退出不等于 provider 没执行或已算清费用；`interrupted` 也不证明原输入未提交。无法定位原 turn/接受情况时保持 unknown；累计计数重置时核对 scope/epoch/coverage，原预约保留，不能将差额填零。
 
 Hermes 路径则恢复到隔离 profile 的既有 Gateway；只重启独立控制器，不重启用户现有 Gateway。两条路径分别记录进程恢复、会话恢复、工具恢复和业务恢复结果，不能用一个“resume 成功”覆盖全部。
@@ -123,7 +126,7 @@ Hermes 路径则恢复到隔离 profile 的既有 Gateway；只重启独立控�
 
 | 阶段 | 建议子预算 | 最大样本/用途 |
 |---|---:|---|
-| T0、各任务的离线/协议 fixture | 0 付费模型 tokens | 包括真实 AppServer 接确定性本地 Responses fixture；不把写测试所耗助手 tokens 算作零 |
+| P0、T0、各任务的离线/协议 fixture | 0 付费模型 tokens | 包括真实 AppServer 接确定性本地 Responses fixture；实现助手消耗另计 |
 | T0-P 最短适配探针与校准 | 60,000 | Hermes 30,000、Codex 30,000；各一个最短 send→回执→结束，不同时堆叠 read/多轮协商 |
 | T1 / G-D | 150,000 | 一题三组各一次，共同额度 B＝50,000；组内全部成员、协调、审查、修订和失败累计 |
 | T7 / G-A | 90,000 | 一个真实混合阶段，兼作 T5/T6 集成实测；校准后预检完整最短路径，不另跑两次单适配器实验 |
@@ -142,7 +145,7 @@ Hermes 路径则恢复到隔离 profile 的既有 Gateway；只重启独立控�
 - 每阶段开跑前列出最短成功路径的 turn、预期内部请求、逐 Attempt 预约与预计结算；总池和阶段都能容纳才开始。每次实际准入重新检查“已用＋未决预约＋本次预约”，并保留后续必需步骤的估算空间，避免必需修订无法开始。分支超出估算或预算不足记 `budget_incomplete`，不计为答错，也不默默给少跑的条件更高质量评价。
 - 预约是会计预留，**不是** provider 硬限；模型仍可能多次续跑。只能使用适配器实证支持的限制，记录在途 overshoot。费用不确定时保留预约，不能拿校准估计冒充已知实际用量。
 - G-D 的交互限制：单 Agent 最多 2 个受控 turn；一次审查最多“初稿→审查→修订”3 个；协商最多 4 个。所有工具后模型续跑另记录 provider 请求数，不能只数 turn。
-- G-A 最短路径为 planning→A 发请求并 waiting→B 原文回应→A 处理并交付，预计 4 个受控 turn；确需补证时最多 6 个（含规划和格式修正）、3 个业务 Step、2 次同伴请求、20 分钟。上限不是承诺都能跑满，开跑前须预算预检；无效提案最多修正一次且仍计费。该配置不是 V3.2 的永久系统上限。
+- G-A 最短路径为 planning→A 发请求并 waiting→B 原文回应→A 处理并交付，预计 4 个受控 turn；确需补证时最多 6 个（含规划和格式修正）、3 个业务 Step、2 次同伴请求、20 分钟。开跑前须按实际预约预检。无效提案最多修正一次且仍计费。这些上限适用于本轮 G-A。
 - 发现总量无法对账、未知费用范围无法收敛或身份不唯一，立即停止该路径新调用。断线期间保留预约，迟到用量继续入账；累计达到阶段停止线就停止新增、请求取消并收集尾账。
 - 同一故障不反复付费试错；先定位并用 fixture 复现，通过后才用预留补跑一次。若在途调用突破 360,000，报告实际总量及 overshoot，停止剩余实验，不称“预算内完成”。
 - 本轮研究/实现助手和外部评审的 tokens **另表**记录，不包含在 360,000 模型实验预算里；不可观测时明确 unknown，不承诺整个工程总消耗上限。默认不为每个任务派一轮模型评审。
@@ -170,33 +173,40 @@ Hermes 路径则恢复到隔离 profile 的既有 Gateway；只重启独立控�
 
 ## 4. 分任务实施步骤
 
-下面命令均是**未来实施命令**。`python -m unittest` 在独立 R/ 的已激活隔离环境中执行，测试目录使用标准库 discovery；不要假设宿主机已有 `python` 别名。它不是 Hermes 的测试命令，不在 Hermes 中绕过 `scripts/run_tests.sh`。所有提交仅限该任务文件，本计划不授权推送。
+P0 验证器从本研究仓库根目录运行。实现任务中的 `python -m unittest` 在独立 R/ 的隔离环境中执行，使用标准库 discovery；Hermes 自身测试仍用 `scripts/run_tests.sh`。
+
+### P0：冻结独立内核的协议 v1
+
+**Files:** [`kernel-slice-validation/protocol-v1/`](kernel-slice-validation/protocol-v1/README.md)、[003 Execution](003-execution.md)、[007 Architecture](007-architecture.md)。
+
+**Interfaces:** [JSON Schema](kernel-slice-validation/protocol-v1/message.schema.json)定义持久信封；[顺序用例](kernel-slice-validation/protocol-v1/transition-cases.json)给 T2/T3/T4/T8 提供已排序事件和期望观察。
+
+- [x] 冻结 request/reply/receipt/control，拆开业务 ID、原生关联与两端 Step 修订；规定消息冲突、请求唯一键和回复关联。
+- [x] 冻结暂停与领取、回复与终态、关闭与登记、未知接受、保护依赖和处置反证的事件顺序。
+- [x] 用已有 `jsonschema` 环境执行 `python3 -B docs/research/kernel-slice-validation/protocol-v1/verify_wire.py`。4 个正例通过，25 个反例被拒。状态、账本和外发次数由实现任务验证。
 
 ### T0：冻结适配合同，先排 Hermes 风险
 
-**Files:** 未来在本文所在目录新增 `kernel-slice-validation/adapter-preflight.md` 和 `capability-baseline.json`；只读 Hermes/Codex 源码及已有实验，不创建 R/。
+**Files:** `kernel-slice-validation/adapter-preflight.md` 和 `capability-baseline.json` 已记录静态结果，使用 Hermes/Codex 源码及已有实验。
 
 **Interfaces:** 消费 [007 两条实际适配路径](007-architecture.md)；产出 `CapabilityReport` 对应字段的静态基线，包括 installed/source 版本差异和每项停止原因，作为 T5/T6 的输入。
 
-- [ ] 记录实际 checkout 与安装版、公开入口、工具注册方式和专用测试 profile 的隔离方案；不读取或输出真实凭据值。
-- [ ] 核对 Hermes `ctx.register_tool` 的真实 manifest/handler 形式，逐项记录 `session_id/task_id/conversation_id` 来源，确认普通 handler 不假定 `tool_call_id`；把缺绑定、压缩换 session、共享 conversation 的子调用列为必拒绝或待核验案例。
-- [ ] 核对 Gateway 的 create/submit/receipt/cancel/events/resume 以及公开 usage hooks；说明哪些仅源码可见、哪些安装版已有证据、哪些仍缺实际覆盖。
-- [ ] 核对 Codex `thread/start`、dynamicTools、`item/tool/call`、`turn/start/completed`、read/resume/interrupt 和累计 usage 字段；保留“clientUserMessageId 不提供原生去重”的限制。
-- [ ] 记录 Codex 实验性 schema/初始化开关、独立状态目录、专用 AppServer 的进程所有权与 stdio 生命周期；明确“控制器重启→确认旧服务退出→新服务恢复原线程”的步骤，不假设旧服务存活或工具自动恢复。
-- [ ] 为后续插件选择最小固定工具表：`collab_send`、`evidence_read`，以及角色结果的固定结构化文本格式。Owner 的决定由其结果提案进入运行时校验，不增加通用高权限控制工具。记录无法实际裁剪的工具，不用提示词假装裁剪成功。
-- [ ] 人工核对每项都有来源路径/版本、supported/unsupported/unknown 和验收任务；若身份或费用的公开路径确实缺失，记录 blocker，停止对应适配承诺。完成后仅提交新能力清单。
+- [x] 记录实际 checkout 与安装版、公开入口、工具注册方式与隔离方案。
+- [x] 核对 Hermes 的公开插件、普通 handler 身份字段、Gateway 与 usage 入口，列出压缩、真实身份和费用观测缺口。
+- [x] 核对 Codex 的动态工具、turn、查询、取消与累计 usage 字段，记录 stdio 进程所有权和恢复顺序。 `clientUserMessageId` 只用于关联。
+- [x] 记录候选最小工具和适配阻塞项。权威工具表和权限效果由 T0-P/T7 在实际配置上核验。
 
 **验收：** 静态可行不冒充 tested。不动态测试 OpenClaw/DSH，不动正在使用的 Gateway。Hermes 的历史同进程 resume 不等于冷恢复。
 
 ### T0-P：先跑最短适配探针，不等待完整内核
 
-**Files:** 未来新增本文旁 `kernel-slice-validation/preflight/{protocol.md,calibration.json,probe_codex.py,probe_hermes.py,fixture_responses.py,observations/}`，以及 `hermes_probe_plugin/{plugin.yaml,__init__.py,tools.py,usage.py}`。只做诊断所需最小入口，不创建产品 R/；这些文件本次也不创建。
+**Files:** [`kernel-slice-validation/preflight/`](kernel-slice-validation/preflight/README.md)保留已提交诊断、脚本、合成观察与校准状态。未来真实探针另存新观察。
 
 **Interfaces:** 消费 T0 的能力/版本基线；输出各 harness 的正常工具回调、身份与原始回执样本、usage coverage、实际输入规模/工具续跑费用、Codex 冷恢复的 0 付费 fixture 记录。`calibration.json` 为每种已测配置保存配置 hash、任务路径、受控 turn 数、内部请求数、input/output/cached、总量和局限，供 T1/T5–T8 复用。
 
-- [ ] 先冻结测试 Mission/Step/Attempt、原文及稳定 request_id；用最小文件记录保存调用前意图、输入 hash、native ID、回执和 usage。任何回执未知停止探针并留档，不自动重放，不把一次性探针当产品恢复实现。
-- [ ] Codex 先用真实隔离 AppServer＋本地确定性 Responses fixture 验证初始化能力门控、dynamicTools 回调和累计计数，再关服务、用相同状态目录恢复原 thread，确认工具还可调用、回调归属正确、history 查询不调用 provider。fixture 中调用 provider 是本地合成响应，真实模型 tokens 为 0；这一条在途/工具恢复的协议检查不替代 T8。
-- [ ] Hermes 先以公开插件装载/受信上下文样本验证 schema、注册和权限边界，只有这些检查通过才安排真实短任务。后续获授权执行时使用隔离测试 profile，插件仅向本地探针收件端写入消息，不接真实群聊。
+- [x] 零付费探针固定测试输入身份、原文与请求 ID，保存调用意图、原生关联与原始观察。
+- [x] Codex 在隔离 AppServer 上完成初始化门控、工具回调、合成用量与终态后冷恢复。真实模型 tokens 为 0。核验附加工具声明及 `agents.enabled=false` 的实效；内置工具的权限与在途恢复仍需实测。
+- [x] Hermes 使用公开加载器和普通派发器验证候选工具表、合成身份及拒绝路径。候选工具表只见 `collab_send`；底层派发负对照表明展示和执行授权分别需要验证。正常 Agent/Gateway 回合、真实身份及费用仍待验证。
 - [ ] 依次跑 Hermes、Codex 各一个短真实任务：关键证据内联，只调用一次 `collab_send` 并结束，收件端是探针，不启动第二个模型。各有 30,000 软预算；调用前预约该探针全部子额度，未知尾账保留。不把 evidence_read、重复发送、压缩、协商同时塞进这一个探针；这些先由 fixture 验证，必要真实读取合并 T7。
 - [ ] 原始记录须证明回调作者唯一映射到受控执行、正文/ID 未改写、工具回执和 terminal 可观察、实际总量可核对；否则暂停该适配路径。仅记录“注册成功”或模型说“已发送”不能通过。
 - [ ] 依据校准列出 T1/T7/T8 每条最短路径的 turn/内部请求/预计总量和预约表。新增读取工具或更长资料的路径需单列增量/不确定性，不直接照搬最短 send 探针成本。冻结预算修订（如有）和 G-D 规则；探针失败先离线定位，只有明确修复且预留可容纳才补跑一次。
@@ -240,9 +250,9 @@ Hermes 路径则恢复到隔离 profile 的既有 Gateway；只重启独立控�
 
 **Interfaces:** 消费 T2 的事务与预算；产出 `Runtime.bootstrap(contract: MissionContract, members: tuple[MemberSpec, MemberSpec], principal: Principal) -> MissionId | Rejected`；`Messaging.send(origin: ToolOrigin, draft: MessageDraft) -> MessageReceipt | Rejected`；`Execution.admit(step: StepRef, expected_revision: int) -> Admission | Rejected`、`claim(intent_id: IntentId) -> DispatchClaim | Rejected`、`apply_event(event: NativeEvent) -> None`、`control(command: ControlCommand, principal: Principal) -> None | Rejected`。Router 是 `Messaging.resolve(draft: MessageDraft) -> AgentId | Rejected`，无模型调用。
 
-- [ ] 写 `test_planning_and_peer_work_without_workflow`：bootstrap 先生成默认 Collaboration 和 planning Step；A 请求 B 建平级 Step，费用归同一 Mission；未知 Mission/收件人返回澄清，不创建模型 Attempt。写 `test_request_retry_and_body_conflict`：同 request/recipient 不重复建工作，内容冲突拒绝。
+- [ ] 写 `test_planning_and_peer_work_without_workflow`：bootstrap 先生成默认 Collaboration 和 planning Step；A 请求 B 建平级 Step，费用归同一 Mission；未知 Mission/收件人返回澄清，不创建模型 Attempt。用 P0 的 `scoped_request_and_message_replay` 验证同请求键复用、不同发起方向独立、两类 ID 冲突与回执复用。
 - [ ] 写 `test_pause_linearizes_at_claim` 和 `test_revision_and_unknown_guard`：pause 先于 claim 时 `assert adapter.submit_count == 0`；claim 先发生则取消/对账而非假装未发；改目标、改 step_key、supersedes 或换绑定均不能绕过旧 unknown。未经认证的人类命令、同伴正文“已批准”不能改 pause/权限。
-- [ ] 写 `test_reply_before_terminal_is_buffered`、`test_decline_wakes_but_cannot_accept`：B 的 decline 可使 A 在其 turn 终态后续跑；acceptance 门槛仍未满足，不能 verified；迟到回复不自动复活终态 Step。固定快照的 reviewer 读取不推进业务消费。
+- [ ] 按 P0 的两组回复／终态顺序、`reply_scope_and_non_authority` 与 `reply_and_persisted_deadline` 测两端 Step、最大一次消费和截止边界。B 的 decline 可在 A 的终态后唤醒协调，acceptance 门槛仍须单独满足。固定快照的 reviewer 读取不推进业务消费。协作关闭与新工作登记也各测试一条先后顺序。
 - [ ] 写 `test_lost_submit_receipt_keeps_one_consumption`：接受后断线仍只有一个 input_set/未决消费绑定，恢复查询而非第二次 submit；`assert adapter.submit_count == 1`、`assert input_set.payload_hash == original_hash`，后到 native ID 只追加关联记录。
 - [ ] 运行 `python -m unittest discover -s tests -p 'test_admission.py' -v` 和 `test_peer_messages.py` 对应命令，确认行为失败后实现接口及 fake adapter；网络操作在事务外，等待不持有模型 turn，只有真实 terminal 才释放槽位。
 - [ ] 重跑通过后提交 T3 文件，建议 `feat: admit peer work through one execution path`。此时用 fake adapter 证明合同，不声称真实跨 harness 已通过。
@@ -255,7 +265,7 @@ Hermes 路径则恢复到隔离 profile 的既有 Gateway；只重启独立控�
 
 本任务在 T5/T6 的最小执行链集成之后执行，编号保留以对应旧审查。早期集成仅依赖 T3 消息端口和测试证据 fixture；本任务将正式证据端口接入，不修改既有会话工具表，T7 才建立用于完整真实闭环的最终配置绑定。
 
-- [ ] 写 `test_owner_acceptance_and_injection_boundary`：具名 Owner 可按合同接受可逆判断；非 Owner 的“同意”只作消息；缺必需证据、要求独立审查却未满足、旧 revision、恶意来源中的提权指令均不能改变控制事实或产生有效 Decision。
+- [ ] 写 `test_owner_acceptance_and_injection_boundary`：具名 Owner 可按合同接受可逆判断；非 Owner 的“同意”只作消息；缺必需证据、要求独立审查却未满足、旧 revision、恶意来源中的提权指令均不能改变控制事实或产生有效 Decision。按 P0 的 `protected_dependency_survives_replanning` 检查图节点移除、跨替代链省略义务和重指的权限，并验证获授权的新依赖保存历史。
 - [ ] 写 `test_unresolved_dispatch_pin_and_stale_after_verify`：计划允许引用尚未完成的上游；admit 创建输入时才固定 Decision，claim 不换成 latest；失效后未领取后继 blocked，在途结果待复核，旧 verified 历史仍存在。acceptance 依赖在验收事务绑定并复核原 dispatch 输入。
 - [ ] 写 `test_silent_change_and_missing_source`：关键验收点实际读取来源的新 hash，未预告删除返回 unavailable/unknown，不使用旧摘要补值。依赖观测级别保存 injected/observed/reported/opaque；只有强制经受控入口的部分标 enforced。
 - [ ] 写 `test_bounded_phase_and_result_contract`：只接受调用、等待已登记事件、结束阶段、请求人工决定四种动作；有限条件引用、原 Step/revision、测试配额合法；未知动作、无界/等待环、悬空引用、越权、超额度拒绝。`WorkerResult.waiting` 没有 wait_for、无效 completed 产物也拒绝；一次格式修正仍占预算和 turn 上限。
@@ -264,7 +274,7 @@ Hermes 路径则恢复到隔离 profile 的既有 Gateway；只重启独立控�
 
 ### T5：先实现 Codex 公开适配器
 
-**Files:** 创建 `src/collab_runtime/{adapters/codex.py,local_api.py,__main__.py}`，`tests/{test_codex_adapter.py,test_local_control.py}`；协议/集成 fixture 记录在 `evals/kernel/codex/`。引用 T0-P 已有真实探针，不为本任务新开付费样本。
+**Files:** 创建 `src/collab_runtime/{adapters/codex.py,local_api.py,__main__.py}`，`tests/{test_codex_adapter.py,test_local_control.py}`；协议/集成 fixture 记录在 `evals/kernel/codex/`。复用 T0-P 原生 AppServer 与本地合成响应记录。正常模型与费用证据来自 T0-P 待执行的短任务。
 
 **Interfaces:** 实现 `HarnessAdapter`；`LocalAPI.handle_control(principal: Principal, command: ControlCommand) -> dict | Rejected`；`LocalAPI.handle_tool(origin: ToolOrigin, tool: str, arguments: dict) -> dict | Rejected` 先转接 T3 的 send，证据端口以测试 fixture 注入，T4 再接正式 Context；`Runtime.run(config: RuntimeConfig) -> None` 负责装配/事件泵。最小 CLI 为 `serve --mission <合同文件>`、`status`、`events`、`control <结构化命令文件>`；命令包含 pause/resume/revise/decide、mission/proposal/expected_revision，不分别建设七套交互。启动读取合同经 bootstrap 幂等登记，重复 serve 不重建 Mission 或绕过暂停。
 
@@ -288,7 +298,7 @@ Hermes 路径则恢复到隔离 profile 的既有 Gateway；只重启独立控�
 - [ ] 写 `test_request_receipt_and_gateway_reconcile`：request_id/input_id 原样持久化，同 ID 不同正文冲突；工具正常重传复用业务 ID；prompt 接受后失联通过 receipt/events 查询原 Attempt，未知则阻塞。普通 handler 没有 tool_call_id 时不伪造它；关联证据不足的自动工具回放禁用。
 - [ ] 写 `test_gateway_usage_coverage`：Gateway 汇总与 hook 报告交叠只结算一次；主调用、辅助调用、失败、压缩的覆盖分别标注。只有主调用却声称全部覆盖必须拒绝能力报告；总量也不可核对则停止新工作。
 - [ ] 运行 `python -m unittest discover -s tests -p 'test_hermes_adapter.py' -v`，确认失败后实现公开 attach/discovery、Gateway 协议、插件注册和 profile 绑定。loopback WebSocket 明确禁用系统代理，attach 票据只在进程内使用，不写入实验记录；这一点沿用 [Hermes G1 实测](g0-g2-2026-11-16/hermes/G1-evidence.md)。不导入 Hermes 私有核心、不改全局环境切换其他 profile、不热换会话工具表。
-- [ ] 在隔离 profile 装载正式薄插件，进行无模型的注册/契约/本地回执 fixture 检查；对照 T0-P 真实调用样本，检查工具 schema/身份路径是否变化。真实证据读取、消息与实际加载后的执行合并 T7，不再支付一次独立短任务的成本。
+- [ ] 在隔离 profile 装载正式薄插件，进行无模型的注册/契约/本地回执 fixture 检查；先对照 T0-P 的公开加载器和合成身份记录，再对照待执行的 T0-P 真实短任务核对工具 schema 和身份路径。真实证据读取、消息和完整执行合并 T7。
 - [ ] 将压缩轮换、Gateway 冷重启、辅助 usage 无法证明的部分保留 unknown：切片允许遇到该状态阻塞/请人，不宣称自动恢复通过；总量/作者连正常任务都不可核对则 G-A 阻塞。保存证据后提交，建议 `feat: bridge Hermes through public gateway and plugin APIs`，标签为“入口已实测、内核集成待 T7”。
 
 ### T7：一个真实跨 harness 场景（G-A）
@@ -311,7 +321,8 @@ Hermes 路径则恢复到隔离 profile 的既有 Gateway；只重启独立控�
 **Interfaces:** 消费 Context.checkpoint、Store、HarnessAdapter.query/observe/cancel；产出 `Recovery.reconcile(mission_id: MissionId) -> RecoveryReport`，报告 recovered/blocked/requires_revalidation 及逐 Attempt 依据。实验分类 reconciled 对应充分对账的 recovered（仍可另有证据 requires_revalidation），safely_blocked 对应保留未知的 blocked；unsafe 是不变量违背，不能映射为成功。恢复只推进已有合法事实，不以重新调用模型生成旧结果。
 
 - [ ] 写 `test_crash_matrix_no_duplicate_effect`，故障点覆盖事务前、intent 后/claim 前、claim 后/网络前、对端接受后回执前、结果保存后确认前；关闭并重开真实临时 SQLite 与控制进程。只有证明未提交的意图可重发；接受未知时始终只 query，不新增业务 submit。
-- [ ] 写 `test_pause_goal_and_budget_survive_restart`：人工暂停、revision、已用和未知预约保留；新“retry”或修改 Workflow 不绕过旧 Attempt；过时结果保存但不能推进新目标；显式恢复后仍须旧执行终态/隔离证据才准入。
+- [ ] 写 `test_pause_goal_and_budget_survive_restart`：人工暂停、revision、已用和未知预约保留；新“retry”或修改 Workflow 不绕过旧 Attempt；过时结果保存但不能推进新目标；显式恢复后仍须旧执行终态/隔离证据才准入。按 P0 的 `accepted_without_receipt_is_query_only` 在提交计数保持为 1 时只查原 Attempt。
+- [ ] 按 P0 的 `disposition_late_result_is_historical`、`contradicted_isolation_revokes_disposition` 检查普通迟到结果与隔离反证。记录处置授权、旧绑定退役与费用准备。普通结果只补历史；隔离反证原子地撤回接续授权、阻塞替代链并取消已领取重试。事务崩溃后按 journal 恢复上述决定，旧费用仍能对账。
 - [ ] 写 `test_checkpoint_rebuild_and_stale_source`：删去可重建摘要仍能恢复原目标/禁止项/反证/未决项/消费引用；来源静默改变或断链，在恢复/关键验收点真实重读并阻止旧依据使用。恢复已完成工作不触发模型重做；处于 waiting 的 Mission 无事件则模型调用数为 0。
 - [ ] 写 `test_waiting_checkpoint_never_polls_model`：检查点保留证据增量、反证、未决项和下一验证；纯状态查询/计时器观察不调用模型。自动两检查点诊断策略延期，用户仍可按原合同暂停/改目标；不另增进度审查 Agent。
 - [ ] 运行 `python -m unittest discover -s tests -p 'test_recovery.py' -v` 确认失败，最小实现 reconcile 和检查点恢复，再运行全套 `python -m unittest discover -s tests -v`。补真实 AppServer＋本地 Responses fixture 的已接受输入/丢回执/stdio 冷恢复路径；纯 fake 状态机测试不能代替它。
@@ -325,11 +336,13 @@ Hermes 路径则恢复到隔离 profile 的既有 Gateway；只重启独立控�
 
 | 场景 | 最低证据 | 关卡与预算归属 |
 |---|---|---|
+| 冻结持久线格式 | 用 Draft 2020-12 验证四类正例、错误形状与错误 JSON | P0，0 模型 tokens |
 | 有区分度的单执行/一次审查/对等协商 | 一题最多三样本、共同 B、预算内合格产物、全量 usage/错误；无结论不阻断协议 | T1 / G-D，150k（每组 50k） |
 | 真实直接 mention 与受信作者 | 前置最短适配探针＋一次内核混合链；原文、目标、回执、唯一工作可追溯 | T0-P/T7，60k＋90k |
 | 工作流与自由请求并存 | 首次规划先有 Step；B 的拒绝可唤醒 A；结果依赖不等于回复门槛 | T3/T4 fixture，T7 实例 |
 | 人工控制与注入边界 | 认证操作员可 pause/revise/decide；同伴、网页和工具参数不能冒充控制命令 | T3/T5/T7 |
 | 暂停竞争、丢回执、重复消息、晚回复 | 数据库/传输故障注入，证明没有第二个消费或越界准入 | T2/T3/T8，0 模型 tokens |
+| 受保护依赖及隔离反证 | 原义务与历史可追溯；反证撤回处置授权，阻塞替代链、取消已领取重试且保留旧费用 | T4/T8 离线行为测试 |
 | 目标/证据/预算的跨进程连续性 | 空闲查询＋每条路径一个真实已接受/未对账窗口，核对无重发/尾账；成功恢复与保守阻塞分列 | T8 / G-B，40k |
 | 稳定角色与最小上下文 | 实际配置 hash、同工作复用会话、关键事实内联/长资料按需 | T0、T4–T8 |
 
@@ -339,7 +352,7 @@ Hermes 路径则恢复到隔离 profile 的既有 Gateway；只重启独立控�
 
 ## 6. 需求与证据覆盖、自审结论
 
-| V3.2 要求或历史结论 | 本计划的处理 |
+| V3.3 要求或历史结论 | 本计划的处理 |
 |---|---|
 | 独立模块，不能绑死 Hermes | 独立 R/，公开协议＋外部插件；T0/T0-P 提前排风险，T5/T6 集成 |
 | 不只有 delegation | 平级 Step、共同预算、拒绝/反提案、wait_for 与 required_for 分开；T3/T7 |
@@ -352,7 +365,9 @@ Hermes 路径则恢复到隔离 profile 的既有 Gateway；只重启独立控�
 | 短资料内联较省、32–96 KiB 特定排序交叉 | T4 混合策略，实际配置冻结；不追加完整四条件矩阵，不设普遍大小阈值 |
 | 静默过期/未预告断链已有合成通过 | T4/T8 将机制变为可检验读取行为；保留真实压缩、深层依赖、月级效果未验证 |
 | 回执不等于理解、旧 unknown 不能绕过 | T3/T5/T6/T8 保留可观察层级、稳定工作身份和保守阻塞 |
+| 区分两端 Step、业务 ID 和原生关联 | P0 的线格式、幂等作用域与严格样例；T3/T5/T6 执行 |
+| 保护验收义务与未知执行处置 | T4 检查 Step 修订和替代链的依赖差异；T8 区分一般迟到和隔离反证，重新阻塞受影响工作 |
 
-自审采用 superpowers:writing-plans 的规范覆盖、步骤可执行性、类型/接口一致性、Review Focus 和篇幅检查。本轮逐项处理审查意见，保留 V3.2 的授权、直接通信、证据、暂停、计费与未知边界。没有增加付费样本矩阵或评审 Agent，也没有将历史 fixture、静态源码或合成召回改称真实产品验收。
+T0-P 当前证据只支持所测入口和配置。真实费用、完整权限和在途恢复仍需完成各自验收。P0 固定线格式与可重用状态场景，运行时实现与适配能力使用各自的验证记录。
 
-实施交接内容是独立目录/技术默认、T0/T0-P 的接入与成本证据、冻结预算，以及独立报告的 T1 结果。协议内核按用户既有方向推进，不把 G-D 不确定当作重新批准的理由。本次仅修订计划；后续执行须以用户新的实施指令为起点，不由此文档自动启动代码或实验。
+[2026-11-18 实施与验收记录](2026-11-18-implementation-status.md)汇总独立内核、隔离真实进程和两设备探针的结果。后续验收记录同时引用独立目录、T0/T0-P 的实际配置和成本、冻结预算及单列的 G-D 结果。完成条件以第 5 节和 [G-A～G-E](006-deployment.md#gates)为准。

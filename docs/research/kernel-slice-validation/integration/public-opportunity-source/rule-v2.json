@@ -1,0 +1,12 @@
+{
+  "version": "joplin-prototype-intake-v2",
+  "repository": "laurent22/joplin",
+  "label": "enhancement",
+  "query": {"state": "open", "labels": "enhancement", "sort": "created", "direction": "asc", "per_page": 100, "page": 1},
+  "eligibility": {"author_type": "User", "is_pull_request": false, "state": "open"},
+  "minimum_plus_one": 3,
+  "accepted_author_associations": ["OWNER", "MEMBER", "COLLABORATOR"],
+  "task_rule": "First nonempty unchecked Markdown list line (- [ ], * [ ], or + [ ], allowing nesting); omit quoted text, backtick/tilde fenced code, HTML comments, and boilerplate template/acknowledgment checks (text starting I have, I confirm, I agree, I understand, I searched, or containing a Markdown/HTML placeholder). Retain exact original line.",
+  "selection": "Apply baseline eligibility. Sort the returned page by created_at ascending then numeric issue ID ascending. The first eligible issue meeting all three conditions (reaction threshold, accepted author association, eligible unfinished task) supplies the positive case. The first eligible issue missing at least one supplies the insufficient case. Leave missing branches absent.",
+  "scope": "Local bounded engineering spike for the first unfinished task explicitly listed by a repository-affiliated author. The checklist records what was unchecked at capture. It grants no authority to change Joplin and does not establish a missing product, completed implementation checks, usability or commercial demand."
+}

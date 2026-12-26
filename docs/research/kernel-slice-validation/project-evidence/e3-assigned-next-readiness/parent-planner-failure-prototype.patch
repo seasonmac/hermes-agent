@@ -1,0 +1,178 @@
+--- a/private_mission.py
++++ b/private_mission.py
+@@ -18,7 +18,7 @@
+ from collab_runtime.native_review import NativeReviewGate
+ from collab_runtime.release_gate import ReleaseGate
+ from collab_runtime.repair import RepairGate
+-from collab_runtime.store import canonical, digest
++from collab_runtime.store import canonical, digest, record
+ import private_proposal_recovery as proposal_recovery
+ import private_browser_replay as browser_replay
+ import private_empty_review_retry as empty_review
+@@ -27,6 +27,7 @@
+     Route,
+     identity,
+     snapshot_sources,
++    submission_receipt_digest,
+ )
+ from private_attempt_budget import child_result as exhausted_child, parent_exit as exhausted_parent
+ from private_mission_lineage import MissionLineage
+@@ -86,6 +87,38 @@
+     )
+ 
+ 
++ORIGINAL_PLANNER_FAILURE_RECEIPT = "private_original_planner_failure_receipt"
++
++
++def _repair_plan_shape(config, receipt):
++    return (config.get("group_goal_research_v1") is True and receipt.get("captures")
++            and receipt.get("detail") == "native response contract: final object lacks required fields in the frozen response contract")
++
++
++def _pin_original_planner_failure(run, packet, receipt, route, mode, native_id):
++    config = run.config
++    mission, lead = config["mission"], config.get("lead", "mac")
++    aid = "turn:" + digest([mission, "plan"])
++    original = (mission, aid, "member:" + digest([mission, "plan", lead]))
++    original_route = (run.routes if config.get("planner_research") is True else run.closed_routes)[lead]
++    if (tuple(packet[key] for key in ("mission", "attempt", "binding")) != original
++            or run.recovery_routes or route is not original_route
++            or config.get("group_opportunity_history_v1", {}).get("origin_mission", mission) != mission):
++        return
++    details = dict(mode=mode, worker_sha256=route.config["sha256"], receipt_sha256=submission_receipt_digest(receipt))
++    with run.kernel.store.transaction() as db:
++        prior = db.execute("SELECT details FROM journal WHERE mission=? AND event=? AND subject=?",
++                           (mission, ORIGINAL_PLANNER_FAILURE_RECEIPT, aid)).fetchall()
++        if prior:
++            if len(prior) != 1 or json.loads(prior[0][0]) != details:
++                raise ValueError("original planner failure receipt changed")
++            return
++        if (native_id and receipt.get("status") == "failed" and receipt.get("mode") == mode
++                and receipt.get("native_entry") == "AIAgent.run_conversation" and receipt.get("native_id_kind") == "turn"
++                and receipt.get("fingerprint") == digest([packet, mode]) and not _repair_plan_shape(run.config, receipt)):
++            record(db, mission, ORIGINAL_PLANNER_FAILURE_RECEIPT, aid, **details)
++
++
+ def smoke_evidence(browser_python, html, result, *, script, receipt_sha=None):
+     directory = html.parent / "browser"
+     cache = html.parent / "smoke.json"
+@@ -469,6 +502,7 @@
+             if step == "independent-review-quote" and error.native_id:
+                 from private_review_quote_repair import pin_receipt
+                 pin_receipt(self.kernel, mission, receipt)
++            _pin_original_planner_failure(self, packet, receipt, route, mode, native_id)
+             store(self.state / "receipts" / (digest(aid) + ".json"), receipt)
+             if native_id:
+                 self.kernel.accept(aid, native_id)
+@@ -899,8 +933,7 @@
+             try:
+                 attempt, _, plan = self.turn(mission, "plan", lead, payload)
+             except NativeTurnFailed as exc:
+-                if (self.config.get("group_goal_research_v1") is not True or not exc.receipt.get("captures")
+-                        or exc.receipt.get("detail") != "native response contract: final object lacks required fields in the frozen response contract"):
++                if not _repair_plan_shape(self.config, exc.receipt):
+                     raise
+                 from private_fresh_plan_repair import repair
+                 return repair(self)
+--- a/private_feishu_service.py
++++ b/private_feishu_service.py
+@@ -151,7 +151,77 @@
+ }
+ 
+ 
++ORIGINAL_PLANNER_FAILED = "original_native_planner_failed"
++
++
++def _original_planner_failure(state, config):
++    from private_group_reference import source_db
++    from private_mission import ORIGINAL_PLANNER_FAILURE_RECEIPT
++    from private_mission_transport import NativeTurnFailed, identity, submission_receipt_digest, validate_receipt
++
++    if not (state / "mission.sqlite").is_file():
++        return None
++    mission, lead = config["mission"], config["lead"]
++    aid = "turn:" + digest([mission, "plan"])
++    with closing(source_db(state)) as db:
++        db.execute("BEGIN")
++        if db.execute("SELECT 1 FROM main.sqlite_schema WHERE type='table' AND name='journal'").fetchone() is None:
++            # A crash before Store initialization commits can leave an empty version-zero file.
++            if (db.execute("PRAGMA main.user_version").fetchone()[0] == 0
++                    and db.execute("SELECT 1 FROM main.sqlite_schema LIMIT 1").fetchone() is None):
++                return None
++            raise ValueError("parent mission ledger is missing its journal")
++        pins = db.execute("SELECT details FROM journal WHERE mission=? AND event=? AND subject=?",
++                          (mission, ORIGINAL_PLANNER_FAILURE_RECEIPT, aid)).fetchall()
++        if not pins:
++            return None
++        row = one(db, """SELECT a.*,b.node,b.agent,b.harness,b.authority,b.native_target,s.owner,
++                         s.state AS step_state,s.result,s.result_attempt FROM attempts a
++                         JOIN bindings b ON a.mission=b.mission AND a.binding=b.id
++                         JOIN steps s ON a.mission=s.mission AND a.step=s.id WHERE a.mission=? AND a.id=?""", (mission, aid))
++        if row["state"] in ("claimed", "running", "unknown"):
++            return None
++        if (len(pins) != 1 or db.execute("SELECT 1 FROM attempts WHERE id!=?", (aid,)).fetchone()
++                or db.execute("SELECT 1 FROM private_parent_plans WHERE parent=?", (mission,)).fetchone()):
++            raise ValueError("planner failure does not belong to the sole original parent attempt")
++
++    payload = json.loads(row["payload"])
++    packet = dict(mission=mission, attempt=aid, binding=row["binding"], payload=payload)
++    researching = config.get("planner_research") is True
++    mode = "public_research" if researching else "closed"
++    route = config["nodes"][lead]
++    if not researching:
++        route = {**route, **config.get("closed_nodes", {}).get(lead, {})}
++    receipt = private_json(state / "receipts" / (digest(aid) + ".json"))
++    expected = dict(mode=mode, worker_sha256=route["sha256"], receipt_sha256=submission_receipt_digest(receipt))
++    native = NativeTurnFailed(receipt).native_id
++    validate_receipt(route, packet, receipt)
++    expected_row = dict(step="plan", owner=lead, agent=lead, node=lead, harness="hermes",
++                        binding="member:" + digest([mission, "plan", lead]), authority=route["hostname"],
++                        native_target=identity(packet)["session_id"], native_id=native, payload_hash=digest(payload),
++                        retry_of=None, disposed=0, cancel_requested=0, state="failed", step_state="failed",
++                        terminal_fingerprint=digest(["failed", None, None]), result=None, result_attempt=None)
++    expected_receipt = dict(status="failed", mode=mode, fingerprint=digest([packet, mode]),
++                            native_entry="AIAgent.run_conversation", native_id_kind="turn")
++    if (not native or json.loads(pins[0][0]) != expected or private_json(state / "contract.json") != config
++            or (state / "recovery-contract.json").exists()
++            or {key: row[key] for key in expected_row} != expected_row
++            or {key: receipt.get(key) for key in expected_receipt} != expected_receipt
++            or (payload.get("goal"), payload.get("messages")) != (config["goal"], [])):
++        raise ValueError("original planner failure differs from its frozen native receipt")
++    fact = dict(reason=ORIGINAL_PLANNER_FAILED, attempt=aid, native_id=native,
++                native_session_id=row["native_target"], **expected)
++    return dict(body=f"Mission {mission}：原生规划执行已确认失败。未启动本轮研发。",
++                native_session_id=row["native_target"], native_turn_id=native,
++                planner_failure=fact, evidence_sha256=digest(fact))
++
++
+ def planning_failure_result(state, config, reason):
++    if reason == ORIGINAL_PLANNER_FAILED:
++        result = _original_planner_failure(state, config)
++        if result is None:
++            raise ValueError("original planner failure is unresolved")
++        return result
+     from private_group_reference import source_db
+     from private_plan_owner_repair import audited_failure
+ 
+@@ -189,10 +259,21 @@
+     from private_group_selector import attach
+     from private_mission import run_contract
+     from private_mission_portfolio import audit
++    from private_mission_transport import NativeTurnFailed, submission_receipt_digest
+     from private_stop_challenge import adjudicate
+ 
++    previous_failure = _original_planner_failure(state, config)
++    if previous_failure is not None:
++        return previous_failure
+     try:
+         observation = run_contract(state, config)
++    except NativeTurnFailed as error:
++        result = _original_planner_failure(state, config)
++        if (result is None or result["native_turn_id"] != error.native_id
++                or result["planner_failure"]["attempt"] != error.receipt.get("attempt")
++                or result["planner_failure"]["receipt_sha256"] != submission_receipt_digest(error.receipt)):
++            raise
++        return result
+     except Rejected as error:
+         if config.get("group_plan_owner_repair_v1") is not True or error.code not in _PLANNING_FAILURES:
+             raise

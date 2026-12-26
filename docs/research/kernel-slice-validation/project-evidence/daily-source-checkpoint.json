@@ -1,0 +1,29 @@
+{
+  "observed_utc": "2026-11-23T01:58:54Z",
+  "sources": {
+    "github": {
+      "sha256": "208add729d3a12c44fcdad05bfc5a9a3bd0452a8c04a69634376af481bb7427a",
+      "status": "captured"
+    },
+    "softwarerecs": {
+      "sha256": "f8369b1a8c7a3acc33f5812b65f61f8c8f3c45b0943ec4c9e8f61a90b343546a",
+      "status": "partial"
+    }
+  },
+  "source_channels_sha256": "ccaa9a40377ea9a57777362348ab61a2d04db495478795ba0e429fa7db832e5c",
+  "models_called": 0,
+  "external_sends": 0,
+  "new_record_identities": 12,
+  "native_observations": 12,
+  "same_day_replay_identical": true,
+  "added_gets_on_same_day_replay": 0,
+  "same_sql_dump": true,
+  "report_sha256": "a28bf80b1cb2a052ec3b5a98a5feba48108a3a4f231c10576389549ae16c6ae8",
+  "artifacts_sha256": {
+    "daily.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "2026-11-23/requests.json": "c393b100264cff45e05ef3d6ade98a4dc431852177909e9c8440be9a59bc17a6",
+    "2026-11-23/window.json": "a4533c88ab5f9b3ec74fca777b1c0b3838d7d47bfb06cdb91546fb17eb314f7b",
+    "2026-11-23/captures/f8369b1a8c7a3acc33f5812b65f61f8c8f3c45b0943ec4c9e8f61a90b343546a": "f8369b1a8c7a3acc33f5812b65f61f8c8f3c45b0943ec4c9e8f61a90b343546a",
+    "2026-11-23/captures/208add729d3a12c44fcdad05bfc5a9a3bd0452a8c04a69634376af481bb7427a": "208add729d3a12c44fcdad05bfc5a9a3bd0452a8c04a69634376af481bb7427a"
+  }
+}

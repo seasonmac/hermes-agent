@@ -1,0 +1,30 @@
+{
+  "source_archive_sha256": "ceded73f3b04b8af45f4743b7e5ef1aa4e08372ba7a02847c62ba3cd646dcdf9",
+  "deployed_pairwise_equal_files": 92,
+  "same_physical_mac": true,
+  "imports": {
+    "all_local_import_origins_verified": true,
+    "ed25519_sign_verify": true,
+    "files": 92,
+    "machine": "arm64",
+    "os": "Darwin",
+    "python": "3.14.9",
+    "python_modules_imported": 87,
+    "sqlite": "3.53.1",
+    "tree_sha256": "c59144433ac2a5ac0a6a025b53ef6bdb88f9d41dd938a6717d244962431545bc",
+    "venv_distributions": {
+      "cffi": "2.1.1",
+      "cryptography": "50.0.2",
+      "pip": "26.2.2",
+      "pycparser": "3.11"
+    }
+  },
+  "replay": {
+    "reference_match": true,
+    "result_sha256": "c74ee4c98cfe77389ecb4a9cda8d76d265c07798c033afb3f70396694aa0cc34",
+    "fixture_sha256": "c07db4ba75c42294df2ee6fb35a26f7367bfb9af02a5689ce21d82837a1da9e5",
+    "stable_input_files": 758,
+    "missions": 19,
+    "forbidden_events": []
+  }
+}

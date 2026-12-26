@@ -1,0 +1,162 @@
+{
+  "schema": "hermes-e3-ubuntu-observer-cold-rebuild-v1",
+  "checked_at_utc": "2026-11-24T12:40:08.305797+00:00",
+  "status": "local_transfer_candidate_pending_authorization",
+  "manifest_sha256": "92a4c767623b9ec9c583379e651898673616cbc7f830fb3e5db1763a9f9543de",
+  "source_lock_sha256": "ef0e44446acc76fc26eb8b29d1229a7df881d9e93849c2fba420c936c91fee90",
+  "source_archive": "source-6e31745c5df8725e57b85d779e907a9aa273b829748e2c3881a5bcb8c19f2378.zip",
+  "source_archive_bytes": 227268,
+  "source_archive_sha256": "6e31745c5df8725e57b85d779e907a9aa273b829748e2c3881a5bcb8c19f2378",
+  "source_archive_members": 15,
+  "archived_builder": {
+    "path": "field_sender_startup_package.py",
+    "sha256": "b3e985004d746ae48760a2a0a12d1aaa4b0252b906244cec423175f3a9df5e04"
+  },
+  "bundle_file_count": 16,
+  "bundle_files": {
+    "activate_controller.py": {
+      "bytes": 18737,
+      "sha256": "3255e56ce4fc86b0d93d5b081db64623b68e8d74f537d515417483e8e6e2942f"
+    },
+    "field_admission.py": {
+      "bytes": 17371,
+      "sha256": "6ca725568723455a69e05a708e3ccb65ca5be78444314f981f75c2459f563637"
+    },
+    "field_legacy_cutover_guard.py": {
+      "bytes": 10229,
+      "sha256": "957de75abc82c56c55ddbb47b677802b7528e80d96010ebe9910de2ac7045cb0"
+    },
+    "field_legacy_reconciliation.py": {
+      "bytes": 14095,
+      "sha256": "df8a757b45bfebb7f3c8a91143a3ad71a8d087b605d6bcee921f7f9692f9ad8f"
+    },
+    "field_loaded_sender.py": {
+      "bytes": 6524,
+      "sha256": "445e88a665280fcf07effbc1e6353fba961f5a66050a791baf3051c14137d117"
+    },
+    "field_native_start.py": {
+      "bytes": 14779,
+      "sha256": "c37210c8cebef16b81850c937fd82f60a2eb68623ad284bfbde2b222ff0d04ac"
+    },
+    "field_resident_stage.py": {
+      "bytes": 17300,
+      "sha256": "a6313cc6d4e52e97520178eb70e81374910917af4c217b0066507831b97b4155"
+    },
+    "field_score.py": {
+      "bytes": 17279,
+      "sha256": "b36e7c92c325ce40b2a9d5c36e66bc23d1582989aa0586f01cd5d55261390693"
+    },
+    "field_sender_startup_observer.py": {
+      "bytes": 10256,
+      "sha256": "6d19d0738c1d8862e432e85ddf98033434e71326a4a3c17ba6318de4cb3d50db"
+    },
+    "field_ubuntu_activation.py": {
+      "bytes": 44220,
+      "sha256": "633cc881308c97c05296b971d1fba9e050d1087b83608949c198618ccd210f1c"
+    },
+    "field_ubuntu_rollout.py": {
+      "bytes": 3789,
+      "sha256": "23cfee718c5fdae56c176ccb307fb337d8ddbbb4a38584d0660fab2279e1bc67"
+    },
+    "field_ubuntu_stage.py": {
+      "bytes": 11184,
+      "sha256": "d8c9c18338b4c22d7f7e3a0ed66172987ab5cc43e8b600f5361ad01606c9bbac"
+    },
+    "field_ubuntu_systemd.py": {
+      "bytes": 7978,
+      "sha256": "638eb6357a4ac56531c5f20a31c25a6573c5bc1bfd62322ddfd6cc799c31da22"
+    },
+    "hermes": {
+      "bytes": 8601,
+      "sha256": "d1b7143c49bb6bc960886ab35196d30ffe8c9a2416fa84c5657bc1aaed5d18a0"
+    },
+    "manifest.json": {
+      "bytes": 2103,
+      "sha256": "92a4c767623b9ec9c583379e651898673616cbc7f830fb3e5db1763a9f9543de"
+    },
+    "prepare_activation.py": {
+      "bytes": 16778,
+      "sha256": "81052fe0ae0f30658aa4c3d20d956ccc250b3fdbccb7574079cd41ffd1691878"
+    }
+  },
+  "cold_rebuild": {
+    "independently_extracted_builds": 2,
+    "byte_identical": true,
+    "compiled_sources_and_launcher": 15,
+    "host": "Darwin",
+    "architecture": "arm64",
+    "python": "3.14.9",
+    "run_from": "Directory containing this receipt, using a POSIX shell with Python and shasum.",
+    "commands": [
+      "set -eu",
+      "py=${PYTHON:-python3}",
+      "release=$(pwd -P)",
+      "base=$(mktemp -d)",
+      "base=$(cd \"$base\" && pwd -P)",
+      "printf \"%s  %s\\n\" 6e31745c5df8725e57b85d779e907a9aa273b829748e2c3881a5bcb8c19f2378 source-6e31745c5df8725e57b85d779e907a9aa273b829748e2c3881a5bcb8c19f2378.zip ef0e44446acc76fc26eb8b29d1229a7df881d9e93849c2fba420c936c91fee90 source-lock.json | shasum -a 256 -c -",
+      "for run in one two; do",
+      "  dir=\"$base/$run\"",
+      "  \"$py\" -I -B -m zipfile -e \"$release/source-6e31745c5df8725e57b85d779e907a9aa273b829748e2c3881a5bcb8c19f2378.zip\" \"$dir/sources\"",
+      "  \"$py\" -I -B \"$dir/sources/field_sender_startup_package.py\" build \"$dir/package\" --sources \"$dir/sources\" --source-lock \"$release/source-lock.json\" --source-lock-sha256 ef0e44446acc76fc26eb8b29d1229a7df881d9e93849c2fba420c936c91fee90 --runtime-repo /home/season/github/hermes-agent-eb57ec50318e --python /home/season/.hermes/tools/python-3.14.9+20261021-linux-x64/bin/python3 --approval-reference /home/season/.local/share/hermes-e3-startup-observer/authority/unit-observer-ref.json --runtime-uid 1000",
+      "  \"$py\" -I -B \"$dir/sources/field_sender_startup_package.py\" verify \"$dir/package\" --manifest-sha256 92a4c767623b9ec9c583379e651898673616cbc7f830fb3e5db1763a9f9543de",
+      "done",
+      "diff -rq \"$base/one/package\" \"$base/two/package\""
+    ]
+  },
+  "isolated_smoke": {
+    "runner": "scripts/run_tests.sh",
+    "suite": "docs/research/kernel-slice-validation/project-evidence/e3-assigned-next-readiness/test_field_sender_startup_package.py",
+    "suite_sha256": "988d2496502b5bb1a040ba8e40d7f98464cca11db9ab3a90cda5b6eb4a964b77",
+    "files": 1,
+    "passed": 8,
+    "failed": 0,
+    "skipped": 0,
+    "log_sha256": "2f513d3c6fc3df27a018ae26e61551286bed106ff751e4c1a23768349185ad15",
+    "scope": "Existing isolated launcher, fixed inventory, uid/argv, approval refusal, and fixture CLI boundary; suite's builder and packaged source bytes matched the archive."
+  },
+  "historical_baseline": {
+    "receipt": "../../../project-evidence/e3-assigned-next-readiness/ubuntu-observer-single-attempt-preview-20261124.json",
+    "receipt_sha256": "9278c86237d479caa2a35c9e687be5e20dc7c7dfbd30c0baa92de051ad872a07",
+    "manifest_sha256": "c90c8f3566a3e87a253e96965b9e1de5e80fff16fc2326bb2f39a99bf3a34c03",
+    "source_lock_sha256": "34ede1e181b5b2a65b813b51cad0271c111d150217d0926f18cd08cfed5c9bb8",
+    "launcher_sha256": "53c5ef6c8783794754a237a22e9fe66fd4d4abfea53184490544b6b0bb505a6e",
+    "original_unit_sha256": "259ebf964c6a882d83baa825b3a232a12b2c5ca4bba76648612c91c2cde2783d",
+    "projected_one_shot_unit_sha256": "7de4e898f72132bf6747eefc1ee8727b61c2c332e3868d877e5875ff1dcdf22a",
+    "condition": "Historical receipt preserved; the exact historical activation source remains unavailable for cold rebuild.",
+    "only_package_source_changed": {
+      "path": "field_ubuntu_activation.py",
+      "historical_sha256": "1a7f2c07d4c66c4db2a894945374e4bc8dc1ad365bb5a7b896f1956089352f9b",
+      "candidate_sha256": "633cc881308c97c05296b971d1fba9e050d1087b83608949c198618ccd210f1c"
+    }
+  },
+  "target_recipe": {
+    "runtime_commit": "eb57ec50318eab4f3903fc362254d3b8f794a054",
+    "runtime_checkout": "/home/season/github/hermes-agent-eb57ec50318e",
+    "historical_runtime_receipt": "../../../project-evidence/e3-assigned-next-readiness/site-ubuntu-native-maintenance-20261124.json",
+    "historical_runtime_receipt_sha256": "43fbc46960efea75a55d21b7de2f96e25a88c5ebf0b6aec4c3ae68023ec8d4e2",
+    "runtime_uid": 1000,
+    "approval_reference": "/home/season/.local/share/hermes-e3-startup-observer/authority/unit-observer-ref.json",
+    "package_destination": "/home/season/.local/share/hermes-e3-startup-observer/20261124",
+    "launch_argv": [
+      "/home/season/.hermes/tools/python-3.14.9+20261021-linux-x64/bin/python3",
+      "-I",
+      "-B",
+      "/home/season/.local/share/hermes-e3-startup-observer/20261124/hermes",
+      "gateway",
+      "run"
+    ],
+    "projected_drop_in_path": "/home/season/.config/systemd/user/hermes-gateway.service.d/90-hermes-e3-sender-observer.conf",
+    "projected_drop_in_sha256": "ba516a1e8d406d76192e5633dc070fc261fe1f2357e758edf6ebb9d64cf6b2f5",
+    "projected_drop_in_byte_identical_to_prior_recipe": true,
+    "projected_drop_in_restart": "no"
+  },
+  "effects": {
+    "remote_transfers": 0,
+    "live_reads": 0,
+    "live_service_operations": 0,
+    "field_starts": 0,
+    "feishu_sends": 0,
+    "e3_delivery_credits": 0
+  },
+  "scope": "Local source custody, package construction, and smoke. The next field milestone requires permission for this exact new manifest, a fresh destination check, and independent native maintenance and authenticated readback evidence."
+}

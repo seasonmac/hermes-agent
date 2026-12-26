@@ -1,0 +1,29 @@
+{
+  "canonical_test_summary": {
+    "failed": 0,
+    "files": 60,
+    "passed": 780,
+    "runner_log_sha256": "762b8320cb407744f035d7995bf66db7ebaed391fa972e3263b37d7cc8f463b1",
+    "skipped": 3
+  },
+  "counts": {
+    "field_delivery_qualified": 0,
+    "field_windows_total": 12,
+    "formal_cards_accepted": 8,
+    "formal_cards_total": 20
+  },
+  "proofs_sha256": {
+    "site-mac-original-core-crossing-20261124.json": "5b9461ffc83b822382b998e3c25bec437af20550f4c6b942c58fb5109ce1f0ba",
+    "ubuntu-observer-unit-preview-20261124.json": "d69f277cc805dd726f584fbe60da305fae482ea72bbb9e17e8efebf1d0f6fc8a"
+  },
+  "schema": "hermes-e3-observer-preview-and-legacy-local-v1",
+  "scope": "isolated regression, native read-only old Ubuntu unit and exact historical Mac retained rows; package and new unit remain a local preview",
+  "tested_sources_sha256": {
+    "field_legacy_core_crossing.py": "ab5772476505c53e6e480054d794421954ecd72b162c2ae03f6eb2c5e3ea29ec",
+    "field_sender_startup_package.py": "869e733d2175655916eb07b45395f50409fabef0d01e49e447633e80dd263a65",
+    "field_ubuntu_unit_transition.py": "d9cb10deb8259653eb7a07b0254b0965653d7185d276c766d1b723868b6ed339",
+    "test_field_legacy_core_crossing.py": "1364dde308485f88e907cabdc4e79d6992bcfaa1fb5215ca99c6a72dc414c331",
+    "test_field_sender_startup_package.py": "40c6cd1bcdb6796f8626d0ba0cfabd253f73b2897ca36d36cd87526d93fb2080",
+    "test_field_ubuntu_unit_transition.py": "f5ec774b956e72121714716998adfca614660f05c364604735f8ebc8513dc036"
+  }
+}

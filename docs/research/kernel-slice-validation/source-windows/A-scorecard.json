@@ -1,0 +1,91 @@
+{
+  "window": "A",
+  "mission": "season-private-test-fb7b195aa52586da",
+  "release": "ecffc4cf05c2a764f45956fbaeab1441126f54f4dcd015c90d8a3bf53577ce29",
+  "trigger_sha256": "3207eeffa7185fb7360b174fb001e80973fd4e1e561f052275fe1bb54768cd25",
+  "reply_sha256": "e5b50f264622a01de944740f2fafd1bd14bd1553374ae69ae1acf34a11c3b3db",
+  "registered_members": 6,
+  "in_authenticated_native_capture": 6,
+  "rounds": [
+    {
+      "mission": "season-private-test-fb7b195aa52586da",
+      "verified_result_sha256": "70543f42ab84ab1c7520ccd77981aaa1e5a8a53eda2c59a0c95f2f3f2d85f1da",
+      "stop_peer": null,
+      "stop_further_rounds": false,
+      "projects": [
+        {
+          "child": "season-private-test-fb7b195aa52586da.1",
+          "owner": "ubuntu",
+          "request_key": "gh:imankii01/readme2pdf:2",
+          "identification": "primary_record",
+          "in_precommit_and_native": true,
+          "in_this_planner_projection": true,
+          "previously_proposed": false,
+          "work_sha256": "fd804fec72ac051d31ae7813e495fc496fa706159db667eeba006c15d88d9860",
+          "raw_vote": "HOLD",
+          "effective_admission": "HOLD",
+          "finding": "调查者认为私有环境无法独立验证所需能力",
+          "package_sha256": [],
+          "development_starts": 0,
+          "private_preflight": "not_run"
+        }
+      ]
+    },
+    {
+      "mission": "season-private-test-fb7b195aa52586da.r1",
+      "verified_result_sha256": "d1ed222a777bf81ff58e4639116cf26a2a09e9cdcb2e1d41429be056fffc8a88",
+      "stop_peer": null,
+      "stop_further_rounds": false,
+      "projects": [
+        {
+          "child": "season-private-test-fb7b195aa52586da.r1.1",
+          "owner": "ubuntu",
+          "request_key": "gh:aregtech/areg-sdk-tools:322",
+          "identification": "primary_record",
+          "in_precommit_and_native": true,
+          "in_this_planner_projection": true,
+          "previously_proposed": false,
+          "work_sha256": "11b53838989085ff5b971e77c6e2060f9f7c0e619f7a2a68049bb165eaf56e28",
+          "raw_vote": "HOLD",
+          "effective_admission": "HOLD",
+          "finding": "调查者认为私有环境无法独立验证所需能力",
+          "package_sha256": [],
+          "development_starts": 0,
+          "private_preflight": "not_run"
+        }
+      ]
+    },
+    {
+      "mission": "season-private-test-fb7b195aa52586da.r2",
+      "verified_result_sha256": "710652edd9c26bbfb36e6f01c038203ebfdddb99ccee1f0054781dad06d01bad",
+      "stop_peer": "independent_challenger_upheld_stop",
+      "stop_further_rounds": true,
+      "projects": []
+    }
+  ],
+  "authenticated_seed_count": 1,
+  "original_reply_count": 1,
+  "operator_redrives": 0,
+  "cold_replay": {
+    "scope": "private copy of full shared SQLite with relocated lock directory",
+    "result": "ignore",
+    "redelivery_fresh_nonce": "ignore",
+    "same_sender_ack_replayed": true,
+    "same_sql_dump": true,
+    "new_private_dispatches": 0,
+    "new_group_sends": 0,
+    "new_native_or_provider_requests": 0
+  },
+  "elapsed_seconds": 229.181,
+  "native_private_preflight_passes": 0,
+  "original_task_verification": "no_artifact_for_unseen_input",
+  "totals": {
+    "provider_requests": 18,
+    "reported_tokens": 119621,
+    "native_gets": 8,
+    "development_starts": 0,
+    "private_packages": 0,
+    "external_delivery_intents": 0
+  },
+  "invoice_amount": null
+}

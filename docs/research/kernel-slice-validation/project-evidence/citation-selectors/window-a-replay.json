@@ -1,0 +1,76 @@
+{
+  "archive_files_unchanged": 51,
+  "legacy_quota_prompt_bytes_unchanged": true,
+  "network_or_process_calls": 0,
+  "rounds": [
+    {
+      "round": 1,
+      "exact_receipt_bound_sources": 2,
+      "source_counts": [
+        1,
+        1
+      ],
+      "original_proposal_sha256": "41fa77d4f88d14431b6bdb62978040b54afec7e9d654648a9966202f17707e18",
+      "original_native_receipt_sha256": "7fc52f880dd6fe9f78f4d058aca1bcf47e044c0a1aae9efd60846d57339cfdb7",
+      "recheck_native_receipt_sha256": "3690a2437b0e24926411a928981e5a74d962fddebbca4599992efee6e5c28af1",
+      "original_outcome": "unverified_proposer_sources",
+      "original_rejection": "observation field in an index projection must select original text",
+      "original_development_starts": 0,
+      "original_correction_attempts": 0,
+      "original_independent_reviews": 0,
+      "original_contract_allows_same_count_repair": false,
+      "test_only": {
+        "payload_sha256": "c9be534441efefc107b4638c342f5aaaf545f54c99f3a0503931deece0c4750d",
+        "correction_sha256": "d6e44bac03afe60b1d9fb807821368803d2e50a1fc69c343df1a1f2ccc9313f0",
+        "max_reads": 0,
+        "max_turns": 1,
+        "unchanged_observations": 1,
+        "selector_errors": [
+          "observation field in an index projection must select original text"
+        ],
+        "verified_observations": 2
+      }
+    },
+    {
+      "round": 2,
+      "exact_receipt_bound_sources": 3,
+      "source_counts": [
+        1,
+        1,
+        1
+      ],
+      "original_proposal_sha256": "687b697e2f89eba125d795efe3a9d9fb17c005992c8d3c1ea96d293dddb74076",
+      "original_native_receipt_sha256": "4e177f7bb5f1b4f6b256b9dcd6b2ae3a19dfce15440c68635176a78a99e40457",
+      "recheck_native_receipt_sha256": "08f01ed36590aa63952e2bf514958baf1927c2e030f9486fdba1cbd38d082638",
+      "original_outcome": "unverified_proposer_sources",
+      "original_rejection": "observation field was not completely displayed at that path",
+      "original_development_starts": 0,
+      "original_correction_attempts": 0,
+      "original_independent_reviews": 0,
+      "original_contract_allows_same_count_repair": false,
+      "test_only": {
+        "payload_sha256": "ea196f19baf3445680df9cba1d4fdaab2ecac4970f1f6d0d47d7840cd7cb2594",
+        "correction_sha256": "41a7dc49f9cd6fdaece4cb4febb6b328af5d63e5361f07b9be7fc187259cc131",
+        "max_reads": 0,
+        "max_turns": 1,
+        "unchanged_observations": 0,
+        "selector_errors": [
+          "observation field was not completely displayed at that path",
+          "observation field was not completely displayed at that path",
+          "observation field was not completely displayed at that path"
+        ],
+        "verified_observations": 3
+      }
+    }
+  ],
+  "test_only_native_turns": 0,
+  "rejected_tampering": [
+    "citation_url",
+    "original_proposal_digest",
+    "correction_envelope",
+    "new_capture",
+    "primary_identity",
+    "original_notes",
+    "capture_bytes"
+  ]
+}

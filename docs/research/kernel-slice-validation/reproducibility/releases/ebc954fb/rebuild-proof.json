@@ -1,0 +1,41 @@
+{
+  "source_archive_sha256": "9a1b618cd2833f1dd92ab3341166e977f88565f5e29ec29d8e475d526c50f91e",
+  "deployed_pairwise_equal_files": 92,
+  "fresh_venv_offline_pinned_wheels": true,
+  "same_physical_mac": true,
+  "imports": {
+    "all_local_import_origins_verified": true,
+    "ed25519_sign_verify": true,
+    "files": 92,
+    "machine": "arm64",
+    "os": "Darwin",
+    "python": "3.14.9",
+    "python_modules_imported": 87,
+    "sqlite": "3.53.1",
+    "tree_sha256": "ebc954fbf3e588566509663c89d7a8aa2369eae1c47b97d3b8191c7995f550d3",
+    "venv_distributions": {
+      "cffi": "2.1.1",
+      "cryptography": "50.0.2",
+      "pip": "26.2.2",
+      "pycparser": "3.11"
+    }
+  },
+  "replay": {
+    "reference_match": true,
+    "sha256": "97582564768d876e440e140c548c7d84079c8cb3aed8a34ad79e3442c14a5856",
+    "fixture_sha256": "4289602f339a72590c2010f13c571a4cfbfdad3385da20b94507b36f0aacfa90",
+    "stable_input_files": 652,
+    "missions": 17,
+    "forbidden_events": []
+  },
+  "read_only_scorecards_reproduced": {
+    "source-windows": {
+      "A": "7baca5ede1951e4f1eb6db1a61d8e81097a844f45c6deba639f5339df00ff308",
+      "B": "ea57d1deb0ea4eed9225bbd846ee8b1349f5c4136fc4b1313707e443fddcafcb"
+    },
+    "fresh-source-windows": {
+      "A": "f2f481e3356121b66b1650f361837a5bce2ec2de14b7e6d6be2e73b910bdad2c",
+      "B": "ce40d3ebfad4e8a7d2d62fcd5f08d879ef0b160d42d36665f232e5ee14e7b3d9"
+    }
+  }
+}

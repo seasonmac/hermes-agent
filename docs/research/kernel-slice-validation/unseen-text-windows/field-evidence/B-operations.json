@@ -1,0 +1,168 @@
+{
+  "admission": {
+    "contract_sha256": "f4205533b982ebf1212810cd0f19828bbba4ef88511161aaff99a35ae15a7419",
+    "mission": "season-private-test-8ff2d872751b6740",
+    "pre_dispatch": true,
+    "prior_entries": 0,
+    "prior_rounds": 0,
+    "received_at": "2026-11-23T03:48:12.938679+00:00"
+  },
+  "service_restored": {
+    "original_plist": true,
+    "original_release": "bcceea8147759ad2888e0e5d8009cc0c8ce06aac58373b6da88cdfa4aaaea073",
+    "original_template": true,
+    "prior_private_contracts": 26,
+    "restored_at": "2026-11-23T03:48:14.289917+00:00"
+  },
+  "membership": {
+    "matching_index_captures": 2,
+    "mission": "season-private-test-8ff2d872751b6740",
+    "native_exact_url_reads": [
+      {
+        "attempt": "turn:3faf04cf0e4c6dea0a0c2a5071e61cb0032c272836d3e4f48c11753f927932df",
+        "bytes": 8006,
+        "capture_ordinal": 1,
+        "matching_members": true,
+        "members_sha256": [
+          "8ca785c28b1ce625d5576583a7eccbd8e2b66e4ac9279b66acc923061512ebe9",
+          "8941240d89cbe109298b3b67b628ab0d97afd91d4bb321939a9dfcc7e62e8ea9",
+          "98065a7f4831b195f13092cd5ec7b878dc049bb60c2fd9f88e8ba455d8af6499",
+          "97413ccb499e7cca81f7138c24674a1fa420deed9170ba528c64ee3badcb228d",
+          "ad08dccdd0079eb4a7bade6735fc7fc6e9dba5fcd5fda896e02d5bdc7ff5a357",
+          "bbdd23c1ad0765e9a479438dd045382de135595b09ee52469e7bb498698f6f43"
+        ],
+        "mission": "season-private-test-8ff2d872751b6740",
+        "native_turn": "hm-7f9bf27eef40fe36c917bd68a4c44b2368a51278f2a0c73b4296d1be48d2595c:63059f37-1ef3-4b3f-a511-00137c653a98:73f423f9",
+        "node": "mac",
+        "receipt_sha256": "11ae2290a6c66d8f600e29df2940a7bfb57d0625116628021cc3ab2c56381a24",
+        "retrieved_at": "2026-11-23T03:48:20.881492+00:00",
+        "sha256": "41ab3a9ae7ac4f11cc2c9a9edb5ba93b7595562f40773c802b7f1f531b9dc853",
+        "status": 200,
+        "step": "plan",
+        "truncated": false
+      },
+      {
+        "attempt": "turn:66b377c86fc34b7a1ef3c29461bbce88d9ad251fdadf0d97d1c29590b21a569b",
+        "bytes": 8006,
+        "capture_ordinal": 1,
+        "matching_members": true,
+        "members_sha256": [
+          "8ca785c28b1ce625d5576583a7eccbd8e2b66e4ac9279b66acc923061512ebe9",
+          "8941240d89cbe109298b3b67b628ab0d97afd91d4bb321939a9dfcc7e62e8ea9",
+          "98065a7f4831b195f13092cd5ec7b878dc049bb60c2fd9f88e8ba455d8af6499",
+          "97413ccb499e7cca81f7138c24674a1fa420deed9170ba528c64ee3badcb228d",
+          "ad08dccdd0079eb4a7bade6735fc7fc6e9dba5fcd5fda896e02d5bdc7ff5a357",
+          "bbdd23c1ad0765e9a479438dd045382de135595b09ee52469e7bb498698f6f43"
+        ],
+        "mission": "season-private-test-8ff2d872751b6740.r1",
+        "native_turn": "hm-3ea7b730826cdd3295e78b1599105f363346f45ba42b269aac300382ca732f60:c09e353a-90db-44c2-9240-3af03e9d2239:5e1de82d",
+        "node": "mac",
+        "receipt_sha256": "e73bea15260ea407640115cf5f91c10c05b581cec865a04be01024856cfaccbd",
+        "retrieved_at": "2026-11-23T03:49:54.549809+00:00",
+        "sha256": "1ede5a8dff791b0fffee889feff7b032331925a93ddf68b90b7ae889adeff676",
+        "status": 200,
+        "step": "plan",
+        "truncated": false
+      }
+    ],
+    "precommit_members": 6,
+    "window": "B"
+  },
+  "channel": {
+    "mission": "season-private-test-8ff2d872751b6740",
+    "old_channel_rows_unchanged": true,
+    "signed_packages": {}
+  },
+  "native_mac": {
+    "authenticated_start_projection_count": 1,
+    "exact_reply_body_verified": true,
+    "exact_test_goal_verified": true,
+    "group_matches": true,
+    "live_feishu_get_count": 2,
+    "mission": "season-private-test-8ff2d872751b6740",
+    "native_parent_matches": true,
+    "native_thread_count_available": false,
+    "operator_redrives": 0,
+    "original_reply_id_count": 1,
+    "reply_body_sha256": "938af5fa11e37d81fdb8b9c2c6923e229554f2f713edff502e6580f452309afc",
+    "reply_sha256": "e5e6f9bdf3395a18c494a7168b1bfb0c30a36d1815d1fdd107408e1b2f26160e",
+    "replying_mac_app_verified": true,
+    "sender_ubuntu_app_verified": true,
+    "shared_transitions": {
+      "private_group_reply_delivered": 1,
+      "private_work_queued": 1,
+      "private_work_returned": 1
+    },
+    "trigger_sha256": "96828bc59235e433c0d559b2fe56581f25699e7b0a92bc970dc30521a97c3e3d"
+  },
+  "native_ubuntu": {
+    "body_hash": "938af5fa11e37d81fdb8b9c2c6923e229554f2f713edff502e6580f452309afc",
+    "mission": "season-private-test-8ff2d872751b6740",
+    "native_parent_verified": true,
+    "ubuntu_gateway_start_ack": 1,
+    "ubuntu_native_reads": 2,
+    "ubuntu_native_start_and_reply_verified": true
+  },
+  "ledger_readout": {
+    "mission": "season-private-test-8ff2d872751b6740",
+    "rounds": [
+      {
+        "round_path": ".",
+        "review": [],
+        "effective_decisions": [],
+        "counts": {
+          "release_candidates": 0,
+          "release_acceptance": 0
+        }
+      },
+      {
+        "round_path": "opportunity-round-1",
+        "review": [],
+        "effective_decisions": [],
+        "counts": {
+          "release_candidates": 0,
+          "release_acceptance": 0
+        }
+      },
+      {
+        "round_path": "opportunity-round-1.stop-review",
+        "review": [
+          {
+            "owner": "mac",
+            "step": "independent-review",
+            "state": "completed",
+            "verdict": "PASS"
+          }
+        ],
+        "effective_decisions": [],
+        "counts": {
+          "release_candidates": 0,
+          "release_acceptance": 0
+        }
+      },
+      {
+        "round_path": "opportunity-round-2",
+        "review": [],
+        "effective_decisions": [],
+        "counts": {
+          "release_candidates": 0,
+          "release_acceptance": 0
+        }
+      },
+      {
+        "round_path": "opportunity-round-2.stop-review",
+        "review": [],
+        "effective_decisions": [],
+        "counts": {
+          "release_candidates": 0,
+          "release_acceptance": 0
+        }
+      }
+    ]
+  },
+  "hidden_input": {
+    "proof": {},
+    "signed_packages": 0,
+    "verified_count": 0
+  }
+}

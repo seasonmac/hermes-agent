@@ -1,0 +1,105 @@
+{
+  "baseline": {
+    "code_sha": "eb57ec50318eab4f3903fc362254d3b8f794a054",
+    "code_version_reported": "0.23.1",
+    "rollback_scope_proved": false,
+    "scope": "prior running Mac and Ubuntu mixed Gateway readbacks"
+  },
+  "existing_isolated_archive": {
+    "existing_authorization_scope": "exact-source transfer to private Ubuntu staging and isolated C3 only",
+    "installed_candidate_artifact_sha256": null,
+    "installed_candidate_commit": null,
+    "restored_tree_sha256": "29c667ed8bb8de85807c8e499b865281ea636c199fbbe9956bb7765121004664",
+    "runtime_source_manifest_files": 28,
+    "runtime_source_manifest_sha256": "967956cb9a53429f86cd66634533efadf4e2f6f77262e01b8136f383c701084a",
+    "source_archive_sha256": "857a22702b4e0f013b0e6ac4117a3c44b1099177b8811ef7901b3198faf27af5",
+    "uv_lock_sha256": "d0ae8bfd20db7a8ca0e75418df718315c58088b120366227cc62ee8fe25d4274"
+  },
+  "field": {
+    "external_messages": 0,
+    "formal_o1_started": false,
+    "model_calls": 0,
+    "new_submissions": 0,
+    "production_c3a_accepted": false,
+    "production_connections": 0,
+    "production_mutations": 0,
+    "source_transfers": 0
+  },
+  "gateway_runtime_delta": [
+    {
+      "baseline_sha256": "1c35b25eb6482c6b13611110cfbc02d32284df28c99e07512195d8b1a4fffd10",
+      "candidate_sha256": "341b0f83355191db7242a78509ee43d07ebe5d56496ebd258881cdd04afca16d",
+      "path": "gateway/drain_control.py"
+    },
+    {
+      "baseline_sha256": null,
+      "candidate_sha256": "5ff2b50a1a1d60f5b8cfb1acf1b55ab5fb9516a1086f1eb9e87c2bfa47dabb56",
+      "path": "gateway/session_admission_lookup.py"
+    },
+    {
+      "baseline_sha256": "7707c8973647ea5bb223b3c0e44f6d7bf21d121a850a3ca194f4575c6dc2625d",
+      "candidate_sha256": "f2e542e4ec77b78101e24bbc4105cf1b5fce632c3d4b028387fc656e365943cf",
+      "path": "gateway/session_authority.py"
+    },
+    {
+      "baseline_sha256": "b7317ba18b74c4b23d9d5683551415ac0c7baaae2187762e9fe02c08d3120794",
+      "candidate_sha256": "bd4de4b7780bdeb442a76f231e8f8754b0b11b0a854d1a9c72ed6f7144a63cf0",
+      "path": "gateway/session_controls.py"
+    },
+    {
+      "baseline_sha256": "0c00cb67eba6322b34c801604c29bab360832dfded5c15b3c0d69bc592145bb2",
+      "candidate_sha256": "c6790ce58f1b29ff17949684560cb03d2cfa09f552075531de0a57f3dc24baf3",
+      "path": "gateway/session_results.py"
+    },
+    {
+      "baseline_sha256": "ba58becd97d762321045fdbae715ad4acbd43ec29fb65190d25d7d952192a909",
+      "candidate_sha256": "b30513c3d2775ca2c2450045671354b7f1c6b619d06179d3aa7e4d5add32b60d",
+      "path": "tui_gateway/contracts/canonical.py"
+    },
+    {
+      "baseline_sha256": "54190dc496d19b895ed41657d552f338066596e89cafa540f8226e44900d3189",
+      "candidate_sha256": "a03043be5b1c6f27bb8b8189b97d6c41e85e36aedfcf51b166880a8d353fff8b",
+      "path": "tui_gateway/contracts/canonical_sessions.py"
+    }
+  ],
+  "generated_client_delta": [
+    {
+      "baseline_sha256": "f0ba9633bfa690e7aecc52fd281103c3e832b21e0844f361413530711030f036",
+      "candidate_sha256": "480b8832d2b02e8647e9b9340796443a1e3bbb4856c7d12065b3d1ffe865fd13",
+      "path": "apps/shared/src/gateway-contract.generated.ts"
+    },
+    {
+      "baseline_sha256": "c6ab9076729df1b831e379f436bb776ece1928d296bad2e7fea52c2eef4f45d3",
+      "candidate_sha256": "e4135c83eb57c23cc04faf65b64ca44a4809bc1819abfcb816d8b789a89f593a",
+      "path": "apps/shared/src/gateway-contract.openrpc.json"
+    }
+  ],
+  "local_operator_inputs": {
+    "collaboration-runtime/src/collab_runtime/native.py": "2593f7a434eb79c1a633474b08738668390790b7f5c3a054e669c97e9b0ad52f",
+    "collaboration-runtime/src/collab_runtime/runner.py": "9825d09dc0094751d62db04026a72d3638c0989b4433037a7e3778863aaf39a9",
+    "integration/c3_gateway_operator.py": "fbe224737d7c33d11bf5f997baa23b9d79728eca8af179e70d30ece6ae767a02",
+    "project-evidence/c3a_gateway_preflight.py": "8c2bb5301635ef03fcbb9faae78ef62d0078a93a4e5fe35f25103bc0ee8070e2"
+  },
+  "observed_at_utc": "2026-11-24T12:40:33+00:00",
+  "prior_receipts": {
+    "c3a-existing-owner-version-readonly-20261124.json": "b77eeec95e7ff8321b41e01dc7e8abdd4b00a5aa591de847b991383a86fe9af5",
+    "c3a-native-operator-local-20261124.json": "50d0299f7d0cab05b40b48705523af2c1a10ce499300dcaa8709ab9f484a5a62",
+    "c3a-readonly-control-preflight-local-20261124.json": "191e4cc5f2e65c09de1d6a381c303afa2216857a3b0e79a83d48e0202411c3c1",
+    "c3a-readonly-real-gateway-isolated-20261124.json": "ded401c19394131c66b4f285914df419c0742c344c74b44dce6b6280245d2bb7",
+    "e3-assigned-next-readiness/site-ubuntu-native-maintenance-20261124.json": "43fbc46960efea75a55d21b7de2f96e25a88c5ebf0b6aec4c3ae68023ec8d4e2",
+    "observability-duration-readiness-20261123.json": "4965aee30a40d265bea13b1c8061d4477a7cb0b47a898f26496c61c1b7477bdf",
+    "two-node-recovery-current-20261123.json": "625cd4df0b9d28614c6b67008cf14d9088e643d1e8df5a379bd323f09acc50a4",
+    "two-node-recovery-field-20261124.json": "d9388ff20bad92eed237c6ff81763db34b8b23fb276d913aca5ba1f175abddbb"
+  },
+  "schema": "hermes-c3a-production-scope-evidence-v1",
+  "scope": "local source comparison and prior receipt binding",
+  "source_review": {
+    "gateway/control_socket.py": "274f716b75b9abfaee0965af62ab9491fc36a219823b629acdf42fadfe69e261",
+    "gateway/host_attach.py": "a660ed4a85efc3c827816c5390d9e13eb13ff9492ae60d36476501c7f02bfa38",
+    "gateway/status.py": "bae950051eac36f87a6f51ec061638fdfc7735cf4093b79cdedbc7b5863795c2",
+    "hermes_cli/gateway_multiplex_mode.py": "fc068fe6fd5ca617f9c6c7d56350459e6be8c507d7ce96430b5df0d06daa4b68",
+    "hermes_cli/profiles.py": "14108f049f94479547895a1d5e864a3892046f0af78faf2997d34761e251b570",
+    "hermes_cli/version_info.py": "0dfc8448704eaaf4843db5f907bc1fb7db7aa83194d72ce03d74f4a456822f76",
+    "integration/observability_node_readback.py": "7bd7f67bd2be4f3d7b25614be88e70f1517f013da82063fe4d95b7629d38a986"
+  }
+}

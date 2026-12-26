@@ -1,0 +1,44 @@
+{
+  "kind": "local_feedback_custody_and_channel_regression",
+  "verified_at_utc": "2026-11-23T18:25:41Z",
+  "scope": "disposable local data, keys, Chrome cases, synthetic O2 execution packet and simulated channel ports",
+  "runner": "scripts/run_tests.sh --include-integration",
+  "passed": 174,
+  "failed": 0,
+  "files": {
+    "test_collaboration_comparison.py": 3,
+    "test_collaboration_input_only_probe.py": 2,
+    "test_collaboration_preflight.py": 34,
+    "test_feedback_observation.py": 34,
+    "test_private_file_acceptance.py": 19,
+    "test_private_release_access.py": 24,
+    "test_private_release_channel.py": 2,
+    "test_release_channel_gate.py": 29,
+    "test_release_gate.py": 6,
+    "test_scoped_public_exit.py": 20,
+    "test_store_promotion.py": 1
+  },
+  "source_sha256": {
+    "collaboration_input_only_probe.py": "e878f4c9f3adfd6ea31bc645214513f5e8dc847ed241ee7d877e1e2129f639f2",
+    "feedback_observation.py": "588dc524c9017392d9f157ecef1f9ce9130b61cacd5d3e08398958d8971bfd79",
+    "private_release_access.py": "b120a07dd0032be20f4cef02f3207750b97dd9bb44211840268ec5afa84397d2",
+    "private_release_channel.py": "98e60dea990df76b8e188f505f023d786f970871bc6f6bb089af732d7085093b",
+    "release_channel_gate.py": "0aad7e0dbf68a64716e9500308fccd90f262c40c9e06d3a34c50f2c2d19ee348",
+    "scoped_public_exit.py": "8799b2fd9aed04c1500b5adb6f04960100b58cb220dc721e3885f8e0c9bfeb52"
+  },
+  "o2": {
+    "preregistration_sha256": "a2399aaeb2db9e2e341f641a04ae98f48e7a61cd7406e0d283e63286de4ddc79",
+    "synthetic_macos_proof_sha256": "7032c6b774dfc37feb5b27397bf43604484138fd86b6a657b116ad04803aad4f",
+    "field_custody_verified": false
+  },
+  "field": {
+    "cards_accepted": 7,
+    "cards_total": 20,
+    "e3_confident_positive_deliveries": 0,
+    "e3_previously_started_windows": 12,
+    "new_mission_dispatches": 0,
+    "new_model_calls": 0,
+    "live_deployments": 0,
+    "public_actions": 0
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "mission": "final-private-market-20261120-recent",
+  "claim": "complete question bodies and answer pages for the frozen sample",
+  "claim_admitted": false,
+  "index_members": {
+    "https://api.stackexchange.com/2.3/questions/no-answers?site=softwarerecs&fromdate=1763596800&todate=1795189500&sort=creation&order=desc&pagesize=3&page=1": [
+      95812,
+      95787,
+      95785
+    ],
+    "https://api.stackexchange.com/2.3/search/advanced?accepted=true&site=softwarerecs&fromdate=1763596800&todate=1795189500&sort=creation&order=desc&pagesize=3&page=1": [
+      95772,
+      95722,
+      95711
+    ]
+  },
+  "records": [
+    {
+      "question_id": 95711,
+      "question_url": "https://api.stackexchange.com/2.3/questions/95711?site=softwarerecs&filter=withbody",
+      "answers_url": "https://api.stackexchange.com/2.3/questions/95711/answers?site=softwarerecs&filter=withbody&pagesize=3",
+      "body_read": false,
+      "answers_complete": false,
+      "answer_pages_read": []
+    },
+    {
+      "question_id": 95722,
+      "question_url": "https://api.stackexchange.com/2.3/questions/95722?site=softwarerecs&filter=withbody",
+      "answers_url": "https://api.stackexchange.com/2.3/questions/95722/answers?site=softwarerecs&filter=withbody&pagesize=3",
+      "body_read": false,
+      "answers_complete": false,
+      "answer_pages_read": []
+    },
+    {
+      "question_id": 95772,
+      "question_url": "https://api.stackexchange.com/2.3/questions/95772?site=softwarerecs&filter=withbody",
+      "answers_url": "https://api.stackexchange.com/2.3/questions/95772/answers?site=softwarerecs&filter=withbody&pagesize=3",
+      "body_read": false,
+      "answers_complete": false,
+      "answer_pages_read": []
+    },
+    {
+      "question_id": 95785,
+      "question_url": "https://api.stackexchange.com/2.3/questions/95785?site=softwarerecs&filter=withbody",
+      "answers_url": "https://api.stackexchange.com/2.3/questions/95785/answers?site=softwarerecs&filter=withbody&pagesize=3",
+      "body_read": true,
+      "answers_complete": false,
+      "answer_pages_read": []
+    },
+    {
+      "question_id": 95787,
+      "question_url": "https://api.stackexchange.com/2.3/questions/95787?site=softwarerecs&filter=withbody",
+      "answers_url": "https://api.stackexchange.com/2.3/questions/95787/answers?site=softwarerecs&filter=withbody&pagesize=3",
+      "body_read": true,
+      "answers_complete": false,
+      "answer_pages_read": []
+    },
+    {
+      "question_id": 95812,
+      "question_url": "https://api.stackexchange.com/2.3/questions/95812?site=softwarerecs&filter=withbody",
+      "answers_url": "https://api.stackexchange.com/2.3/questions/95812/answers?site=softwarerecs&filter=withbody&pagesize=3",
+      "body_read": true,
+      "answers_complete": true,
+      "answer_pages_read": [
+        1
+      ]
+    }
+  ],
+  "rejected_reads": [
+    {
+      "node": "ubuntu",
+      "requested_url": "https://api.stackexchange.com/2.3/questions/no-answers?site=softwarerecs&sort=creation&order=desc&pagesize=3&page=1",
+      "sha256": "eb51a89c061d97329a07702eba19e6ba6a228aae3fa99c45b42383b2a1ff5d0e",
+      "reason": "changed or missing index parameters: fromdate, todate"
+    },
+    {
+      "node": "ubuntu",
+      "requested_url": "https://api.stackexchange.com/2.3/search/advanced?site=softwarerecs&sort=creation&order=desc&pagesize=3&page=1",
+      "sha256": "c50b5af6e07af66383669aafe2630ddf2c2bbf25898d4d7db12aa0426dc06f72",
+      "reason": "changed or missing index parameters: accepted, fromdate, todate"
+    }
+  ]
+}

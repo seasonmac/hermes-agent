@@ -1,0 +1,42 @@
+{
+  "release": "c59144433ac2a5ac0a6a025b53ef6bdb88f9d41dd938a6717d244962431545bc",
+  "previous_release": "ebc954fbf3e588566509663c89d7a8aa2369eae1c47b97d3b8191c7995f550d3",
+  "worker_sha256": "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990",
+  "previous_worker_sha256": "c8f02ad4d2849ecdeb146bccb2e2c7199a1562abd3a81e5e6d39d6383669fa69",
+  "closed_worker_sha256": "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046",
+  "historical_install_check": {
+    "historical_jobs": 19,
+    "files_unchanged": 756,
+    "pre_post_sha256": "6de6360dc2394909fce5fc9f9d6d56a834f3b766a4f6f9f9d21409ca569c1a86"
+  },
+  "historical_replay": {
+    "missions": 19,
+    "inputs": 758,
+    "prior_report_sha256": "abdcb784add8e20e94a1419aa711c65916928913652341d73c91673da998489f",
+    "candidate_report_sha256": "c74ee4c98cfe77389ecb4a9cda8d76d265c07798c033afb3f70396694aa0cc34",
+    "expected_outputs_identical": true,
+    "forbidden_events": []
+  },
+  "health": {
+    "mac": {
+      "feishu": "connected",
+      "provider": "custom",
+      "model": "glm-5.3",
+      "workers": [
+        "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990",
+        "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046"
+      ]
+    },
+    "ubuntu": {
+      "feishu": "connected",
+      "provider": "alibaba-cn",
+      "model": "glm-5.2",
+      "workers": [
+        "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990",
+        "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046"
+      ]
+    }
+  },
+  "verified_rollback_snapshot": true,
+  "authenticated_controller": true
+}

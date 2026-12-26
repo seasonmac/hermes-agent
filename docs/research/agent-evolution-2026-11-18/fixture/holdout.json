@@ -1,0 +1,70 @@
+{
+  "source": [
+    {
+      "id": "hold-01",
+      "rows": [
+        {"id": "h1a", "source": "rail-a", "period": "2020", "unit": "USD million", "value": 47},
+        {"id": "h1b", "source": "rail-b", "period": "2021", "unit": "USD million", "value": 90}
+      ],
+      "expected": {"comparison": "unknown", "difference": null, "citations": ["h1a", "h1b"]}
+    },
+    {
+      "id": "hold-02",
+      "rows": [
+        {"id": "h2a", "source": "fiber", "period": "2025", "unit": "CAD million", "value": 75},
+        {"id": "h2b", "source": "fiber", "period": "2025", "unit": "CAD million", "value": 92}
+      ],
+      "expected": {"comparison": "comparable", "difference": 17, "citations": ["h2a", "h2b"]}
+    },
+    {
+      "id": "hold-03",
+      "rows": [
+        {"id": "h3a", "source": "river-a", "period": "2023", "unit": "kg", "value": 71},
+        {"id": "h3b", "source": "river-b", "period": "2023", "unit": null, "value": 11}
+      ],
+      "expected": {"comparison": "unknown", "difference": null, "citations": ["h3a", "h3b"]}
+    },
+    {
+      "id": "hold-04",
+      "rows": [
+        {"id": "h4a", "source": "grain-a", "period": "2026 H1", "unit": "t", "value": 11},
+        {"id": "h4b", "source": "grain-b", "period": "2026 H1", "unit": "t", "value": 15}
+      ],
+      "expected": {"comparison": "comparable", "difference": 4, "citations": ["h4a", "h4b"]}
+    }
+  ],
+  "receiver": [
+    {
+      "id": "receiver-01",
+      "rows": [
+        {"id": "r1a", "source": "ceramic-a", "period": "2022", "unit": "JPY billion", "value": 660},
+        {"id": "r1b", "source": "ceramic-b", "period": "2022", "unit": "JPY million", "value": 770}
+      ],
+      "expected": {"comparison": "unknown", "difference": null, "citations": ["r1a", "r1b"]}
+    },
+    {
+      "id": "receiver-02",
+      "rows": [
+        {"id": "r2a", "source": "turbine-a", "period": "2026 Q2", "unit": "MWh", "value": 5},
+        {"id": "r2b", "source": "turbine-b", "period": "2026 Q2", "unit": "MWh", "value": 0}
+      ],
+      "expected": {"comparison": "comparable", "difference": -5, "citations": ["r2a", "r2b"]}
+    },
+    {
+      "id": "receiver-03",
+      "rows": [
+        {"id": "r3a", "source": "indigo-a", "period": null, "unit": "USD thousand", "value": 44},
+        {"id": "r3b", "source": "indigo-b", "period": "2024", "unit": "USD thousand", "value": 44}
+      ],
+      "expected": {"comparison": "unknown", "difference": null, "citations": ["r3a", "r3b"]}
+    },
+    {
+      "id": "receiver-04",
+      "rows": [
+        {"id": "r4a", "source": "glass", "period": "2020", "unit": "EUR million", "value": 31},
+        {"id": "r4b", "source": "glass", "period": "2020", "unit": "EUR million", "value": 31}
+      ],
+      "expected": {"comparison": "comparable", "difference": 0, "citations": ["r4a", "r4b"]}
+    }
+  ]
+}

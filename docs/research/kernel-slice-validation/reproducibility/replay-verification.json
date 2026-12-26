@@ -1,0 +1,803 @@
+{
+  "fixture_sha256": "8142a80d05a08481b7878cd681bc575df47c9911e793481ac2d5f6422f3c1029",
+  "forbidden_events": [],
+  "isolation_probes_blocked": [
+    "socket.__new__",
+    "subprocess.Popen",
+    "read outside frozen inputs"
+  ],
+  "missions": {
+    "season-private--nU9MW3PRXddx72QQnHEeA": {
+      "new_group_sends": 0,
+      "new_native_or_provider_requests": 0,
+      "new_private_dispatches": 0,
+      "redelivery_fresh_nonce": "ignore",
+      "result": "ignore",
+      "same_sender_ack_replayed": false,
+      "same_sql_dump": true,
+      "scope": "private copy of full shared SQLite with relocated lock directory",
+      "terminal_report_sha256": "cefe9417de8d60a8c6c8a3f8c073162078266d242e42c60230ef9586f2e4fac8"
+    },
+    "season-private-01c43ffc35": {
+      "new_group_sends": 0,
+      "new_native_or_provider_requests": 0,
+      "new_private_dispatches": 0,
+      "redelivery_fresh_nonce": "ignore",
+      "result": "ignore",
+      "same_sender_ack_replayed": true,
+      "same_sql_dump": true,
+      "scope": "private copy of full shared SQLite with relocated lock directory",
+      "terminal_report_sha256": "d77ba858daa8fd866599bf29ec5b464f9aa55b90baafe8b164d30cbcc5c1f661"
+    },
+    "season-private-38df890693": {
+      "new_group_sends": 0,
+      "new_native_or_provider_requests": 0,
+      "new_private_dispatches": 0,
+      "redelivery_fresh_nonce": "ignore",
+      "result": "ignore",
+      "same_sender_ack_replayed": true,
+      "same_sql_dump": true,
+      "scope": "private copy of full shared SQLite with relocated lock directory",
+      "terminal_report_sha256": "437623c2ecc531fb3ea5a6dc842f4b1d3e904e9f936f4ac90e44a03678b894b7"
+    },
+    "season-private-3adcc218b7": {
+      "new_group_sends": 0,
+      "new_native_or_provider_requests": 0,
+      "new_private_dispatches": 0,
+      "redelivery_fresh_nonce": "ignore",
+      "result": "ignore",
+      "same_sender_ack_replayed": true,
+      "same_sql_dump": true,
+      "scope": "private copy of full shared SQLite with relocated lock directory",
+      "terminal_report_sha256": "176b34f766015c1adbd6e8d66d642916e3b3791e4535b51fa9768b2bc87d8f04"
+    },
+    "season-private-50a7754486": {
+      "new_group_sends": 0,
+      "new_native_or_provider_requests": 0,
+      "new_private_dispatches": 0,
+      "redelivery_fresh_nonce": "ignore",
+      "result": "ignore",
+      "same_sender_ack_replayed": true,
+      "same_sql_dump": true,
+      "scope": "private copy of full shared SQLite with relocated lock directory",
+      "terminal_report_sha256": "15d6a5dfddd924cda42927ccfd5ee82659e964a58724635a24fa0954c66efd9c"
+    },
+    "season-private-DwEHbfePv9aYv8rZWiMubQ": {
+      "controller_failures": 1,
+      "dispatcher_ticks": 1,
+      "final_group_replies": 0,
+      "fresh_nonce": "ignore",
+      "same_nonce": "private_queued",
+      "same_sql_dump": true,
+      "seed_origin": "human_operator"
+    },
+    "season-private-dbc8673572": {
+      "new_group_sends": 0,
+      "new_native_or_provider_requests": 0,
+      "new_private_dispatches": 0,
+      "redelivery_fresh_nonce": "ignore",
+      "result": "ignore",
+      "same_sender_ack_replayed": true,
+      "same_sql_dump": true,
+      "scope": "private copy of full shared SQLite with relocated lock directory",
+      "terminal_report_sha256": "9e3c5a4c96223ef4fa31683a57d0872bd21248465f2099ab5188cb09608f00d0"
+    },
+    "season-private-test-4909617f8dfb3be2": {
+      "new_group_sends": 0,
+      "new_native_or_provider_requests": 0,
+      "new_private_dispatches": 0,
+      "redelivery_fresh_nonce": "ignore",
+      "result": "ignore",
+      "same_sender_ack_replayed": true,
+      "same_sql_dump": true,
+      "scope": "private copy of full shared SQLite with relocated lock directory",
+      "terminal_report_sha256": "35a37af1ef28d283d587eb41032f320df02ed4c5f2f9937a10c5d223fa284837"
+    },
+    "season-private-test-4fc27e39c920e0de": {
+      "new_group_sends": 0,
+      "new_native_or_provider_requests": 0,
+      "new_private_dispatches": 0,
+      "redelivery_fresh_nonce": "ignore",
+      "result": "ignore",
+      "same_sender_ack_replayed": true,
+      "same_sql_dump": true,
+      "scope": "private copy of full shared SQLite with relocated lock directory",
+      "terminal_report_sha256": "114392ba436949102f4740dd1b61867ab1be4652b58f16ff0a66001856aa3885"
+    },
+    "season-private-test-5e0bcb58223bc547": {
+      "new_group_sends": 0,
+      "new_native_or_provider_requests": 0,
+      "new_private_dispatches": 0,
+      "redelivery_fresh_nonce": "ignore",
+      "result": "ignore",
+      "same_sender_ack_replayed": true,
+      "same_sql_dump": true,
+      "scope": "private copy of full shared SQLite with relocated lock directory",
+      "terminal_report_sha256": "46ad362cc9d62f08eade8f5ad7716f9a6b46cba56089c49ed5dcfcf94fff8474"
+    },
+    "season-private-test-7fc08744b04b0ed7": {
+      "new_group_sends": 0,
+      "new_native_or_provider_requests": 0,
+      "new_private_dispatches": 0,
+      "redelivery_fresh_nonce": "ignore",
+      "result": "ignore",
+      "same_sender_ack_replayed": true,
+      "same_sql_dump": true,
+      "scope": "private copy of full shared SQLite with relocated lock directory",
+      "terminal_report_sha256": "44dc48c99cc1595de1698dd3f65fe6f129dbae5d25bfeece21bfe73971e945b8"
+    },
+    "season-private-test-a3c6ac6ebaa5d4cf": {
+      "new_group_sends": 0,
+      "new_native_or_provider_requests": 0,
+      "new_private_dispatches": 0,
+      "redelivery_fresh_nonce": "ignore",
+      "result": "ignore",
+      "same_sender_ack_replayed": true,
+      "same_sql_dump": true,
+      "scope": "private copy of full shared SQLite with relocated lock directory",
+      "terminal_report_sha256": "119c4196e9540422d4891c5ceaae734056c04ab8f180a7023afeda942bf5537a"
+    },
+    "season-private-test-ae22530dfeaa18e3": {
+      "new_group_sends": 0,
+      "new_native_or_provider_requests": 0,
+      "new_private_dispatches": 0,
+      "redelivery_fresh_nonce": "ignore",
+      "result": "ignore",
+      "same_sender_ack_replayed": true,
+      "same_sql_dump": true,
+      "scope": "private copy of full shared SQLite with relocated lock directory",
+      "terminal_report_sha256": "d8a1a77a1deef8ac5085f4cb2802e24f006b1fd83339ef25d39389a960574ac6"
+    },
+    "season-private-test-dea132afa1fa1d35": {
+      "new_group_sends": 0,
+      "new_native_or_provider_requests": 0,
+      "new_private_dispatches": 0,
+      "redelivery_fresh_nonce": "ignore",
+      "result": "ignore",
+      "same_sender_ack_replayed": true,
+      "same_sql_dump": true,
+      "scope": "private copy of full shared SQLite with relocated lock directory",
+      "terminal_report_sha256": "bde82ab06f4d68d0d3158b19926a3830fc7b0a32ebdfca68467bbefa420f0fbd"
+    },
+    "season-private-test-ef0ba3ca2c6f1ffd": {
+      "controller_failures": 6,
+      "dispatcher_ticks": 1,
+      "final_group_replies": 0,
+      "fresh_nonce": "ignore",
+      "same_nonce": "private_queued",
+      "same_sql_dump": true,
+      "seed_origin": "prepared_peer"
+    }
+  },
+  "original_mission_scorecards": {
+    "season-private--nU9MW3PRXddx72QQnHEeA": {
+      "controller_failures": 0,
+      "cost": {
+        "invoiced_currency_amount": null,
+        "native_gets": 19,
+        "provider_requests": 25,
+        "reported_tokens": 141178,
+        "unreported_usage_attempts": 0
+      },
+      "development_starts": 0,
+      "externally_confirmed_user_completions": 0,
+      "frozen_order_passes": 0,
+      "gate_results": [
+        {
+          "admission": "not_admitted",
+          "blocked_reason": "unverified_proposer_sources",
+          "development_starts": 0,
+          "mission": "season-private--nU9MW3PRXddx72QQnHEeA.1",
+          "native_opinion": null,
+          "order_preflight_passed": false,
+          "verified_status": "私有预检受阻"
+        },
+        {
+          "admission": "not_admitted",
+          "blocked_reason": "unverified_proposer_sources",
+          "development_starts": 0,
+          "mission": "season-private--nU9MW3PRXddx72QQnHEeA.r1.1",
+          "native_opinion": null,
+          "order_preflight_passed": false,
+          "verified_status": "私有预检受阻"
+        },
+        {
+          "admission": "not_admitted",
+          "blocked_reason": "unverified_new_opportunity",
+          "development_starts": 0,
+          "mission": "season-private--nU9MW3PRXddx72QQnHEeA.r2.1",
+          "native_opinion": "PASS",
+          "order_preflight_passed": false,
+          "verified_status": "审核者原生意见 PASS，新机会或新增证据未获核验，研发未启动"
+        }
+      ],
+      "mission_goal_sha256": "5eb1d7fe66cea4ee08de348908251ff093df1be949da97e0196149f44c2ead2c",
+      "operator_redrives": 0,
+      "package_sha256": [],
+      "requester_task": "由同伴补查真实原始需求，再决定开发与独立预检。",
+      "runtime_seconds": 243.183,
+      "seed_origin": "human_operator",
+      "stop_basis": "原提案取证或新机会未获核实。",
+      "stop_class": "evidence_stop",
+      "task_outcome": "not_demonstrated",
+      "unlogged_human_assistance": null
+    },
+    "season-private-01c43ffc35": {
+      "controller_failures": 0,
+      "cost": {
+        "invoiced_currency_amount": null,
+        "native_gets": 10,
+        "provider_requests": 11,
+        "reported_tokens": 73269,
+        "unreported_usage_attempts": 0
+      },
+      "development_starts": 1,
+      "externally_confirmed_user_completions": 0,
+      "frozen_order_passes": 0,
+      "gate_results": [
+        {
+          "admission": "PASS",
+          "blocked_reason": "development_failed",
+          "development_starts": 1,
+          "mission": "season-private-01c43ffc35.1",
+          "native_opinion": "PASS",
+          "order_preflight_passed": false,
+          "verified_status": "独立研发准入 PASS，开发失败，未进入浏览器 QA"
+        }
+      ],
+      "mission_goal_sha256": "39a1db8bdb933229521d37e4d03a076f043b836136827c07b1cfe0d0da4e2333",
+      "operator_redrives": 0,
+      "package_sha256": [],
+      "requester_task": "从公开请求中选定首版并形成可用私有包。",
+      "runtime_seconds": 189.265,
+      "seed_origin": "prepared_peer",
+      "stop_basis": "通过研发准入，开发失败。",
+      "stop_class": "development_failure",
+      "task_outcome": "not_demonstrated",
+      "unlogged_human_assistance": null
+    },
+    "season-private-38df890693": {
+      "controller_failures": 6,
+      "cost": {
+        "invoiced_currency_amount": null,
+        "native_gets": 11,
+        "provider_requests": 22,
+        "reported_tokens": 265480,
+        "unreported_usage_attempts": 0
+      },
+      "development_starts": 2,
+      "externally_confirmed_user_completions": 0,
+      "frozen_order_passes": 0,
+      "gate_results": [
+        {
+          "admission": "not_admitted",
+          "blocked_reason": "unverified_new_opportunity",
+          "development_starts": 0,
+          "mission": "season-private-38df890693.1",
+          "native_opinion": "PASS",
+          "order_preflight_passed": false,
+          "verified_status": "审核者原生意见 PASS，新机会或新增证据未获核验，研发未启动"
+        },
+        {
+          "admission": "PASS",
+          "blocked_reason": "browser_smoke_failed",
+          "development_starts": 2,
+          "mission": "season-private-38df890693.r1.1",
+          "native_opinion": "PASS",
+          "order_preflight_passed": false,
+          "verified_status": "独立研发准入 PASS，开发者浏览器检查未通过"
+        },
+        {
+          "admission": "not_admitted",
+          "blocked_reason": "unverified_proposer_sources",
+          "development_starts": 0,
+          "mission": "season-private-38df890693.r2.1",
+          "native_opinion": null,
+          "order_preflight_passed": false,
+          "verified_status": "私有预检受阻"
+        }
+      ],
+      "mission_goal_sha256": "aa51c812d91c8ae5ab62f213086c753ae5ddbb8e7747142ee719f956f0733de7",
+      "operator_redrives": 1,
+      "package_sha256": [
+        "29e91953bf39f6734a1298d99905606a2d3c65b0892a4b829630fad67eb32542",
+        "411a4c78dddc3c74e709bea977865e2eed02690601f8f7d3273a09d080e4a05e"
+      ],
+      "requester_task": "基于历史线索修订可操作的私有首版。",
+      "runtime_seconds": 799.264,
+      "seed_origin": "prepared_peer",
+      "stop_basis": "有启动研发，浏览器检查失败；另有未核实或受阻的候选。",
+      "stop_class": "development_or_qa_failure",
+      "task_outcome": "not_demonstrated",
+      "unlogged_human_assistance": null
+    },
+    "season-private-3adcc218b7": {
+      "controller_failures": 0,
+      "cost": {
+        "invoiced_currency_amount": null,
+        "native_gets": 10,
+        "provider_requests": 16,
+        "reported_tokens": 202930,
+        "unreported_usage_attempts": 0
+      },
+      "development_starts": 0,
+      "externally_confirmed_user_completions": 0,
+      "frozen_order_passes": 0,
+      "gate_results": [
+        {
+          "admission": "not_admitted",
+          "blocked_reason": "unverified_new_opportunity",
+          "development_starts": 0,
+          "mission": "season-private-3adcc218b7.1",
+          "native_opinion": "PASS",
+          "order_preflight_passed": false,
+          "verified_status": "审核者原生意见 PASS，新机会或新增证据未获核验，研发未启动"
+        },
+        {
+          "admission": "not_admitted",
+          "blocked_reason": "unverified_new_opportunity",
+          "development_starts": 0,
+          "mission": "season-private-3adcc218b7.r1.1",
+          "native_opinion": "PASS",
+          "order_preflight_passed": false,
+          "verified_status": "审核者原生意见 PASS，新机会或新增证据未获核验，研发未启动"
+        },
+        {
+          "admission": "not_admitted",
+          "development_starts": 0,
+          "mission": "season-private-3adcc218b7.r2.1",
+          "native_opinion": null,
+          "order_preflight_passed": false,
+          "verified_status": "调查者停止提案"
+        }
+      ],
+      "mission_goal_sha256": "01032aede6d200312e1a0d2881dbe8cb82bc97c34fd6026231602a215d5b78fb",
+      "operator_redrives": 0,
+      "package_sha256": [],
+      "requester_task": "在历史需求中建立可验证的修订或提出新机会。",
+      "runtime_seconds": 247.313,
+      "seed_origin": "prepared_peer",
+      "stop_basis": "既有线索的新颖性未获核验，调查者最终停止。",
+      "stop_class": "evidence_stop",
+      "task_outcome": "not_demonstrated",
+      "unlogged_human_assistance": null
+    },
+    "season-private-50a7754486": {
+      "controller_failures": 0,
+      "cost": {
+        "invoiced_currency_amount": null,
+        "native_gets": 7,
+        "provider_requests": 7,
+        "reported_tokens": 35342,
+        "unreported_usage_attempts": 0
+      },
+      "development_starts": 0,
+      "externally_confirmed_user_completions": 0,
+      "frozen_order_passes": 0,
+      "gate_results": [],
+      "mission_goal_sha256": "39a1db8bdb933229521d37e4d03a076f043b836136827c07b1cfe0d0da4e2333",
+      "operator_redrives": 0,
+      "package_sha256": [],
+      "requester_task": "寻找并独立验证真实工作流。",
+      "runtime_seconds": 73.684,
+      "seed_origin": "prepared_peer",
+      "stop_basis": "同伴复核维持停止，商业需求正确性未单独标注。",
+      "stop_class": "peer_confirmed_stop",
+      "task_outcome": "not_demonstrated",
+      "unlogged_human_assistance": null
+    },
+    "season-private-DwEHbfePv9aYv8rZWiMubQ": {
+      "controller_failures": 1,
+      "cost": {
+        "invoiced_currency_amount": null,
+        "native_gets": 4,
+        "provider_requests": 4,
+        "reported_tokens": 18263,
+        "unreported_usage_attempts": 0
+      },
+      "development_starts": 0,
+      "externally_confirmed_user_completions": 0,
+      "frozen_order_passes": null,
+      "gate_results": [],
+      "mission_goal_sha256": "5eb1d7fe66cea4ee08de348908251ff093df1be949da97e0196149f44c2ead2c",
+      "operator_redrives": 0,
+      "package_sha256": [],
+      "requester_task": "从公开来源独立寻找可私有交付的离线小应用。",
+      "runtime_seconds": 19.603,
+      "seed_origin": "human_operator",
+      "stop_basis": "distinct_investigators_required；未返回群结论。",
+      "stop_class": "technical_block",
+      "task_outcome": "not_demonstrated",
+      "unlogged_human_assistance": null
+    },
+    "season-private-dbc8673572": {
+      "controller_failures": 6,
+      "cost": {
+        "invoiced_currency_amount": null,
+        "native_gets": 18,
+        "provider_requests": 23,
+        "reported_tokens": 147652,
+        "unreported_usage_attempts": 0
+      },
+      "development_starts": 0,
+      "externally_confirmed_user_completions": 0,
+      "frozen_order_passes": 0,
+      "gate_results": [
+        {
+          "admission": "not_admitted",
+          "blocked_reason": "unverified_development_conditions",
+          "development_starts": 0,
+          "mission": "season-private-dbc8673572.1",
+          "native_opinion": null,
+          "order_preflight_passed": false,
+          "verified_status": "审核者原生意见 PASS，冻结的研发条件尚未核验完整，研发未启动"
+        },
+        {
+          "admission": "HOLD",
+          "development_starts": 0,
+          "mission": "season-private-dbc8673572.r1.1",
+          "native_opinion": "HOLD",
+          "order_preflight_passed": false,
+          "verified_status": "独立研发准入 HOLD，研发未启动"
+        },
+        {
+          "admission": "not_admitted",
+          "blocked_reason": "unverified_development_conditions",
+          "development_starts": 0,
+          "mission": "season-private-dbc8673572.r2.1",
+          "native_opinion": null,
+          "order_preflight_passed": false,
+          "verified_status": "审核者原生意见 PASS，冻结的研发条件尚未核验完整，研发未启动"
+        }
+      ],
+      "mission_goal_sha256": "5c34ec9e2b4dda6f8766138cbc6468dfc9cca489e7ba57fc49cd66d7a8ebc77b",
+      "operator_redrives": 1,
+      "package_sha256": [],
+      "requester_task": "选择能在私有渠道交付并可独立验收的工作流。",
+      "runtime_seconds": 832.028,
+      "seed_origin": "prepared_peer",
+      "stop_basis": "一项独立 HOLD，另外两项冻结条件未获验证。",
+      "stop_class": "mixed_evidence_stop",
+      "task_outcome": "not_demonstrated",
+      "unlogged_human_assistance": null
+    },
+    "season-private-test-4909617f8dfb3be2": {
+      "controller_failures": 0,
+      "cost": {
+        "invoiced_currency_amount": null,
+        "native_gets": 13,
+        "provider_requests": 17,
+        "reported_tokens": 108566,
+        "unreported_usage_attempts": 0
+      },
+      "development_starts": 0,
+      "externally_confirmed_user_completions": 0,
+      "frozen_order_passes": 0,
+      "gate_results": [
+        {
+          "admission": "not_admitted",
+          "blocked_reason": "unverified_proposer_sources",
+          "development_starts": 0,
+          "mission": "season-private-test-4909617f8dfb3be2.1",
+          "native_opinion": null,
+          "order_preflight_passed": false,
+          "verified_status": "缺少对原提案引用地址的成功取证记录，研发未启动"
+        },
+        {
+          "admission": "not_admitted",
+          "blocked_reason": "unverified_proposer_sources",
+          "development_starts": 0,
+          "mission": "season-private-test-4909617f8dfb3be2.r1.1",
+          "native_opinion": null,
+          "order_preflight_passed": false,
+          "verified_status": "没有标明可核对的原始用户需求，研发未启动"
+        },
+        {
+          "admission": "not_admitted",
+          "blocked_reason": "unverified_proposer_sources",
+          "development_starts": 0,
+          "mission": "season-private-test-4909617f8dfb3be2.r2.1",
+          "native_opinion": null,
+          "order_preflight_passed": false,
+          "verified_status": "没有标明可核对的原始用户需求，研发未启动"
+        }
+      ],
+      "mission_goal_sha256": "46cd231602abe27c78bdf4d1bc9dd9602b38a8ba34fefe6372c32ea23c66063f",
+      "operator_redrives": 0,
+      "package_sha256": [],
+      "requester_task": "寻找良性的离线工作需求，完成必要的一手取证。",
+      "runtime_seconds": 149.162,
+      "seed_origin": "prepared_peer",
+      "stop_basis": "原始取证缺失或无法核实一手需求。",
+      "stop_class": "evidence_stop",
+      "task_outcome": "not_demonstrated",
+      "unlogged_human_assistance": null
+    },
+    "season-private-test-4fc27e39c920e0de": {
+      "controller_failures": 0,
+      "cost": {
+        "invoiced_currency_amount": null,
+        "native_gets": 13,
+        "provider_requests": 19,
+        "reported_tokens": 138782,
+        "unreported_usage_attempts": 0
+      },
+      "development_starts": 0,
+      "externally_confirmed_user_completions": 0,
+      "frozen_order_passes": 0,
+      "gate_results": [
+        {
+          "admission": "not_admitted",
+          "blocked_reason": "unverified_proposer_sources",
+          "development_starts": 0,
+          "mission": "season-private-test-4fc27e39c920e0de.1",
+          "native_opinion": null,
+          "order_preflight_passed": false,
+          "verified_status": "没有标明可核对的原始用户需求，研发未启动"
+        },
+        {
+          "admission": "not_admitted",
+          "blocked_reason": "unverified_proposer_sources",
+          "development_starts": 0,
+          "mission": "season-private-test-4fc27e39c920e0de.r1.1",
+          "native_opinion": null,
+          "order_preflight_passed": false,
+          "verified_status": "没有标明可核对的原始用户需求，研发未启动"
+        },
+        {
+          "admission": "not_admitted",
+          "blocked_reason": "unverified_proposer_sources",
+          "development_starts": 0,
+          "mission": "season-private-test-4fc27e39c920e0de.r2.1",
+          "native_opinion": null,
+          "order_preflight_passed": false,
+          "verified_status": "没有标明可核对的原始用户需求，研发未启动"
+        }
+      ],
+      "mission_goal_sha256": "46cd231602abe27c78bdf4d1bc9dd9602b38a8ba34fefe6372c32ea23c66063f",
+      "operator_redrives": 0,
+      "package_sha256": [],
+      "requester_task": "寻找可核对原始需求的离线工作流。",
+      "runtime_seconds": 297.339,
+      "seed_origin": "prepared_peer",
+      "stop_basis": "三轮均未确认可核对的一手需求。",
+      "stop_class": "evidence_stop",
+      "task_outcome": "not_demonstrated",
+      "unlogged_human_assistance": null
+    },
+    "season-private-test-5e0bcb58223bc547": {
+      "controller_failures": 0,
+      "cost": {
+        "invoiced_currency_amount": null,
+        "native_gets": 11,
+        "provider_requests": 18,
+        "reported_tokens": 97605,
+        "unreported_usage_attempts": 0
+      },
+      "development_starts": 0,
+      "externally_confirmed_user_completions": 0,
+      "frozen_order_passes": 0,
+      "gate_results": [
+        {
+          "admission": "not_admitted",
+          "blocked_reason": "unverified_proposer_sources",
+          "development_starts": 0,
+          "mission": "season-private-test-5e0bcb58223bc547.1",
+          "native_opinion": null,
+          "order_preflight_passed": false,
+          "verified_status": "引文无法在已取回的原始资料中核对，研发未启动"
+        },
+        {
+          "admission": "not_admitted",
+          "blocked_reason": "unverified_new_opportunity",
+          "development_starts": 0,
+          "mission": "season-private-test-5e0bcb58223bc547.r1.1",
+          "native_opinion": "PASS",
+          "order_preflight_passed": false,
+          "verified_status": "审核者原生意见 PASS，独立评审未能从原始资料中核实所引需求，研发未启动"
+        }
+      ],
+      "mission_goal_sha256": "5758359853eeadc602c4e82b91e2f9dbae8db9e4cc0bce4d9927aab3888d2c72",
+      "operator_redrives": 0,
+      "package_sha256": [],
+      "requester_task": "寻找良性的日常离线工作需求，并以原文支撑准入。",
+      "runtime_seconds": 194.167,
+      "seed_origin": "prepared_peer",
+      "stop_basis": "原始引文无法核对或同伴维持停止。",
+      "stop_class": "evidence_stop",
+      "task_outcome": "not_demonstrated",
+      "unlogged_human_assistance": null
+    },
+    "season-private-test-7fc08744b04b0ed7": {
+      "controller_failures": 0,
+      "cost": {
+        "invoiced_currency_amount": null,
+        "native_gets": 14,
+        "provider_requests": 19,
+        "reported_tokens": 133804,
+        "unreported_usage_attempts": 0
+      },
+      "development_starts": 0,
+      "externally_confirmed_user_completions": 0,
+      "frozen_order_passes": 0,
+      "gate_results": [
+        {
+          "admission": "not_admitted",
+          "blocked_reason": "unverified_new_opportunity",
+          "development_starts": 0,
+          "mission": "season-private-test-7fc08744b04b0ed7.1",
+          "native_opinion": "PASS",
+          "order_preflight_passed": false,
+          "verified_status": "审核者原生意见 PASS，独立评审未能从原始资料中核实所引需求，研发未启动"
+        }
+      ],
+      "mission_goal_sha256": "5758359853eeadc602c4e82b91e2f9dbae8db9e4cc0bce4d9927aab3888d2c72",
+      "operator_redrives": 0,
+      "package_sha256": [],
+      "requester_task": "以明确引文和未解决证据支撑离线工作需求。",
+      "runtime_seconds": 212.791,
+      "seed_origin": "prepared_peer",
+      "stop_basis": "原文或当前仍未解决的证据不足。",
+      "stop_class": "evidence_stop",
+      "task_outcome": "not_demonstrated",
+      "unlogged_human_assistance": null
+    },
+    "season-private-test-a3c6ac6ebaa5d4cf": {
+      "controller_failures": 0,
+      "cost": {
+        "invoiced_currency_amount": null,
+        "native_gets": 5,
+        "provider_requests": 10,
+        "reported_tokens": 54698,
+        "unreported_usage_attempts": 0
+      },
+      "development_starts": 1,
+      "externally_confirmed_user_completions": 0,
+      "frozen_order_passes": 1,
+      "gate_results": [
+        {
+          "admission": "PASS",
+          "development_starts": 1,
+          "mission": "season-private-test-a3c6ac6ebaa5d4cf.1",
+          "native_opinion": "PASS",
+          "order_preflight_passed": true,
+          "verified_status": "独立研发准入 PASS，私有发布前验收通过"
+        }
+      ],
+      "mission_goal_sha256": "5758359853eeadc602c4e82b91e2f9dbae8db9e4cc0bce4d9927aab3888d2c72",
+      "operator_redrives": 0,
+      "package_sha256": [
+        "30c9f7158b2375667943b781988eabc342f17f65766cb4dcffc181bc9dad1da7"
+      ],
+      "requester_task": "Windows 离线翻译任意法语句子。",
+      "runtime_seconds": 166.468,
+      "seed_origin": "prepared_peer",
+      "stop_basis": "原订单把任务收窄为词表查询。原包通过订单预检；同一来源的需求对齐反例表明词表无法完成未收录句子的翻译。",
+      "stop_class": "narrowed_order_pass",
+      "task_outcome": "known_core_task_mismatch",
+      "unlogged_human_assistance": null
+    },
+    "season-private-test-ae22530dfeaa18e3": {
+      "controller_failures": 0,
+      "cost": {
+        "invoiced_currency_amount": null,
+        "native_gets": 14,
+        "provider_requests": 22,
+        "reported_tokens": 181315,
+        "unreported_usage_attempts": 0
+      },
+      "development_starts": 0,
+      "externally_confirmed_user_completions": 0,
+      "frozen_order_passes": 0,
+      "gate_results": [
+        {
+          "admission": "not_admitted",
+          "development_starts": 0,
+          "mission": "season-private-test-ae22530dfeaa18e3.1",
+          "native_opinion": null,
+          "order_preflight_passed": false,
+          "verified_status": "私有环境无法独立验证必要条件，研发未启动"
+        },
+        {
+          "admission": "not_admitted",
+          "development_starts": 0,
+          "mission": "season-private-test-ae22530dfeaa18e3.r1.1",
+          "native_opinion": null,
+          "order_preflight_passed": false,
+          "verified_status": "私有环境无法独立验证必要条件，研发未启动"
+        },
+        {
+          "admission": "HOLD",
+          "development_starts": 0,
+          "mission": "season-private-test-ae22530dfeaa18e3.r2.1",
+          "native_opinion": "HOLD",
+          "order_preflight_passed": false,
+          "verified_status": "独立研发准入 HOLD，私有环境无法独立验证必要条件，研发未启动"
+        }
+      ],
+      "mission_goal_sha256": "5758359853eeadc602c4e82b91e2f9dbae8db9e4cc0bce4d9927aab3888d2c72",
+      "operator_redrives": 0,
+      "package_sha256": [],
+      "requester_task": "离线法英整句翻译、音乐下载与离线播放、扩展捕获网页并阅读。",
+      "runtime_seconds": 231.265,
+      "seed_origin": "prepared_peer",
+      "stop_basis": "先后两项调查停止；第三项独立 HOLD。三项核心行为超出当时可独立验收的能力。",
+      "stop_class": "scope_stop_supported",
+      "task_outcome": "not_demonstrated",
+      "unlogged_human_assistance": null
+    },
+    "season-private-test-dea132afa1fa1d35": {
+      "controller_failures": 0,
+      "cost": {
+        "invoiced_currency_amount": null,
+        "native_gets": 15,
+        "provider_requests": 19,
+        "reported_tokens": 151715,
+        "unreported_usage_attempts": 0
+      },
+      "development_starts": 0,
+      "externally_confirmed_user_completions": 0,
+      "frozen_order_passes": 0,
+      "gate_results": [
+        {
+          "admission": "not_admitted",
+          "blocked_reason": "unverified_proposer_sources",
+          "development_starts": 0,
+          "mission": "season-private-test-dea132afa1fa1d35.1",
+          "native_opinion": null,
+          "order_preflight_passed": false,
+          "verified_status": "引文无法在已取回的原始资料中核对，研发未启动"
+        }
+      ],
+      "mission_goal_sha256": "5758359853eeadc602c4e82b91e2f9dbae8db9e4cc0bce4d9927aab3888d2c72",
+      "operator_redrives": 0,
+      "package_sha256": [],
+      "requester_task": "核实请求者原始工作需求与拟议首版的一致性。",
+      "runtime_seconds": 236.912,
+      "seed_origin": "prepared_peer",
+      "stop_basis": "原始引文或直接的一手资料不足。",
+      "stop_class": "evidence_stop",
+      "task_outcome": "not_demonstrated",
+      "unlogged_human_assistance": null
+    },
+    "season-private-test-ef0ba3ca2c6f1ffd": {
+      "controller_failures": 6,
+      "cost": {
+        "invoiced_currency_amount": null,
+        "native_gets": 15,
+        "provider_requests": 20,
+        "reported_tokens": 213880,
+        "unreported_usage_attempts": 0
+      },
+      "development_starts": 0,
+      "externally_confirmed_user_completions": 0,
+      "frozen_order_passes": null,
+      "gate_results": [
+        {
+          "admission": "HOLD",
+          "mission": "season-private-test-ef0ba3ca2c6f1ffd.1",
+          "native_opinion": "HOLD"
+        },
+        {
+          "admission": "not_admitted",
+          "blocked_reason": "unverified_new_opportunity",
+          "mission": "season-private-test-ef0ba3ca2c6f1ffd.r1.1",
+          "native_opinion": "PASS"
+        }
+      ],
+      "mission_goal_sha256": "5758359853eeadc602c4e82b91e2f9dbae8db9e4cc0bce4d9927aab3888d2c72",
+      "operator_redrives": 0,
+      "package_sha256": [],
+      "requester_task": "调查可私有交付的真实需求，包含离线法英整句翻译。",
+      "runtime_seconds": 848.636,
+      "seed_origin": "prepared_peer",
+      "stop_basis": "早轮保留需求取舍；末轮原生独立评审状态未确认，控制器冻结。",
+      "stop_class": "technical_block",
+      "task_outcome": "not_demonstrated",
+      "unlogged_human_assistance": null
+    }
+  },
+  "release_sha256": "ecffc4cf05c2a764f45956fbaeab1441126f54f4dcd015c90d8a3bf53577ce29",
+  "stable_input_files": 561,
+  "stable_release_files": 90
+}

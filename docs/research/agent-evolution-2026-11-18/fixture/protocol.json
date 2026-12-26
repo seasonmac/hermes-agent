@@ -1,0 +1,26 @@
+{
+  "evidence_type": "deterministic_fixture",
+  "environment": {
+    "model": "deterministic-fixture-no-model",
+    "topology": "executor+protected-citation-review",
+    "tools": [],
+    "protected_review": "citation-review-v1",
+    "evaluator": "exact-structured-comparison-v1",
+    "budget_per_attempt": 8,
+    "cost_unit": "synthetic-work-unit"
+  },
+  "criteria": {"min_pairs": 4, "min_paired_gain": 1, "max_extra_cost_per_pair": 2},
+  "scopes": {
+    "source": {"task_family": "numeric-market-comparison", "harness": "fixture-A", "profile": "source"},
+    "receiver": {"task_family": "numeric-market-comparison", "harness": "fixture-B", "profile": "receiver"},
+    "unapproved": {"task_family": "numeric-market-comparison", "harness": "fixture-B", "profile": "other"}
+  },
+  "transfer": {"source": "source", "receiver": "receiver", "authority": "fixture-transfer-actor"},
+  "baseline": {"name": "numeric-difference", "check_basis": false, "min_sources": 1},
+  "candidates": [
+    {"name": "same-basis", "check_basis": true, "min_sources": 1},
+    {"name": "same-basis-two-sources", "check_basis": true, "min_sources": 2}
+  ],
+  "holdout_sha256": "059442393a6f5cc026b51095bb7ab85c5cbb6b72b14c3cc419401b620306f618",
+  "lifecycle_costs": {"diagnosis": 8, "candidate_generation": 12, "curation": 6, "maintenance": 5}
+}

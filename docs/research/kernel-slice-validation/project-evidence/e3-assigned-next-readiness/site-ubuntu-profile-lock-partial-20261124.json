@@ -1,0 +1,13 @@
+{
+  "checked_at_utc": "2026-11-24T09:42:55.903526+00:00",
+  "feishu_scoped_reservation_verified_by_this_probe": false,
+  "gateway_pid": 2472373,
+  "native_profile_flock_count": 2,
+  "native_source_sha256": "0fd1f235e2f696f50f05c9ff771599ac62cef12f45a5b277eeb17cb7c87e4903",
+  "observation_detail": "Kernel /proc/locks rows sampled by expected PID and profile lock file inode. This probe did not inspect Feishu app reservation or the independent sender.",
+  "schema": "hermes-e3-ubuntu-native-profile-lock-partial-readback-v1",
+  "sender_cli_exclusion": false,
+  "source_transfers": 0,
+  "systemd_invocation_sha256": "e2ae6c6aab3f3657c3e92728f263c1b47f19717433a0d6445e39557e82b7b8f2",
+  "writes": 0
+}

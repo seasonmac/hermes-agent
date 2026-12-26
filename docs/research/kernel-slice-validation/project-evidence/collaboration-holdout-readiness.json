@@ -1,0 +1,112 @@
+{
+  "checked_date": "2026-11-23",
+  "hermes_checkout_head": "eb57ec50318eab4f3903fc362254d3b8f794a054",
+  "scorer_path": "docs/research/kernel-slice-validation/integration/collaboration_comparison.py",
+  "scorer_sha256": "dca5bbac1ea743a064538b82549f8f0cbb541f78adce4411c648a679a041162e",
+  "verification_scope": "read-only artifact eligibility check and existing offline regression suite",
+  "archived_non_e3_calibration": {
+    "version_date": "2026-11-16",
+    "manifest_sha256": "03398a7022d0ee06a5fb5714646ecb16471fb9c01925ca12e5893d48dacf307d",
+    "task_sha256": "00c469c15581d07d481582f2cc96d11814a1ae2b3936903166d626f42edd3b04",
+    "visible_evaluation_sha256": "67c9e96fef5c45c38e36492e779cb68c4d5dde7d779c1daf7cb2e57f87985527",
+    "frozen_members": 5,
+    "frozen_bytes": 19855,
+    "next_pilot_member_matches": 3,
+    "canonical_source_matches": 5,
+    "members": [
+      {
+        "file": "hermes-observed.md",
+        "declared_sha256": "660b2758e64d8466e67242932c317ecf87b602e86263e25d536e1d619c0ae135",
+        "declared_bytes": 3027,
+        "next_pilot_sha256": "487d9d0759459953bef113f5eedf82a007989dfc970e5182fb5638e71d58bbdf",
+        "next_pilot_bytes": 3035,
+        "next_pilot_matches_manifest": false,
+        "original_checkout_path": "docs/research/g0-g2-2026-11-16/hermes/G1-evidence.md",
+        "original_matches_manifest": true
+      },
+      {
+        "file": "hermes-observation.json",
+        "declared_sha256": "fb5f11732e447a85dac641eb4843382fe3a665189c080e585027dc3781bc65ba",
+        "declared_bytes": 2707,
+        "next_pilot_sha256": "fb5f11732e447a85dac641eb4843382fe3a665189c080e585027dc3781bc65ba",
+        "next_pilot_bytes": 2707,
+        "next_pilot_matches_manifest": true,
+        "original_checkout_path": "docs/research/g0-g2-2026-11-16/hermes/G1-observation.json",
+        "original_matches_manifest": true
+      },
+      {
+        "file": "codex-observed.md",
+        "declared_sha256": "105af9dbe91fef325763ac307769c4a37e03233fa2e90755e3a8c88bfbbda901",
+        "declared_bytes": 4083,
+        "next_pilot_sha256": "b0288acfbcf2516524cd49b30ae29fdfcd038c9467c5b6eb9e8b91a27e81c6db",
+        "next_pilot_bytes": 4109,
+        "next_pilot_matches_manifest": false,
+        "original_checkout_path": "docs/research/g0-g2-2026-11-16/codex-dsh/README.md",
+        "original_matches_manifest": true
+      },
+      {
+        "file": "codex-observation.json",
+        "declared_sha256": "d21280da727b67b79e31c4ccb5b02b1492a923c0df64095bcfa1605f9581275e",
+        "declared_bytes": 3596,
+        "next_pilot_sha256": "d21280da727b67b79e31c4ccb5b02b1492a923c0df64095bcfa1605f9581275e",
+        "next_pilot_bytes": 3596,
+        "next_pilot_matches_manifest": true,
+        "original_checkout_path": "docs/research/g0-g2-2026-11-16/codex-dsh/codex-smoke.json",
+        "original_matches_manifest": true
+      },
+      {
+        "file": "native-message-trace.json",
+        "declared_sha256": "85fbfda62488ff2eb266dc0544262eccb9d8dc016da80834b4d74dc7d17d996e",
+        "declared_bytes": 6442,
+        "next_pilot_sha256": "85fbfda62488ff2eb266dc0544262eccb9d8dc016da80834b4d74dc7d17d996e",
+        "next_pilot_bytes": 6442,
+        "next_pilot_matches_manifest": true,
+        "original_checkout_path": "docs/research/g0-g2-2026-11-16/g2/software-B-1-persistent/trace.json",
+        "original_matches_manifest": true
+      }
+    ],
+    "existing_rubric_scale": 20,
+    "new_comparison_executed": false,
+    "eligible_as_independent_current_holdout": false
+  },
+  "historical_g2": {
+    "version_date": "2026-11-16",
+    "metrics_sha256": "cdc1c46b3dca45eddf2805211f62eaa0e8d308c70e29a147ae0997e5a3634fc9",
+    "scored_results_sha256": "f426da0b3001cde242d363f4615c5929030a15f829864c5bb2fbc34ef0982c83",
+    "arms": {
+      "A": {
+        "runs": 6,
+        "points": 30,
+        "max_points": 30,
+        "total_tokens": 202694,
+        "above_current_50000_token_screen": 0
+      },
+      "B": {
+        "runs": 6,
+        "points": 30,
+        "max_points": 30,
+        "total_tokens": 1317994,
+        "above_current_50000_token_screen": 6
+      }
+    },
+    "independent_blind_grader": false,
+    "eligible_as_independent_current_holdout": false
+  },
+  "public_evolution_fixture": {
+    "version_date": "2026-11-18",
+    "protocol_sha256": "a663e41c54ce5bd552b21d1fb02f776318aa65bda0869398eee2f25062d0cd4b",
+    "fixture_sha256": "059442393a6f5cc026b51095bb7ab85c5cbb6b72b14c3cc419401b620306f618",
+    "synthetic": true,
+    "declared_fixture_holdout_pin_matches": true,
+    "eligible_as_independent_current_holdout": false
+  },
+  "existing_offline_regressions": {
+    "tests_passed": 11,
+    "tests_failed": 0
+  },
+  "current_independent_holdout": null,
+  "new_paid_model_calls": 0,
+  "external_contacts": 0,
+  "field_comparison_verified": false,
+  "live_transfer_or_withdrawal_verified": false
+}

@@ -1,0 +1,10 @@
+{
+  "release": "c7ffb979523c3ce9e30f9bece66ae56b985a89aff9eb89ef06e9b9c1313c5b5f",
+  "files": 127,
+  "passed": 735,
+  "failed": 0,
+  "normal_controller": true,
+  "summary_specific": 15,
+  "log_sha256": "f1df60391ac3af994232753ad4219143fe3d9cc257e03af6ce17c199359a6873",
+  "scope": "local targeted suite with simulated original-post acknowledgements and sealed-case Chromium"
+}

@@ -1,0 +1,69 @@
+{
+  "browser_directories_removed": true,
+  "capacity_bytes": 67108864,
+  "cases": [
+    {
+      "browser": {
+        "product": "Chrome/158.0.8127.36",
+        "protocolVersion": "1.3"
+      },
+      "candidate_sha256": "79b840d054d14323d75fa2f24176281a035cfddd495dad84ceec3061df6c0c6e",
+      "case_id": "case-0",
+      "download": {
+        "bytes": 808,
+        "completed": true,
+        "format": "odt",
+        "frame_sha256": "d59ac3ae4c7daf2e0a16072eb499901b4e5ea92b65663d5a0a5d8d9d663de87c",
+        "guid": "e1552b7f-4934-426f-9680-d1e409d4519a",
+        "native_path_verified": true,
+        "projection_sha256": "3f5fb3b7b13c5d547d7b57f373d2c44b6fb7a3e3e1eceedbd30ba0d009731521",
+        "sha256": "279c010c0af6dbccdc5e4e2bcc0db99ce13a0fc052cca2d7134924208faf5528"
+      },
+      "fixture": {
+        "bytes": 825,
+        "id": "fixture-0",
+        "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "native_path_verified": true,
+        "sha256": "fce532d4bcb16b2aeed7983a65323cb164219ebffdde743aa209aeae42699490"
+      },
+      "office_parser_sha256": "52458768fc3701dd9ca77ea10c18fc317a212976a6e60e9eb8a3adc395a08e74",
+      "receipt_sha256": "d6f77e638cd72ab26baf268a54afed9e83410ce4a583f3e990d2db745a150aee",
+      "source_sha256": "c34ff763eef4fad5e4b674dfe5d0becb597f9062e0d057e8f18713bb7b6491b5"
+    },
+    {
+      "browser": {
+        "product": "Chrome/158.0.8127.36",
+        "protocolVersion": "1.3"
+      },
+      "candidate_sha256": "79b840d054d14323d75fa2f24176281a035cfddd495dad84ceec3061df6c0c6e",
+      "case_id": "case-1",
+      "download": {
+        "bytes": 788,
+        "completed": true,
+        "format": "odt",
+        "frame_sha256": "6c9323f95e5d4f8cf7bb4022ae3b4df914f6d6bacc6a3420f097b82a5d5b6a48",
+        "guid": "e4cb17bd-4aa5-46a0-94b7-0d5ba84da3dd",
+        "native_path_verified": true,
+        "projection_sha256": "9223dd3cd4cf3e95daac0037feecc1983fcaf5ad18520c42b1559591801c2ea4",
+        "sha256": "b68cb670ce14a1ec5269a809e558b7068669fe463a32c4d500affadb1334e87b"
+      },
+      "fixture": {
+        "bytes": 809,
+        "id": "fixture-1",
+        "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "native_path_verified": true,
+        "sha256": "1259bcae6a8cd75a67e54a8911e705e04e5ec2d9a0c590af70a379618f15c213"
+      },
+      "office_parser_sha256": "52458768fc3701dd9ca77ea10c18fc317a212976a6e60e9eb8a3adc395a08e74",
+      "receipt_sha256": "613d2224a6eb740dafd2ea7d36e8335b8d54c945c869407a2afcdee4e17dfa79",
+      "source_sha256": "c34ff763eef4fad5e4b674dfe5d0becb597f9062e0d057e8f18713bb7b6491b5"
+    }
+  ],
+  "external_messages": 0,
+  "missions_started": 0,
+  "models_invoked": 0,
+  "preallocated_volume_bytes": 67108864,
+  "same_package": true,
+  "scope": "synthetic_local_validation_only",
+  "volume_detached_and_removed": true
+}

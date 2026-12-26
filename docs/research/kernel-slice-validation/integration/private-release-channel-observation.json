@@ -1,0 +1,72 @@
+{
+  "scope": "Private offline static ZIP rehearsal on the historical real two-node engineering candidate. Operator supplied the local test key and test feedback.",
+  "source": "native-self-correction-20261120-01",
+  "qa": "private-peer-preflight-20261120-01",
+  "qa_file_sha256": "f0145f53cdba5b4ba43cb6d2218402f7668712bda54b83adece43b63e09a3773",
+  "public_key": "18536e99f43a4116694a48bb8a00910b68bfeca9c3bd3f172f15507ffbd299d0",
+  "signed_envelope": {
+    "descriptor": {
+      "acceptance": {
+        "qa_mission": "private-peer-preflight-20261120-01",
+        "qa_receipt_sha256": "4c82400ffdd7291ee4ad2fd0217881eb3d1ea25dff5dd59f1c48845a7d4ec613",
+        "qa_turn": "hm-061e455ec86f6bcac58ff2e69b9f3b321cc6f40002e7675316aae9fa8905b185:c37a6584-7b47-4878-9e6b-c1213e96e71e:c024f583"
+      },
+      "format": "hermes-private-static-zip-v1",
+      "members": {
+        "announcement.md": "a5a74a68829fdab4d4fbfe7dc941190a62a706c56eabcd6992318dcbd011b6b6",
+        "index.html": "0fd54aef1d3a9c542c79e6dd6471900ccd18a9b3f31724bdaead31190d705d44",
+        "manifest.json": "8b2685ccdd90a9cbe9f2ae602095d3a8944cbbea7146283d981db63f8f1b13a3",
+        "release-notes.md": "53175a43568e7c2cb69e5540f73cb2189855bd754a1cb6ef266c6b5dc16eb5ad"
+      },
+      "package_sha256": "f1c706c84ad7584886dc4b9ff443e721733f99f160b20f5111e116827ab40973",
+      "product": "native-self-correction-20261120-01",
+      "revision": "83395cdf2c27071eb04122df27218b3b3d32ddadefaa37faf5c265ba0da84e40"
+    },
+    "signature": "3c83bee9c5f1a29f7c06369b8861932250b14bc697594396e4d9d2c0538f70b64e73f797d38a91f68507df74f0880fb85d10b3292ad1ee0857b23a5b21832205"
+  },
+  "private_stage": {
+    "action": "private_stage",
+    "product": "native-self-correction-20261120-01",
+    "package_sha256": "f1c706c84ad7584886dc4b9ff443e721733f99f160b20f5111e116827ab40973",
+    "prior": null,
+    "revision": "83395cdf2c27071eb04122df27218b3b3d32ddadefaa37faf5c265ba0da84e40",
+    "signature": "3c83bee9c5f1a29f7c06369b8861932250b14bc697594396e4d9d2c0538f70b64e73f797d38a91f68507df74f0880fb85d10b3292ad1ee0857b23a5b21832205",
+    "public_key": "18536e99f43a4116694a48bb8a00910b68bfeca9c3bd3f172f15507ffbd299d0"
+  },
+  "private_rollback": {
+    "action": "private_rollback",
+    "package_sha256": "f1c706c84ad7584886dc4b9ff443e721733f99f160b20f5111e116827ab40973",
+    "restored": null,
+    "product": "native-self-correction-20261120-01"
+  },
+  "private_feedback": {
+    "action": "private_feedback",
+    "product": "native-self-correction-20261120-01",
+    "package_sha256": "f1c706c84ad7584886dc4b9ff443e721733f99f160b20f5111e116827ab40973",
+    "event_id": "operator-private-staging-acceptance",
+    "text": "Private acceptance rehearsal: exact ZIP and detached signature verified offline."
+  },
+  "unique_events_after_cold_replay": {
+    "feedback": 1,
+    "rollback": 1,
+    "stage": 1
+  },
+  "active_after_rollback_and_stage_replay": null,
+  "source_and_qa_counts_before_and_after": {
+    "private-peer-preflight-20261120-01": {
+      "attempts": 2,
+      "release_authorizations": 0,
+      "release_intents": 0
+    },
+    "native-self-correction-20261120-01": {
+      "attempts": 9,
+      "release_authorizations": 0,
+      "release_intents": 0
+    }
+  },
+  "signature_tamper_rejected": true,
+  "bundle_tamper_rejected": true,
+  "models_invoked": 0,
+  "network_operations": 0,
+  "store_uploads": 0
+}

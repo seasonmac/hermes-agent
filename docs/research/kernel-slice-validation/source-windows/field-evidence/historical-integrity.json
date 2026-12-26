@@ -1,0 +1,10 @@
+{
+  "release": "ecffc4cf05c2a764f45956fbaeab1441126f54f4dcd015c90d8a3bf53577ce29",
+  "pretrial_proof_sha256": "e8b3891ebfb6cfb9f37aeb44c5c447a8b2f751b948e89db7aaa03da002adb20e",
+  "prior_history_sha256": "b20f61d8623093acad385484e8a9ee98da19cca67cfae342a49fee7b4a54dac6",
+  "prior_files": 559,
+  "prior_ledgers": 43,
+  "prior_settled_replies": 13,
+  "prior_blocked_replays": 2,
+  "original_shared_and_gateway_tables_match": true
+}

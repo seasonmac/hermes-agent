@@ -1,0 +1,72 @@
+{
+  "experiment": "season-p0-capability-filtered-windows-20261123",
+  "sampling_sha256": "14116ece2689998401fe5c2919ae077f2a7efb2fe2db442b7901776edd8e11df",
+  "release": "8bd05353353f4180ea80e75de390cf335d21230390a058616f5c2af7d4b9b675",
+  "controller_authenticated": true,
+  "gates": {
+    "numbered_public_indexes": true,
+    "selector_repair": true,
+    "demand_alignment": true,
+    "independent_browser_qa": true
+  },
+  "nodes": {
+    "mac": {
+      "feishu": "connected",
+      "provider": "custom",
+      "model": "glm-5.3",
+      "workers": [
+        "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990",
+        "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046"
+      ],
+      "gateway_sha256": "af7a9224dbf694e575f454a787aab75b6d1155dae46a159694d1be5b2d3a8c33"
+    },
+    "ubuntu": {
+      "feishu": "connected",
+      "provider": "alibaba-cn",
+      "model": "glm-5.2",
+      "workers": [
+        "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990",
+        "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046"
+      ],
+      "gateway_sha256": "af7a9224dbf694e575f454a787aab75b6d1155dae46a159694d1be5b2d3a8c33"
+    }
+  },
+  "history_prior_proposed_identity_count": 9,
+  "cohort_status": "preflight_stopped_empty_window",
+  "windows": {
+    "A": {
+      "raw_sha256": "00ce6c6f075beccf6cd9799238643d5d65f737c2a13134fba4b0874c20dedeee",
+      "raw_bytes": 84180,
+      "membership_sha256": [
+        "4893d4dee693a1421a0f91480be4e0735e946e436a1c574ed09b6851762ff224",
+        "aefc40c947d62c71b28dff11644add49ad627e044c88fce1e0ab9ae2b337c880",
+        "5562418a41bc479dd1efd5c617eac44794d109ff8634a2c2511f39aca3b28073",
+        "66cf232458c0635a73bef9cc5f7c0ec0a1a6291b5d751ed27f45d6c1fe52cd0f",
+        "a53f5ae4c5dc55e16f7c8b6b736f38049939489f47fe8ddf201567a18d410c84",
+        "419c6c545fd0f2de8ca4cb69612833462fd5e4a79f64cc9efb664a0b4f6efd0d"
+      ],
+      "prior_memberships_overlapped": 0,
+      "prior_proposals_overlapped": 0,
+      "native_renderer_rows": 6,
+      "source_rows": 6,
+      "native_receipts": 0,
+      "eligibility": "blind source-filtered cohort member"
+    },
+    "B": {
+      "raw_sha256": "1f929062210c17b37ec4c9f145370409f26f9e17e4f86532752bbb8ff24d5696",
+      "raw_bytes": 67,
+      "membership_sha256": [],
+      "prior_memberships_overlapped": 0,
+      "prior_proposals_overlapped": 0,
+      "native_renderer_rows": 0,
+      "source_rows": 0,
+      "native_receipts": 0,
+      "eligibility": "valid empty source page"
+    }
+  },
+  "authenticated_starts": 0,
+  "group_sends": 0,
+  "provider_requests": 0,
+  "private_packages": 0,
+  "new_original_task_acceptances": 0
+}

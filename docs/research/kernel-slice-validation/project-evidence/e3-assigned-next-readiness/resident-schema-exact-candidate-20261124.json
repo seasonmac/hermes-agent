@@ -1,0 +1,65 @@
+{
+  "external_messages": 0,
+  "model_calls": 0,
+  "production_writes": 0,
+  "proof": {
+    "candidate_after_sha256": "f7bd983eedebbdd55711955321db582b5ac48e352806af3d7dda52c3f1302499",
+    "candidate_release_sha256": "e0a0ed92b7c5832c18790c636182bc1bb19d097b514b9d992b458297dfee91e5",
+    "executed_sql": [
+      "CREATE TABLE IF NOT EXISTS private_field_admissions (\n        mission TEXT PRIMARY KEY, window_policy TEXT NOT NULL, approval_scope TEXT UNIQUE NOT NULL,\n        template TEXT NOT NULL, projection TEXT UNIQUE NOT NULL REFERENCES feishu_projections(id),\n        state TEXT NOT NULL CHECK(state IN ('armed','held','released')),\n        attempt TEXT UNIQUE REFERENCES attempts(id), trigger TEXT UNIQUE, proof TEXT\n    )"
+    ],
+    "field_rows": 0,
+    "field_scope_sha256": "0406572a727d6324e57536c3e1a020d201e11ae5ad0872681b2113ad1a42b928",
+    "ledger_after_sha256": "f7bd983eedebbdd55711955321db582b5ac48e352806af3d7dda52c3f1302499",
+    "ledger_before_sha256": "310743ac1074c86019f46cfc97b71d6a46f263b7455ffeee47054bb1e85838dd",
+    "ledger_without_gate_sha256": "310743ac1074c86019f46cfc97b71d6a46f263b7455ffeee47054bb1e85838dd",
+    "predecessor_after_sha256": "f7bd983eedebbdd55711955321db582b5ac48e352806af3d7dda52c3f1302499",
+    "predecessor_before_sha256": "310743ac1074c86019f46cfc97b71d6a46f263b7455ffeee47054bb1e85838dd",
+    "predecessor_release_sha256": "c7ffb979523c3ce9e30f9bece66ae56b985a89aff9eb89ef06e9b9c1313c5b5f",
+    "schema_additions": [
+      [
+        "index",
+        "sqlite_autoindex_private_field_admissions_1",
+        "private_field_admissions",
+        null
+      ],
+      [
+        "index",
+        "sqlite_autoindex_private_field_admissions_2",
+        "private_field_admissions",
+        null
+      ],
+      [
+        "index",
+        "sqlite_autoindex_private_field_admissions_3",
+        "private_field_admissions",
+        null
+      ],
+      [
+        "index",
+        "sqlite_autoindex_private_field_admissions_4",
+        "private_field_admissions",
+        null
+      ],
+      [
+        "index",
+        "sqlite_autoindex_private_field_admissions_5",
+        "private_field_admissions",
+        null
+      ],
+      [
+        "table",
+        "private_field_admissions",
+        "private_field_admissions",
+        "CREATE TABLE private_field_admissions (\n        mission TEXT PRIMARY KEY, window_policy TEXT NOT NULL, approval_scope TEXT UNIQUE NOT NULL,\n        template TEXT NOT NULL, projection TEXT UNIQUE NOT NULL REFERENCES feishu_projections(id),\n        state TEXT NOT NULL CHECK(state IN ('armed','held','released')),\n        attempt TEXT UNIQUE REFERENCES attempts(id), trigger TEXT UNIQUE, proof TEXT\n    )"
+      ]
+    ],
+    "schema_version": 5,
+    "settled_field_jobs": 0,
+    "snapshot_after_sha256": "30d7e3bcd363f8d98160144b9d4f74efd6ad69a07208529dafc9c6eb9f8dbeaf",
+    "snapshot_before_sha256": "f868c9f73f9c89babf1c8b01405d2973ace9dc9f0bad09b494dc7b6677430ac2",
+    "status": "prepared_clone"
+  },
+  "scope": "synthetic standalone source and synthetic constructor inputs, exact sealed release bytes",
+  "unchanged_source": true
+}

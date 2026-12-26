@@ -1,0 +1,102 @@
+{
+  "release": "8bd05353353f4180ea80e75de390cf335d21230390a058616f5c2af7d4b9b675",
+  "exact_private_receipts": true,
+  "windows": {
+    "A": {
+      "source_rechecks": [
+        {
+          "round": "main",
+          "original_and_recheck_same_investigator": true,
+          "original_receipt_sha256": "d585e7100c58cc77e1650054a62cad6d33e896cc760a99d13e56643a9d0c6d0a",
+          "recheck_receipt_sha256": "a6bae8b2a41518b5be81b8af69ad8e5e1adbf07ac7116825727009c42e93a96f",
+          "cited_urls": 3,
+          "recheck_authorized_urls": 3,
+          "recheck_attempted_urls": 2,
+          "recheck_exact_capture_urls": 2,
+          "correction_authorized": false,
+          "independent_reviews_completed": 0,
+          "source_recheck_blocked": true
+        }
+      ],
+      "firsthand_primary_records": [
+        {
+          "round": "main",
+          "supported_primary_binding": true,
+          "primary_endpoint_sha256": "abfb0c02729c2ccbe01adc77b231481789cd720070cac6ebaa17abdf7cb0a862",
+          "exact_primary_read": true,
+          "source_bytes_verify_identity": true,
+          "original_exact_primary_reads": 0,
+          "recheck_exact_primary_reads": 1,
+          "primary_read_receipt_sha256": [
+            "a6bae8b2a41518b5be81b8af69ad8e5e1adbf07ac7116825727009c42e93a96f"
+          ]
+        },
+        {
+          "round": "opportunity-round-1",
+          "supported_primary_binding": true,
+          "primary_endpoint_sha256": "abfb0c02729c2ccbe01adc77b231481789cd720070cac6ebaa17abdf7cb0a862",
+          "exact_primary_read": true,
+          "source_bytes_verify_identity": true,
+          "original_exact_primary_reads": 1,
+          "recheck_exact_primary_reads": 0,
+          "primary_read_receipt_sha256": [
+            "f36a454a16bb8da1c11e6fa25b0e08453a63dab4f16026e74479b6f746664afd"
+          ]
+        }
+      ]
+    },
+    "B": {
+      "source_rechecks": [
+        {
+          "round": "main",
+          "original_and_recheck_same_investigator": true,
+          "original_receipt_sha256": "d18bb1c74c50df3681ebfce539da6d60c37a761f2ccc2f9ba19c77b770d01122",
+          "recheck_receipt_sha256": "49c0a3d3a3bc3c85d802ce069397937571c74ec3e49e11001bb9804aaa1df348",
+          "cited_urls": 2,
+          "recheck_authorized_urls": 2,
+          "recheck_attempted_urls": 2,
+          "recheck_exact_capture_urls": 2,
+          "correction_authorized": true,
+          "independent_reviews_completed": 0,
+          "source_recheck_blocked": true,
+          "correction_trigger": "selector",
+          "observations_match_count": true,
+          "correction_attempt_count": 1,
+          "correction_by_original_investigator": true,
+          "correction_new_gets": 0,
+          "correction_receipt_sha256": "b870ca100176c9d19af7cf2b9a3e86fc98b8863d533156a3cfce54ea18f55180",
+          "correction_targeted_urls": 1,
+          "correction_evidence_verified": false,
+          "recorded_block_reason_sha256": "a1bc25600b4d2814969c50ed43927e4f56403dbb8cf380123e9de23ea44143ce",
+          "verified_rejection": "quote absent from the verified source and visible excerpt"
+        }
+      ],
+      "firsthand_primary_records": [
+        {
+          "round": "main",
+          "supported_primary_binding": true,
+          "primary_endpoint_sha256": "9ca92f513782c144ef92765a0d767fa86e11e1074d9bc8748dd7461ff6d124e5",
+          "exact_primary_read": true,
+          "source_bytes_verify_identity": true,
+          "original_exact_primary_reads": 0,
+          "recheck_exact_primary_reads": 1,
+          "primary_read_receipt_sha256": [
+            "49c0a3d3a3bc3c85d802ce069397937571c74ec3e49e11001bb9804aaa1df348"
+          ]
+        },
+        {
+          "round": "opportunity-round-1",
+          "supported_primary_binding": true,
+          "primary_endpoint_sha256": "10a77fe62cac803043087687b26aa8a9f57763eeb52604f287269d5f2c1f46a7",
+          "exact_primary_read": true,
+          "source_bytes_verify_identity": true,
+          "original_exact_primary_reads": 1,
+          "recheck_exact_primary_reads": 0,
+          "primary_read_receipt_sha256": [
+            "dc4fd7d25a07e656200894e1f3dbe862a4d0af1513454e4d09e070952b8cf645"
+          ]
+        }
+      ]
+    }
+  }
+}

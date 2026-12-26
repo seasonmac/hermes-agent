@@ -1,0 +1,86 @@
+{
+  "bound_start": {
+    "harness_sha256": "b4364da0f3cfb1d521ea54e2cf076663f624b27845376bffcc92428ace68e449",
+    "retargeted_candidate_fixture_sha256": "8bbb35ab7b2d80b1a1fd08ffc51e62c5a624cb3d04140b2bb512d40150b87321",
+    "stdout_sha256": "b0e47ef4ef5fe847bb77b0c6b7c4554d4bd501ba033f9951dadca34c5e118ddd",
+    "tests_failed": 0,
+    "tests_passed": 2,
+    "verified": [
+      "one original projection with authenticated local HTTP and peer fixture",
+      "one retained native start when ACK was absent, restored route, cold state, no duplicate send"
+    ]
+  },
+  "deployed": false,
+  "eligible_e3_results": 0,
+  "field_plan_resealed": false,
+  "new_field_missions": 0,
+  "recorded_at_utc": "2026-11-23T16:27:13.355960+00:00",
+  "release": "d6f93a330e986a6ef9c3bab8e7268c7b9d0e64f64bc77b0f16b4455e544abf95",
+  "scope": "Local release rehearsal. Only the release constant was retargeted in scratch test copies. No provider, Feishu, or SSH actions occurred against live services.",
+  "signed_release": {
+    "browser_cases": [
+      {
+        "case_id": "first",
+        "download_bytes": 11,
+        "download_sha256": "9f99775149acb054e78ff7632c1540ffdbe52eaa1b03d131f79b8563a27465d5",
+        "native_browser": {
+          "product": "Chrome/158.0.8127.36",
+          "protocolVersion": "1.3"
+        },
+        "receipt_sha256": "39ba08a26a686684a2f34874c2adfced7a0412a26cd87afc98a814f0cc07bc1f"
+      },
+      {
+        "case_id": "second",
+        "download_bytes": 14,
+        "download_sha256": "9c1d9f6b0cc7c27a9ad97d6e0ee4d4cc205ad52473da0e525efd6d375af01837",
+        "native_browser": {
+          "product": "Chrome/158.0.8127.36",
+          "protocolVersion": "1.3"
+        },
+        "receipt_sha256": "7b356ad876bb260fbaa10c9d2ae34c78547e3a4822355c26f527cfa27e083954"
+      }
+    ],
+    "chrome": {
+      "bundle_identifier": "com.google.Chrome",
+      "launcher_sha256": "ba610ca993caeb4327b2a397b8ddeeb781671744190332f3cc2e4b640db903a6",
+      "product": "Chrome/158.0.8127.36",
+      "protocolVersion": "1.3"
+    },
+    "command_sha256": "2d8af69a3868ac96719296674ac46085960129be319f938b2fe08f2ae1a72d1b",
+    "developer": "ubuntu",
+    "exact_author_excerpt_annex": [
+      {
+        "mode": 256,
+        "sha256": "f4391397d0aea86dd78cfc52d3472dc767281583a9658f14f43e6bb4c53184c8"
+      }
+    ],
+    "external_operations": 0,
+    "field_plan_resealed": false,
+    "field_review_sha256": "f1ef24c488e41cc93427fd7b44659dc036fec985cf158e35f4cf3c49dd2dc592",
+    "field_score_sha256": "b36e7c92c325ce40b2a9d5c36e66bc23d1582989aa0586f01cd5d55261390693",
+    "live_field_starts": 0,
+    "observed_at_utc": "2026-11-23T16:26:14.116317+00:00",
+    "only_test_release_constant_changed": true,
+    "original_test_release": "4f21b4e69f41bff64eb81ef56cdfb1075188c7cbad98860f15cec3e19eeb7c99",
+    "original_test_sha256": "51cdd8f861947fc5176c1a30afe0b7e62454b18f3dad40fa6d9f7ac52bf9dab1",
+    "paid_model_calls": 0,
+    "proof_mode": "native_file",
+    "release": "d6f93a330e986a6ef9c3bab8e7268c7b9d0e64f64bc77b0f16b4455e544abf95",
+    "release_files": 96,
+    "retargeted_test_sha256": "8bbb35ab7b2d80b1a1fd08ffc51e62c5a624cb3d04140b2bb512d40150b87321",
+    "reviewer": "mac",
+    "scope": "Exact positive E3 private release and field_review fixture using a disposable fresh build, native local Chrome, simulated worker/provider/routes and HTTPS, and temporary local signing and SQLite.",
+    "signature_envelope_sha256": "57808bdaad72e60a94167c589573e45b98e493273db050f3d59901cfdc501e15",
+    "source_archive_sha256": "8f3346e705b90442e3dd75d2ac501253b583124275a4707d6a0648b14514bd9a",
+    "source_lock_sha256": "3834a7f3d5ae70085db37f6669bd44be91e58712cb194276a08db4877746ff96",
+    "stdout_sha256": "44cca2a340ace42cbb8a55305929127ac53137bc0b61e2514e38bbff36d4ecc3",
+    "tests_failed": 0,
+    "tests_passed": 1,
+    "tests_skipped": 0,
+    "verified_signed_package_sha256": "de415505e2d4967e9b82df90eccb67cf35c74762ad6789a0ee5c4657bcc1bdd6"
+  },
+  "signed_release_proof_sha256": "ae448c97b7c5dc8512a2ef32da084506fc6f461bf3d2491733ba456b87f5cf50",
+  "site_plan_release": "4f21b4e69f41bff64eb81ef56cdfb1075188c7cbad98860f15cec3e19eeb7c99",
+  "source_archive_sha256": "8f3346e705b90442e3dd75d2ac501253b583124275a4707d6a0648b14514bd9a",
+  "source_lock_sha256": "3834a7f3d5ae70085db37f6669bd44be91e58712cb194276a08db4877746ff96"
+}

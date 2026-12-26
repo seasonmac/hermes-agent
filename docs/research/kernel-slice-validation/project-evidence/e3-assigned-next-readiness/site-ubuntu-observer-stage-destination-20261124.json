@@ -1,0 +1,65 @@
+{
+  "authorization_for_transfer": "pending",
+  "observations": {
+    "package-ancestor-acl-readonly.json": {
+      "observation": {
+        "checked_at_utc": "2026-11-24T09:21:43.832513+00:00",
+        "facts": {
+          "acl_.local": "none",
+          "acl_reader": "coreutils-ls-marker",
+          "acl_season": "none",
+          "acl_share": "none"
+        },
+        "schema": "hermes-e3-ancestor-acl-readonly-v1",
+        "scope": "three canonical owner directory levels; named/default access entries or visible GNU coreutils ACL markers only",
+        "source_transfers": 0,
+        "writes": 0
+      },
+      "sha256": "85e3950aab75a2fbba8e6e3c4d17f62618777f0989a84793854219728b526f68"
+    },
+    "package-ancestors-readonly.json": {
+      "observation": {
+        "checked_at_utc": "2026-11-24T09:20:06.144587+00:00",
+        "facts": {
+          "local": "1000,1000,775",
+          "local_other_primary": "0",
+          "local_other_supplementary": "0",
+          "share": "1000,1000,775",
+          "share_other_primary": "0",
+          "share_other_supplementary": "0"
+        },
+        "schema": "hermes-e3-stage-ancestor-native-posix-membership-readonly-v1",
+        "scope": "native POSIX/GNU NSS enumeration only; no ACL claim",
+        "source_transfers": 0,
+        "writes": 0
+      },
+      "sha256": "81038ab41b9e68f9b910baa4daff3c8efa4c3c347c5c445b803af04e8db807ce"
+    },
+    "package-destination-readonly.json": {
+      "observation": {
+        "checked_at_utc": "2026-11-24T09:18:02.116942+00:00",
+        "exacts": {
+          "destination": "/home/season/.local/share/hermes-e3-startup-observer/20261124",
+          "manifest_sha256": "c90c8f3566a3e87a253e96965b9e1de5e80fff16fc2326bb2f39a99bf3a34c03"
+        },
+        "expected_uid": 1000,
+        "native_path_status": {
+          "local": "directory,1000,775",
+          "package": "absent",
+          "package_parent": "absent",
+          "share": "directory,1000,775"
+        },
+        "schema": "hermes-e3-observer-package-destination-readonly-v1",
+        "source_transfers": 0,
+        "target": "season@100.121.114.19",
+        "writes": 0
+      },
+      "sha256": "db9d6691ddf99de87bc7e4e109fc338a8dd14ad68bdb96c70122b3a76a1f31ab"
+    }
+  },
+  "runtime_activation_attempts": 0,
+  "schema": "hermes-e3-observer-inert-stage-boundary-readonly-v1",
+  "scope": "destination absent and selected ancestor/group facts read. Directory and ACL checks must be fresh immediately before and after any later approved transfer",
+  "source_transfers": 0,
+  "writes": 0
+}

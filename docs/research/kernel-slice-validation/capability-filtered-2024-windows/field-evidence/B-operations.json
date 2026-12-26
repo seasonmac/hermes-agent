@@ -1,0 +1,66 @@
+{
+  "admission": {
+    "contract_sha256": "0454d6d8a1b3c4f42b8b7942b2bc0600b0a64c2ff901b2fdaaee108f11a4c70f",
+    "mission": "season-private-test-cc9b0d24a785a94d",
+    "pre_dispatch": true,
+    "prior_entries": 0,
+    "prior_rounds": 0,
+    "received_at": "2026-11-23T02:06:46.216837+00:00"
+  },
+  "service_restored": {
+    "original_plist": true,
+    "original_release": "8bd05353353f4180ea80e75de390cf335d21230390a058616f5c2af7d4b9b675",
+    "original_template": true,
+    "prior_private_contracts": 22,
+    "restored_at": "2026-11-23T02:06:47.440622+00:00"
+  },
+  "membership": {
+    "matching_index_captures": 1,
+    "mission": "season-private-test-cc9b0d24a785a94d",
+    "native_exact_url_reads": [
+      {
+        "attempt": "turn:c5d64e62c0f24784d102c1dafc4323f8317dc75f9c053e582f6b1328334520d5",
+        "bytes": 10596,
+        "capture_ordinal": 1,
+        "matching_members": true,
+        "members_sha256": [
+          "f3c8e7ac701f56604520ff101e175254a95854244501546953ceca23ad83ae96",
+          "222ffd6abc4e44226e8ad3bb5f6d10ecd6a94ec4c4a7cd64da6961db57dc5dd7",
+          "13e579d998ee6474e034e403d5457ec4ff6410696921d942847e9c88feb1e3fe",
+          "f8dd45626c375e666d1fa225a5573333f6ba5fd6661d55fb0835652f7aed4223",
+          "a2fad2819d05dc5eaa08cf8c09e190f9949380d7d0fae3ed9523fec562f9debf",
+          "61bb48799af744d122d7c2d1eb7734a3ca1582bb3ad9e39de78965fd3a60fd9f"
+        ],
+        "mission": "season-private-test-cc9b0d24a785a94d",
+        "native_turn": "hm-1b487dd6d0c2dfb2bd98cdda403c73ccd75bcb0d2f1504eac8242ecf203232f9:4932d0ba-3862-4b45-8273-cec7f1e4c188:d12c5ccf",
+        "node": "mac",
+        "receipt_sha256": "92ea531243ad317088db3f3099959ccf9cf45d42e2261f7f25f6a3bce951b7ba",
+        "retrieved_at": "2026-11-23T02:06:51.646177+00:00",
+        "sha256": "ad6d7225735e93e3b465cbfbd59ebe60314e8c86a1ca02b339793af0315f9ed0",
+        "status": 200,
+        "step": "plan",
+        "truncated": false
+      }
+    ],
+    "precommit_members": 6,
+    "window": "B"
+  },
+  "channel": {
+    "mission": "season-private-test-cc9b0d24a785a94d",
+    "old_channel_rows_unchanged": true,
+    "signed_packages": {}
+  },
+  "hidden_input": {
+    "proof": {},
+    "signed_packages": 0,
+    "verified_count": 0
+  },
+  "block": {
+    "mission": "season-private-test-cc9b0d24a785a94d",
+    "native_group_reply": false,
+    "operator_redrives": 0,
+    "technical_block": {
+      "reason": "RuntimeError"
+    }
+  }
+}

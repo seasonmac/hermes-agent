@@ -1,0 +1,14 @@
+{
+  "checked_at_utc": "2026-11-24T09:45:38.677249+00:00",
+  "gateway_pid": 2472373,
+  "live_exclusive_writer_verified": false,
+  "matching_app_reservation_sha256": "6ff601ea30396c159c9d50bc47ae87d35eb31f9cb5a7296b3fa5cbfb5644b440",
+  "native_profile_observation_sha256": "15f41887336179bb9e5b6be90ede701694a9e40f13e85d6f29e6157af9527b68",
+  "native_sender_cli_exclusion": false,
+  "same_systemd_invocation_sha256": "e2ae6c6aab3f3657c3e92728f263c1b47f19717433a0d6445e39557e82b7b8f2",
+  "schema": "hermes-e3-ubuntu-native-feishu-app-reservation-readback-v1",
+  "scope": "Independent same-process checks at two nearby observation times; real Feishu scoped reservation plus two sampled profile flocks. No native sender admission interval proof.",
+  "source_receipt_sha256": "2f8cd8ebbf42793c94c11bfe9734e1ea54dbbf2cf3eeae13f313d282b2b9c079",
+  "source_transfers": 0,
+  "writes": 0
+}

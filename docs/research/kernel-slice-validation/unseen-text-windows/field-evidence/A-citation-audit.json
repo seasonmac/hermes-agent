@@ -1,0 +1,37 @@
+{
+  "release": "bcceea8147759ad2888e0e5d8009cc0c8ce06aac58373b6da88cdfa4aaaea073",
+  "exact_private_receipts": true,
+  "windows": {
+    "A": {
+      "source_rechecks": [
+        {
+          "round": "main",
+          "original_and_recheck_same_investigator": true,
+          "original_receipt_sha256": "54da0f5a667c5fc7bc5f607bdf7ac321ed93dedf9b4d4cbf32bd1060562d0493",
+          "recheck_receipt_sha256": "5e5c7828630d9f7bf47e4fcb1ae0963687f5a81036188e5c33f3f252eb241140",
+          "cited_urls": 3,
+          "recheck_authorized_urls": 3,
+          "recheck_attempted_urls": 2,
+          "recheck_exact_capture_urls": 2,
+          "correction_authorized": false,
+          "independent_reviews_completed": 0,
+          "source_recheck_blocked": true
+        }
+      ],
+      "firsthand_primary_records": [
+        {
+          "round": "main",
+          "supported_primary_binding": true,
+          "primary_endpoint_sha256": "f7fb574eba8a852f733d868cebd01880c9b9d0b811aee5c95d9f709ec6e121bf",
+          "exact_primary_read": true,
+          "source_bytes_verify_identity": true,
+          "original_exact_primary_reads": 0,
+          "recheck_exact_primary_reads": 1,
+          "primary_read_receipt_sha256": [
+            "5e5c7828630d9f7bf47e4fcb1ae0963687f5a81036188e5c33f3f252eb241140"
+          ]
+        }
+      ]
+    }
+  }
+}

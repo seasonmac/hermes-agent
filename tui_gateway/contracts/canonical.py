@@ -60,6 +60,23 @@ canonical_method("prompt.receipt", params=PromptReceiptParams, result=PromptRece
                  doc="Current receipt of one admission the caller submitted (or controls).")
 
 
+class PromptLookupReceiptParams(Params):
+    session_id: str
+    request_id: str
+    principal_id: str
+    input_digest: str
+    include_result: bool | None = None
+
+
+class PromptLookupReceiptResult(Result):
+    receipt: PromptReceiptResult | None
+
+
+canonical_method("prompt.lookup_receipt", params=PromptLookupReceiptParams, result=PromptLookupReceiptResult,
+                 doc="Read a retained plain prompt's receipt using its original authenticated principal, "
+                     "target, request ID and SHA-256 of the exact submitted text.")
+
+
 class PromptCancelParams(Params):
     session_id: str
     admission_id: str

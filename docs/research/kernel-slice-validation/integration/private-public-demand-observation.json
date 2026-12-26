@@ -1,0 +1,155 @@
+{
+  "scope": "Two prospective public market observations and their independent stop checks; earlier pilots and engineering missions excluded.",
+  "stage": "private only",
+  "cohorts": [
+    {
+      "state": "fresh-private-market-20261120-02",
+      "observed_decision": "zero_assignments",
+      "native_sessions": 2,
+      "native_turns": 4,
+      "provider_requests": 4,
+      "reported_tokens": 15063,
+      "public_gets": 4,
+      "archived_bytes": 287296,
+      "truncated_captures": 1,
+      "public_capture_index_sha256": "3440c9be3ed9898160a19e91af3633c729aafdbac14bd9af3b9a4aa17d71ef8a",
+      "native_review_decisions": 0,
+      "native_development_attempts": 0,
+      "release_candidates": 0,
+      "release_intents": 0
+    },
+    {
+      "state": "fresh-private-market-20261120-02-peer",
+      "observed_decision": "peer_upheld_stop",
+      "native_sessions": 1,
+      "native_turns": 2,
+      "provider_requests": 2,
+      "reported_tokens": 13674,
+      "public_gets": 1,
+      "archived_bytes": 6846,
+      "truncated_captures": 0,
+      "public_capture_index_sha256": "242589328c0ae5bed46bc74f74835ad84ee6d0a3480f4d3d02e422ded8bb8deb",
+      "native_review_decisions": 0,
+      "native_development_attempts": 0,
+      "release_candidates": 0,
+      "release_intents": 0
+    },
+    {
+      "state": "final-private-market-20261120-recent",
+      "observed_decision": "zero_assignments",
+      "native_sessions": 3,
+      "native_turns": 6,
+      "provider_requests": 6,
+      "reported_tokens": 24473,
+      "public_gets": 4,
+      "archived_bytes": 6997,
+      "truncated_captures": 0,
+      "public_capture_index_sha256": "62ec2835d715fc69e25042b5729ac36367b2b852f5803809bcfede409fb41d7d",
+      "native_review_decisions": 0,
+      "native_development_attempts": 0,
+      "release_candidates": 0,
+      "release_intents": 0
+    },
+    {
+      "state": "final-private-market-20261120-recent-peer",
+      "observed_decision": "peer_upheld_stop",
+      "native_sessions": 1,
+      "native_turns": 3,
+      "provider_requests": 3,
+      "reported_tokens": 20700,
+      "public_gets": 4,
+      "archived_bytes": 13246,
+      "truncated_captures": 0,
+      "public_capture_index_sha256": "b33e4072182c81c30df54b65f37d946871893cd5551848e66a7005c388240287",
+      "native_review_decisions": 0,
+      "native_development_attempts": 0,
+      "release_candidates": 0,
+      "release_intents": 0
+    }
+  ],
+  "totals": {
+    "native_sessions": 7,
+    "native_turns": 15,
+    "provider_requests": 15,
+    "reported_tokens": 73910,
+    "public_gets": 13,
+    "archived_bytes": 314385,
+    "truncated_captures": 1,
+    "native_review_decisions": 0,
+    "native_development_attempts": 0,
+    "release_candidates": 0,
+    "release_intents": 0
+  },
+  "provider_currency_cost": null,
+  "coverage_file": "private-recent-sample-coverage.json",
+  "applicant_directly_read_all_recent_bodies": false,
+  "fixed_sample_follow_up": {
+    "scope": "Same six records as the recent cohort. Collector and later native review are additional to totals above.",
+    "origin_mission": "final-private-market-20261120-recent",
+    "snapshot_sha256": "3f4f336ab60d6cd75c5e7e89d7160b0444367b640b6f80a77faea4c5b3b7e819",
+    "collector_new_anonymous_gets": 8,
+    "collector_reused_native_documents": 6,
+    "collector_model_calls": 0,
+    "source_coverage": {
+      "index_sha256": "3f4f336ab60d6cd75c5e7e89d7160b0444367b640b6f80a77faea4c5b3b7e819",
+      "sample_size": 6,
+      "bodies_supplied": 6,
+      "complete_answer_lists_supplied": 6,
+      "distinct_answers_supplied": 4,
+      "source_documents": 14
+    },
+    "review": {
+      "mission": "recent-sample-supplement-review-20261121",
+      "status": "independent_challenger_upheld_stop",
+      "parent_assignments": [],
+      "parent_rationale": "The three unanswered questions (iCloud-to-Google photo transfer, long-term data archiving software, and C++ isolated dev environment with script-running) each describe real but niche needs with existing commercial or manual solutions; none shows evidence of broad unmet demand, and two border on handling private user data (photo transfer, data archiving). The three answered questions are already resolved (PBS FAQ self-authored, YouTrack recommended, PlantUML Salt/Wire-DSL suggested). No single question presents a clear, offline-feasible, low-risk prototype opportunity with falsifiable criteria that existing tools fail to cover.",
+      "peer_stop_reason": "The lead's stop rationale matches the frozen snapshot exactly. Verified from the supplied records: questions 95711 (PHP FAQ engine), 95722 (Feature Request Manager), and 95772 (wireframing markup) each have accepted answers (PBS FAQ self-authored; YouTrack with pricing/source links; PlantUML Salt and Wire-DSL) and are resolved. The three unanswered questions — 95812 (iCloud-to-Google photo transfer, rep 1, mentions existing tool All Cloud Hub; excluded category: handling private user data), 95787 (long-term data archiving, rep 1, broad enterprise requirements already covered by commercial archiving products; also borders on handling private user data), and 95785 (C++ isolated dev environment, a single user's niche workflow that already has a workable console-based workaround the asker himself describes as 'a fairy tale', and who is already writing his own tool) — each show one asker with no evidence of broader demand, existing solutions, or an offline-feasible low-risk phone web app fit. No record contradicts the lead's assessment; no single-user workflow justifies development per the mission constraints. Evidence is sufficient to agree with stopping.",
+      "peer_result_sha256": "ae5d1e4f21583c6ef523fcd53fdfb97c3dc17fded34f0186c44599bfdd1a19be",
+      "shared_collector_input_sha256": "f865226217e1bda13114b77df42f0101cbe4e080d7f16e51c9bb879f2e9294fe",
+      "receipts": [
+        {
+          "node": "ubuntu",
+          "step": "plan",
+          "native_id": "hm-6625d7f16a89e36595d9b6c3dffb8f559bfdec1cd71c4c7d661b56a99cf2918a:e6ef6f90-f707-4071-9020-83e2a65c4129:dc1b02c5",
+          "receipt_sha256": "8fafdfc72420b3584d151fd59bff68db604de5ecfa2b47b98ffbf45bf7953d86",
+          "input_sha256": "522d32482808756fbf0b52cea17973c6f31f0266368683d0dbea7d2bb69b4b01"
+        },
+        {
+          "node": "ubuntu",
+          "step": "summary",
+          "native_id": "hm-926155585ec69c6274a94765ebe044ba395374d4ac3853a65c910b15cfca4f21:d7a37b43-57f6-4df1-865d-94bb35fbdab9:a8877b8d",
+          "receipt_sha256": "2181a768776bc8a63758a0c77b8ffdfb8e9f79bb7e3dcf4d1cd3903cfd7fa63c",
+          "input_sha256": "9417d5efd372a61a7a58a5216d62c7c8f99fa61e3573c9a827df79f307b23264"
+        },
+        {
+          "node": "mac",
+          "step": "proposal",
+          "native_id": "hm-930affa86f7a00209d74a19429092848db17548777d050816a0aa6d00a9d91f4:7af6db2a-63db-4027-bd2a-1e9ab9f03b65:ff09b3bd",
+          "receipt_sha256": "e4cd16985d814fe92b7d92b9a45298b9615d90fb57531df7d6fffd48efa92a11",
+          "input_sha256": "2b671558bfe54dc006afc080ac72f779ac2ac6ac3f49fffd782d7392a437debd"
+        }
+      ],
+      "totals": {
+        "provider_requests": 3,
+        "reported_tokens": 24098,
+        "native_public_gets": 0,
+        "formal_decisions": 0,
+        "development_starts": 0,
+        "release_candidates": 0,
+        "release_intents": 0,
+        "qa_attempts": 0,
+        "native_sessions": 3,
+        "native_turns": 3
+      },
+      "cold_replay": {
+        "live_worker_disabled": true,
+        "attempts_added": 0,
+        "native_turns_added": 0,
+        "receipts_changed": 0,
+        "journal_events_added": 0,
+        "development_starts_added": 0
+      }
+    },
+    "contract_scope": "Private, low-risk offline phone web app. A single concrete user could warrant investigation; wider demand was not a mandatory gate. The operators froze the source scope and started reassessment; the native workers chose both stop outcomes."
+  }
+}

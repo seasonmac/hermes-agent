@@ -1,0 +1,70 @@
+{
+  "activation_preview": {
+    "activation_plan_sha256": "072df5d6a47a70c1df6a0d8ae4057f7da3d2c57e3ce853d6e2ae6544248ef70b",
+    "activation_ready": false,
+    "archive_mode": "0500",
+    "artifact_mode": "0400",
+    "artifact_sha256": {
+      "activation.plist": "6c478ece29c0f00c03206482d0df2a52d81325723fc925f4326d78be3a08978e",
+      "prospective-policy.json": "214e72ce4cceb2b90d9d59d5b7aea9e345bfc4f0b730a6ab620927da6844647e",
+      "prospective-template.json": "631451f2ef4ecf02a544cf29df8e3d6d076c40c52647e1f71783585263c8a00a",
+      "rollback-policy.json": "7383ec66398a93fc84af6e0fab6554b850436f074985ac468d4ac0af772bf43e",
+      "rollback-template.json": "156373e2b43e3a1332226039ad75f93603dfcf12333cf7904fcc9680da5325c2",
+      "rollback.plist": "3cb8682f3e0527ec4d51c1c9c5eae945f909c5f7b238e662af4fd4ff05709504"
+    },
+    "candidate_release": "4f21b4e69f41bff64eb81ef56cdfb1075188c7cbad98860f15cec3e19eeb7c99",
+    "four_live_baseline_files_match": true,
+    "mac_routes_verified": true,
+    "production_mutations": 0,
+    "ubuntu_routes_verified": false
+  },
+  "admission_preparation": {
+    "candidate_release": "4f21b4e69f41bff64eb81ef56cdfb1075188c7cbad98860f15cec3e19eeb7c99",
+    "frozen_models_match_predeployment_readback": true,
+    "go_present": false,
+    "live_admissions": 0,
+    "marked_goal_sha256": "4b3d66f29ae5e8ceaf7a5a2e64e9a9e38f23b858dfc8a32e44ac711f85f0371e",
+    "native_runtime_or_send_adapter_invoked": false,
+    "plan_sha256": "c524e407dfe039413a3b205c67a88ec90afbacec396a9d97a0f7dae31ab9953e",
+    "protocol_sha256": "7ba43945e731f395d005cc89db61059930802be2cd9602d142e182b070a3d15c",
+    "windows": {
+      "A": {
+        "approval_scope_sha256": "d9486ca5615609f7b314907e75098ffa42421199af2109a818dcb36f4216b991",
+        "mission_id_matches_durable_launch": true,
+        "started_marker_present": false,
+        "template_sha256": "5f17b44addcf7555e3f40f7fec021a744bbb3579ec63c36a092098ee4e774601"
+      },
+      "B": {
+        "approval_scope_sha256": "655206a1d1e77e78559735b1c30af68bfbb06aaa2b83cd4e1394ebe07b28dd3a",
+        "mission_id_matches_durable_launch": true,
+        "started_marker_present": false,
+        "template_sha256": "aab440cb3f1d0ef30efb0099ac18aad5218721009aa8085257e221d6cd501434"
+      }
+    }
+  },
+  "group_messages_sent": 0,
+  "live_deployment": false,
+  "local_source_pins": {
+    "field_admission.py": "397d7def0c32788a524bc76b7c61ccc346013dd821a9fa6a736ceb5d6e8a7999",
+    "prepare_activation.py": "81052fe0ae0f30658aa4c3d20d956ccc250b3fdbccb7574079cd41ffd1691878",
+    "test_field_admission.py": "ebf66692f46ebe64d61db40c4430f3b351afd21c054844868126bb2fa7e234b2",
+    "test_prepare_activation.py": "71f043658c04ff0b3598278b6fecbe1d112a29852eee27d7f08a096902ddd902"
+  },
+  "pending_actual_inputs": [
+    "explicit local tunnel reconnect if still stopped",
+    "approved candidate activation and two originals",
+    "fresh authenticated two-node health and actual worker readback",
+    "trusted peer ACK and original terminal delivery adapter"
+  ],
+  "release": "4f21b4e69f41bff64eb81ef56cdfb1075188c7cbad98860f15cec3e19eeb7c99",
+  "restoration_receipt_sha256": "5a71f70a1a29ef949be4a25c162ee8029ef9f2b3b634f77e3126d0e095cee189",
+  "scope": "verified local preparation of exact 4f21 activation/rollback and two original window intents",
+  "tests": {
+    "activation_tests": 8,
+    "admission_tests": 10,
+    "failed": 0,
+    "files": 149,
+    "log_sha256": "563d052e9e582e45a362892ebc51cb3136afee31bc296c30ef8b7c6cef65ab5c",
+    "passed": 1062
+  }
+}

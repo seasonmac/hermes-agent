@@ -1,0 +1,42 @@
+{
+  "attempt_sha256": "78ddc5f1509ee278d6c82d8351ce4508db294320f0933a5b43fca97ff9e04572",
+  "checked_at_utc": "2026-11-24T08:31:08.608734+00:00",
+  "controller_archive_sha256": "49833ee01dea60675581602f6b617a3debc3e9221ac1391008404df367c90918",
+  "core_file_identity_sha256": "0a5ddab8e7fee6c352b0438cdd47fd7c3632bc4bc4b2a0f88d824b0fb0248bed",
+  "current_mac_gateway_process_unchanged": true,
+  "default_mac_core": {
+    "reply_obligations": {
+      "matches": 0,
+      "states": {}
+    },
+    "turn_inputs": {
+      "matches": 0
+    }
+  },
+  "interpretation": {
+    "field_admission_inflight_controller_jobs": 1,
+    "historical_acceptance": "unknown",
+    "historical_usage": "unknown",
+    "mac_deployment_can_preserve_exact_original_hold_after_separate_approval": true
+  },
+  "model_calls": 0,
+  "native_archive_sha256": "fd0c85ed424197e05f345e9d81477203b411bdea9213597e87c0c9e9cb7c9df4",
+  "original_hold": {
+    "archived_state": "claimed",
+    "native_result_verified": false,
+    "original_reason": "gateway_result_missing",
+    "terminal_verified": false,
+    "usage": {
+      "coverage_verified": false,
+      "held_units": 5000,
+      "recorded_units": 0,
+      "reserve_units": 5000
+    }
+  },
+  "schema": "hermes-e3-old-claim-live-core-readonly-v1",
+  "scope": "retained current default Mac profile rows; not a completeness check for historical data",
+  "sent_messages": 0,
+  "source_receipt_sha256": "e8be083cb56e76f15f904f90c3c0b23829d517643932666e86de24f55aad0a7b",
+  "trigger_sha256": "971d38a044b99df55cbb6185bd3d11a54bbb39c6f9bb2c1146c2055936d6e79a",
+  "writes": 0
+}

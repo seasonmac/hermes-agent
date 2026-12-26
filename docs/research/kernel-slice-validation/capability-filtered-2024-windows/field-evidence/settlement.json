@@ -1,0 +1,42 @@
+{
+  "controller_release": "8bd05353353f4180ea80e75de390cf335d21230390a058616f5c2af7d4b9b675",
+  "protocol_sha256": "a2869141b0b5dc93fca3b9a287b7ff30d86bbae1e33d36da3d6f5b253a7e384f",
+  "e3": "open_no_qualifying_deliveries",
+  "scope": "two preregistered independently drawn 2024 source windows, one private start apiece",
+  "totals": {
+    "provider_requests": 31,
+    "reported_tokens": 231241,
+    "native_gets": 19,
+    "authenticated_starts": 2,
+    "original_replies": 1,
+    "technical_terminals_without_reply": 1,
+    "operator_redrives": 0,
+    "development_starts": 0,
+    "signed_private_packages": 0,
+    "exact_package_unseen_input_passes": 0,
+    "invoice_amount": null
+  },
+  "prior_field_windows": 6,
+  "cumulative_field_admissions": 8,
+  "cumulative_field_original_replies": 7,
+  "cumulative_qualifying_deliveries": 0,
+  "prior_preflight_stopped_empty_window_count": 1,
+  "finding_by_proposal": {
+    "A": [
+      "verified firsthand request; one supporting citation lacked a GET in the bounded recheck",
+      "verified same firsthand request; independent vote PASS; effective admission rejected for lack of verified new evidence"
+    ],
+    "B": [
+      "verified firsthand request; one exact excerpt unverified after its original investigator exhausted the single correction turn",
+      "verified different firsthand request; the independent review native call ended at its output limit with zero visible response"
+    ]
+  },
+  "verification_seals_sha256": {
+    "A-scorecard.json": "931d36ac13e076887ac0bc0a4fdc2aa0e49c1c3b223dadb95ae43cdee905d963",
+    "field-evidence/A-operations.json": "a6bb6de74fff0aa0629c92b8b9f344542bc2040f0cea5bde7465e2edb079696c",
+    "field-evidence/B-operations.json": "bd3a099c7501577367883852b2907d20973de08ca1ead195b35da3dadfca000f",
+    "field-evidence/source-coverage-A.json": "a6d69ec89a0ffa9c8faecfc6b4d43ad736d5ab5c028acdeab5edc380bbf3eec0",
+    "field-evidence/B-technical-stop.json": "7654ccb7f82dd4da17bdade46d0d66900bc467b8f9496e85632aae521ff257af",
+    "field-evidence/citation-audit.json": "28acd4d1528d9c0c0de24bad1ba30687031144a8eefaea989e8614e074372a17"
+  }
+}

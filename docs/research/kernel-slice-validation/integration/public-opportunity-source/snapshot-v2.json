@@ -1,0 +1,3076 @@
+{
+  "sha256": "aac7cb4db29b229b021317e839ec73163ebe80000f55df8fdabccc3310e51a59",
+  "payload": {
+    "format_version": 1,
+    "query_url": "https://api.github.com/repos/laurent22/joplin/issues?state=open&labels=enhancement&sort=created&direction=asc&per_page=100&page=1",
+    "rule_version": "joplin-prototype-intake-v2",
+    "rule_sha256": "0063a49708d4a001a6ee193f61022d45b2f2efd02f04787d1095bff628f8ccfe",
+    "captured_at": "2026-11-19T15:57:57Z",
+    "provenance": {
+      "api_version": "2022-11-28",
+      "response_sha256": "7c18e1a01bc3d6f0ecb9d31eead5f58ae8388ae9e286eca1bac68e7a389aa6c2",
+      "response_date": "Thu, 19 Nov 2026 15:57:45 GMT",
+      "etag": "W/\"2ff9260fec54860d1bafb7d84f7f81ba5b95ce91fea392e453c08bda746d727e\"",
+      "request_id": "E2DC:6DD47:27C3:438A:6AFF1C78",
+      "method": "GET"
+    },
+    "issues": [
+      {
+        "id": 278123397,
+        "node_id": "MDU6SXNzdWUyNzgxMjMzOTc=",
+        "number": 15,
+        "html_url": "https://github.com/laurent22/joplin/issues/15",
+        "title": "F-Droid",
+        "state": "open",
+        "created_at": "2017-11-30T13:40:54Z",
+        "updated_at": "2026-07-13T17:03:20Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "backlog"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 2620967,
+          "login": "testman42"
+        },
+        "reactions": {
+          "+1": 129
+        },
+        "author_association": "NONE",
+        "body_sha256": "cf4428593b97569c964af6d3d019b5a11c9b60632064d4041e7005ded5f18c5d",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 304434032,
+        "node_id": "MDU6SXNzdWUzMDQ0MzQwMzI=",
+        "number": 289,
+        "html_url": "https://github.com/laurent22/joplin/issues/289",
+        "title": "[Feature request] Password or pin protection",
+        "state": "open",
+        "created_at": "2018-03-12T16:01:15Z",
+        "updated_at": "2019-05-30T23:35:18Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 19328605,
+          "login": "SamuelBlickle"
+        },
+        "reactions": {
+          "+1": 14
+        },
+        "author_association": "CONTRIBUTOR",
+        "body_sha256": "e724069abad42c095f0e24e52469aaa2534a2343578f60837e7c2043ab865009",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 311123154,
+        "node_id": "MDU6SXNzdWUzMTExMjMxNTQ=",
+        "number": 375,
+        "html_url": "https://github.com/laurent22/joplin/issues/375",
+        "title": "[Feature request] Hierarchical tags",
+        "state": "open",
+        "created_at": "2018-04-04T07:58:00Z",
+        "updated_at": "2026-08-05T23:59:25Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "mobile"
+          },
+          {
+            "name": "desktop"
+          },
+          {
+            "name": "cli"
+          },
+          {
+            "name": "high"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 10137,
+          "login": "ghost"
+        },
+        "reactions": {
+          "+1": 121
+        },
+        "author_association": "NONE",
+        "body_sha256": "108868e81f6c8aa566664b57990a7ed991ca2e2a11cb0fa325f196edc40c2794",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 329900724,
+        "node_id": "MDU6SXNzdWUzMjk5MDA3MjQ=",
+        "number": 591,
+        "html_url": "https://github.com/laurent22/joplin/issues/591",
+        "title": "[Feature Request] run multiple instances of Joplin",
+        "state": "open",
+        "created_at": "2018-06-06T14:45:56Z",
+        "updated_at": "2026-05-15T13:24:23Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 223439,
+          "login": "tessus"
+        },
+        "reactions": {
+          "+1": 92
+        },
+        "author_association": "COLLABORATOR",
+        "body_sha256": "411bb721869afa8bc839a8c94b0c8ee5e2e3dd67d7a17e8acb5708e69ef62855",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 331972050,
+        "node_id": "MDU6SXNzdWUzMzE5NzIwNTA=",
+        "number": 609,
+        "html_url": "https://github.com/laurent22/joplin/issues/609",
+        "title": "[Enhancement] Repeat reminder until dismissed",
+        "state": "open",
+        "created_at": "2018-06-13T12:26:41Z",
+        "updated_at": "2025-09-16T07:59:54Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "backlog"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1071479,
+          "login": "pcause"
+        },
+        "reactions": {
+          "+1": 12
+        },
+        "author_association": "NONE",
+        "body_sha256": "5b488b4118b8f3c02395626ee05a5104876103ca463b7fceb9cfc262b2ca81bc",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 548162076,
+        "node_id": "MDU6SXNzdWU1NDgxNjIwNzY=",
+        "number": 2287,
+        "html_url": "https://github.com/laurent22/joplin/issues/2287",
+        "title": "View starts at top, Edit at bottom [Android]",
+        "state": "open",
+        "created_at": "2020-01-10T16:07:00Z",
+        "updated_at": "2023-08-08T11:00:33Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "mobile"
+          },
+          {
+            "name": "backlog"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 10775306,
+          "login": "gitoss"
+        },
+        "reactions": {
+          "+1": 12
+        },
+        "author_association": "NONE",
+        "body_sha256": "ed80a5df21dad884ce78779275a37c8d2dfa97d1712e9667daa6aa4f43364cdd",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 555926203,
+        "node_id": "MDU6SXNzdWU1NTU5MjYyMDM=",
+        "number": 2389,
+        "html_url": "https://github.com/laurent22/joplin/issues/2389",
+        "title": "No way to search from inside a note on Android",
+        "state": "open",
+        "created_at": "2020-01-28T01:08:35Z",
+        "updated_at": "2024-03-12T07:59:15Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "mobile"
+          },
+          {
+            "name": "backlog"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 409668,
+          "login": "dbogdanov"
+        },
+        "reactions": {
+          "+1": 7
+        },
+        "author_association": "NONE",
+        "body_sha256": "ab36d662c8746be413f6be77501fc6ea076be60c6029aea6a3e1b033a6c1b534",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 642646284,
+        "node_id": "MDU6SXNzdWU2NDI2NDYyODQ=",
+        "number": 3399,
+        "html_url": "https://github.com/laurent22/joplin/issues/3399",
+        "title": "Mobile: undo/redo is not working when editing note title",
+        "state": "open",
+        "created_at": "2020-06-21T21:42:23Z",
+        "updated_at": "2020-06-22T23:27:20Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "backlog"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 995612,
+          "login": "roman-r-m"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "CONTRIBUTOR",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 655912648,
+        "node_id": "MDU6SXNzdWU2NTU5MTI2NDg=",
+        "number": 3491,
+        "html_url": "https://github.com/laurent22/joplin/issues/3491",
+        "title": "[Feature Request] Add keyboard shortcuts to icon and menu tooltips",
+        "state": "open",
+        "created_at": "2020-07-13T14:50:23Z",
+        "updated_at": "2022-02-16T19:11:58Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "backlog"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 8860322,
+          "login": "hb20007"
+        },
+        "reactions": {
+          "+1": 5
+        },
+        "author_association": "NONE",
+        "body_sha256": "58dda53308fd66d7d22a1836c73557d9afb5d0a3e61036f1b27b1ffae0e6100b",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 672853224,
+        "node_id": "MDU6SXNzdWU2NzI4NTMyMjQ=",
+        "number": 3596,
+        "html_url": "https://github.com/laurent22/joplin/issues/3596",
+        "title": "New Update popup jumps into focus when Joplin is in the background",
+        "state": "open",
+        "created_at": "2020-08-04T14:50:18Z",
+        "updated_at": "2026-01-13T13:53:57Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "backlog"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 3538115,
+          "login": "narFnarF"
+        },
+        "reactions": {
+          "+1": 2
+        },
+        "author_association": "NONE",
+        "body_sha256": "a1deb244a0520c25b164a1299d40d79e742189c1d9f9527ec78436ed002e5499",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 684200825,
+        "node_id": "MDU6SXNzdWU2ODQyMDA4MjU=",
+        "number": 3659,
+        "html_url": "https://github.com/laurent22/joplin/issues/3659",
+        "title": "Horizontal split",
+        "state": "open",
+        "created_at": "2020-08-23T15:10:47Z",
+        "updated_at": "2025-01-05T10:04:20Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "backlog"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 38327267,
+          "login": "jtagcat"
+        },
+        "reactions": {
+          "+1": 10
+        },
+        "author_association": "CONTRIBUTOR",
+        "body_sha256": "5ab1e08a49b70f9897c29d3eda106a7cf9c2c057a8c3fa3d4a56119a051ffa11",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 697494657,
+        "node_id": "MDU6SXNzdWU2OTc0OTQ2NTc=",
+        "number": 3736,
+        "html_url": "https://github.com/laurent22/joplin/issues/3736",
+        "title": "Keyboard shortcuts doesn't work on Android",
+        "state": "open",
+        "created_at": "2020-09-10T06:25:18Z",
+        "updated_at": "2022-08-19T06:59:56Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "mobile"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 372620,
+          "login": "alexanderadam"
+        },
+        "reactions": {
+          "+1": 1
+        },
+        "author_association": "NONE",
+        "body_sha256": "f721e56378cf681bb07d2516d84586ab10718d3bd54283e5045350999394d49c",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 700227245,
+        "node_id": "MDU6SXNzdWU3MDAyMjcyNDU=",
+        "number": 3738,
+        "html_url": "https://github.com/laurent22/joplin/issues/3738",
+        "title": "Missing master keys notification won't disappear",
+        "state": "open",
+        "created_at": "2020-09-12T12:54:20Z",
+        "updated_at": "2026-01-11T16:06:50Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "backlog"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 529443,
+          "login": "elfacht"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "NONE",
+        "body_sha256": "8fd0acd047ff6d394af09161ef2b608f508abc669ef1fcd9e447866dd32d6426",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 702764774,
+        "node_id": "MDU6SXNzdWU3MDI3NjQ3NzQ=",
+        "number": 3755,
+        "html_url": "https://github.com/laurent22/joplin/issues/3755",
+        "title": "Formatting button & Shortcut for citation",
+        "state": "open",
+        "created_at": "2020-09-16T13:26:45Z",
+        "updated_at": "2020-11-18T10:45:13Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "desktop"
+          },
+          {
+            "name": "editor"
+          },
+          {
+            "name": "backlog"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 372620,
+          "login": "alexanderadam"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "NONE",
+        "body_sha256": "9ed1652765f10c234dc7a8877e2103b9b3c6b49189bcc4a92b721353caef778c",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 715689835,
+        "node_id": "MDU6SXNzdWU3MTU2ODk4MzU=",
+        "number": 3872,
+        "html_url": "https://github.com/laurent22/joplin/issues/3872",
+        "title": "background sync on mobile devices",
+        "state": "open",
+        "created_at": "2020-10-06T13:40:07Z",
+        "updated_at": "2023-05-07T17:36:36Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "backlog"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 372620,
+          "login": "alexanderadam"
+        },
+        "reactions": {
+          "+1": 21
+        },
+        "author_association": "NONE",
+        "body_sha256": "238e50beb88204d6b09950c3f00d96dc804c0b98fc86086641f55b0c61db2dc6",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 730918105,
+        "node_id": "MDU6SXNzdWU3MzA5MTgxMDU=",
+        "number": 3991,
+        "html_url": "https://github.com/laurent22/joplin/issues/3991",
+        "title": "support for RTL languages",
+        "state": "open",
+        "created_at": "2020-10-27T22:43:05Z",
+        "updated_at": "2026-07-11T20:34:10Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "desktop"
+          },
+          {
+            "name": "high"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 357578,
+          "login": "majidasgari"
+        },
+        "reactions": {
+          "+1": 16
+        },
+        "author_association": "NONE",
+        "body_sha256": "8b8aecebeec04831b2edc11e67f84b0cdeae8c815c8564add732bba0c32e34ed",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 759527026,
+        "node_id": "MDU6SXNzdWU3NTk1MjcwMjY=",
+        "number": 4203,
+        "html_url": "https://github.com/laurent22/joplin/issues/4203",
+        "title": "Add prompt when opening a local file",
+        "state": "open",
+        "created_at": "2020-12-08T15:12:13Z",
+        "updated_at": "2022-02-08T16:18:16Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "desktop"
+          },
+          {
+            "name": "backlog"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1285584,
+          "login": "laurent22"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "OWNER",
+        "body_sha256": "51a478e227c57eacc6359410ea63a41a78fc4cecbf658f2e29929454892e2f30",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 771385598,
+        "node_id": "MDU6SXNzdWU3NzEzODU1OTg=",
+        "number": 4235,
+        "html_url": "https://github.com/laurent22/joplin/issues/4235",
+        "title": "Carret for Notebook and Tags in SideBar",
+        "state": "open",
+        "created_at": "2020-12-19T13:57:07Z",
+        "updated_at": "2023-10-25T06:12:24Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "desktop"
+          },
+          {
+            "name": "backlog"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 2678545,
+          "login": "jibedoubleve"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "CONTRIBUTOR",
+        "body_sha256": "0c9968e67416426a07ebfc9f98b2babd3d3237e60bd06008d13d7cb9d2081d56",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 772894776,
+        "node_id": "MDU6SXNzdWU3NzI4OTQ3NzY=",
+        "number": 4242,
+        "html_url": "https://github.com/laurent22/joplin/issues/4242",
+        "title": "Purge Locally Stored Attachments",
+        "state": "open",
+        "created_at": "2020-12-22T12:03:45Z",
+        "updated_at": "2026-08-16T21:08:25Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "mobile"
+          },
+          {
+            "name": "backlog"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 60117449,
+          "login": "dpoulton-github"
+        },
+        "reactions": {
+          "+1": 9
+        },
+        "author_association": "NONE",
+        "body_sha256": "7df4e2a26713e0ae3d226a0350986c5f76c9c1024850dd81e6ae6bc2cdf3f108",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 803810144,
+        "node_id": "MDU6SXNzdWU4MDM4MTAxNDQ=",
+        "number": 4498,
+        "html_url": "https://github.com/laurent22/joplin/issues/4498",
+        "title": " Provide Chromebook Note taking capability ",
+        "state": "open",
+        "created_at": "2021-02-08T18:19:50Z",
+        "updated_at": "2021-02-09T00:48:24Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "android"
+          },
+          {
+            "name": "backlog"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 322807,
+          "login": "muelli"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "CONTRIBUTOR",
+        "body_sha256": "a3fc3cf34437d1bddeabff933dc16a9fe975bead97997ba88254c8a66c73ff62",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 978125079,
+        "node_id": "MDU6SXNzdWU5NzgxMjUwNzk=",
+        "number": 5379,
+        "html_url": "https://github.com/laurent22/joplin/issues/5379",
+        "title": "Add \"onResourceChange\" event to joplin.workspace ",
+        "state": "open",
+        "created_at": "2021-08-24T13:52:49Z",
+        "updated_at": "2026-05-15T13:24:22Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "plugins"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1285584,
+          "login": "laurent22"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "OWNER",
+        "body_sha256": "235efac1e2c4b7c7e572eaa86f23407a53da52fd8199fe102df2a701c7f2325f",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 1031873297,
+        "node_id": "I_kwDOBLftOs49gSMR",
+        "number": 5607,
+        "html_url": "https://github.com/laurent22/joplin/issues/5607",
+        "title": "server: define units for 'Max item size'",
+        "state": "open",
+        "created_at": "2021-10-20T22:13:18Z",
+        "updated_at": "2022-02-09T14:57:53Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "server"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 38327267,
+          "login": "jtagcat"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "CONTRIBUTOR",
+        "body_sha256": "b26677da5cd07a4bd3f7ed6e5a63667fa5622fa39ed58cefd940a798b81d2455",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 1049782551,
+        "node_id": "I_kwDOBLftOs4-kmkX",
+        "number": 5705,
+        "html_url": "https://github.com/laurent22/joplin/issues/5705",
+        "title": "Only do the WiFi connectivity check if the associated option is enabled",
+        "state": "open",
+        "created_at": "2021-11-10T12:49:43Z",
+        "updated_at": "2021-11-29T12:54:59Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "mobile"
+          },
+          {
+            "name": "backlog"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1285584,
+          "login": "laurent22"
+        },
+        "reactions": {
+          "+1": 3
+        },
+        "author_association": "OWNER",
+        "body_sha256": "5892ec08414485c45bdbc780f6ab3952c706889cb2becaae2666f329ebd5a944",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 1052652535,
+        "node_id": "I_kwDOBLftOs4-vjP3",
+        "number": 5715,
+        "html_url": "https://github.com/laurent22/joplin/issues/5715",
+        "title": "Security, Android: Don't use the built-in Webview when logging in to OneDrive",
+        "state": "open",
+        "created_at": "2021-11-13T10:46:07Z",
+        "updated_at": "2023-01-09T17:30:30Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "backlog"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 10137,
+          "login": "ghost"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "NONE",
+        "body_sha256": "abf6a332c69ff162e04d38377e694aefccc32ff489d5a6a7b7d7125d12a588d4",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 1068068767,
+        "node_id": "I_kwDOBLftOs4_qW-f",
+        "number": 5811,
+        "html_url": "https://github.com/laurent22/joplin/issues/5811",
+        "title": "Desktop: Sync scrolling doesn't map source lines to html blocks",
+        "state": "open",
+        "created_at": "2021-12-01T07:43:41Z",
+        "updated_at": "2023-06-15T08:51:01Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "backlog"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 2179547,
+          "login": "CalebJohn"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "CONTRIBUTOR",
+        "body_sha256": "302cb50e9ca6c713c90619465988ff4bc0fec23e02e8884f009f8d49a4288a99",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 1135068957,
+        "node_id": "I_kwDOBLftOs5Dp8cd",
+        "number": 6148,
+        "html_url": "https://github.com/laurent22/joplin/issues/6148",
+        "title": "No drop down for list of languages in Code Block in rich editor ",
+        "state": "open",
+        "created_at": "2022-02-13T03:09:55Z",
+        "updated_at": "2022-10-28T18:39:12Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1005474,
+          "login": "brandontan"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "NONE",
+        "body_sha256": "faa136c3e5a7a09055b41dfb9236870b2c114da43d61137468428c840d45805e",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 1140472173,
+        "node_id": "I_kwDOBLftOs5D-jlt",
+        "number": 6167,
+        "html_url": "https://github.com/laurent22/joplin/issues/6167",
+        "title": "Move to notebook cannot distinguish notebooks with the same name",
+        "state": "open",
+        "created_at": "2022-02-16T19:36:21Z",
+        "updated_at": "2022-12-16T22:47:48Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "medium"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 89798696,
+          "login": "steel-steven-87"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "NONE",
+        "body_sha256": "d4ae099ee8c855a95a1a146d676ed7391946faa2dff3dbaa33bad2feaa71f6eb",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 1182460951,
+        "node_id": "I_kwDOBLftOs5GeuwX",
+        "number": 6330,
+        "html_url": "https://github.com/laurent22/joplin/issues/6330",
+        "title": "White Splash on Startup",
+        "state": "open",
+        "created_at": "2022-03-27T09:26:33Z",
+        "updated_at": "2025-05-18T22:28:24Z",
+        "labels": [
+          {
+            "name": "bug"
+          },
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "backlog"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 2340082,
+          "login": "elmodor"
+        },
+        "reactions": {
+          "+1": 4
+        },
+        "author_association": "NONE",
+        "body_sha256": "33ba42636a2c27d711865326d2773726a995ec6301f11b31e94e1a618acaf256",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 1198891466,
+        "node_id": "I_kwDOBLftOs5HdaHK",
+        "number": 6386,
+        "html_url": "https://github.com/laurent22/joplin/issues/6386",
+        "title": "Desktop: Note switching time is too slow",
+        "state": "open",
+        "created_at": "2022-04-10T05:53:10Z",
+        "updated_at": "2022-05-31T16:31:44Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "desktop"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 16041683,
+          "login": "ken1kob"
+        },
+        "reactions": {
+          "+1": 3
+        },
+        "author_association": "CONTRIBUTOR",
+        "body_sha256": "770ef2842ce419edf7783dbf2cbb1314b4161a72d3eb50df777bb8eb37ff7071",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 1223229711,
+        "node_id": "I_kwDOBLftOs5I6QEP",
+        "number": 6476,
+        "html_url": "https://github.com/laurent22/joplin/issues/6476",
+        "title": "Add a Markdown renderer/preview to the CLI/Terminal app",
+        "state": "open",
+        "created_at": "2022-05-02T18:56:06Z",
+        "updated_at": "2022-05-02T19:01:36Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "cli"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 58074586,
+          "login": "Daeraxa"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "CONTRIBUTOR",
+        "body_sha256": "05018f1f3a18e62d97ba40dc17ec1d98978b383639bf34059b3ec7476ffff62f",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 1223232966,
+        "node_id": "I_kwDOBLftOs5I6Q3G",
+        "number": 6477,
+        "html_url": "https://github.com/laurent22/joplin/issues/6477",
+        "title": "Add \"Goto anything\" to the CLI/Terminal app",
+        "state": "open",
+        "created_at": "2022-05-02T18:59:51Z",
+        "updated_at": "2023-02-11T20:31:32Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "cli"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 58074586,
+          "login": "Daeraxa"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "CONTRIBUTOR",
+        "body_sha256": "30a0b2d6e3a1a25ba249e2dc52a057b2d10984be4d8cb9b07cd8fd7eb9fafe42",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 1223240418,
+        "node_id": "I_kwDOBLftOs5I6Sri",
+        "number": 6479,
+        "html_url": "https://github.com/laurent22/joplin/issues/6479",
+        "title": "Add instant pane resizing in CLI/terminal app",
+        "state": "open",
+        "created_at": "2022-05-02T19:07:29Z",
+        "updated_at": "2022-12-16T22:47:45Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "cli"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 58074586,
+          "login": "Daeraxa"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "CONTRIBUTOR",
+        "body_sha256": "8b12c23aba64308791d58b7d5f197068c8b71ca681da22bcb6d9512a2958293a",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 1223242175,
+        "node_id": "I_kwDOBLftOs5I6TG_",
+        "number": 6480,
+        "html_url": "https://github.com/laurent22/joplin/issues/6480",
+        "title": "Add application layout customisation to the CLI/Terminal app",
+        "state": "open",
+        "created_at": "2022-05-02T19:09:08Z",
+        "updated_at": "2023-01-09T20:20:37Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "cli"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 58074586,
+          "login": "Daeraxa"
+        },
+        "reactions": {
+          "+1": 1
+        },
+        "author_association": "CONTRIBUTOR",
+        "body_sha256": "85f0b58e9dbe89413a79fc3a49cef3b4acacd7e96112a4670e72fe5fdc259967",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 1223243889,
+        "node_id": "I_kwDOBLftOs5I6Thx",
+        "number": 6481,
+        "html_url": "https://github.com/laurent22/joplin/issues/6481",
+        "title": "Add colour customisation to the CLI/Terminal app",
+        "state": "open",
+        "created_at": "2022-05-02T19:10:52Z",
+        "updated_at": "2022-05-02T22:56:39Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "cli"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 58074586,
+          "login": "Daeraxa"
+        },
+        "reactions": {
+          "+1": 1
+        },
+        "author_association": "CONTRIBUTOR",
+        "body_sha256": "b0ffa8c9f09deaa60610e390b1d0cff0d7b2d01f116d2967d1dc7b250abcd5c0",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 1223244955,
+        "node_id": "I_kwDOBLftOs5I6Tyb",
+        "number": 6482,
+        "html_url": "https://github.com/laurent22/joplin/issues/6482",
+        "title": "Add pane length/position indicator to the CLI/Terminal app",
+        "state": "open",
+        "created_at": "2022-05-02T19:11:55Z",
+        "updated_at": "2023-02-11T20:31:48Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "cli"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 58074586,
+          "login": "Daeraxa"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "CONTRIBUTOR",
+        "body_sha256": "b225b39382ef4022e765a9ba81fed1d27d8a2f3da2e04baa562b7cdee4e3fe8e",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 1292647893,
+        "node_id": "I_kwDOBLftOs5NDD3V",
+        "number": 6638,
+        "html_url": "https://github.com/laurent22/joplin/issues/6638",
+        "title": "Desktop: Space characters before backticks should use a monospaced font",
+        "state": "open",
+        "created_at": "2022-07-04T05:32:36Z",
+        "updated_at": "2024-02-04T00:00:11Z",
+        "labels": [
+          {
+            "name": "bug"
+          },
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "medium"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 20700283,
+          "login": "KaneGreen"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "CONTRIBUTOR",
+        "body_sha256": "008470335ea6033b4f7f7427e636dc13aaa7b0387e093996663ee72481c7107e",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 1419323481,
+        "node_id": "I_kwDOBLftOs5UmShZ",
+        "number": 6960,
+        "html_url": "https://github.com/laurent22/joplin/issues/6960",
+        "title": "Please indicate whether I can close the tab after telling Joplin's Web Clipper to save it.",
+        "state": "open",
+        "created_at": "2022-10-22T14:17:29Z",
+        "updated_at": "2023-04-03T15:39:45Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "clipper"
+          },
+          {
+            "name": "backlog"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 16725441,
+          "login": "hamishmb"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "CONTRIBUTOR",
+        "body_sha256": "c1d02a429428d8f0bbac0cb4cd3fe8c56abeb8c641f9f58b53a04dbfaf0dee9b",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 1427590471,
+        "node_id": "I_kwDOBLftOs5VF01H",
+        "number": 6974,
+        "html_url": "https://github.com/laurent22/joplin/issues/6974",
+        "title": "Turn off bracket completation when string starts :- (emoji)",
+        "state": "open",
+        "created_at": "2022-10-28T17:53:15Z",
+        "updated_at": "2022-12-11T15:08:57Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 67690823,
+          "login": "jerry-ne"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "NONE",
+        "body_sha256": "a78aeed91cfd6360bf56c57906c3d0f0dd36c770ebf68f3fd6813c12736ef35a",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 1535353471,
+        "node_id": "I_kwDOBLftOs5bg6J_",
+        "number": 7629,
+        "html_url": "https://github.com/laurent22/joplin/issues/7629",
+        "title": "Mermaid Master Ticket (Improvements and Issues)",
+        "state": "open",
+        "created_at": "2023-01-16T18:43:30Z",
+        "updated_at": "2025-04-09T13:40:14Z",
+        "labels": [
+          {
+            "name": "bug"
+          },
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "renderer"
+          },
+          {
+            "name": "medium"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 936006,
+          "login": "jasonwilliams"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "CONTRIBUTOR",
+        "body_sha256": "09b549aed7b364ed528b52f54b01357677219e3a9026f309dcfb6918a142dbf1",
+        "first_unchecked_task": "- [ ] #8914"
+      },
+      {
+        "id": 1591901301,
+        "node_id": "I_kwDOBLftOs5e4nx1",
+        "number": 7809,
+        "html_url": "https://github.com/laurent22/joplin/issues/7809",
+        "title": "Add support for Markwhen",
+        "state": "open",
+        "created_at": "2023-02-20T13:45:13Z",
+        "updated_at": "2023-02-20T13:45:13Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "mobile"
+          },
+          {
+            "name": "desktop"
+          },
+          {
+            "name": "renderer"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1285584,
+          "login": "laurent22"
+        },
+        "reactions": {
+          "+1": 6
+        },
+        "author_association": "OWNER",
+        "body_sha256": "6afe4a6ac5a38bd8251c71388916175a2b8636cfd63d2051a7d0d735f7eafb8d",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 1741735362,
+        "node_id": "I_kwDOBLftOs5n0MXC",
+        "number": 8277,
+        "html_url": "https://github.com/laurent22/joplin/issues/8277",
+        "title": "Investigate whether we can have a PDF viewer in the Rich Text editor",
+        "state": "open",
+        "created_at": "2023-06-05T13:01:29Z",
+        "updated_at": "2026-03-06T19:38:50Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "desktop"
+          },
+          {
+            "name": "high"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1285584,
+          "login": "laurent22"
+        },
+        "reactions": {
+          "+1": 1
+        },
+        "author_association": "OWNER",
+        "body_sha256": "34bbbbd64927b8067e5981f40a72e820e0840d86bf94a9949f91357fc7f490e5",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 1823084862,
+        "node_id": "I_kwDOBLftOs5sqhE-",
+        "number": 8563,
+        "html_url": "https://github.com/laurent22/joplin/issues/8563",
+        "title": "Make plugins work with native modules",
+        "state": "open",
+        "created_at": "2023-07-26T20:07:06Z",
+        "updated_at": "2024-01-26T17:38:49Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "desktop"
+          },
+          {
+            "name": "plugins"
+          },
+          {
+            "name": "medium"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1285584,
+          "login": "laurent22"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "OWNER",
+        "body_sha256": "13addbcf53e0869f5e2ad838258320baf4a41a49089be3952c5196f01223682f",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 1827443345,
+        "node_id": "I_kwDOBLftOs5s7JKR",
+        "number": 8578,
+        "html_url": "https://github.com/laurent22/joplin/issues/8578",
+        "title": "Display a link to the original site for web clipped notes",
+        "state": "open",
+        "created_at": "2023-07-29T11:05:22Z",
+        "updated_at": "2025-11-18T06:55:31Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "desktop"
+          },
+          {
+            "name": "medium"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1285584,
+          "login": "laurent22"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "OWNER",
+        "body_sha256": "c8c2588df10d7a38a8292d3fc8e77d8dad3fc2930d4e81cf10175436c19b690f",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 1831740502,
+        "node_id": "I_kwDOBLftOs5tLiRW",
+        "number": 8600,
+        "html_url": "https://github.com/laurent22/joplin/issues/8600",
+        "title": "Change how paragraphs are handled in Rich Text editor",
+        "state": "open",
+        "created_at": "2023-08-01T17:35:26Z",
+        "updated_at": "2026-02-28T16:50:46Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "desktop"
+          },
+          {
+            "name": "backlog"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1285584,
+          "login": "laurent22"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "OWNER",
+        "body_sha256": "c582c27b1dbc5a73728c45101c7e433bb137982aaa46a9e74602dc4a58ef1d06",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 1861060247,
+        "node_id": "I_kwDOBLftOs5u7YaX",
+        "number": 8709,
+        "html_url": "https://github.com/laurent22/joplin/issues/8709",
+        "title": "Support custom plugin icons",
+        "state": "open",
+        "created_at": "2023-08-22T09:38:53Z",
+        "updated_at": "2023-08-22T13:35:16Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "plugins"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1285584,
+          "login": "laurent22"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "OWNER",
+        "body_sha256": "4f2556be861a1ec52e6166b824d5b215818cfa47eb20a94c65ebda0e00da88c4",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 1861188230,
+        "node_id": "I_kwDOBLftOs5u73qG",
+        "number": 8710,
+        "html_url": "https://github.com/laurent22/joplin/issues/8710",
+        "title": "per-ABI builds?",
+        "state": "open",
+        "created_at": "2023-08-22T10:42:36Z",
+        "updated_at": "2023-08-28T18:07:06Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "android"
+          },
+          {
+            "name": "medium"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 6781438,
+          "login": "IzzySoft"
+        },
+        "reactions": {
+          "+1": 1
+        },
+        "author_association": "NONE",
+        "body_sha256": "5cad15c5d0e39c86b609a5a45c0e238f359fd03f4af8a333ce1b743571574e93",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 1899793215,
+        "node_id": "I_kwDOBLftOs5xPIs_",
+        "number": 8902,
+        "html_url": "https://github.com/laurent22/joplin/issues/8902",
+        "title": "plugins multilingual",
+        "state": "open",
+        "created_at": "2023-09-17T13:59:01Z",
+        "updated_at": "2023-10-23T14:25:43Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "plugins"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 28694676,
+          "login": "pgy866"
+        },
+        "reactions": {
+          "+1": 2
+        },
+        "author_association": "NONE",
+        "body_sha256": "9b1464475996f9e89dbf69bd030604947ff622a5801c0bcbda2408cc00d8e019",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 1911558816,
+        "node_id": "I_kwDOBLftOs5x8BKg",
+        "number": 8958,
+        "html_url": "https://github.com/laurent22/joplin/issues/8958",
+        "title": "Support auto-update",
+        "state": "open",
+        "created_at": "2023-09-25T13:50:17Z",
+        "updated_at": "2025-05-16T16:55:29Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "desktop"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 46334387,
+          "login": "personalizedrefrigerator"
+        },
+        "reactions": {
+          "+1": 17
+        },
+        "author_association": "COLLABORATOR",
+        "body_sha256": "34dec79b85dd07e513efa0610b241cdd0a0c7d69f5a88142a6bfe662a30bc47a",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 1952709459,
+        "node_id": "I_kwDOBLftOs50Y_tT",
+        "number": 9093,
+        "html_url": "https://github.com/laurent22/joplin/issues/9093",
+        "title": "Delete .crypted files when the app starts",
+        "state": "open",
+        "created_at": "2023-10-19T17:01:26Z",
+        "updated_at": "2026-03-03T17:08:39Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "desktop"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1285584,
+          "login": "laurent22"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "OWNER",
+        "body_sha256": "df2153df3934d075be5d3a9b7e7f751d9cfe74f072fb63e1447c099fe83f6898",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2004305818,
+        "node_id": "I_kwDOBLftOs53d0ea",
+        "number": 9355,
+        "html_url": "https://github.com/laurent22/joplin/issues/9355",
+        "title": "Joplin Server: Add ability to get a sync debug log",
+        "state": "open",
+        "created_at": "2023-11-21T13:35:27Z",
+        "updated_at": "2024-02-03T23:42:22Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "backlog"
+          },
+          {
+            "name": "server"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 46334387,
+          "login": "personalizedrefrigerator"
+        },
+        "reactions": {
+          "+1": 1
+        },
+        "author_association": "COLLABORATOR",
+        "body_sha256": "b6707478a574dd0310e47c27d91fd5dd90fc523400842f6248b2f43ced779cca",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2021970283,
+        "node_id": "I_kwDOBLftOs54hNFr",
+        "number": 9432,
+        "html_url": "https://github.com/laurent22/joplin/issues/9432",
+        "title": "Make RTE editor the default one and create a setup screen to allow user to choose",
+        "state": "open",
+        "created_at": "2023-12-02T09:46:41Z",
+        "updated_at": "2026-04-16T23:15:18Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "desktop"
+          },
+          {
+            "name": "editor"
+          },
+          {
+            "name": "high"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1285584,
+          "login": "laurent22"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "OWNER",
+        "body_sha256": "c3c2d63250740d8b247cd76ec9f2bd1e6c6e08000c6da800cc5e40eca3424950",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2038253598,
+        "node_id": "I_kwDOBLftOs55fUge",
+        "number": 9505,
+        "html_url": "https://github.com/laurent22/joplin/issues/9505",
+        "title": "Country flag emojis are just 2 letter abbreviations of country names. Much better if they were proper country flags.",
+        "state": "open",
+        "created_at": "2023-12-12T17:35:14Z",
+        "updated_at": "2023-12-13T21:49:41Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "backlog"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1208989,
+          "login": "selivan"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "NONE",
+        "body_sha256": "10bcdea3bad168f7fa5db6feafede49e6c8a6d8130dc32066f0609f1a4d68d93",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2053807158,
+        "node_id": "I_kwDOBLftOs56apw2",
+        "number": 9582,
+        "html_url": "https://github.com/laurent22/joplin/issues/9582",
+        "title": "RFC: Consider changing how we accept third-party plugins",
+        "state": "open",
+        "created_at": "2023-12-22T11:44:58Z",
+        "updated_at": "2026-03-28T20:08:06Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "security"
+          },
+          {
+            "name": "desktop"
+          },
+          {
+            "name": "plugins"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1285584,
+          "login": "laurent22"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "OWNER",
+        "body_sha256": "0b1ac83dc91f1fad76ae1247c5376bd9c09cf038b7d2b923717c889c771ea7d5",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2056635103,
+        "node_id": "I_kwDOBLftOs56lcLf",
+        "number": 9606,
+        "html_url": "https://github.com/laurent22/joplin/issues/9606",
+        "title": "Automatically detect HTML notes in ENEX files and import as HTML",
+        "state": "open",
+        "created_at": "2023-12-26T18:56:26Z",
+        "updated_at": "2026-03-14T21:00:48Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "desktop"
+          },
+          {
+            "name": "high"
+          },
+          {
+            "name": "import"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1285584,
+          "login": "laurent22"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "OWNER",
+        "body_sha256": "aa974d53ed525f858618a737cb7e6f2db6070aaaad32515e6cacc4da89354ff5",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2061801192,
+        "node_id": "I_kwDOBLftOs565Jbo",
+        "number": 9644,
+        "html_url": "https://github.com/laurent22/joplin/issues/9644",
+        "title": "Android: Export should save data on SD card prior to sharing",
+        "state": "open",
+        "created_at": "2024-01-01T22:17:58Z",
+        "updated_at": "2026-06-11T14:47:35Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "android"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1007327,
+          "login": "tburny"
+        },
+        "reactions": {
+          "+1": 2
+        },
+        "author_association": "NONE",
+        "body_sha256": "1b717d57da027d67cea896ad78cc3105a3610860ab538088b1cbece81df8d748",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2065973124,
+        "node_id": "I_kwDOBLftOs57JD-E",
+        "number": 9658,
+        "html_url": "https://github.com/laurent22/joplin/issues/9658",
+        "title": "Unable to accept notebook share on mobile",
+        "state": "open",
+        "created_at": "2024-01-04T16:34:00Z",
+        "updated_at": "2024-01-04T16:40:45Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "mobile"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 46334387,
+          "login": "personalizedrefrigerator"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "COLLABORATOR",
+        "body_sha256": "dbc2102fab18c1a099cd69163a219d54b89e96974bf92324478c2f1fc74493c2",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2102868405,
+        "node_id": "I_kwDOBLftOs59Vzm1",
+        "number": 9791,
+        "html_url": "https://github.com/laurent22/joplin/issues/9791",
+        "title": "Feature request: Shortcuts for a Note list style",
+        "state": "open",
+        "created_at": "2024-01-26T20:38:03Z",
+        "updated_at": "2024-01-27T10:54:26Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "desktop"
+          },
+          {
+            "name": "plugins"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 24863925,
+          "login": "JackGruber"
+        },
+        "reactions": {
+          "+1": 1
+        },
+        "author_association": "CONTRIBUTOR",
+        "body_sha256": "835d75688e895e4b94179a01a90b77c58cccb7c8be645d2b9bd64303b259334d",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2102870362,
+        "node_id": "I_kwDOBLftOs59V0Fa",
+        "number": 9792,
+        "html_url": "https://github.com/laurent22/joplin/issues/9792",
+        "title": "Feature request: Toggle shortcuts for Note list styles",
+        "state": "open",
+        "created_at": "2024-01-26T20:39:57Z",
+        "updated_at": "2024-01-26T23:54:29Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "plugins"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 24863925,
+          "login": "JackGruber"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "CONTRIBUTOR",
+        "body_sha256": "d75dbebe561a17d7660cc3dd373feacf106ecf88703c15dd40217257a2d3bb22",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2102871667,
+        "node_id": "I_kwDOBLftOs59V0Zz",
+        "number": 9793,
+        "html_url": "https://github.com/laurent22/joplin/issues/9793",
+        "title": "Feature request: Support additional image formats in imaging.createFromResource",
+        "state": "open",
+        "created_at": "2024-01-26T20:41:14Z",
+        "updated_at": "2024-01-26T23:54:07Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "plugins"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 24863925,
+          "login": "JackGruber"
+        },
+        "reactions": {
+          "+1": 2
+        },
+        "author_association": "CONTRIBUTOR",
+        "body_sha256": "c658c16586b9d47b8ea6de415a43fb0f5ea046eeaa6f504b5320d311d1d7b67b",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2116832311,
+        "node_id": "I_kwDOBLftOs5-LEw3",
+        "number": 9852,
+        "html_url": "https://github.com/laurent22/joplin/issues/9852",
+        "title": "E2EE doubled storage usage",
+        "state": "open",
+        "created_at": "2024-02-04T02:00:48Z",
+        "updated_at": "2025-02-17T06:46:04Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "sync"
+          },
+          {
+            "name": "medium"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1286225,
+          "login": "ahxxm"
+        },
+        "reactions": {
+          "+1": 1
+        },
+        "author_association": "NONE",
+        "body_sha256": "0fbcb9a7a60284e22fc07c222f86dbb60eb7336ecc5789196aec1d98710f9497",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2127699380,
+        "node_id": "I_kwDOBLftOs5-0h20",
+        "number": 9915,
+        "html_url": "https://github.com/laurent22/joplin/issues/9915",
+        "title": "Difficult to edit HTML notes on mobile",
+        "state": "open",
+        "created_at": "2024-02-09T19:02:38Z",
+        "updated_at": "2024-02-26T19:03:34Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "mobile"
+          },
+          {
+            "name": "medium"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 46334387,
+          "login": "personalizedrefrigerator"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "COLLABORATOR",
+        "body_sha256": "25a5b0b024c877f565441c626c4977f4d17502f22fefdb1ca0d427559d228a7b",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2152712342,
+        "node_id": "I_kwDOBLftOs6AT8iW",
+        "number": 9997,
+        "html_url": "https://github.com/laurent22/joplin/issues/9997",
+        "title": "Add a file in sync target to warn user that they shouldn't open any file",
+        "state": "open",
+        "created_at": "2024-02-25T11:08:07Z",
+        "updated_at": "2024-10-11T20:21:01Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "sync"
+          },
+          {
+            "name": "backlog"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1285584,
+          "login": "laurent22"
+        },
+        "reactions": {
+          "+1": 1
+        },
+        "author_association": "OWNER",
+        "body_sha256": "f6b1ce199934312ce2eac53014bcacb2f6ae1f1b1e94fb97fcad926c4cc7c91e",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2192404725,
+        "node_id": "I_kwDOBLftOs6CrXD1",
+        "number": 10151,
+        "html_url": "https://github.com/laurent22/joplin/issues/10151",
+        "title": "Give the panel that contains the editor a dynamic width",
+        "state": "open",
+        "created_at": "2024-03-18T14:38:24Z",
+        "updated_at": "2025-06-17T09:54:52Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "desktop"
+          },
+          {
+            "name": "high"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1285584,
+          "login": "laurent22"
+        },
+        "reactions": {
+          "+1": 4
+        },
+        "author_association": "OWNER",
+        "body_sha256": "27766c560125c99eb0bd50e8edb0b1f35d1be90539a5babb037f8c9e88d573fd",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2192951741,
+        "node_id": "I_kwDOBLftOs6Ctcm9",
+        "number": 10155,
+        "html_url": "https://github.com/laurent22/joplin/issues/10155",
+        "title": "Android feature request: \"New photo note\" home screen shortcut",
+        "state": "open",
+        "created_at": "2024-03-18T18:22:29Z",
+        "updated_at": "2024-03-18T21:01:23Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "mobile"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 128217301,
+          "login": "PaulS-26"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "NONE",
+        "body_sha256": "fe741b699a8f85a4d1be4bba0f43ec379a9062133c88656c7a200d811d8e0a72",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2234403214,
+        "node_id": "I_kwDOBLftOs6FLkmO",
+        "number": 10291,
+        "html_url": "https://github.com/laurent22/joplin/issues/10291",
+        "title": "Mobile plugins: Add APIs to allow file system access",
+        "state": "open",
+        "created_at": "2024-04-09T22:23:37Z",
+        "updated_at": "2024-10-13T19:25:34Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "mobile"
+          },
+          {
+            "name": "plugins"
+          },
+          {
+            "name": "medium"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 46334387,
+          "login": "personalizedrefrigerator"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "COLLABORATOR",
+        "body_sha256": "8f45d2f91184342ce41190ae49bb2f8a4ccc6cde8801b7b108de9f14e8dfaa68",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2295801766,
+        "node_id": "I_kwDOBLftOs6I1yem",
+        "number": 10430,
+        "html_url": "https://github.com/laurent22/joplin/issues/10430",
+        "title": "Support running synchronizer tests from \"Synchronization Status\"",
+        "state": "open",
+        "created_at": "2024-05-14T15:34:39Z",
+        "updated_at": "2024-05-14T15:34:47Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 46334387,
+          "login": "personalizedrefrigerator"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "COLLABORATOR",
+        "body_sha256": "924f1020394a9f9c56cad350d865ec36b680da2e4cde31aeb6e34c04468240ce",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2316649329,
+        "node_id": "I_kwDOBLftOs6KFUNx",
+        "number": 10474,
+        "html_url": "https://github.com/laurent22/joplin/issues/10474",
+        "title": "Cannot sort top-level notebooks via drag & drop",
+        "state": "open",
+        "created_at": "2024-05-25T03:25:56Z",
+        "updated_at": "2026-04-15T19:26:54Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 3125461,
+          "login": "CoeJoder"
+        },
+        "reactions": {
+          "+1": 4
+        },
+        "author_association": "NONE",
+        "body_sha256": "133304a0f82ab83ddf8f1dd48ba0a7f2609723c98ce38e5465379fbbc4409d50",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2329097809,
+        "node_id": "I_kwDOBLftOs6K0zZR",
+        "number": 10527,
+        "html_url": "https://github.com/laurent22/joplin/issues/10527",
+        "title": "Implement a plugin API to display a progress bar",
+        "state": "open",
+        "created_at": "2024-06-01T11:46:08Z",
+        "updated_at": "2024-07-20T10:36:21Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "plugins"
+          },
+          {
+            "name": "medium"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1285584,
+          "login": "laurent22"
+        },
+        "reactions": {
+          "+1": 2
+        },
+        "author_association": "OWNER",
+        "body_sha256": "d51d07577ac13e537a7cd6be7cbdb8134da9bb9778a054d357f8481effc216f0",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2411457527,
+        "node_id": "I_kwDOBLftOs6Pu-v3",
+        "number": 10754,
+        "html_url": "https://github.com/laurent22/joplin/issues/10754",
+        "title": "Desktop: Note list option for word wrapping of note titles",
+        "state": "open",
+        "created_at": "2024-07-16T15:23:17Z",
+        "updated_at": "2024-08-21T23:01:44Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "desktop"
+          },
+          {
+            "name": "backlog"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 128217301,
+          "login": "PaulS-26"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "NONE",
+        "body_sha256": "5614c4aa0e4d74192b52e6deac371443f747d305b0b2fe732fb3473366cad102",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2416217805,
+        "node_id": "I_kwDOBLftOs6QBI7N",
+        "number": 10763,
+        "html_url": "https://github.com/laurent22/joplin/issues/10763",
+        "title": "Missing options to individually remove deleted notebooks (and notes on Android) from trash",
+        "state": "open",
+        "created_at": "2024-07-18T12:22:29Z",
+        "updated_at": "2026-02-10T12:46:43Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "medium"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 4025899,
+          "login": "Terrance"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "NONE",
+        "body_sha256": "7eadcc015d16cf66aba6ffe8c316cab6391eaaab0dfd53d2f0c058e8d8a2a9e7",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2436446773,
+        "node_id": "I_kwDOBLftOs6ROTo1",
+        "number": 10795,
+        "html_url": "https://github.com/laurent22/joplin/issues/10795",
+        "title": "Accessibility: Comply with WCAG 2.2",
+        "state": "open",
+        "created_at": "2024-07-29T21:54:08Z",
+        "updated_at": "2026-04-05T15:16:32Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "mobile"
+          },
+          {
+            "name": "desktop"
+          },
+          {
+            "name": "high"
+          },
+          {
+            "name": "accessibility"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 46334387,
+          "login": "personalizedrefrigerator"
+        },
+        "reactions": {
+          "+1": 4
+        },
+        "author_association": "COLLABORATOR",
+        "body_sha256": "10c5e427abba8e853c4f95d061659ff8c4fd1d7a4626fa684a270ae6e19bea19",
+        "first_unchecked_task": "- [ ] Find existing accessibility issues & link them to this task."
+      },
+      {
+        "id": 2458526117,
+        "node_id": "I_kwDOBLftOs6SiiGl",
+        "number": 10851,
+        "html_url": "https://github.com/laurent22/joplin/issues/10851",
+        "title": "HTML Formatting for custom CSS and HTML (As well as markdown from the real time editor) gets completely compacted.",
+        "state": "open",
+        "created_at": "2024-08-09T19:16:15Z",
+        "updated_at": "2024-12-05T10:28:50Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "desktop"
+          },
+          {
+            "name": "editor"
+          },
+          {
+            "name": "medium"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 33441569,
+          "login": "futuremotiondev"
+        },
+        "reactions": {
+          "+1": 1
+        },
+        "author_association": "NONE",
+        "body_sha256": "c389d2280ba440f71fa75e503564bea31174576830b4ff1b11b30beae343e458",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2476543148,
+        "node_id": "I_kwDOBLftOs6TnQys",
+        "number": 10901,
+        "html_url": "https://github.com/laurent22/joplin/issues/10901",
+        "title": "Lock/freeze date updated feature",
+        "state": "open",
+        "created_at": "2024-08-20T21:08:27Z",
+        "updated_at": "2026-02-19T13:52:26Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 7105970,
+          "login": "Goldmaster"
+        },
+        "reactions": {
+          "+1": 1
+        },
+        "author_association": "NONE",
+        "body_sha256": "cc0b199481801b6684eef1c69a2a2d3bfdc6a3cb35eac99d23270792572f3286",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2481345348,
+        "node_id": "I_kwDOBLftOs6T5lNE",
+        "number": 10920,
+        "html_url": "https://github.com/laurent22/joplin/issues/10920",
+        "title": "Trash does not work correctly",
+        "state": "open",
+        "created_at": "2024-08-22T17:21:18Z",
+        "updated_at": "2024-10-28T18:41:15Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 34342248,
+          "login": "hleskien"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "NONE",
+        "body_sha256": "033b09647e4261804b9742e44d99e9841853cd824233a508ab35ade2f2ce9f8b",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2507666449,
+        "node_id": "I_kwDOBLftOs6Vd_QR",
+        "number": 10988,
+        "html_url": "https://github.com/laurent22/joplin/issues/10988",
+        "title": "Hard to input KaTex Math",
+        "state": "open",
+        "created_at": "2024-09-05T12:34:33Z",
+        "updated_at": "2024-10-28T18:40:29Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 18344868,
+          "login": "idealkindom"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "NONE",
+        "body_sha256": "10910d754baa9b00a7d3dba04092817eb78ca04a235e5b763f9d2464142978a6",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2515012267,
+        "node_id": "I_kwDOBLftOs6V6Aqr",
+        "number": 11016,
+        "html_url": "https://github.com/laurent22/joplin/issues/11016",
+        "title": "Desktop: Seameless-Updates - list with what remains to be done",
+        "state": "open",
+        "created_at": "2024-09-09T22:09:17Z",
+        "updated_at": "2024-09-22T23:53:52Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 53339016,
+          "login": "AliceHincu"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "CONTRIBUTOR",
+        "body_sha256": "2f6eacf4d6bbacf6fe46a4c7f43c7e1dd1c077c4b7e293828197e8ff3b09192b",
+        "first_unchecked_task": "- [ ] testing phase 1: PR is tested on all platforms (I need someone to test on Mac arm64) and possible problems are solved."
+      },
+      {
+        "id": 2599261321,
+        "node_id": "I_kwDOBLftOs6a7ZSJ",
+        "number": 11237,
+        "html_url": "https://github.com/laurent22/joplin/issues/11237",
+        "title": "Inconsistent file attachment renaming",
+        "state": "open",
+        "created_at": "2024-10-19T14:50:51Z",
+        "updated_at": "2024-10-28T18:38:18Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 7937648,
+          "login": "fabianoriccardi"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "NONE",
+        "body_sha256": "25d0d9c993efb684a24f42c19232e5cc139bd7b43cb4eaec81248dab89b3af5c",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2783539263,
+        "node_id": "I_kwDOBLftOs6l6XA_",
+        "number": 11631,
+        "html_url": "https://github.com/laurent22/joplin/issues/11631",
+        "title": "Search result from API is stale after sync",
+        "state": "open",
+        "created_at": "2025-01-13T10:12:59Z",
+        "updated_at": "2026-07-08T07:31:45Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "cli"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 809166,
+          "login": "gineer01"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "NONE",
+        "body_sha256": "d1c58faaf2c5f9dece1576e130beea7c9e6bfd92a1402fef4906f345aea19e23",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2845805218,
+        "node_id": "I_kwDOBLftOs6pn4qi",
+        "number": 11825,
+        "html_url": "https://github.com/laurent22/joplin/issues/11825",
+        "title": "Add more default plugins",
+        "state": "open",
+        "created_at": "2025-02-11T15:59:24Z",
+        "updated_at": "2025-02-11T18:11:23Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "mobile"
+          },
+          {
+            "name": "desktop"
+          },
+          {
+            "name": "high"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1285584,
+          "login": "laurent22"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "OWNER",
+        "body_sha256": "8683a40974dc1c7659cccfcea958ef804b74c5b1cb4468573a7a94a3bf7fff9f",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 2851091638,
+        "node_id": "I_kwDOBLftOs6p8DS2",
+        "number": 11832,
+        "html_url": "https://github.com/laurent22/joplin/issues/11832",
+        "title": "Option to keep the app awake",
+        "state": "open",
+        "created_at": "2025-02-13T13:46:09Z",
+        "updated_at": "2025-12-01T04:06:49Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "mobile"
+          },
+          {
+            "name": "high"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1285584,
+          "login": "laurent22"
+        },
+        "reactions": {
+          "+1": 2
+        },
+        "author_association": "OWNER",
+        "body_sha256": "0a5c187fd0fa97fdc7d20ef5db70c02bf65abf79a8398c439c0168b86daed938",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 3065278330,
+        "node_id": "I_kwDOBLftOs62tG96",
+        "number": 12300,
+        "html_url": "https://github.com/laurent22/joplin/issues/12300",
+        "title": "Unexpected behavior regarding external links with secondary app instances",
+        "state": "open",
+        "created_at": "2025-05-15T07:41:34Z",
+        "updated_at": "2025-05-16T08:25:20Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "desktop"
+          },
+          {
+            "name": "medium"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 28418936,
+          "login": "sepremento"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "NONE",
+        "body_sha256": "7c07cc3a4fbeed1b6fc2276be2ff8523ad78267423d2eb26d8958c46df2742da",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 3110484737,
+        "node_id": "I_kwDOBLftOs65ZjsB",
+        "number": 12369,
+        "html_url": "https://github.com/laurent22/joplin/issues/12369",
+        "title": "Analyse automatic review tools",
+        "state": "open",
+        "created_at": "2025-06-02T14:40:27Z",
+        "updated_at": "2025-07-10T16:27:54Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1285584,
+          "login": "laurent22"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "OWNER",
+        "body_sha256": "c79f47ab70f193eaab49cede21bd4d5e735bda46a1d34c6b16501a11e8a53699",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 3137891005,
+        "node_id": "I_kwDOBLftOs67CGq9",
+        "number": 12480,
+        "html_url": "https://github.com/laurent22/joplin/issues/12480",
+        "title": "Add percentage completion to /transcribe/:job_id endpoint",
+        "state": "open",
+        "created_at": "2025-06-11T19:28:03Z",
+        "updated_at": "2026-03-08T10:22:49Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "medium"
+          },
+          {
+            "name": "transcribe"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1285584,
+          "login": "laurent22"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "OWNER",
+        "body_sha256": "f3b22feef69a595fe5ddbbc0b771be06d7e81e974dc42f4bf522123fd3204c31",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 3226805724,
+        "node_id": "I_kwDOBLftOs7AVSXc",
+        "number": 12709,
+        "html_url": "https://github.com/laurent22/joplin/issues/12709",
+        "title": "create workflow for updating translations",
+        "state": "open",
+        "created_at": "2025-07-13T20:41:00Z",
+        "updated_at": "2025-11-17T10:23:46Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "ci"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 223439,
+          "login": "tessus"
+        },
+        "reactions": {
+          "+1": 1
+        },
+        "author_association": "COLLABORATOR",
+        "body_sha256": "8b8d2cdac25377c9fb3795765c9c401f5284fa85e7d7285fed08a9161c3d2e7e",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 3284373026,
+        "node_id": "I_kwDOBLftOs7Dw44i",
+        "number": 12840,
+        "html_url": "https://github.com/laurent22/joplin/issues/12840",
+        "title": "Mobile Rich Text editor: Remaining major tasks",
+        "state": "open",
+        "created_at": "2025-08-01T15:51:20Z",
+        "updated_at": "2026-02-18T15:40:01Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "mobile"
+          },
+          {
+            "name": "medium"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 46334387,
+          "login": "personalizedrefrigerator"
+        },
+        "reactions": {
+          "+1": 1
+        },
+        "author_association": "COLLABORATOR",
+        "body_sha256": "e6ff2feeda472ba40482b2cd52401e8a109edf01be6bf72d2864dca3597c9b16",
+        "first_unchecked_task": "- [ ] Support manual resource download mode: Download resources when clicked by the user."
+      },
+      {
+        "id": 3300719754,
+        "node_id": "I_kwDOBLftOs7EvPyK",
+        "number": 12908,
+        "html_url": "https://github.com/laurent22/joplin/issues/12908",
+        "title": "Transcribe: Include the htr-cli image inside the Transcribe image",
+        "state": "open",
+        "created_at": "2025-08-07T14:19:11Z",
+        "updated_at": "2025-08-13T16:53:11Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "transcribe"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1285584,
+          "login": "laurent22"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "OWNER",
+        "body_sha256": "463a9afad150a8ffd4aa17757d8a03d5e1cd16cc6bbfd86edc3b45ce35ea1fee",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 3336745986,
+        "node_id": "I_kwDOBLftOs7G4rQC",
+        "number": 12996,
+        "html_url": "https://github.com/laurent22/joplin/issues/12996",
+        "title": "Add support for line-wrap indent aligning",
+        "state": "open",
+        "created_at": "2025-08-20T06:31:52Z",
+        "updated_at": "2026-05-04T19:04:18Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "desktop"
+          },
+          {
+            "name": "editor"
+          },
+          {
+            "name": "high"
+          },
+          {
+            "name": "markdown-editor"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1285584,
+          "login": "laurent22"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "OWNER",
+        "body_sha256": "4248312fe0ed9cab9a70fd60fdb2436612b22238d94373a4eb1b0e53179ffdd4",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 3344750806,
+        "node_id": "I_kwDOBLftOs7HXNjW",
+        "number": 13020,
+        "html_url": "https://github.com/laurent22/joplin/issues/13020",
+        "title": "Markdown editor roadmap",
+        "state": "open",
+        "created_at": "2025-08-22T09:08:23Z",
+        "updated_at": "2026-07-08T11:13:07Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "v3.6"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1285584,
+          "login": "laurent22"
+        },
+        "reactions": {
+          "+1": 5
+        },
+        "author_association": "OWNER",
+        "body_sha256": "75576300ace5c6f90fa8d2475a1697296d1407fb33148a73c189511a87777ac3",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 3390341060,
+        "node_id": "I_kwDOBLftOs7KFH_E",
+        "number": 13139,
+        "html_url": "https://github.com/laurent22/joplin/issues/13139",
+        "title": "Mobile: Long press on tags list doesn’t give option to remove tag",
+        "state": "open",
+        "created_at": "2025-09-06T15:06:22Z",
+        "updated_at": "2026-03-23T18:37:25Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "mobile"
+          },
+          {
+            "name": "tags"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 209364,
+          "login": "bsavant"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "NONE",
+        "body_sha256": "4afc832364da62138af6e7fb9ad192f9eeb0ebb1a12feec3c01c85437582de1a",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 3406290275,
+        "node_id": "I_kwDOBLftOs7LB91j",
+        "number": 13185,
+        "html_url": "https://github.com/laurent22/joplin/issues/13185",
+        "title": "allow jumping to notes or notebooks by typing the initial letter",
+        "state": "open",
+        "created_at": "2025-09-11T12:15:52Z",
+        "updated_at": "2025-10-20T07:02:14Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "medium"
+          },
+          {
+            "name": "accessibility"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 27959252,
+          "login": "ericdq"
+        },
+        "reactions": {
+          "+1": 1
+        },
+        "author_association": "CONTRIBUTOR",
+        "body_sha256": "e1fbc184c62a425f1ca23e8e6d8dfb093a9f24a1a578259c385c889a75484115",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 3436016862,
+        "node_id": "I_kwDOBLftOs7MzXTe",
+        "number": 13262,
+        "html_url": "https://github.com/laurent22/joplin/issues/13262",
+        "title": "Make Joplin data part of iCloud backups?",
+        "state": "open",
+        "created_at": "2025-09-19T22:00:52Z",
+        "updated_at": "2026-08-10T20:54:25Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "mobile"
+          },
+          {
+            "name": "iOS"
+          },
+          {
+            "name": "high"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1285584,
+          "login": "laurent22"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "OWNER",
+        "body_sha256": "815b4f027d7e6f9675105663b4180042710af1fa59a896e72fc1fbefb6fb9bd7",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 3484080560,
+        "node_id": "I_kwDOBLftOs7Pqtmw",
+        "number": 13372,
+        "html_url": "https://github.com/laurent22/joplin/issues/13372",
+        "title": "Stylus pressure affects the entire stroke",
+        "state": "open",
+        "created_at": "2025-10-04T19:46:27Z",
+        "updated_at": "2026-09-17T13:06:22Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "draw"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 16115820,
+          "login": "Leopard20"
+        },
+        "reactions": {
+          "+1": 2
+        },
+        "author_association": "NONE",
+        "body_sha256": "f8e70da4aa3dd5cc15dda334ac8f7f747d162e9962a25180c2c3c3f60a1313aa",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 3485074920,
+        "node_id": "I_kwDOBLftOs7PugXo",
+        "number": 13382,
+        "html_url": "https://github.com/laurent22/joplin/issues/13382",
+        "title": "Convergent layout",
+        "state": "open",
+        "created_at": "2025-10-05T19:04:34Z",
+        "updated_at": "2025-10-05T22:34:35Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "desktop"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 177976,
+          "login": "darkdragon-001"
+        },
+        "reactions": {
+          "+1": 2
+        },
+        "author_association": "CONTRIBUTOR",
+        "body_sha256": "a80b09fa1bd453e96520c95a24a59cadf54bdf97769bf7d749ba4057bcdb9f47",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 3493265728,
+        "node_id": "I_kwDOBLftOs7QNwFA",
+        "number": 13402,
+        "html_url": "https://github.com/laurent22/joplin/issues/13402",
+        "title": "Plugin API: Simplify UI localization",
+        "state": "open",
+        "created_at": "2025-10-07T22:50:10Z",
+        "updated_at": "2025-11-07T16:39:19Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "mobile"
+          },
+          {
+            "name": "desktop"
+          },
+          {
+            "name": "plugins"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 46334387,
+          "login": "personalizedrefrigerator"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "COLLABORATOR",
+        "body_sha256": "f39acc3c99801920824f14ef64a25670eda5628b1ec71d987c25b37298981263",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 3500967810,
+        "node_id": "I_kwDOBLftOs7QrIeC",
+        "number": 13422,
+        "html_url": "https://github.com/laurent22/joplin/issues/13422",
+        "title": "Desktop: Remove 7zip",
+        "state": "open",
+        "created_at": "2025-10-10T00:21:22Z",
+        "updated_at": "2026-05-22T15:30:38Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "desktop"
+          },
+          {
+            "name": "backlog"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 46334387,
+          "login": "personalizedrefrigerator"
+        },
+        "reactions": {
+          "+1": 1
+        },
+        "author_association": "COLLABORATOR",
+        "body_sha256": "01be2cb881e6c14e0d5ee7521c1837cc663f23f6759f817e62f2d25508387c03",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 3522816971,
+        "node_id": "I_kwDOBLftOs7R-evL",
+        "number": 13455,
+        "html_url": "https://github.com/laurent22/joplin/issues/13455",
+        "title": "Android: Improve multi-language voice typing",
+        "state": "open",
+        "created_at": "2025-10-16T17:26:06Z",
+        "updated_at": "2026-10-25T22:59:33Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 46334387,
+          "login": "personalizedrefrigerator"
+        },
+        "reactions": {
+          "+1": 4
+        },
+        "author_association": "COLLABORATOR",
+        "body_sha256": "7a7bb7ba4a74fe4a185e2843ef68acf0e055202cbaa18598dd1eadebb75b4c69",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 3570727583,
+        "node_id": "I_kwDOBLftOs7U1Pqf",
+        "number": 13573,
+        "html_url": "https://github.com/laurent22/joplin/issues/13573",
+        "title": "Add support for local encryption",
+        "state": "open",
+        "created_at": "2025-10-30T13:14:38Z",
+        "updated_at": "2026-09-11T14:11:47Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "medium"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 46334387,
+          "login": "personalizedrefrigerator"
+        },
+        "reactions": {
+          "+1": 18
+        },
+        "author_association": "COLLABORATOR",
+        "body_sha256": "fe9d2e05cc30da90fb71684a3f4c67a980b99b48012dfba96b631d559a749601",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 3580069519,
+        "node_id": "I_kwDOBLftOs7VY4aP",
+        "number": 13609,
+        "html_url": "https://github.com/laurent22/joplin/issues/13609",
+        "title": "Double tapping on apple pencil doesn't switch between brush and eraser",
+        "state": "open",
+        "created_at": "2025-11-02T22:56:15Z",
+        "updated_at": "2025-11-25T16:37:02Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "iOS"
+          },
+          {
+            "name": "medium"
+          },
+          {
+            "name": "draw"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 241642224,
+          "login": "yahallo1"
+        },
+        "reactions": {
+          "+1": 2
+        },
+        "author_association": "NONE",
+        "body_sha256": "3caca143549e22c31fcd395bc410a7dad77168065eb8457b76eebd05ef6a588b",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 3731292781,
+        "node_id": "I_kwDOBLftOs7eZwJt",
+        "number": 13916,
+        "html_url": "https://github.com/laurent22/joplin/issues/13916",
+        "title": "Desktop, Cli: Migrate to a different database backend",
+        "state": "open",
+        "created_at": "2025-12-15T16:49:14Z",
+        "updated_at": "2026-09-24T20:16:51Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "medium"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 46334387,
+          "login": "personalizedrefrigerator"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "COLLABORATOR",
+        "body_sha256": "74e95bec8a42c1136b5512743e8455b344ecbb5228b1e2262242232b333ab693",
+        "first_unchecked_task": null
+      },
+      {
+        "id": 3798296648,
+        "node_id": "I_kwDOBLftOs7iZWhI",
+        "number": 14072,
+        "html_url": "https://github.com/laurent22/joplin/issues/14072",
+        "title": "Investigate using AI to convert the project to use TypeScript strict type checking",
+        "state": "open",
+        "created_at": "2026-01-09T20:41:05Z",
+        "updated_at": "2026-03-01T13:04:04Z",
+        "labels": [
+          {
+            "name": "enhancement"
+          },
+          {
+            "name": "high"
+          }
+        ],
+        "user": {
+          "type": "User",
+          "id": 1285584,
+          "login": "laurent22"
+        },
+        "reactions": {
+          "+1": 0
+        },
+        "author_association": "OWNER",
+        "body_sha256": "c8fe15c18390b8615d7cef1378435a187354cd998e18a3df9d2f56bb721fee20",
+        "first_unchecked_task": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema": "hermes-c3-restored-probe-without-pytest-v1",
+  "verified_at_utc": "2026-11-23T18:45:18Z",
+  "archive_members": 4592,
+  "base_archive_sha256": "857a22702b4e0f013b0e6ac4117a3c44b1099177b8811ef7901b3198faf27af5",
+  "cold_bytes_equal": true,
+  "cold_stdout_sha256": "2c935c0ac160d63889beed6e40bcdf0208fcbea5cae3be4f81623d8534178d75",
+  "fixture_client_close_reported": {
+    "cold": false,
+    "pair": false
+  },
+  "original_read_only_polls": 5,
+  "overlay": {
+    "docs/research/kernel-slice-validation/integration/hermes_kernel.py": {
+      "original_sha256": "385c0dabc58b1b8ff8708020ba7a067ae2d8efd9d1f0605f864cbae88c81e001",
+      "tested_sha256": "a397e33e03520a706a107ab87ea82b82f3247ceeb7561e5fb7d04497990afe7d"
+    },
+    "docs/research/kernel-slice-validation/project-evidence/cold_recovery_probe.py": {
+      "original_sha256": "96ddebbf680d1834750e5e5c60954e1741dae0296d19d6c3b827e8ed632078e3",
+      "tested_sha256": "836b69f24efe0e48a244e6a03af9210a2c8cdb4d0fc31f36761d2041ea53850d"
+    },
+    "docs/research/kernel-slice-validation/project-evidence/two_node_recovery_probe.py": {
+      "original_sha256": "7d838c976353b99f6a39c6ad8b61914223532723db46051edb0fc3e750de29e6",
+      "tested_sha256": "434fe8d26c645bd38cafa144f6adf8120b13588d5bb8e730592b60f3fa9038cb"
+    },
+    "tests/gateway/fixtures/local_recovery_probe.py": {
+      "original_sha256": "dcfff3265fc4a915c0cfdbc6861c5ef83ab865e535f7937f259a5a4af2cd92e9",
+      "tested_sha256": "52ef74cb177f2981b243bf58594e5eb9e68d50b3022a1df27aedf04f52e51697"
+    }
+  },
+  "pair_facts_equal": true,
+  "pair_read_only_polls": 3,
+  "pair_stdout_sha256": "158228947d1f5f1583f27e1f57433c5324f7070d6f56a1643523eba4271ee663",
+  "pytest_installed": false,
+  "python": "3.14.9",
+  "recovery_writes": [
+    [
+      "cancel",
+      "prompt.cancel"
+    ]
+  ],
+  "scope": "independently restored checkout with two actual isolated loopback Darwin Gateways",
+  "startup_errors": {
+    "protocol_refusal_fails_immediately": true,
+    "mismatched_response_id_fails_immediately": true,
+    "owner_conflict_fails_immediately": true,
+    "transient_transport_retry_preserved": true
+  },
+  "regression": {
+    "runner": "scripts/run_tests.sh --include-integration",
+    "files": 8,
+    "passed": 59,
+    "skipped_linux_on_darwin": 2,
+    "failed": 0,
+    "dependency_and_startup_test_sha256": "9289f358289a0b20bc308f7304040871abb70ba3e6df1790656335ed080ee4d7"
+  },
+  "related_e4": {
+    "source_sha256": "9acb0690d78c4c7801c96b6881fcb5737b1ab9e936312c6a6f1120c64fd2891f",
+    "test_sha256": "55b4ca5cb1b0229957557a20117e663bedd9e15dc086b19468b90ea72a7558a1",
+    "apk_sha256": "691ce11bf9824761316888ec861d084d7ed3972c8ed4432578e45183333e3593",
+    "sdk_build_tools": "36.0.0",
+    "normal_readback": "artifact_verified",
+    "same_metadata_different_apk_rejected": true,
+    "rejected_wrong_expectations": [
+      "apk_sha256",
+      "package",
+      "version_code",
+      "signer_sha256"
+    ],
+    "artifact_test_passes": 11,
+    "field_device_verified": false,
+    "field_distribution_verified": false
+  },
+  "field": {
+    "cross_host_recovery_verified": false,
+    "production_entry_verified": false,
+    "ubuntu_writes": 0,
+    "ubuntu_source_transfers": 0,
+    "paid_provider_calls": 0,
+    "external_messages": 0,
+    "device_installations": 0,
+    "cards_accepted": 7,
+    "cards_total": 20,
+    "e3_qualified_deliveries": 0,
+    "e3_started_windows": 12
+  }
+}

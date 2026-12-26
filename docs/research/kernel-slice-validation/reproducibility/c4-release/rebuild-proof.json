@@ -1,0 +1,40 @@
+{
+  "release_tree_sha256": "18391148ce6dd227385c0d2a4c471e3af59fd9fda68cbae45a416a2d6243812e",
+  "source_lock_sha256": "43842346586974b2ca2a5adbaf31c399d3ec270ea49f44f0c4d50925419a566e",
+  "source_archive_sha256": "bdd0e4b21ab5d4ebdec0efbea3a9c0b22ee52d2e8f7d85e89289f27494ae7f17",
+  "capture_script_sha256": "79fb299ecb666f274e3c7fc244f9436fb11402bba1fbc0ec24c5abe1d28c6b75",
+  "rebuild_script_sha256": "a74a6366cc52521edbf944c33896c891314dd3756752a6403413a8072d2e41dd",
+  "hermes_authoring_parent_commit": "eb57ec50318eab4f3903fc362254d3b8f794a054",
+  "runtime_source_provenance": "Original collaboration-runtime source files pinned by the lock",
+  "inventory": {
+    "files": 35,
+    "hermes_integration_files": 18,
+    "collaboration_runtime_python_files": 16,
+    "collaboration_runtime_schema_files": 1
+  },
+  "verification": {
+    "captures": 2,
+    "captures_byte_identical": true,
+    "fresh_builds": 3,
+    "independent_build_trees_byte_identical": true,
+    "published_archive_built": true,
+    "modified_archive_rejected_before_output": true,
+    "isolated_import_flags": ["-I", "-S", "-B"],
+    "kit_modules_imported_from_rebuilt_tree": 34,
+    "socket_and_subprocess_audit_denied": true,
+    "python": "3.14.9",
+    "sqlite": "3.53.1",
+    "sqlite_json": true,
+    "scratch_ledger_user_version": 6,
+    "scratch_ledger_integrity": "ok",
+    "scratch_ledger_has_submission_principal": true,
+    "system": "Darwin",
+    "machine": "arm64"
+  },
+  "external_hermes_core": {
+    "observed_import": "hermes_constants.py",
+    "required_worker_entry": "run_agent.AIAgent",
+    "required_worker_env_loader": "hermes_cli.env_loader",
+    "required_worker_http_dependency": "httpx"
+  }
+}

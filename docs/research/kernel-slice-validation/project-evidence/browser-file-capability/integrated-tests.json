@@ -1,0 +1,10 @@
+{
+  "release": "bcceea8147759ad2888e0e5d8009cc0c8ce06aac58373b6da88cdfa4aaaea073",
+  "files": 126,
+  "passed": 720,
+  "failed": 0,
+  "normal_controller": true,
+  "log_sha256": "d5d85b5728740532a41ad8b1349330fad79593813d72fd0e7d74ad91241319a4",
+  "masked_group_fixture_sha256": "5c787048ac86a9bdd0eb4a1ba1c556ef360b7e86233e285c9a0e2c69c12e31aa",
+  "scope": "normal private controller with synthetic native receipts, actual local Chrome, current slot cap, no field calls"
+}

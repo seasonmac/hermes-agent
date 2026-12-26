@@ -1,0 +1,27 @@
+{
+  "schema": "hermes-mac-pair-feishu-exact-message-preflight-v1",
+  "checked_at_utc": "2026-11-24T13:41:54.014561+00:00",
+  "candidate_sha256": "263f8a61bd358a457a1fc7a7251101e56e679ca0a5bbe6c7e67c47c2042cd082",
+  "room_sha256": "19ba2a405a46d523d0df1f4abad9ad50a15be734464273a3220fd1668771c85e",
+  "findings": {
+    "LH-20261124-MAC-B2A-01": {
+      "receiving_profile": "default",
+      "known_message_sha256": "a8f140641bf679bdb9e3896be592c8ba5752477b9fa78e5a6af9709b25226cb8",
+      "verified": true,
+      "authoring_app_sha256": "12978699c84c01caac3867c8146b6316968a570b60728d569fb0ff5901d4bed5"
+    },
+    "LH-20261124-MAC-A2B-01": {
+      "receiving_profile": "reverse-engineering",
+      "known_message_sha256": "18a94e29a81af371b309436b5d41eb34c7e9c91638972f950d50f6ce2edeeced",
+      "verified": true,
+      "authoring_app_sha256": "944b4a1069a81c56f9fcfb9bd9fecbb4460fd2f50a128b1512d5e2ac2df847de"
+    }
+  },
+  "scope": "Read-only exact GetMessage of the two existing top-level smoke messages, under each receiving profile. Topic replies and Mission execution are outside this measurement.",
+  "effects": {
+    "get_message_calls": 2,
+    "model_calls": 0,
+    "messages_sent": 0,
+    "configuration_writes": 0
+  }
+}

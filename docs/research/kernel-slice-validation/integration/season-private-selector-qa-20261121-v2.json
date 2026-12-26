@@ -1,0 +1,34 @@
+{
+  "scope": "private_selector_preflight",
+  "mission": "selector-v2-243b8f81cf65f18f62a78404",
+  "reviewer": "mac",
+  "verdict": "HOLD",
+  "replay_status": "passed",
+  "reason": "The frozen acceptance conditions require observed effects on this build, but all five measured case attempts failed: the fill of #listName passed, yet every subsequent assertion on #lists h2 failed with 'selector count 0', meaning the list was never actually created and no heading rendered. Conditions 1-6 all depend on that list creation succeeding, so none of the required effects (heading render, task text, subtask indentation, due-date value, strikethrough plus Completed: 1 counter, dual-list counters) can be established. The selector_replay is reported as passed, but it is a separate smoke replay of the original candidate, not an observation of this ZIP under the frozen conditions, and per the contract a passing original smoke replay alone is insufficient. observed_peer_assertions is empty, so no distinct actual ID can be cited as a matching peer example.",
+  "peer_receipts": [
+    "54a8ebce6668e1cba8510319962188c27f645fc586d5d0e007997d57530dc7e1",
+    "5fff1ec08a5d519598ee1b0901891c51be4eb03cb6a01c95dd05dd8664a60662",
+    "1a7e696c775815cd18ade6577653b46083faf4b094f7767f2e7dab88b33b88d2",
+    "5ca534fb179d3b97ccd081e5b6da6d134a2f743ed4fc7b444788137a19ae81a1",
+    "540facdc949f606766abf26d972f514f7d6b321376747920b3fdfba785e0c1b6"
+  ],
+  "replay_receipt": "13a3739025441af3736db02e0d64045c3b6e8d113354b3faa620cfb850fcc1ef",
+  "source_group": "season-private-38df890693",
+  "source_child": "season-private-38df890693.r1.1",
+  "zip_sha256": "29e91953bf39f6734a1298d99905606a2d3c65b0892a4b829630fad67eb32542",
+  "original_group_result": "browser_smoke_failed",
+  "private_selector_qa_sha256": "fd9302784dc36e94df69394d29e08070c4e0edc6acc75c9ee6cf3d41553559cb",
+  "model_requests": 1,
+  "reported_tokens": 3856,
+  "external_deliveries": 0,
+  "group_messages": 0,
+  "missing_conditions": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "native_verdict": "HOLD"
+}

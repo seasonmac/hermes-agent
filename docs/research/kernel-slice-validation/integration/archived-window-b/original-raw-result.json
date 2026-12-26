@@ -1,0 +1,38 @@
+{
+  "mission": "season-private-test-26a430c167afc408",
+  "candidate_release": "ecffc4cf05c2a764f45956fbaeab1441126f54f4dcd015c90d8a3bf53577ce29",
+  "rounds": [
+    {
+      "round": 1,
+      "development_starts": 0,
+      "owner": "ubuntu",
+      "original_recheck_sha256": "868e697ed73a7de153d51070ac948a55f5db5e1dc58d11812a92e947f6688f5d",
+      "original_citation_counts": [
+        2,
+        1
+      ],
+      "original_rejection": "unverified_proposer_sources"
+    },
+    {
+      "round": 2,
+      "development_starts": 0,
+      "owner": "ubuntu",
+      "original_recheck_sha256": "85fd2af610f1224d68cad054770ed98212ecb7d51891b90a7a4f47af05107d51",
+      "original_citation_counts": [
+        3
+      ],
+      "original_rejection": "unverified_proposer_sources"
+    },
+    {
+      "round": 3,
+      "development_starts": 0,
+      "original_independent_vote": "PASS",
+      "effective_admission": "not_admitted",
+      "rejection": "unverified_new_opportunity"
+    }
+  ],
+  "all_original_request_material_matches": true,
+  "original_state_files": 45,
+  "verified": true,
+  "network_or_process_calls": 0
+}

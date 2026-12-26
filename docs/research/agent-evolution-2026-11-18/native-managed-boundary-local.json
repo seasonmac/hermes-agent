@@ -1,0 +1,60 @@
+{
+  "boundary": {
+    "browser_ticket_without_credentials_http_status": 401,
+    "confined_default_client": {
+      "non_stdio_fds_closed": true,
+      "owner_profile_read_denied": true,
+      "owner_socket_connect_denied": true,
+      "same_uid": true
+    },
+    "owner_socket_mode": "0600",
+    "websocket_without_ticket_http_status": 403
+  },
+  "checkout_dotenv_absent": true,
+  "external_messages": 0,
+  "field_open": [
+    "dedicated Gateway OS UID disjoint from ordinary clients",
+    "real scoped receiver and single dispatch authority",
+    "independent receiving node and actual withdrawal"
+  ],
+  "loopback_chat_requests": 3,
+  "loopback_metadata_requests": 5,
+  "machine": "arm64",
+  "managed_withdrawal": {
+    "gateway": "unknown_skill",
+    "receiver": "receiver candidate withdrawn"
+  },
+  "owner_duplicate_creates_original_session": true,
+  "owner_original_receipts": {
+    "in-flight": {
+      "native_admission_sha256": "865e2ef4846d3f2b4e438a29dd4bd439674b7a7dca3a5f246d9a63e520dfd5c9",
+      "native_input_id_sha256": "7dc718030a5bc398192ce9897fa0004a9c1abc3567991d84f9addb7898c4c4b1",
+      "native_input_sha256": "51903749c429df2ddf1a780e36fbb1d224dd60c762355a085b36070cb4e5b28a",
+      "native_terminal_reread": true,
+      "native_terminal_sha256": "2ed61bff9b1300cb773330c5f95a3d78b23930074e2ac389fc59ab378af87d70"
+    },
+    "new": {
+      "native_admission_sha256": "87de56c971bac48919c3daf47960838666811eeaa625f21d53e81a329a50aeb6",
+      "native_input_id_sha256": "17db4b368fe114ad79b82442f7e7ec0d0674376ab170e93374bdb02642a0f81d",
+      "native_input_sha256": "838f2caab21c175760b5662a873b2abade41109fe657893f522f11f5e87224fb",
+      "native_terminal_reread": true,
+      "native_terminal_sha256": "46b87b59d669065000f18085a4f833e7a5ccf4ce59f0a54a8d2d27617d577a7c"
+    }
+  },
+  "paid_model_calls": 0,
+  "private_profile_dotenv_verified_by_loopback": true,
+  "python": "3.14.9",
+  "recovery_submissions": 0,
+  "schema": "hermes-o2-native-managed-boundary-local-v1",
+  "scope": "isolated local Gateway and same-UID Seatbelt client with a synthetic loopback provider and receiver Decisions",
+  "sources": {
+    "docs/research/agent-evolution-2026-11-18/receiver_evolution.py": "a3dcf4d573a144496deb0b9851cae2c9b8ba32234571b16bb0dac72861d026c4",
+    "docs/research/agent-evolution-2026-11-18/receiver_native_probe.py": "e9061b992b7c6503427f81891d4ceac52de2d336a753383d55d48f44c13eb454",
+    "gateway/control_socket.py": "274f716b75b9abfaee0965af62ab9491fc36a219823b629acdf42fadfe69e261",
+    "gateway/run_api.py": "e02f8840af46e7661b944a11d248ceeb88bc976f11642b94311df98993516da4",
+    "hermes_cli/web_server_surface.py": "0b2cac0e1b2d900f5328816b91cdc20a489f01f709acc776c0cc851dca75c07c"
+  },
+  "system": "Darwin",
+  "trusted_raw_old_session_still_can_submit": true,
+  "verification_script_sha256": "7a4410179af756ebfc8d78e4c0f810ee8802703553bc910f302ee09fc97bb8c4"
+}

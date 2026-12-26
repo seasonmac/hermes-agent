@@ -1,0 +1,17 @@
+{
+  "archive_basename": "e3-assigned-67708046-handoff-20261123",
+  "controller_switches": 0,
+  "files": {
+    "current-route-readback.json": "e71fa53a5e445f344c9ca24e221a923545b8f719dab636b3ad26c46db18cafe5",
+    "deployment-intent.json": "7af768e1aeaca6a515f53f51f2189e1ff4cfcf86ae3c3cc0fe11f60398e397c5",
+    "launch-intent.json": "ee642fd9a18fd697276382e1ae90aeb37529705945f17356b130440c25189512",
+    "prospective-default-template.json": "bc2fac506262a7a5536462bda50a24e96d7a9f0c563af2389d707f8498977220",
+    "window-A-template.json": "ef8dd5f45e75d793a78ef695822970fd82b9f4acf0d9b7b3cc61c310148e5462",
+    "window-B-template.json": "705a35b7052b4fae99ba575244eb5e434d1b3d82548619836cd7a7e655b7121d"
+  },
+  "go_created": false,
+  "group_messages": 0,
+  "missions_started": 0,
+  "mode": "0500",
+  "worker_transfers": 0
+}

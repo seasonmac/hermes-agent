@@ -1,0 +1,37 @@
+{
+  "schema": "hermes-d5-first-page-arrival-and-coverage-v1",
+  "recorded_at_utc": "2026-11-24T09:31:20Z",
+  "scope": "Read-only comparison of the four retained D5 responses from the two observed collection times",
+  "archive_home_relative": "Library/Application Support/Hermes Source Capture/archive",
+  "prior_source_scope_sha256": "694eb83b0b2ac6bec2787a6acc554b514143c01c3caa951e878c708d9f8dbbd8",
+  "sources": [
+    {"observed_utc": "2026-11-23T01:58:54Z", "manifest_sha256": "a4533c88ab5f9b3ec74fca777b1c0b3838d7d47bfb06cdb91546fb17eb314f7b", "github_sha256": "208add729d3a12c44fcdad05bfc5a9a3bd0452a8c04a69634376af481bb7427a", "softwarerecs_sha256": "f8369b1a8c7a3acc33f5812b65f61f8c8f3c45b0943ec4c9e8f61a90b343546a"},
+    {"observed_utc": "2026-11-24T01:58:03Z", "manifest_sha256": "e8b879a48499fe354f388750a8199a3d7ea98e6bde87fb15e0f22cbec955fa74", "github_sha256": "49341ee2e247944f2bcaa0b9932f2a7b5334e2c2c7d7a8b4bc06e1d570970243", "softwarerecs_sha256": "6581948ec50e3e4c468dfef8906dda8a2c8d3a458d299484eb21f8173ece4099"}
+  ],
+  "decoder_sha256": {
+    "../../integration/d5_source_republication.py": "dd547031fd96fdfc3913b4fafbc7ae9462d999abdad2c36461166f31ff3bd4de",
+    "../../integration/incremental_source_history.py": "30521522c0780ad416291a8423f45f767bb67a6e3fce3ae2b428631a7a6afec7"
+  },
+  "algorithm": [
+    "For each observed UTC date read archive/<date>/window.json and verify its SHA and observed time. Resolve the named source entry and read exactly captures/<sha256>, verifying the response digest. Check the same raw request URL on both days and decode via d5_source_republication._rows(url, bytes) in response order.",
+    "For each source compare native identity sets. For the intersection compare one-based index and exact title/body. For day-two-only rows compare GitHub created_at/updated_at or Stack Exchange creation_date/last_activity_date with the half-open interval (first observed UTC, second observed UTC]. Preserve UTC source times separately from observation times."
+  ],
+  "github": {
+    "request_sort": "updated", "explicit_page_parameter": null, "observed_page_size_per_day": 6,
+    "second_day_first_page_first_seen": 4, "first_day_only_on_observed_page": 4, "repeated": 2,
+    "repeated_moved_position": 2, "repeated_title_or_body_changed": 0,
+    "first_seen_created_on_or_before_first_capture": 0,
+    "first_seen_created_between_captures": 4,
+    "first_seen_created_after_second_capture": 0,
+    "first_seen_updated_between_captures": 4,
+    "first_seen_created_utc_sorted": ["2026-11-23T08:07:35Z", "2026-11-23T11:01:22Z", "2026-11-23T14:51:26Z", "2026-11-23T16:48:28Z"],
+    "first_seen_updated_utc_sorted": ["2026-11-23T13:54:07Z", "2026-11-23T15:00:55Z", "2026-11-23T15:10:58Z", "2026-11-23T16:48:28Z"]
+  },
+  "softwarerecs": {
+    "request_sort": "activity", "explicit_page_parameter": null, "observed_page_size_per_day": 6,
+    "second_day_first_page_first_seen": 0, "first_day_only_on_observed_page": 0, "repeated": 6,
+    "repeated_moved_position": 0, "repeated_title_or_body_changed": 0
+  },
+  "unverified": ["source-wide enumeration", "why any first-day-only record left the observed page", "cross-platform republication", "market use"],
+  "effects": {"source_requests": 0, "collector_runs_requested": 0, "schedule_writes": 0, "production_ledger_writes": 0}
+}

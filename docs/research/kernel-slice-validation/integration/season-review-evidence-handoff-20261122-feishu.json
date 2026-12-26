@@ -1,0 +1,42 @@
+{
+  "original_post": {
+    "authenticated_seeds": 1,
+    "body_sha256": "292e4d0769155198066a0e43262df17ab73e36ebae034d12be3763186fe0aa01",
+    "controller_failures": 6,
+    "final_reply_id_available": false,
+    "final_send_attempt_recorded": false,
+    "last_error": "RuntimeError",
+    "mac_gateway_matching_outbox_rows": 0,
+    "mac_gateway_matching_turns": 0,
+    "mac_native_gets": 1,
+    "mac_visible_exact_goal": true,
+    "mission": "season-private-test-ef0ba3ca2c6f1ffd",
+    "native_sender_and_chat_match": true,
+    "observed_triggers": 1,
+    "operator_redrives": 0,
+    "peer_visible_exact_goal": true,
+    "private_work_blocked": 1,
+    "private_work_queued": 1,
+    "registered_reply_count": 0,
+    "retry_at": -1.0,
+    "service_digest": "0e0bbe3edec5f6cae0abf94695392d1fad4548ab8b0b250a5e827ebebad9d384",
+    "trigger_sha256": "99e15485d5529d838c906a533f0e38854293e631a510904799586a82f4eb1118",
+    "ubuntu_native_gets": 1,
+    "ubuntu_start_ack": 1
+  },
+  "cold_replay": {
+    "archived_files": 425,
+    "blocked_replays": 2,
+    "bundle": "0e0bbe3edec5f6cae0abf94695392d1fad4548ab8b0b250a5e827ebebad9d384",
+    "history": "b43381fff6e94882882f836f0ca02a6b4bd3eb267487036dd3802caeb519e14b",
+    "ledger_count": 34,
+    "new_digest": "48e31fa3551577796b4016062ab4ea7489552b29d51de5f106e0ebd141e6b124",
+    "new_files": 42,
+    "new_ledgers": 3,
+    "old_files": 383,
+    "old_history": "c92bac8be37215a23236f31fce659eb9144563930760e9497c963ae9dfd8e8a3",
+    "settled_replays": 10,
+    "zero_new_native_or_provider_requests": true,
+    "zero_new_sends": true
+  }
+}

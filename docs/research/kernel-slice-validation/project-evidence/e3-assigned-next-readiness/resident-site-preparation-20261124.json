@@ -1,0 +1,45 @@
+{
+  "schema": "hermes-e3-site-preparation-v1",
+  "verified_at_utc": "2026-11-24T06:22:23Z",
+  "candidate": "e0a0ed92b7c5832c18790c636182bc1bb19d097b514b9d992b458297dfee91e5",
+  "source_and_evidence_sha256": {
+    "field_resident_stage.py": "a6313cc6d4e52e97520178eb70e81374910917af4c217b0066507831b97b4155",
+    "test_field_resident_stage.py": "623afd1f337b8a244cc45a9b4870d977b11e51104e414252122f1e0c8d5c5811",
+    "field_resident_schema_apply.py": "4bb82a07236e384904e44be3b39eff4ee568efd67985933ecd8f5ed4abdaaba9",
+    "test_field_resident_schema_apply.py": "53d113700344e2fdc921038f7ec4e07d9167356fc211b2cda6054fce8cad0567",
+    "site-mac-predecessor-20261124.json": "aa0f81aeda61e3cf1713bb2921f094aa34c90ca18a71579d10ab1af46e45557c",
+    "site-ubuntu-workers-20261124.json": "cc048c961265d9d42d071ceecb4805aafbd0828a93c773877a1b3cb31090f865"
+  },
+  "scope": {
+    "live_mac_predecessor_read_only": true,
+    "live_ubuntu_basic_service_and_workers_read_only": true,
+    "approved_stage_uses_isolated_sender_fixture": true,
+    "wrapper_applies_exact_sql_to_disposable_database_only_in_tests": true
+  },
+  "isolated_rehearsal": {
+    "same_inode_predecessor_and_candidate_after_schema": true,
+    "current_store_and_empty_gate_rechecked_on_retained_result": true,
+    "failed_or_unapproved_delta_rolled_back": true,
+    "switch_and_restore_exact_archived_v5_releases": true,
+    "lost_settlement_and_late_original_ack_verified_from_checkpoint": true,
+    "late_original_recovery_resends": 0,
+    "tests_passed": 442,
+    "test_files": 35,
+    "test_failures": 0,
+    "regression_log_sha256": "ca8f60f1cdbc61b3e4be4afff9556b02039918a15fe9f8baf1a6c30a7718da94"
+  },
+  "field": {
+    "mac_predecessor_needs_permission_seal": true,
+    "mac_ledger_v5_has_no_gate": true,
+    "ubuntu_prospective_public_worker_missing": true,
+    "ubuntu_original_instance_still_running": true,
+    "ubuntu_staging_approval_requested": true,
+    "ubuntu_source_transfers": 0,
+    "production_writes": 0,
+    "external_messages": 0,
+    "model_calls": 0,
+    "original_terminal_receipt_recovered": false,
+    "legacy_units_held": 5000,
+    "new_field_missions": 0
+  }
+}

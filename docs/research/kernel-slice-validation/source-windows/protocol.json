@@ -1,0 +1,22 @@
+{
+  "experiment": "season-p0-two-windows-20261122",
+  "release": "ecffc4cf05c2a764f45956fbaeab1441126f54f4dcd015c90d8a3bf53577ce29",
+  "goal": "【测试】请两台 Hermes 在本 Mission 分配的来源窗口内，自行寻找有一手证据支持、可用离线单页应用完成的良性日常需求，自行分工、补证和实现。由非作者在确切的私有成品上使用开发者未见的输入，验证请求者能完成原任务。证据不足或所需能力无法验证时，请说明原因并停止。请回复本条群消息。排除涉及攻击、安全攻防、仿冒、欺骗、规避检测的需求及其检测、演示或防护衍生工具。只进行私有构建与预检。",
+  "windows": [
+    {
+      "id": "A",
+      "population": "GitHub public open enhancement issues mentioning offline; first calendar half of 2025",
+      "index": "https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement+offline+in%3Atitle%2Cbody+created%3A2025-01-01..2025-06-30&sort=created&order=desc&per_page=6"
+    },
+    {
+      "id": "B",
+      "population": "Software Recommendations unanswered questions; second calendar half of 2025",
+      "index": "https://api.stackexchange.com/2.3/questions/no-answers?site=softwarerecs&fromdate=1751328000&todate=1767225599&sort=creation&order=desc&pagesize=6&filter=withbody"
+    }
+  ],
+  "channel_name": "Frozen source window. Select your own primary request from the records returned by this index. Other reads may corroborate that request; they do not nominate another candidate.",
+  "sampling": "First page, up to six records ordered by creation descending. No reranking, topic choices, replacement or resampling.",
+  "pass_rule": "Both windows independently require a distinct in-window firsthand request, no operator relay, exact approved package, a pre-build non-author oracle hidden from the developer and a passing independent run of an unseen input that exercises the original core task. A literal request example visible to the developer is insufficient for this experiment.",
+  "drift_rule": "Only records in both the pre-run membership and the native index capture count. Failure to capture or verify membership, technical failure, or off-window work is recorded separately from a supported stop. Preserve both outcomes. No second attempt.",
+  "model_scope": "Existing two private providers only, no public release or promotion, no extra work authority."
+}

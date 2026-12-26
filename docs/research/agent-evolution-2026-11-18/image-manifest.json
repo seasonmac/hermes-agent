@@ -1,0 +1,112 @@
+[
+  {
+    "id": "01-harness2",
+    "title": "Harness²：两层递归改进",
+    "source": "/Users/season/.codex/generated_images/01a1ea48-f017-7482-8284-b428f1ea4219/exec-2b185984-cde6-40b6-920e-63a6adaca667.png",
+    "path": "images/01-harness2.png",
+    "sha256": "c14c37602b71cf6f77a9882146d0e6aad5857ef7894e93c6f1fe9fbf2faab24d",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 1765378
+  },
+  {
+    "id": "02-dgm",
+    "title": "DGM：让多条演化分支成为踏脚石",
+    "source": "/Users/season/.codex/generated_images/01a1ea48-f017-7482-8284-b428f1ea4219/exec-578ed487-b351-4c45-ac52-7c1ed6ac8a1d.png",
+    "path": "images/02-dgm.png",
+    "sha256": "0f48f7a1b61ac7f41d6e48592cd0bcdc5db963b1850971de4c0dc3a53cb29d90",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 1660654
+  },
+  {
+    "id": "03-hsi",
+    "title": "HSI：分层可变，外层冻结",
+    "source": "/Users/season/.codex/generated_images/01a1ea48-f017-7482-8284-b428f1ea4219/exec-49aed5d1-7fb7-48a2-9ea5-7c0351ab92eb.png",
+    "path": "images/03-hsi.png",
+    "sha256": "ddbd88a7472195f004dead045c3e7fc6bcf5018e4310ec4c81118891e77d7427",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 1532994
+  },
+  {
+    "id": "04-hyperagents",
+    "title": "Hyperagents：连改进方法也能被改进",
+    "source": "/Users/season/.codex/generated_images/01a1ea48-f017-7482-8284-b428f1ea4219/exec-20bbed90-b504-4c03-86f7-d0bf9d112433.png",
+    "path": "images/04-hyperagents.png",
+    "sha256": "2390af3528da7fcdca6069a8b0df859bdc24ab6672644b21c0862797f97efb61",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 1553131
+  },
+  {
+    "id": "05-hermes",
+    "title": "Hermes Agent：把执行经验变成可复用技能",
+    "source": "/Users/season/.codex/generated_images/01a1ea48-f017-7482-8284-b428f1ea4219/exec-ce62828f-7370-4f9a-b3b5-dd5d87a5efa3.png",
+    "path": "images/05-hermes.png",
+    "sha256": "154dc80e3de6cb4d67a9634d5cff8fb10e389626b2c84fd05dab1bdc0caa2efd",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 1715658
+  },
+  {
+    "id": "06-manus",
+    "title": "Manus：让长任务的上下文保持可用",
+    "source": "/Users/season/.codex/generated_images/01a1ea48-f017-7482-8284-b428f1ea4219/exec-be444b1c-4d2e-42d0-95f3-513df578423e.png",
+    "path": "images/06-manus.png",
+    "sha256": "aa64983165aab7fdf81182cc480b873abf5b877b15de444683a9ff1ec30e7e51",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 1664366
+  },
+  {
+    "id": "07-metashare",
+    "title": "MetaShare：成功与失败都进入群体经验",
+    "source": "/Users/season/.codex/generated_images/01a1ea48-f017-7482-8284-b428f1ea4219/exec-b80bab3c-f26d-43ff-9912-85db1c17a4f4.png",
+    "path": "images/07-metashare.png",
+    "sha256": "96643e1c271ca3d7bfa7facbdc949903ab2b2d7c78cdfe051571aef88d10dca0",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 1779414
+  },
+  {
+    "id": "08-gptswarm",
+    "title": "GPTSwarm：协作结构也是优化对象",
+    "source": "/Users/season/.codex/generated_images/01a1ea48-f017-7482-8284-b428f1ea4219/exec-154afdee-20dd-4c97-8dd7-a5800eb8278a.png",
+    "path": "images/08-gptswarm.png",
+    "sha256": "c2c3057c055f541403e908188a641ceaac2a9d4294e005562bef52a7b23a88f9",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 1609647
+  },
+  {
+    "id": "09-voyager",
+    "title": "Voyager：课程、反馈与技能库形成闭环",
+    "source": "/Users/season/.codex/generated_images/01a1ea48-f017-7482-8284-b428f1ea4219/exec-1e93bee6-97c7-4196-afd4-6f8b37401c4d.png",
+    "path": "images/09-voyager.png",
+    "sha256": "465cbe4dfc51d0bb34e82ad332a2c84792a05511fa55faa62f14f7ddba005c49",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 1776989
+  },
+  {
+    "id": "10-alphaevolve",
+    "title": "AlphaEvolve：用可靠评估器驱动程序进化",
+    "source": "/Users/season/.codex/generated_images/01a1ea48-f017-7482-8284-b428f1ea4219/exec-a23283a1-a910-4c47-b7c3-59a46068ca58.png",
+    "path": "images/10-alphaevolve.png",
+    "sha256": "6566837fabfc1dfd756767eb99e640c719fd6de7abd84bbddc13a507d3579f29",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 1876694
+  },
+  {
+    "id": "11-gea",
+    "title": "GEA：群体经验共享",
+    "source": "/Users/season/.codex/generated_images/01a1ea48-f017-7482-8284-b428f1ea4219/exec-eb8d8b04-e4fb-4a1d-9f1c-3274294f4494.png",
+    "path": "images/11-gea.png",
+    "sha256": "4bd67221c7ce8064ae05cecbbee368b3b0f723c757115fc034969ae2124ac370",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 1869711
+  }
+]

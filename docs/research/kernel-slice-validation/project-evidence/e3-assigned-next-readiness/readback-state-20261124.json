@@ -1,0 +1,120 @@
+{
+  "schema": "hermes-e3-c3-live-readback-state-v1",
+  "local_evidence_date": "2026-11-24",
+  "local_evidence_timezone": "Asia/Shanghai",
+  "scope": "Two separate approved read-only inspections. Mac reports the live frozen controller and exact original legacy claim. Ubuntu reports only the stock systemd service witness.",
+  "stdout_digest_scope": "Exact redacted tool stdout for each successful command, encoded as UTF-8 JSON with a final LF. Observed objects preserve the original field order.",
+  "mac": {
+    "stdout_sha256": "031fbcb2c87cc3e0b8b342b2fc7b50553509c2d5e9184f9fcbd2e703f35e3504",
+    "stdout_bytes": 1162,
+    "observed": {
+      "checked_at_utc": "2026-11-23T18:52:27.549146+00:00",
+      "controller_loopback_roles_authenticated": 2,
+      "history": {
+        "active_reservations": 5000,
+        "history_sha256": "0d1d2460b56298fb975626122f23e5990fcaec723d5c641c7b11689891a149c1",
+        "inflight_controller_jobs": 1,
+        "unacknowledged_projections": 0,
+        "unconsumed_current_human_grants": 0,
+        "windows": {
+          "A": {
+            "blocked": false,
+            "queued": false,
+            "replied": false
+          },
+          "B": {
+            "blocked": false,
+            "queued": false,
+            "replied": false
+          }
+        }
+      },
+      "mac_native_pending": {
+        "accepted_work_pending": 0,
+        "outbox_unrecorded": 0,
+        "terminal_results_unregistered": 0
+      },
+      "mac_release": "c7ffb979523c3ce9e30f9bece66ae56b985a89aff9eb89ef06e9b9c1313c5b5f",
+      "mac_worker_sha256": [
+        "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990",
+        "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046"
+      ],
+      "original": {
+        "native": {
+          "callback_retained": true,
+          "native_turn_bound": false,
+          "registered": false,
+          "turn_retained": true
+        },
+        "native_id_present": false,
+        "reason": "gateway_result_missing",
+        "state": "claimed",
+        "terminal": false,
+        "usage": {
+          "coverage_verified": false,
+          "held_units": 5000,
+          "recorded_units": 0,
+          "reserve_units": 5000
+        }
+      },
+      "writes": 0
+    },
+    "checks": [
+      "Verified the frozen Mac launchd registration and installed 96-file controller tree before and after the readback.",
+      "Checked both original controller roles through the loopback outbox read endpoint against the same read-only SQLite ledger.",
+      "Verified Mac public and closed worker file digests against the activated default template. Workers were not executed.",
+      "Matched the original continuation by its frozen mission, attempt and trigger digests and joined only its exact controller and native journal records.",
+      "Read the Mac native pending, unrecorded outbox and unregistered terminal counts in a read-only SQLite transaction."
+    ],
+    "missing_original_evidence": [
+      "native_session_and_turn_binding",
+      "original_native_terminal_result",
+      "controller_terminal_settlement",
+      "complete_original_usage_coverage"
+    ],
+    "original_identity_reference": "4f21b4e6-legacy-claim-reconciliation-20261123.json",
+    "field_quiescence_gate_passed": false
+  },
+  "ubuntu": {
+    "stdout_sha256": "26480745ae8d4fd6e8494d5057a6ba6985921d78666c9977f1026a233c51d340",
+    "stdout_bytes": 271,
+    "observed": {
+      "checked_at_utc": "2026-11-23T18:51:26.856258+00:00",
+      "transport": "strict-host-key authenticated SSH",
+      "active": true,
+      "pid": 2472373,
+      "invocation_sha256": "e2ae6c6aab3f3657c3e92728f263c1b47f19717433a0d6445e39557e82b7b8f2",
+      "external_source_transfers": 0,
+      "writes": 0
+    },
+    "remote_argv": [
+      "/usr/bin/systemctl",
+      "--user",
+      "show",
+      "--no-pager",
+      "--property=ActiveState,SubState,MainPID,InvocationID",
+      "hermes-gateway.service"
+    ],
+    "checks": [
+      "Authenticated only the existing authorized SSH target using strict host-key checking.",
+      "Read the original user service state, PID and hashed invocation ID using only the installed systemctl command."
+    ],
+    "prior_instance_reference": "4f21b4e6-live-admission-readback-20261123.json#live_readback.ubuntu_gateway",
+    "pid_and_invocation_match_prior_readback": true,
+    "not_observed": [
+      "loaded_gateway_plugin_sha256",
+      "on_disk_plugin_sha256",
+      "worker_file_pins",
+      "native_journal_queue_counts",
+      "feishu_roster_and_heartbeat"
+    ]
+  },
+  "effects": {
+    "candidate_source_transfers": 0,
+    "callback_body_transfers": 0,
+    "ledger_or_queue_writes": 0,
+    "controller_or_gateway_switches": 0,
+    "group_starts": 0,
+    "model_requests": 0
+  }
+}

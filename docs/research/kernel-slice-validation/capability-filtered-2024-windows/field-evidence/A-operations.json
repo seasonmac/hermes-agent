@@ -1,0 +1,182 @@
+{
+  "admission": {
+    "contract_sha256": "8563c65e85ed53107a754d43cdc09f41714e9775459ccbf1cb0f3261f3f7b14b",
+    "mission": "season-private-test-7aa50fa214805f4a",
+    "pre_dispatch": true,
+    "prior_entries": 0,
+    "prior_rounds": 0,
+    "received_at": "2026-11-23T02:01:29.073680+00:00"
+  },
+  "service_restored": {
+    "original_plist": true,
+    "original_release": "8bd05353353f4180ea80e75de390cf335d21230390a058616f5c2af7d4b9b675",
+    "original_template": true,
+    "prior_private_contracts": 21,
+    "restored_at": "2026-11-23T02:01:36.617466+00:00"
+  },
+  "membership": {
+    "matching_index_captures": 3,
+    "mission": "season-private-test-7aa50fa214805f4a",
+    "native_exact_url_reads": [
+      {
+        "attempt": "turn:d383065bf830040ccea79112aadbe9f8bbe82c36bdc6bc39dc0c528bf2bb7bbc",
+        "bytes": 40052,
+        "capture_ordinal": 1,
+        "matching_members": true,
+        "members_sha256": [
+          "b76cebb2f7f577c830581f4861f252946a88fc4a99cb7108b4228ae380c46b80",
+          "21dc74cb3e80f2192799ea5850789947c2543359aba343dfe159404b105ec4a3",
+          "23ed45f7e531db2318471ef5b4fa2fbbd6ace227d62a4c0367e9b46f99f244fa",
+          "0ff5d60994756b1083d1ec461649c45e0ad0a0a40f27a5c15ca446ac70ce0773",
+          "10adb63f20cb95068b4bfd31e2f62d13f271314d527f994ab124005917510e79",
+          "557775adf6df42f0e74a91303104eafe110cd44f868d8ef21d99082972e4f1e9"
+        ],
+        "mission": "season-private-test-7aa50fa214805f4a",
+        "native_turn": "hm-95b74ae87ef828a5e92a9a58e0429c1d5287b67e3c8c5accf3c0b1d0ea9f45f1:12f8c246-82db-4442-bb2f-76635f643e2e:a1a85517",
+        "node": "mac",
+        "receipt_sha256": "be94ca090bec58665182726f32ac8e2920698aeacec97dd52fd7ff5f67dd311a",
+        "retrieved_at": "2026-11-23T02:01:51.831123+00:00",
+        "sha256": "c18a0b248afa13b17a46a1163616ce8aa51e63b697fad51df829a050a0065305",
+        "status": 200,
+        "step": "plan",
+        "truncated": false
+      },
+      {
+        "attempt": "turn:2d50e969366cba8d281d73533ad6f49dc9a1b4c2dc95f767c74c9724a798a645",
+        "bytes": 40052,
+        "capture_ordinal": 1,
+        "matching_members": true,
+        "members_sha256": [
+          "b76cebb2f7f577c830581f4861f252946a88fc4a99cb7108b4228ae380c46b80",
+          "21dc74cb3e80f2192799ea5850789947c2543359aba343dfe159404b105ec4a3",
+          "23ed45f7e531db2318471ef5b4fa2fbbd6ace227d62a4c0367e9b46f99f244fa",
+          "0ff5d60994756b1083d1ec461649c45e0ad0a0a40f27a5c15ca446ac70ce0773",
+          "10adb63f20cb95068b4bfd31e2f62d13f271314d527f994ab124005917510e79",
+          "557775adf6df42f0e74a91303104eafe110cd44f868d8ef21d99082972e4f1e9"
+        ],
+        "mission": "season-private-test-7aa50fa214805f4a.r1",
+        "native_turn": "hm-c1f868ba7f0f85367a297f897a60345edb35cfadfa9045be9a76dbe0daee99c3:ec5ad5b7-ce9a-4e23-befd-70f89ebc23ad:d169c2b0",
+        "node": "mac",
+        "receipt_sha256": "c849fe2917da8de2075ddfd11069a595c8181f3654d20d0ceec13956039ea16c",
+        "retrieved_at": "2026-11-23T02:03:25.124859+00:00",
+        "sha256": "c18a0b248afa13b17a46a1163616ce8aa51e63b697fad51df829a050a0065305",
+        "status": 200,
+        "step": "plan",
+        "truncated": false
+      },
+      {
+        "attempt": "turn:03bbcbbcfe008540eb35ac30cc2a475971ace4604a4b5852c01552dbdc90923a",
+        "bytes": 40052,
+        "capture_ordinal": 1,
+        "matching_members": true,
+        "members_sha256": [
+          "b76cebb2f7f577c830581f4861f252946a88fc4a99cb7108b4228ae380c46b80",
+          "21dc74cb3e80f2192799ea5850789947c2543359aba343dfe159404b105ec4a3",
+          "23ed45f7e531db2318471ef5b4fa2fbbd6ace227d62a4c0367e9b46f99f244fa",
+          "0ff5d60994756b1083d1ec461649c45e0ad0a0a40f27a5c15ca446ac70ce0773",
+          "10adb63f20cb95068b4bfd31e2f62d13f271314d527f994ab124005917510e79",
+          "557775adf6df42f0e74a91303104eafe110cd44f868d8ef21d99082972e4f1e9"
+        ],
+        "mission": "season-private-test-7aa50fa214805f4a.r2.1",
+        "native_turn": "hm-f0abc9e8f1c787fb4664fb77459a829d0ac50643ac14920b454acd2c1e5cada1:42c2044b-beae-436d-b2ce-91b90982231f:d4f3bd31",
+        "node": "ubuntu",
+        "receipt_sha256": "7e3c1574b27a0a8d335fe2b544b0089e5630ec50ee169386da2b3938b7c0ed3e",
+        "retrieved_at": "2026-11-23T02:05:36.740003+00:00",
+        "sha256": "c18a0b248afa13b17a46a1163616ce8aa51e63b697fad51df829a050a0065305",
+        "status": 200,
+        "step": "proposal",
+        "truncated": false
+      }
+    ],
+    "precommit_members": 6,
+    "window": "A"
+  },
+  "channel": {
+    "mission": "season-private-test-7aa50fa214805f4a",
+    "old_channel_rows_unchanged": true,
+    "signed_packages": {}
+  },
+  "native_mac": {
+    "authenticated_start_projection_count": 1,
+    "exact_reply_body_verified": true,
+    "exact_test_goal_verified": true,
+    "group_matches": true,
+    "live_feishu_get_count": 2,
+    "mission": "season-private-test-7aa50fa214805f4a",
+    "native_parent_matches": true,
+    "native_thread_count_available": false,
+    "operator_redrives": 0,
+    "original_reply_id_count": 1,
+    "reply_body_sha256": "6bef5c0afd33ee349998b43589699197620dc938872eb8deaf28a3082f51407d",
+    "reply_sha256": "8560543314b1432dc70730e05d06bde9b27ad94995aeeab49d4204ca117e173b",
+    "replying_mac_app_verified": true,
+    "sender_ubuntu_app_verified": true,
+    "shared_transitions": {
+      "private_group_reply_delivered": 1,
+      "private_work_queued": 1,
+      "private_work_returned": 1
+    },
+    "trigger_sha256": "b2a1a537af59aaaa5449461081bf0dd49b9b378c35b1a3952916147c83bf6015"
+  },
+  "native_ubuntu": {
+    "body_hash": "6bef5c0afd33ee349998b43589699197620dc938872eb8deaf28a3082f51407d",
+    "mission": "season-private-test-7aa50fa214805f4a",
+    "native_parent_verified": true,
+    "ubuntu_gateway_start_ack": 1,
+    "ubuntu_native_reads": 2,
+    "ubuntu_native_start_and_reply_verified": true
+  },
+  "ledger_readout": {
+    "mission": "season-private-test-7aa50fa214805f4a",
+    "rounds": [
+      {
+        "round_path": ".",
+        "review": [],
+        "effective_decisions": [],
+        "counts": {
+          "release_candidates": 0,
+          "release_acceptance": 0
+        }
+      },
+      {
+        "round_path": "opportunity-round-1",
+        "review": [
+          {
+            "owner": "mac",
+            "step": "independent-review",
+            "state": "completed",
+            "verdict": "PASS"
+          }
+        ],
+        "effective_decisions": [],
+        "counts": {
+          "release_candidates": 0,
+          "release_acceptance": 0
+        }
+      },
+      {
+        "round_path": "opportunity-round-2",
+        "review": [],
+        "effective_decisions": [],
+        "counts": {
+          "release_candidates": 0,
+          "release_acceptance": 0
+        }
+      },
+      {
+        "round_path": "opportunity-round-2.stop-review",
+        "review": [],
+        "effective_decisions": [],
+        "counts": {
+          "release_candidates": 0,
+          "release_acceptance": 0
+        }
+      }
+    ]
+  },
+  "hidden_input": {
+    "proof": {},
+    "signed_packages": 0,
+    "verified_count": 0
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "current_controller_reactivated": false,
+  "field_missions_started": 0,
+  "group_messages_sent": 0,
+  "mac": {
+    "baseline_files": {
+      "controller_config_path": {
+        "same_frozen_bytes": true,
+        "sha256": "d74a57add7b2477f31f93892c16a7f462509e067f5645cde1e1ce2deb6140336"
+      },
+      "default_template_path": {
+        "same_frozen_bytes": true,
+        "sha256": "156373e2b43e3a1332226039ad75f93603dfcf12333cf7904fcc9680da5325c2"
+      },
+      "launch_plist_path": {
+        "same_frozen_bytes": true,
+        "sha256": "3cb8682f3e0527ec4d51c1c9c5eae945f909c5f7b238e662af4fd4ff05709504"
+      },
+      "policy_path": {
+        "same_frozen_bytes": true,
+        "sha256": "7383ec66398a93fc84af6e0fab6554b850436f074985ac468d4ac0af772bf43e"
+      }
+    },
+    "blocked_jobs": 4,
+    "checked_at_utc": "2026-11-23T12:08:03.340810+00:00",
+    "completed_replies": 23,
+    "current_mac_closed_worker": "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046",
+    "current_mac_public_worker": "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990",
+    "external_actions": 0,
+    "historical_jobs": 27,
+    "launchctl_running": true,
+    "nonterminal_jobs": 0,
+    "observed_controller_files": 96,
+    "observed_controller_release": "c7ffb979523c3ce9e30f9bece66ae56b985a89aff9eb89ef06e9b9c1313c5b5f",
+    "proposed_local_worker_present": false,
+    "proposed_release": "4f21b4e69f41bff64eb81ef56cdfb1075188c7cbad98860f15cec3e19eeb7c99",
+    "proposed_worker": "80943596402b721aaa33a8e1366440ea5d8600b9778605f0ffbf3f033ae48d36",
+    "scope": "actual local Mac predeployment readback",
+    "ubuntu_readback_performed": false,
+    "unconsumed_grants": 0
+  },
+  "network_settings_changed": false,
+  "remote_writes": 0,
+  "ubuntu": {
+    "bounded_ssh_attempts": 2,
+    "last_ssh_error": "connection timed out during banner exchange",
+    "last_ssh_exit": 255,
+    "readback_state": "not_obtained",
+    "ssh_target": "season@100.121.114.19",
+    "tailnet_readback": {
+      "backend_state": "Stopped",
+      "checked_at_utc": "2026-11-23T12:14:37.342166+00:00",
+      "configured_accept_subnet_routes": true,
+      "configured_tailscale_dns": true,
+      "configured_want_running": false,
+      "exit_node_configured": false,
+      "self_online": false,
+      "target_listed": false,
+      "target_online": null
+    }
+  },
+  "worker_transfers": 0
+}

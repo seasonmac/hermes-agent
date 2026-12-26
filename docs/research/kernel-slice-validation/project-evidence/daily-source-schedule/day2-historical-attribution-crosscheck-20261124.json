@@ -1,0 +1,42 @@
+{
+  "schema": "hermes-d5-retained-attribution-crosscheck-v1",
+  "recorded_at_utc": "2026-11-24T08:40:06Z",
+  "scope": "Read-only comparison of the first two live D5 pages per source with one separately archived historical GitHub page",
+  "inputs": {
+    "historical_github": {
+      "path": "../../integration/public-opportunity-source/raw-7c18e1a01bc3d6f0ecb9d31eead5f58ae8388ae9e286eca1bac68e7a389aa6c2.json.gz",
+      "gzip_sha256": "fa1ffe767bb1b98236bafd554b75e2a362400321fa29444a7ed2e73efbd51153",
+      "http_body_sha256": "7c18e1a01bc3d6f0ecb9d31eead5f58ae8388ae9e286eca1bac68e7a389aa6c2"
+    },
+    "daily_archive_home_relative": "Library/Application Support/Hermes Source Capture/archive",
+    "prior_daily_scope_evidence_sha256": "694eb83b0b2ac6bec2787a6acc554b514143c01c3caa951e878c708d9f8dbbd8",
+    "daily_windows": [
+      {"path": "2026-11-23/window.json", "sha256": "a4533c88ab5f9b3ec74fca777b1c0b3838d7d47bfb06cdb91546fb17eb314f7b", "github_http_body_sha256": "208add729d3a12c44fcdad05bfc5a9a3bd0452a8c04a69634376af481bb7427a", "stack_exchange_http_body_sha256": "f8369b1a8c7a3acc33f5812b65f61f8c8f3c45b0943ec4c9e8f61a90b343546a"},
+      {"path": "2026-11-24/window.json", "sha256": "e8b879a48499fe354f388750a8199a3d7ea98e6bde87fb15e0f22cbec955fa74", "github_http_body_sha256": "49341ee2e247944f2bcaa0b9932f2a7b5334e2c2c7d7a8b4bc06e1d570970243", "stack_exchange_http_body_sha256": "6581948ec50e3e4c468dfef8906dda8a2c8d3a458d299484eb21f8173ece4099"}
+    ],
+    "verifier_sha256": {
+      "../../integration/d5_source_republication.py": "dd547031fd96fdfc3913b4fafbc7ae9462d999abdad2c36461166f31ff3bd4de",
+      "../../integration/incremental_source_history.py": "30521522c0780ad416291a8423f45f767bb67a6e3fce3ae2b428631a7a6afec7"
+    }
+  },
+  "algorithm": [
+    "Use d5_source_republication._windows with the resolved daily archive root and the exact path/hash pairs. Retain one value per (identity, capture SHA, text SHA) and index the se: rows by link.",
+    "Decompress the Joplin gzip, verify its HTTP body hash, parse the response array and keep historical rows with isinstance(body, str) and body.strip(). Index them by html_url.",
+    "For each retained historical row compute _attribution('gh:laurent22/joplin:' + str(number), body). Count exact declared targets in the daily Stack Exchange link index and declarations whose hostname ends with stackexchange.com. Count historical bodies with at least one matched HTTPS URL whose parsed hostname is softwarerecs.stackexchange.com. The URL scan stops at whitespace, angle brackets, parentheses, square brackets or either quote.",
+    "For each retained daily se: version, compute _attribution(identity, body), counting exact declared targets in the historical URL index. Separately count bodies where any historical html_url occurs in html.unescape(body). Link counts are for triage. Verified attribution also requires the exact shared request quote and independent receipt."
+  ],
+  "results": {
+    "historical_github_rows": 100,
+    "historical_github_rows_with_body": 99,
+    "daily_observed_record_versions": 24,
+    "daily_stack_exchange_distinct_native_records": 6,
+    "historical_github_declarations_matching_daily_stack_record": 0,
+    "historical_github_supported_declarations_to_stackexchange": 0,
+    "historical_github_bodies_linking_softwarerecs": 0,
+    "daily_stack_declarations_matching_historical_github_record": 0,
+    "daily_stack_bodies_linking_historical_joplin": 0,
+    "verified_cross_platform_republication_in_compared_inputs": 0,
+    "real_market_behavior_verified": false
+  },
+  "effects": {"source_requests": 0, "collector_runs_requested": 0, "schedule_writes": 0, "production_ledger_writes": 0}
+}

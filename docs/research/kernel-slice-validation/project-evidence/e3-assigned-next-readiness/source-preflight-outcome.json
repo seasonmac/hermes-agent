@@ -1,0 +1,64 @@
+{
+  "actual_live_roster_verified": false,
+  "anonymous_gets": 2,
+  "archive_basename": "e3-assigned-67708046-successor-preflight-20261123",
+  "controller_candidate_release": "67708046068cc9a65bd030e1742305d7265907062e35edfb545413391181b7db",
+  "expected_worker_pins_checked": true,
+  "field_missions_started": 0,
+  "fresh_member_non_overlap_verified": true,
+  "group_sends": 0,
+  "latest_stopped_member_exclusions": 7,
+  "masked_verifier_receipt_sha256": "d6a861a93e4cb98ac63e1d6f6c40082e6873d28b8ad735bec17aff5c2993706c",
+  "model_calls": 0,
+  "pair_disposition": "source_preflight_passed",
+  "preregistered_durations_days": {
+    "A": 22,
+    "B": 184
+  },
+  "preregistration_sha256": "ed3011877c0b4c3ba6bf52aeda21cbe6e9dc7a9706c7fe775c532392186ea4fe",
+  "previous_member_exclusions": 85,
+  "prior_no_run_outcome_sha256": "8890ef7a32cc88921fa4362c5e6184ab0d2d11231e475017a0e8a86530441d9d",
+  "prior_no_run_preregistration_sha256": "9f39faec30583a780ab64d440ea0e1ba1b6e9ed57e5d7e926242c1523e68bb9e",
+  "prior_primary_exclusions": 16,
+  "prior_primary_set_sha256": "696626e8517e2d55a78c52fb478c1ff1a8b00fb7226e69311d0481dd645e072a",
+  "provided_archived_capture_preflight_passed": true,
+  "raw_capture_owner_only": true,
+  "send_ready": false,
+  "windows": {
+    "A": {
+      "body_sha256": "91fc66babe437b39918786b53663bc939e51cc69d801bc1ac1ba516832b68d2d",
+      "bytes": 41362,
+      "candidate_worker_projected_members": 6,
+      "first_page_count": 6,
+      "http_response_receipt_sha256": "3746c603bf017e771f98bbdef6ecf422ef8b244f5ccb61922869adfb95f37034",
+      "http_status": 200,
+      "members_sha256": [
+        "323c80ea8e94e2785a1edb1f63832f3040c825d5ccefa986986245926f2045f1",
+        "9da5a12c8332407db16c0ac840771737d2b76494a434d70daad0ae7c90329777",
+        "5c78108a51a96ed5304beba9f4e9e4cd71224e7bd7f0dd460e1e5cd5241f7c58",
+        "06522ab7abb2f7a05afa3432f022e3cda900089c76a9a1b1c41ef00e47cb5206",
+        "365175d23e8931b0e8f8f290dede380bc494e0068106cee9ef31655064cc1cd6",
+        "3372fdc0c3e8d2292d2f8ccb1f5fcce96becbe71c6ed1b7116137719b49aac3a"
+      ],
+      "receipt_recorded_at_utc": "2026-11-23T05:31:38.782926+00:00"
+    },
+    "B": {
+      "body_sha256": "25b7d842645d50bdff824c7b273a59bcc8bd8e0ea2a80112d3ae30a21307508b",
+      "bytes": 7988,
+      "candidate_worker_projected_members": 6,
+      "first_page_count": 6,
+      "http_response_receipt_sha256": "7cb1d96dc60dbcbf5d5191bf581d98e0179b671b82829032bcfc77c86dd9d1a0",
+      "http_status": 200,
+      "members_sha256": [
+        "95f902923706ec4935e923ec62e51d97c45d6967a5963e340d37a8a5ef5b57b6",
+        "9cf621e45e66c72c751117f213fe46ab1e74f4d14217d3391b7fa0728a95d616",
+        "8c196372c7c1b2cf5d111dc67128783225eb973e2948597a64b017f5241a9192",
+        "ca589c145b9fe40f7459a0e714caa64a7ed5cca72cc97ca880d467bdfc2c6628",
+        "fb15ca5af2f9a263ec2936f4672000abb892bdad936156600b0f66a213cff744",
+        "94e075b52703d91c44163185128842bd40ae27389391461eaf3fe9ebd6cc89fe"
+      ],
+      "receipt_recorded_at_utc": "2026-11-23T05:31:41.492866+00:00"
+    }
+  },
+  "worker_deployments": 0
+}

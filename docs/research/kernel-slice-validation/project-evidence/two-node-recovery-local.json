@@ -1,0 +1,126 @@
+{
+  "date": "2026-11-23",
+  "scope": "isolated Mac with two ordinary Gateway processes and one controller ledger",
+  "candidate": {
+    "collaboration-runtime/src/collab_runtime/native.py": "2593f7a434eb79c1a633474b08738668390790b7f5c3a054e669c97e9b0ad52f",
+    "collaboration-runtime/src/collab_runtime/runner.py": "9825d09dc0094751d62db04026a72d3638c0989b4433037a7e3778863aaf39a9",
+    "collaboration_runtime_sha256": "967956cb9a53429f86cd66634533efadf4e2f6f77262e01b8136f383c701084a",
+    "files": 4592,
+    "gateway/session_admission_lookup.py": "5ff2b50a1a1d60f5b8cfb1acf1b55ab5fb9516a1086f1eb9e87c2bfa47dabb56",
+    "gateway/session_authority.py": "f2e542e4ec77b78101e24bbc4105cf1b5fce632c3d4b028387fc656e365943cf",
+    "git_base": "eb57ec50318eab4f3903fc362254d3b8f794a054",
+    "staged_source_sha256": "0ab2022503020d0ef7917e515bd4f175aee5f6f69e7882cb8e7d31b71ec65b69",
+    "local_archive_sha256": "857a22702b4e0f013b0e6ac4117a3c44b1099177b8811ef7901b3198faf27af5"
+  },
+  "result": {
+    "gateways": {
+      "controller_host": {
+        "os": "Darwin",
+        "python": "3.14.9"
+      },
+      "peer": {
+        "os": "Darwin",
+        "python": "3.14.9"
+      }
+    },
+    "gateway_ticket_redeemed_on_reconnect": true,
+    "node_reopened_only_after_reconciliation": true,
+    "connection_replaced": "loopback TCP",
+    "claim_first": "unknown during loss, original native admission recovered, cancelled once",
+    "pause_first": "admitted but never claimed or dispatched",
+    "rotation": "new session rejects old lookup; original input/session/principal/attempt still prove original",
+    "lookup_rejects_wrong_session_principal_digest_or_request": true,
+    "calls": [
+      [
+        "outage",
+        "prompt.lookup_receipt"
+      ],
+      [
+        "reconnect",
+        "prompt.lookup_receipt"
+      ],
+      [
+        "cancel",
+        "prompt.cancel"
+      ],
+      [
+        "reconnect",
+        "prompt.receipt"
+      ],
+      [
+        "reconnect",
+        "prompt.receipt"
+      ],
+      [
+        "reconnect",
+        "prompt.receipt"
+      ],
+      [
+        "reconnect",
+        "prompt.receipt"
+      ],
+      [
+        "reconnect",
+        "prompt.receipt"
+      ]
+    ],
+    "terminal_events": 1,
+    "reserved_for_unreported_usage": 30,
+    "synthetic_provider_requests": {
+      "disconnect_cancel": {
+        "first": 0,
+        "second": 1
+      },
+      "deadline": {
+        "first": 2,
+        "second": 2
+      }
+    },
+    "deadline_matrix": [
+      {
+        "receipt_time": 9,
+        "deadline": 10,
+        "state": "ready",
+        "native_gateways": 2,
+        "replayed_messages": 0
+      },
+      {
+        "receipt_time": 10,
+        "deadline": 10,
+        "state": "waiting_human",
+        "native_gateways": 2,
+        "replayed_messages": 0
+      }
+    ],
+    "deadline_clock": "controlled fixture clock at durable reply ingress",
+    "recovery_submissions": 0,
+    "paid_calls": 0,
+    "external_messages": 0
+  },
+  "regression": {
+    "passed": 39,
+    "failed": 0
+  },
+  "unpatched_base": {
+    "method": "prompt.submit",
+    "failure": "invalid_params",
+    "incompatible_fields": [
+      "submission_principal"
+    ]
+  },
+  "ubuntu_check": {
+    "mode": "read-only SSH version inspection",
+    "active_gateway_code_sha": "eb57ec50318eab4f3903fc362254d3b8f794a054",
+    "active_gateway_version": "0.23.1",
+    "older_checkout_sha": "427d605d4985c2d49a795493ef6c5d66413057d1",
+    "lookup_available_in_inspected_checkouts": false,
+    "candidate_copied": false,
+    "staging_blocker": "Automatic review denied transfer of internal candidate source without an explicitly authorized destination."
+  },
+  "cross_host_verified": false,
+  "production_verified": false,
+  "same_candidate_cold_recovery": {
+    "identical_to": "cold-recovery-verified.json",
+    "sha256": "2c935c0ac160d63889beed6e40bcdf0208fcbea5cae3be4f81623d8534178d75"
+  }
+}

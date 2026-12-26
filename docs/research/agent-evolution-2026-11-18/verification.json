@@ -1,0 +1,10 @@
+{
+  "input_architecture_hashes_unchanged": 9,
+  "png_count": 11,
+  "png_integrity": "signature and all chunk CRCs pass",
+  "local_links_checked": 116,
+  "broken_local_links": 0,
+  "image_visual_review": "all 11 reviewed; five figures corrected through imagegen",
+  "experiment_status": "literature and source review only; no benchmark reproduction",
+  "browser_render_test": "not performed"
+}

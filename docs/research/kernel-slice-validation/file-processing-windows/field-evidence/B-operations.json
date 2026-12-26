@@ -1,0 +1,147 @@
+{
+  "admission": {
+    "contract_sha256": "f6817b83d576dc79f54cea86f469fa420f1f451868bc0e266e3913b753605ce2",
+    "mission": "season-private-test-12f306175374184e",
+    "pre_dispatch": true,
+    "prior_entries": 0,
+    "prior_rounds": 0,
+    "received_at": "2026-11-23T02:40:13.878537+00:00"
+  },
+  "service_restored": {
+    "original_plist": true,
+    "original_release": "7312df538992b39218d6c66034474f65f0eca5d0685fa1f78c7bb96019560699",
+    "original_template": true,
+    "prior_private_contracts": 24,
+    "restored_at": "2026-11-23T02:40:14.925611+00:00"
+  },
+  "membership": {
+    "matching_index_captures": 1,
+    "mission": "season-private-test-12f306175374184e",
+    "native_exact_url_reads": [
+      {
+        "attempt": "turn:ff03c9f69ec8212d858adf773b13e3efad75a1e4e6c16e77543da8a3ccc13d44",
+        "bytes": 12120,
+        "capture_ordinal": 1,
+        "matching_members": true,
+        "members_sha256": [
+          "7efde65972a60295638cc2b217b533fed8f9cab4400aae9b8cb5eb791e780a9c",
+          "c1a9793e4f14df03c25fdba53aa2d01d4d59158676e83b9a531a6a3e3ad4c6fe",
+          "56fcbad17a3e820709857af2f5cd66b13331ecfbf90eaa23e4bd06b7efcaeb08",
+          "7012bc670eedbee9f797a08e9ba79bc8565f2d6cf366422bc564f649a54bc5ae",
+          "fb03286ac98aa4328de0a5224cabe3e0c1d0b378b503a1ab2951349698bfdd3a",
+          "5c5e00e541d186c17bc4fc92a0efa3c00639f4cbca81b81c5cbba15c2258865a"
+        ],
+        "mission": "season-private-test-12f306175374184e",
+        "native_turn": "hm-4b209fab098f3fd30fc694f7c45c744e907087a8414f74ec48fcc57d5859814c:2ae47de3-a810-4a5a-aa18-9b11607a0612:ed3a9cd1",
+        "node": "mac",
+        "receipt_sha256": "241e276e28bc1221e687000e6823305fb2aafb2eae613d4c8cb1233b8d837580",
+        "retrieved_at": "2026-11-23T02:40:19.868516+00:00",
+        "sha256": "ae78b2bd940927ed3f8e4e1a56463aa84e23a90478b7326ec9d88c4ee7babc9a",
+        "status": 200,
+        "step": "plan",
+        "truncated": false
+      }
+    ],
+    "precommit_members": 6,
+    "window": "B"
+  },
+  "channel": {
+    "mission": "season-private-test-12f306175374184e",
+    "old_channel_rows_unchanged": true,
+    "signed_packages": {}
+  },
+  "native_mac": {
+    "authenticated_start_projection_count": 1,
+    "exact_reply_body_verified": true,
+    "exact_test_goal_verified": true,
+    "group_matches": true,
+    "live_feishu_get_count": 2,
+    "mission": "season-private-test-12f306175374184e",
+    "native_parent_matches": true,
+    "native_thread_count_available": false,
+    "operator_redrives": 0,
+    "original_reply_id_count": 1,
+    "reply_body_sha256": "143d32af303af06c783457984942fdebdaeb132691db7e7854f454b6a77dcbfe",
+    "reply_sha256": "7d20b5ac2d5362aef5415e842013154100d5d41e51ed94728e8873a240a16f4f",
+    "replying_mac_app_verified": true,
+    "sender_ubuntu_app_verified": true,
+    "shared_transitions": {
+      "private_group_reply_delivered": 1,
+      "private_work_queued": 1,
+      "private_work_returned": 1
+    },
+    "trigger_sha256": "0d2e3038d6a2b3ba36837f6b07394607f04daae229fbd0b7b72925816144816d"
+  },
+  "native_ubuntu": {
+    "body_hash": "143d32af303af06c783457984942fdebdaeb132691db7e7854f454b6a77dcbfe",
+    "mission": "season-private-test-12f306175374184e",
+    "native_parent_verified": true,
+    "ubuntu_gateway_start_ack": 1,
+    "ubuntu_native_reads": 2,
+    "ubuntu_native_start_and_reply_verified": true
+  },
+  "ledger_readout": {
+    "mission": "season-private-test-12f306175374184e",
+    "rounds": [
+      {
+        "round_path": ".",
+        "review": [
+          {
+            "owner": "mac",
+            "step": "independent-review",
+            "state": "completed",
+            "verdict": "HOLD"
+          }
+        ],
+        "effective_decisions": [
+          "HOLD"
+        ],
+        "counts": {
+          "release_candidates": 0,
+          "release_acceptance": 0
+        }
+      },
+      {
+        "round_path": "opportunity-round-1",
+        "review": [],
+        "effective_decisions": [],
+        "counts": {
+          "release_candidates": 0,
+          "release_acceptance": 0
+        }
+      },
+      {
+        "round_path": "opportunity-round-1.stop-review",
+        "review": [],
+        "effective_decisions": [],
+        "counts": {
+          "release_candidates": 0,
+          "release_acceptance": 0
+        }
+      },
+      {
+        "round_path": "opportunity-round-2",
+        "review": [],
+        "effective_decisions": [],
+        "counts": {
+          "release_candidates": 0,
+          "release_acceptance": 0
+        }
+      },
+      {
+        "round_path": "opportunity-round-2.stop-review",
+        "review": [],
+        "effective_decisions": [],
+        "counts": {
+          "release_candidates": 0,
+          "release_acceptance": 0
+        }
+      }
+    ]
+  },
+  "hidden_input": {
+    "proof": {},
+    "signed_packages": 0,
+    "verified_count": 0
+  }
+}

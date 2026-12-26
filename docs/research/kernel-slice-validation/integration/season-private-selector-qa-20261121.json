@@ -1,0 +1,86 @@
+{
+  "scope": "private_selector_preflight",
+  "mission": "selector-f56ef0080f7a24b53aea75a5",
+  "reviewer": "mac",
+  "verdict": "HOLD",
+  "reason": "Invalid independent plan: only selector replacements allowed",
+  "source_group": "season-private-38df890693",
+  "source_child": "season-private-38df890693.r1.1",
+  "zip_sha256": "29e91953bf39f6734a1298d99905606a2d3c65b0892a4b829630fad67eb32542",
+  "original_group_result": "browser_smoke_failed",
+  "private_selector_qa_sha256": "0c41acdc97fd88306d151e925d9ae0a739b6dbd05cf0ca2c8068160c309bdbc3",
+  "model_requests": 1,
+  "reported_tokens": 5203,
+  "external_deliveries": 0,
+  "group_messages": 0,
+  "application_bytes_changed": false,
+  "operator_browser_replay": {
+    "source": "first independent native plan, same package; each action then assertion was executed in the submitted order until first failure in each fresh browser case",
+    "mode": "isolated observation outside the original group ledger",
+    "cases": [
+      {
+        "case": 0,
+        "frozen_steps": 4,
+        "executed": 4,
+        "status": "passed",
+        "receipt": "1b4c4ca47199dab2871999cf59f40fa3432019082c78ff4ec9f1dc6c7429a4d4",
+        "first_failure": null
+      },
+      {
+        "case": 1,
+        "frozen_steps": 4,
+        "executed": 2,
+        "status": "failed",
+        "receipt": "72a8e1877c981e5c3044f25a6084cc09b964537e65780fb75ad079b5d3b65d64",
+        "first_failure": {
+          "ready": false,
+          "reason": "selector count 0"
+        }
+      },
+      {
+        "case": 2,
+        "frozen_steps": 8,
+        "executed": 2,
+        "status": "failed",
+        "receipt": "5f246530f3dd8e15e31edadd20b675690fc4d88b642ecca23aa88bfcdb89de0a",
+        "first_failure": {
+          "ready": false,
+          "reason": "selector count 0"
+        }
+      },
+      {
+        "case": 3,
+        "frozen_steps": 14,
+        "executed": 2,
+        "status": "failed",
+        "receipt": "cf9de73e2ee3bc4f5086ce6ba1534d21e9b4c783d37a367d6c43bf8eee176f56",
+        "first_failure": {
+          "ready": false,
+          "reason": "selector count 0"
+        }
+      },
+      {
+        "case": 4,
+        "frozen_steps": 12,
+        "executed": 2,
+        "status": "failed",
+        "receipt": "28da7e9a94a3c7ca2eb44fbfba584937bf1753d4810b57a7777eaafecb6a9334",
+        "first_failure": {
+          "ready": false,
+          "reason": "selector count 0"
+        }
+      },
+      {
+        "case": 5,
+        "frozen_steps": 10,
+        "executed": 2,
+        "status": "failed",
+        "receipt": "374229cc3f43053b4a5e2538731a08b05fb7db835cd2ba4708754b4f42c925f3",
+        "first_failure": {
+          "ready": false,
+          "reason": "selector count 0"
+        }
+      }
+    ]
+  }
+}

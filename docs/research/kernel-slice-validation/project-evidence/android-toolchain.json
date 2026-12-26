@@ -1,0 +1,13 @@
+{
+  "kind": "isolated_android_toolchain_artifact_smoke",
+  "target_platform": "android-37.0",
+  "build_tools": "36.0.0",
+  "artifact_sha256": "691ce11bf9824761316888ec861d084d7ed3972c8ed4432578e45183333e3593",
+  "package": "local.hermes.toolchainprobe",
+  "compiled_signed_and_verified": true,
+  "developer_key_scope": "disposable_diagnostic",
+  "device_installations": 0,
+  "runtime_or_rollback_verified": false,
+  "store_uploads": 0,
+  "model_calls": 0
+}

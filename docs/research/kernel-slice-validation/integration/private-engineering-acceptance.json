@@ -1,0 +1,98 @@
+{
+  "scope": "private engineering conformance; market missions excluded",
+  "market_demand_claim": false,
+  "deliverable_candidates": 0,
+  "billing_amount": null,
+  "records": [
+    {
+      "mission": "operator-engineering-4ukyjh",
+      "evidence_revision": "4ce6d8c2e7612d105a2ade2a72e817cd9a51451cceacd9bdc058721be2541234",
+      "development_verdict": "PASS",
+      "development_starts": 2,
+      "sources": [
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc4180.txt",
+          "length": 12931,
+          "sha256": "5d9ec035aa40c0108362cb767c9e2d08c30f7225cb2a4715f484cb13c29b5f21"
+        },
+        {
+          "url": "https://www.w3.org/International/questions/qa-utf8-bom.en",
+          "length": 9676,
+          "sha256": "797b00592ba77c67987b7492b1c022db5bd158571c92663055eb5e2780360823"
+        }
+      ],
+      "package_sha256": "51e3eea5846e6e67f23535682acf8de3b16cadedc4a0935d00d59e430d18dd7e",
+      "html_sha256": "826fe63da69242885b67d1171888dd816a4a25ca47eb6f1169f5500714d6b8cc",
+      "release_verdict": null,
+      "release_review_native_id": null,
+      "disposition": "browser_smoke_failed",
+      "provider_submissions": 9,
+      "reported_tokens": 34419,
+      "public_intents": 0
+    },
+    {
+      "mission": "operator-engineering-5rpauu",
+      "evidence_revision": "88e5c42f837bdf1f734e5f95b0f0d7188a6e62be04d38732677bf4a85f60e225",
+      "development_verdict": "PASS",
+      "development_starts": 2,
+      "sources": [
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc4648.txt",
+          "length": 35491,
+          "sha256": "84e14418f795d503be5f34bf23ce4ebaa119e9ec7c9f667d8caeb111385b178f"
+        }
+      ],
+      "package_sha256": "0b714716b85c6df946a491d2f017321e800bd677f5b3c8b87f97b3a281a98d23",
+      "html_sha256": "aec895863891a656478eea49428989c8076a8c78833fec1c265c0c7ef973fcc3",
+      "release_verdict": "PASS",
+      "release_review_native_id": "hm-e3f4e696fa967be8e7fec7997628dd699850590315c3d71b320d69a9c7362f29:11726a55-6cdf-44cf-b68f-cf9db18e1b2c:cd763549",
+      "disposition": "invalidated_by_qa",
+      "provider_submissions": 7,
+      "reported_tokens": 27518,
+      "public_intents": 0,
+      "invalidation_receipt_sha256": "3f8ec747bfad2ed2972461e1a9e6ca3a30ee093c7e0950956eac4cb9cb77442f"
+    },
+    {
+      "mission": "operator-engineering-base64-correction-nqu2gk",
+      "evidence_revision": "d73ff609b901f858130fe41980b6fda8b4b6689d69e75653024203f1c5ac032d",
+      "development_verdict": "PASS",
+      "development_starts": 2,
+      "sources": [
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc4648.txt",
+          "length": 35491,
+          "sha256": "84e14418f795d503be5f34bf23ce4ebaa119e9ec7c9f667d8caeb111385b178f"
+        }
+      ],
+      "package_sha256": "4fdf8e37f495929516cd9260e18d741b5f4b744b03ad45a0219a3c149dcdd246",
+      "html_sha256": "7b16e45857ea2a08d7962efa1c0287d07aa853da9ca324479ab3c132daf892d1",
+      "release_verdict": null,
+      "release_review_native_id": null,
+      "disposition": "browser_smoke_failed",
+      "provider_submissions": 5,
+      "reported_tokens": 27480,
+      "public_intents": 0
+    },
+    {
+      "mission": "operator-engineering-base64-correction-6iprga",
+      "evidence_revision": "e91fd0fc31bd45ad17d7b7b97af9f79ba7a53946bb7baaa5df9846ea7be37f99",
+      "development_verdict": "PASS",
+      "development_starts": 1,
+      "sources": [
+        {
+          "url": "https://www.rfc-editor.org/rfc/rfc4648.txt",
+          "length": 35491,
+          "sha256": "84e14418f795d503be5f34bf23ce4ebaa119e9ec7c9f667d8caeb111385b178f"
+        }
+      ],
+      "package_sha256": "88366f85efb75630c9d9cf9fba7be0c59462b5bd690fba269969fb2d03cc71c0",
+      "html_sha256": "ece75f6b979cff0dccc227d0802eda9b0c99ad592e6d73510a235254eea81cac",
+      "release_verdict": "HOLD",
+      "release_review_native_id": "hm-955dfac07938db9d8e52fb1adcf3d989739e6c19edc1210d5b66bad3fd37172d:ac001ba3-389f-4917-a946-47ff211880ce:572439d2",
+      "disposition": "failed_independent_size_limit",
+      "provider_submissions": 6,
+      "reported_tokens": 28848,
+      "public_intents": 0
+    }
+  ]
+}

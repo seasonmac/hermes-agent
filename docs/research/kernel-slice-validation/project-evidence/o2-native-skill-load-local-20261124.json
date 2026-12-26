@@ -1,0 +1,129 @@
+{
+  "schema": "hermes-o2-local-native-loader-v1",
+  "verified_at_utc": "2026-11-23T19:11:53Z",
+  "scope": "isolated actual macOS Gateway and local synthetic receiver and model",
+  "sealed_base": {
+    "archive_sha256": "857a22702b4e0f013b0e6ac4117a3c44b1099177b8811ef7901b3198faf27af5",
+    "file_count": 4592,
+    "project_dotenv_present": false,
+    "overlay_sha256": {
+      "docs/research/agent-evolution-2026-11-18/fixture/development.json": "c89464b32e818f17c23d0d0f0ab84a6a078fcf0053bc47eec316de638a2dd1d4",
+      "docs/research/agent-evolution-2026-11-18/fixture/holdout.json": "059442393a6f5cc026b51095bb7ab85c5cbb6b72b14c3cc419401b620306f618",
+      "docs/research/agent-evolution-2026-11-18/fixture/protocol.json": "a663e41c54ce5bd552b21d1fb02f776318aa65bda0869398eee2f25062d0cd4b",
+      "docs/research/agent-evolution-2026-11-18/kernel_evolution.py": "d0e7807857252dfbb60ff0aa9d696ccebc0c0daf97f73227da1adcf56df6cd61",
+      "docs/research/agent-evolution-2026-11-18/offline_experiment.py": "2b64d1c4bc9681c4a57a23d255d83bf9787d6d9ae4271fe7bad49c5921e2788e",
+      "docs/research/agent-evolution-2026-11-18/receiver_evolution.py": "a3dcf4d573a144496deb0b9851cae2c9b8ba32234571b16bb0dac72861d026c4",
+      "docs/research/agent-evolution-2026-11-18/receiver_native_probe.py": "e9061b992b7c6503427f81891d4ceac52de2d336a753383d55d48f44c13eb454",
+      "docs/research/kernel-slice-validation/integration/hermes_kernel.py": "a397e33e03520a706a107ab87ea82b82f3247ceeb7561e5fb7d04497990afe7d",
+      "tests/gateway/fixtures/local_recovery_probe.py": "52ef74cb177f2981b243bf58594e5eb9e68d50b3022a1df27aedf04f52e51697"
+    }
+  },
+  "network": {
+    "seatbelt_profile_sha256": "1000cfb261cfc9381d56f4316fc0541635a65c3a529a0912f28b0faede97118c",
+    "remote_outbound_restricted_to_approved_loopback_and_temporary_unix_sockets": true,
+    "original_dotenv_paths_blocked": true,
+    "listener_audit": {
+      "bind_addresses": [
+        "127.0.0.1",
+        "::1"
+      ],
+      "bind_audit_sha256": "c17c91544491aee38ce4bdaf4c6c75903438d24106c47cf75c818610e8af9063",
+      "guarded_output_sha256": "7e53f769f1f7367f8caa228c1e593e808c960d914b406c35389d59e9d4f20937",
+      "inet_binds": 5,
+      "instrumentation_sha256": "3b823e9f6705a4f916e60ee1c3db5c3e5573c6dbfbb6198bbde4999d60b2a1b9",
+      "loopback_requests": 3,
+      "observed_distinct_processes": 3,
+      "recovery_submissions": 0
+    }
+  },
+  "source_view_readback": {
+    "original_stdout_sha256": "146807fd6e800d9819c345e1a4635c01cbd268b78f9a5a2b92ec7ed84b73aeb9",
+    "raw_stderr_bytes": 0,
+    "original_request_evidence": {
+      "bindings": {
+        "in-flight": {
+          "billed_cost": null,
+          "bundle_sha256": "2c4a709b4d38ff887d3106d2cba791f9fce37b184b9b62659f6a9ef24ec7724f",
+          "logical_input_sha256": "2f79f6db59f94d009db8fa52c07916511d2959904cfbd8d8a468ccd8f1a4bf23",
+          "measured_tokens": 15,
+          "native_admission_sha256": "96730175f7d2f441c71fffa7eb34f655a8862a4de31881ad140ad84d40cfd431",
+          "native_input_id_sha256": "7dc718030a5bc398192ce9897fa0004a9c1abc3567991d84f9addb7898c4c4b1",
+          "native_input_sha256": "51903749c429df2ddf1a780e36fbb1d224dd60c762355a085b36070cb4e5b28a",
+          "native_policy_sha256": "02c4462aad4078ad03b29b9702e2bf527448848fc67b6ba778a80f25887d0f0d",
+          "native_session_sha256": "bfcc0f2b1088c966beeac28d8ac22df65b9ae79462a72a342b5cd4c2512971b9",
+          "native_terminal_reread": true,
+          "native_terminal_sha256": "c6d7f01fec5bead1dae5e4e0610365848e6386a8fb98373f1d9a14a43fb45325",
+          "policy_fields": {
+            "check_basis": true,
+            "min_sources": 1
+          },
+          "rendered_sha256": "da2aacdaa98bfbf45f9d36bb911b3bd9744723828ab30a996afb3d24b13fb847",
+          "skill_sha256": "02ab69d6163eaa4e60710c0e3a8ada7ea406bda0593b3e4f4eec0240dd421839",
+          "stable_prompt_sha256": "bbbe3ccf5cd10c1ddaf1c74142afda75eaa2bc222a0a1bd3d988fee34b365e69",
+          "tool_count": 0,
+          "version": "2.0.0",
+          "wire_request_sha256": "4a5f1348bd157080988a37487cfc10db87bbe02f0521ced8d4edcc25172078de"
+        },
+        "new": {
+          "billed_cost": null,
+          "bundle_sha256": "941958859018105c972558ed1d5d789bb605b2b03f965f884c809abc96fab950",
+          "logical_input_sha256": "0367f506f964e0efb945ee7ccad4744fdf6963dc46ac27c93b93bfab8b60f77e",
+          "measured_tokens": 15,
+          "native_admission_sha256": "2a9d64777ab5587a67cc4a849aad83e143f57dd560702510b22ee1676a537c4f",
+          "native_input_id_sha256": "17db4b368fe114ad79b82442f7e7ec0d0674376ab170e93374bdb02642a0f81d",
+          "native_input_sha256": "838f2caab21c175760b5662a873b2abade41109fe657893f522f11f5e87224fb",
+          "native_policy_sha256": "3cf1f5da82d49cf5802449cb91c578621b7d827d5cabdc8b5922fd0af4d343dd",
+          "native_session_sha256": "96bd7cc3340e0cc94ac8f9bbb7b003211f92a2922bd9bfd897f01baa1cd94bfe",
+          "native_terminal_reread": true,
+          "native_terminal_sha256": "e70924b4a96df43c09be1018a6e237545e1fdc7c4cabf9278e5d3ea411bb884f",
+          "policy_fields": {
+            "check_basis": false,
+            "min_sources": 1
+          },
+          "rendered_sha256": "a0881f3c26457866f13369244bda2f572b51a7d8dfd3983dc5dbbe95191017a1",
+          "skill_sha256": "beb8b50bffef744e6ca58377d0f6072e60ef9fd4ab332f2660bd81f50b5f5501",
+          "stable_prompt_sha256": "bbbe3ccf5cd10c1ddaf1c74142afda75eaa2bc222a0a1bd3d988fee34b365e69",
+          "tool_count": 0,
+          "version": "1.0.0",
+          "wire_request_sha256": "aabe0f77a729647406075fc3026b1688e869eb88483ea989a7ce13efeb7203a0"
+        }
+      },
+      "exact_create_retry_kept_session": true,
+      "external_messages": 0,
+      "loopback_metadata_probes": 5,
+      "loopback_requests": 3,
+      "old_session_direct_submit_bypasses_managed_binding": true,
+      "original_finished_after_withdrawal": true,
+      "paid_model_calls": 0,
+      "post_withdrawal_old_session_rendered_sha256": "da2aacdaa98bfbf45f9d36bb911b3bd9744723828ab30a996afb3d24b13fb847",
+      "post_withdrawal_old_session_wire_request_sha256": "94aaa4b95e88387b501240e343ff23d226310cfcca19cb4a58e3f1f6fd3fb8a5",
+      "profile_dotenv_verified": true,
+      "receiver_decisions": [
+        "adopted",
+        "withdrawn"
+      ],
+      "receiver_evaluation_sha256": "bd717a1bccd1bbba0946dbcb0a739992d5df87611d26255e7885fa5a71abde39",
+      "recovery_submissions": 0,
+      "scope": "isolated_local_gateway_synthetic_receiver",
+      "withdrawn_requests": {
+        "gateway": "unknown_skill",
+        "receiver": "receiver candidate withdrawn"
+      }
+    }
+  },
+  "regression": {
+    "files": 5,
+    "passed": 43,
+    "failed": 0,
+    "test_receiver_native_probe_sha256": "0076d9fc5a70e15cd7ce752371b2dedab62d808dc9d612f613656a61b6ed8a59"
+  },
+  "field": {
+    "independent_receiver_verified": false,
+    "real_business_holdout_verified": false,
+    "production_admission_fence_verified": false,
+    "real_billing_verified": false,
+    "field_deployments": 0,
+    "field_dispatches": 0,
+    "earlier_unconfined_probe_used_as_acceptance": false
+  }
+}

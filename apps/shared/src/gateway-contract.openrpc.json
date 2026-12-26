@@ -11665,6 +11665,18 @@
             "default": null,
             "title": "Input Id"
           },
+          "submission_principal": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Submission Principal"
+          },
           "queued": {
             "default": false,
             "title": "Queued",
@@ -33595,6 +33607,67 @@
         "title": "PromptCancelParams",
         "type": "object"
       },
+      "PromptLookupReceiptParams": {
+        "additionalProperties": false,
+        "properties": {
+          "session_id": {
+            "title": "Session Id",
+            "type": "string"
+          },
+          "request_id": {
+            "title": "Request Id",
+            "type": "string"
+          },
+          "principal_id": {
+            "title": "Principal Id",
+            "type": "string"
+          },
+          "input_digest": {
+            "title": "Input Digest",
+            "type": "string"
+          },
+          "include_result": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Include Result"
+          }
+        },
+        "required": [
+          "session_id",
+          "request_id",
+          "principal_id",
+          "input_digest"
+        ],
+        "title": "PromptLookupReceiptParams",
+        "type": "object"
+      },
+      "PromptLookupReceiptResult": {
+        "additionalProperties": false,
+        "properties": {
+          "receipt": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/PromptReceiptResult"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "receipt"
+        ],
+        "title": "PromptLookupReceiptResult",
+        "type": "object"
+      },
       "PromptReceiptParams": {
         "additionalProperties": false,
         "properties": {
@@ -50644,6 +50717,24 @@
         "name": "result",
         "schema": {
           "$ref": "#/components/schemas/AdmissionStatus"
+        }
+      }
+    },
+    {
+      "name": "prompt.lookup_receipt",
+      "summary": "Read a retained plain prompt's receipt using its original authenticated principal, target, request ID and SHA-256 of the exact submitted text.",
+      "params": [
+        {
+          "name": "params",
+          "schema": {
+            "$ref": "#/components/schemas/PromptLookupReceiptParams"
+          }
+        }
+      ],
+      "result": {
+        "name": "result",
+        "schema": {
+          "$ref": "#/components/schemas/PromptLookupReceiptResult"
         }
       }
     },

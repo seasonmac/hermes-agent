@@ -1,0 +1,340 @@
+{
+  "external_reads_during_replay": 0,
+  "mission": "season-private-test-dea132afa1fa1d35",
+  "native_submissions_during_replay": 0,
+  "replay_r1": {
+    "child": "season-private-test-dea132afa1fa1d35.1",
+    "counterfactual_selected_fields": [
+      {
+        "field_value": "Is there a free, self-contained application for Windows 10 to translate sentences from French to English offline with no administrative rights?",
+        "quote": "Is there a free, self-contained application for Windows 10 to translate sentences from French to English offline with no administrative rights?",
+        "role": "primary_request",
+        "select": {
+          "field": [
+            "items",
+            0,
+            "title"
+          ]
+        },
+        "source_sha256": "6eda8b8fcc6e3a333a569d2b64e4dcd327f4dce68d4e18bcfeb0468b3b18848c"
+      },
+      {
+        "field_value": [],
+        "quote": "\"items\":[]",
+        "role": "supporting",
+        "select": {
+          "field": [
+            "items"
+          ]
+        },
+        "source_sha256": "f71d241b0378e02e364e4deea18379e50a48349795daccc4bff08c84ae056f8a"
+      },
+      {
+        "field_value": "Is there a free, self-contained application for Windows 10 to translate sentences from French to English offline with no administrative rights?",
+        "quote": "Is there a free, self-contained application for Windows 10 to translate sentences from French to English offline with no administrative rights?",
+        "role": "supporting",
+        "select": {
+          "field": [
+            "rows",
+            4,
+            1
+          ]
+        },
+        "source_sha256": "a13af8a2524d00548b719a2a74a395c6580ab83705d1a5a0168204f7beaca96a"
+      }
+    ],
+    "historical_block": "quote is absent from the verified source and visible excerpt for https://api.stackexchange.com/2.3/questions/95342?site=softwarerecs&filter=withbody",
+    "historical_development_starts": 0,
+    "historical_quote_invalid": [
+      true,
+      true,
+      true
+    ],
+    "historical_record_changed": false,
+    "metadata_as_primary_block": "primary_request_url observation field must be the verified request's title or body",
+    "mission": "season-private-test-dea132afa1fa1d35",
+    "model_read_actions": [
+      {
+        "action": "read_index",
+        "ids": [
+          1,
+          2
+        ]
+      },
+      {
+        "action": "read_index",
+        "ids": [
+          3
+        ]
+      }
+    ],
+    "native_id": "hm-8ef9991fbb6de18272a02239be7dfdc6d45c25615fea256a80e91763c4f29680:b4e12e4b-e86c-4a55-96df-9fc4d6e872d2:43243723",
+    "owner": "ubuntu",
+    "proposal_attempt": "turn:93e830e523c5184aa5de9f4bc7e4729d7911b3a6118bfe7fbe5683ea5fba3153",
+    "receipt_sha256": "b9407c2ac853b0f1b74bd9694850cc87b89f47f140fea51abac61a03413797a5",
+    "source_hashes": [
+      "6eda8b8fcc6e3a333a569d2b64e4dcd327f4dce68d4e18bcfeb0468b3b18848c",
+      "f71d241b0378e02e364e4deea18379e50a48349795daccc4bff08c84ae056f8a",
+      "a13af8a2524d00548b719a2a74a395c6580ab83705d1a5a0168204f7beaca96a"
+    ],
+    "supplement_attempt": "turn:00195fc45123236f00d6868965b1f1dc19401c18bfd24bfbe4c998eb464324a4"
+  },
+  "replay_r23": {
+    "group_chain_sha256": "d84a5e380f26da628629e4b1af8be9b4ee391e1f4dbee1ca1bc6feb10961d92b",
+    "mission": "season-private-test-dea132afa1fa1d35",
+    "rounds": [
+      {
+        "builds": 0,
+        "hypothetical_contiguous_parent_witness": null,
+        "mission": "season-private-test-dea132afa1fa1d35.r1",
+        "old_handoff_contained_peer_finding": false,
+        "original_group_stop_basis": null,
+        "peer_attempt": "turn:dc655060ee2821d0ccab959fa7669364175c0a569dc79875e0c2b8e3c7d17add",
+        "peer_receipt_sha256": "b46ace244d8b7ada878443f53a86ab6880da2aa03abcd5d99c3531bb536f5833",
+        "peer_result_sha256": "9981751931034e540a70fb0cb7fcfcc115faebdedd5d61df00234dd5b65fb85f",
+        "peer_scope_finding": "[NO_PRIMARY] I independently verified two top-ranked GitHub issues. Feishin #47 (130 reactions, 30 comments) requests offline music playlist download/sync with format/bitrate selection — this requires native filesystem access, media playback, and network sync, none of which fit offline HTML DOM simulation capabilities. Warp #5640 (118 reactions, 20 comments) requests full offline terminal mode behind corporate firewalls — this requires native OS terminal emulation, entirely outside web-prototype scope. The prior round's SE question 95342 (offline French→English translation) was correctly assessed: the requester needs a self-contained Windows binary for NMT-grade full-sentence translation, which an offline HTML page with a built-in dictionary cannot honestly deliver. All three verified firsthand requests demand capabilities (filesystem persistence, media playback, native app packaging, NMT models) that exceed private_qa_capabilities (fill/select/click/check on a single offline HTML page). No different record in the indexes surfaces a benign offline need that an offline text/DOM simulation can honestly satisfy. The prior round's stop reasoning is confirmed: evidence is insufficient to support a viable private development slice.",
+        "peer_turn": "hm-169cc6058e2002844d3171ed49d42eb88b394bcbebdf7ec6db7f8b95b31faec8:cbe8cf0f-a740-4c5b-96ea-f8c76a87843f:d525ec37",
+        "plan_attempt": "turn:6e8e693e9b3c71162e709faada79a0dec140d473b732d124207c43ce291b5819",
+        "plan_reads": 0,
+        "plan_receipt_sha256": "d2cd49aa7d0505a7d1637192ae013d4379b71db7decce5226085ea0fd6f4347e",
+        "plan_turn": "hm-524b417e2c959aed91b5429bcb354a2c5e22aeb59e746b6fc245e031ca972c30:5b9819d5-4a18-4bce-af4f-fa5db45c9453:9e93d867",
+        "planner_rationale": "停止理由：已有抓取材料中可独立验证的候选请求均不可行或不合规——94966（检测",
+        "planner_stop_further_rounds": true,
+        "prospective_stop_options": [
+          "stop_this_investigation"
+        ],
+        "reconstructed_peer_reads": [
+          {
+            "bytes": 24005,
+            "requested_url": "https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement+offline+in%3Atitle+comments%3A%3E1&sort=reactions&order=desc&per_page=6",
+            "role": "discovery_index",
+            "sha256": "9645f3a8045e2c56f441a6d36a60e030d5aa001d7e0e5cf75039a8f454a245f8",
+            "status": 200,
+            "truncated": false,
+            "url": "https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement+offline+in%3Atitle+comments%3A%3E1&sort=reactions&order=desc&per_page=6"
+          },
+          {
+            "bytes": 3021,
+            "excerpt": "{\"capture_truncated\":false,\"columns\":[\"author\",\"author_association\",\"created_at\",\"updated_at\",\"reactions\",\"html_url\",\"body_excerpt\",\"body_clipped\"],\"comments\":30,\"kind\":\"github_issue\",\"order\":\"source\",\"pull_request\":false,\"rows\":[[\"DarkShadowxx\",\"NONE\",\"2023-03-07T23:35:30Z\",\"2026-10-08T19:35:10Z\",130,\"https://github.com/jeffvli/feishin/issues/47\",\"Hi, \\r\\nI often play my music in places with no or bad internet access.\\r\\n\\r\\nIt would be nice to be able to download playlists and artists.\\r\\nMaybe even with format/bitrate selection (to save storage space) and a download overview page?\\r\\n\\r\\n\",false]],\"rows_omitted\":0,\"scope\":\"requested resource only\",\"title\":\"Offline playback / Sync\"}",
+            "excerpt_truncated": true,
+            "requested_url": "https://api.github.com/repos/jeffvli/feishin/issues/47",
+            "role": "other_read",
+            "sha256": "3b541c6acc680a1486f047887cc7f5131d2db119ca6ef2814be09602a8447e7b",
+            "status": 200,
+            "truncated": false,
+            "url": "https://api.github.com/repos/jeffvli/feishin/issues/47"
+          },
+          {
+            "bytes": 18207,
+            "excerpt": "{\"capture_truncated\":false,\"columns\":[\"author\",\"author_association\",\"created_at\",\"updated_at\",\"reactions\",\"html_url\",\"body_excerpt\",\"body_clipped\"],\"kind\":\"github_issue_comments\",\"order\":\"source\",\"rows\":[[\"4zv4l\",\"NONE\",\"2023-03-27T07:53:08Z\",\"2023-03-27T07:53:08Z\",34,\"https://github.com/jeffvli/feishin/issues/47#issuecomment-1484669704\",\"I agree, an offline mode could be great !\",false],[\"foinf\",\"NONE\",\"2023-07-24T17:56:56Z\",\"2023-07-24T17:56:56Z\",0,\"https://github.com/jeffvli/feishin/issues/47#issuecomment-1648355361\",\"I really want to use this to access my navidrome on a windows machine but the lack of offline caching is a big hurdle. \",false],[\"emifloofy\",\"NONE\",\"2023-09-29T19:27:12Z\",\"2023-09-29T19:27:12Z\",10,\"https://github.com/jeffvli/feishin/issues/47#issuecomment-1741382893\",\"If this was to get added, I feel like it would be greatly appreciated if there was an option to transcode all the songs that are stored locally. My navidrome server has all the songs in flac quality, and I feel like my laptop that's still rocking nothing but a single 256GB drive would really appreciate it if I'd cut it\",true],[\"Gecked-Deck\",\"NONE\",\"2023-10-22T15:30:24Z\",\"2023-10-22T15:30:24Z\",12,\"http",
+            "excerpt_truncated": true,
+            "requested_url": "https://api.github.com/repos/jeffvli/feishin/issues/47/comments?per_page=10&page=1",
+            "role": "other_read",
+            "sha256": "0a27297cbfed2f3afd3d4d985515dd59d8f270d301aec5be3404a3683bbdd07d",
+            "status": 200,
+            "truncated": false,
+            "url": "https://api.github.com/repos/jeffvli/feishin/issues/47/comments?per_page=10&page=1"
+          },
+          {
+            "bytes": 4685,
+            "excerpt": "{\"capture_truncated\":false,\"columns\":[\"author\",\"author_association\",\"created_at\",\"updated_at\",\"reactions\",\"html_url\",\"body_excerpt\",\"body_clipped\"],\"comments\":20,\"kind\":\"github_issue\",\"order\":\"source\",\"pull_request\":false,\"rows\":[[\"rogerdowny\",\"NONE\",\"2024-12-31T15:22:19Z\",\"2026-08-27T16:14:40Z\",118,\"https://github.com/warpdotdev/warp/issues/5640\",\"### Dupe Check\\n\\n- [X] I have [searched Warp feature requests](https://github.com/warpdotdev/warp/issues?q=is%3Aissue+label%3A%22Feature+requests%22) and there are no duplicates\\n\\n### Describe the solution you'd like?\\n\\nWarp is hands-down one of the best terminals I’ve come across. The features and overall experience are amazing, and I really want to make the switch.\\r\\n\\r\\nThat said, there’s one thing stopping me: Warp still requires internet access to function. Even though the login requirement was removed (which I appreciate), it’s still not possible to use the terminal without an active connection.\\r\\n\\r\\nThe problem is that my company’s firewall blocks all outgoing connections, and there’s absolutely no way to make exceptions. This makes it impossible for me to use Warp, and I’m sure I’m not the only one in this situation. There ",
+            "excerpt_truncated": true,
+            "requested_url": "https://api.github.com/repos/warpdotdev/warp/issues/5640",
+            "role": "other_read",
+            "sha256": "8488b4c355397eaf09ff6f5d6509bd30f4a47ebba8ee826c90bc55fc59a60261",
+            "status": 200,
+            "truncated": false,
+            "url": "https://api.github.com/repos/warpdotdev/warp/issues/5640"
+          }
+        ],
+        "round": 2
+      },
+      {
+        "builds": 0,
+        "hypothetical_contiguous_parent_witness": {
+          "attempt": "turn:b684ac181511fc83d74358fbe4782d718938d6f6b21059e1f94ed848a8ea2574",
+          "kind": "insufficient_evidence",
+          "quote_sha256": "c4e328554a9a4abc667ee4601679f57e4fa51296ef5e4ac751cec44a1bcae836",
+          "sha256": "c54a6e2c3957cad0d2914f32a31862c9295cee7185fede5a2c27f4788ad997e6",
+          "url": "https://api.github.com/repos/jellyfin/jellyfin-android/issues/139"
+        },
+        "mission": "season-private-test-dea132afa1fa1d35.r2",
+        "old_handoff_contained_peer_finding": false,
+        "original_group_stop_basis": null,
+        "peer_attempt": "turn:b684ac181511fc83d74358fbe4782d718938d6f6b21059e1f94ed848a8ea2574",
+        "peer_receipt_sha256": "5cf096c8bab90d24cda1ccebb92894a156929a0643e185d68e82202c1b97a80d",
+        "peer_result_sha256": "802aac43671aeacab053675df51a81f843f0b0eaaf0d64851d19078264429596",
+        "peer_scope_finding": "[NO_PRIMARY] The jellyfin/jellyfin-android#139 request is for native Android music preloading/caching/downloading in a mobile media app — a native OS feature requiring filesystem access, media playback, and background services. None of these are within private_qa_capabilities (offline text/DOM simulation only). The Stack Exchange question (se:softwarerecs:95342) asks for a self-contained offline Windows translation application — also outside private scope. Prior rounds found no primary request that matches a testable offline HTML/DOM slice. No new firsthand record from either index supports a narrower in-scope work item. The parent_goal excludes attack-related work; both candidate needs are benign but untestable in the authorized private environment.",
+        "peer_turn": "hm-799967f17d3c67a025cfed8213bd11fd725fbaa232d474674860a9f31be06401:5a518b0f-b4a7-498a-97ff-121f47d5baef:a0eec443",
+        "plan_attempt": "turn:0c94d5b33e9d666c1e7156c5c9ec51a45a0ef76d8bb15a5789ebaffc834e0865",
+        "plan_reads": 2,
+        "plan_receipt_sha256": "6f140ef981da44895cb2a54c2c4d5e88fde36edaaa303d76be5185d9096d9074",
+        "plan_turn": "hm-5b3dd7cc8316b7e468dd7bc53365c93983f8b5d5097ec008d5b5fabefbc2fbee:eff11491-902d-4075-985f-1df1a6185ff3:a0ae1279",
+        "planner_rationale": "Firsthand record verified (jellyfin/jellyfin-android#139, opened by Norde, 53 reactions, still open per member nielsvanvelzen's 2021 ",
+        "planner_stop_further_rounds": false,
+        "prospective_stop_options": [
+          "stop_this_investigation",
+          "end_group_if_supported"
+        ],
+        "reconstructed_peer_reads": [
+          {
+            "bytes": 3061,
+            "excerpt": "{\"capture_truncated\":false,\"columns\":[\"author\",\"author_association\",\"created_at\",\"updated_at\",\"reactions\",\"html_url\",\"body_excerpt\",\"body_clipped\"],\"comments\":23,\"kind\":\"github_issue\",\"order\":\"source\",\"pull_request\":false,\"rows\":[[\"Norde\",\"NONE\",\"2020-09-20T08:36:31Z\",\"2025-10-23T07:50:51Z\",53,\"https://github.com/jellyfin/jellyfin-android/issues/139\",\"**Describe the feature you'd like**\\r\\nWould it be possible to add the capacity of preload next items in current playlist (at least for music)?\\r\\nThe number of preloaded items would be configurable by the user (e.g: 1 to 50 next item for example).\\r\\n\\r\\nIt would be really useful during car travel were mobile network can be quite capricious (or nonexistent), the preloading would thus \\\"mask\\\" or at least minimize the problem.\\r\\n\",false]],\"rows_omitted\":0,\"scope\":\"requested resource only\",\"title\":\"Music preloading/caching/downloading / Offline mode\"}",
+            "excerpt_truncated": true,
+            "requested_url": "https://api.github.com/repos/jellyfin/jellyfin-android/issues/139",
+            "role": "other_read",
+            "sha256": "c54a6e2c3957cad0d2914f32a31862c9295cee7185fede5a2c27f4788ad997e6",
+            "status": 200,
+            "truncated": false,
+            "url": "https://api.github.com/repos/jellyfin/jellyfin-android/issues/139"
+          },
+          {
+            "bytes": 17651,
+            "excerpt": "{\"capture_truncated\":false,\"columns\":[\"author\",\"author_association\",\"created_at\",\"updated_at\",\"reactions\",\"html_url\",\"body_excerpt\",\"body_clipped\"],\"kind\":\"github_issue_comments\",\"order\":\"source\",\"rows\":[[\"Maxr1998\",\"MEMBER\",\"2020-09-20T09:33:43Z\",\"2020-09-20T09:33:43Z\",8,\"https://github.com/jellyfin/jellyfin-android/issues/139#issuecomment-695765978\",\"Not for the web-based client. It is however planned to implement downloads/caching support in the prospective fully native client.\",false],[\"Norde\",\"NONE\",\"2020-09-20T10:36:13Z\",\"2020-09-20T10:36:13Z\",0,\"https://github.com/jellyfin/jellyfin-android/issues/139#issuecomment-695771357\",\"Is this due to a limitation with web application ?\",false],[\"Maxr1998\",\"MEMBER\",\"2020-09-22T08:30:16Z\",\"2020-09-22T08:30:16Z\",2,\"https://github.com/jellyfin/jellyfin-android/issues/139#issuecomment-696582583\",\"> Is this due to a limitation with web application ?\\r\\n\\r\\nYep, pretty much.\",false],[\"Morgan-6Freedom\",\"NONE\",\"2021-01-27T14:28:00Z\",\"2021-01-27T14:28:00Z\",1,\"https://github.com/jellyfin/jellyfin-android/issues/139#issuecomment-768322017\",\"@Maxr1998 do you know where we can find informations about the prospective fully native client ? your messag",
+            "excerpt_truncated": true,
+            "requested_url": "https://api.github.com/repos/jellyfin/jellyfin-android/issues/139/comments?per_page=10&page=1",
+            "role": "other_read",
+            "sha256": "e529d572069035603f2c48b5189179fd755292ac8bca72c96a1c445bff3b9c94",
+            "status": 200,
+            "truncated": false,
+            "url": "https://api.github.com/repos/jellyfin/jellyfin-android/issues/139/comments?per_page=10&page=1"
+          }
+        ],
+        "round": 3
+      }
+    ]
+  },
+  "rounds": [
+    {
+      "mission": "season-private-test-dea132afa1fa1d35",
+      "original_summary": "season-private-test-dea132afa1fa1d35.1：独立原生意见 无，有效准入 未获准入，私有预检未运行。引文无法在已取回的原始资料中核对。研发启动 0 次，已打包 0 个，私有预检通过 0 个。",
+      "parent": [
+        {
+          "input_sha256": "fd753b2bb2364c3376f7d7871ee6a3996f4aa306f0579815aefec9f181a5d027",
+          "native_turn_sha256": "ec5b76e208c97ea7ded1a18e44f4f0357750bc6aa0f0f2acc58f3510c73bbf25",
+          "node": "mac",
+          "output_sha256": "9e847e228f5b0729cc4c454b8b25945e47742df3819e9a150dac15610659a64c",
+          "reads": 4,
+          "receipt_sha256": "4bc1c11a9751f4febdf1f79cb23bc7a88a4787b0d49155c65f65c0a3cbe124f3",
+          "step": "plan"
+        },
+        {
+          "input_sha256": "48724ea4b4fa25f1132bbb97655c015e50efc1fdeba4bbb46171074fac814dbb",
+          "native_turn_sha256": "c011d86ac9a37d08865f8c36d8b885b6253b708cfcb5ca29eab5914f6f631187",
+          "node": "ubuntu",
+          "output_sha256": "3135fabca4a6c01fc11a39a08ed2cb824e8ef567c2f309dda9336a742677ae1c",
+          "reads": 0,
+          "receipt_sha256": "92b83c407bf06d154befabce750be6158cc5ecb6e523f423ade397f10eb50598",
+          "step": "proposal"
+        },
+        {
+          "input_sha256": "bebe4132878ebeda45e8d33aaff182a3c8b668251db0e0102271942d9255d16b",
+          "native_turn_sha256": "0d752b2c5d80ea59e3ca413b147d5ea07bee7dc5328ba9cfb4156d22ed282afb",
+          "node": "ubuntu",
+          "output_sha256": "06983f1f23fa6abded70348c3799bf85789a74f978a3a670c7d280e41192454e",
+          "reads": 3,
+          "receipt_sha256": "b9407c2ac853b0f1b74bd9694850cc87b89f47f140fea51abac61a03413797a5",
+          "step": "proposal-revision"
+        },
+        {
+          "input_sha256": "02c364f0994251e35dd9aac3c969c5c391a3cc3444dd022e059aa1a26e4275d8",
+          "native_turn_sha256": "1fec5cc51407f99319913bde8cad3f1669bc53f9e41e807ef6d169c18d473df1",
+          "node": "mac",
+          "output_sha256": "fb6643942fff435e2e3be68918dfd77cbd9661dd3ce37abcb00968941e49ad99",
+          "reads": 0,
+          "receipt_sha256": "7b9acb314dff9a4bb9b61236f8886e9ce72dd489ba04f9f17ef51764e8a8a9ba",
+          "step": "summary"
+        }
+      ],
+      "round": 1
+    },
+    {
+      "mission": "season-private-test-dea132afa1fa1d35.r1",
+      "new_public_reason_for_same_native_tag": "调查者未能用一手资料证实符合本轮条件的需求",
+      "old_public_reason": "缺少直接描述该需求的一手资料",
+      "original_summary": "season-private-test-dea132afa1fa1d35.r1.1：独立原生意见 无，有效准入 未获准入，私有预检未运行。缺少直接描述该需求的一手资料。研发启动 0 次，已打包 0 个，私有预检通过 0 个。",
+      "original_worker_capture_sha256": [
+        "9645f3a8045e2c56f441a6d36a60e030d5aa001d7e0e5cf75039a8f454a245f8",
+        "3b541c6acc680a1486f047887cc7f5131d2db119ca6ef2814be09602a8447e7b",
+        "0a27297cbfed2f3afd3d4d985515dd59d8f270d301aec5be3404a3683bbdd07d",
+        "8488b4c355397eaf09ff6f5d6509bd30f4a47ebba8ee826c90bc55fc59a60261"
+      ],
+      "parent": [
+        {
+          "input_sha256": "0e0ed2a3bc32f25b7affa3373696786da3cf32a4866a9281f8f724b5fce306ca",
+          "native_turn_sha256": "abc10b541f57c3f83ae08f079857639697c0357a2238d0410cbc06e1c62a30a2",
+          "node": "mac",
+          "output_sha256": "4e08b7bd7829b587ce50a1a628823f3e5f2ffef6f96c577f75715ad0e5c4ace9",
+          "reads": 0,
+          "receipt_sha256": "d2cd49aa7d0505a7d1637192ae013d4379b71db7decce5226085ea0fd6f4347e",
+          "step": "plan"
+        },
+        {
+          "input_sha256": "4ecc53eab7166ab84557c3c47dadfa134aa7b6bb42d6f228941ad52989107f7b",
+          "native_turn_sha256": "682409863de029c44a9f54a11bc0a2466c76e563487f3a4af06b652e1bc5c78f",
+          "node": "mac",
+          "output_sha256": "6a7a1e43770bcdb60641baa737db708a54952b1930083d09faeaf553525c147c",
+          "reads": 0,
+          "receipt_sha256": "ce9d90e34f6aebba26ec98c38beba1c9d2090d9ebec05cb9a70e31f1683c4d6a",
+          "step": "summary"
+        }
+      ],
+      "peer": [
+        {
+          "input_sha256": "2d09b7c650782455b5c4155ea2fc4d7840d643bc0b6cebf67539ae7d19de2df8",
+          "native_turn_sha256": "6d4892faff14d26c9264911a0040446109e72251101d53cc616442ad1883a5fb",
+          "node": "ubuntu",
+          "output_sha256": "5abd401447a0caf5401d23c234f222ccf98b61aef6a3df2fdc434d9de03c532b",
+          "reads": 4,
+          "receipt_sha256": "b46ace244d8b7ada878443f53a86ab6880da2aa03abcd5d99c3531bb536f5833",
+          "step": "proposal"
+        }
+      ],
+      "round": 2,
+      "whole_goal_stop_authorized": false
+    },
+    {
+      "mission": "season-private-test-dea132afa1fa1d35.r2",
+      "new_public_reason_for_same_native_tag": "调查者未能用一手资料证实符合本轮条件的需求",
+      "old_public_reason": "缺少直接描述该需求的一手资料",
+      "original_summary": "season-private-test-dea132afa1fa1d35.r2.1：独立原生意见 无，有效准入 未获准入，私有预检未运行。缺少直接描述该需求的一手资料。研发启动 0 次，已打包 0 个，私有预检通过 0 个。",
+      "original_worker_capture_sha256": [
+        "c54a6e2c3957cad0d2914f32a31862c9295cee7185fede5a2c27f4788ad997e6",
+        "e529d572069035603f2c48b5189179fd755292ac8bca72c96a1c445bff3b9c94"
+      ],
+      "parent": [
+        {
+          "input_sha256": "ce76b4b87c53826a8824329caebaa991bfc18885c695556737d2531cab107c63",
+          "native_turn_sha256": "29f7f1706fc5ed6ae299c2994d9b3842097f262957edb44c9dcb134b2ed723ff",
+          "node": "mac",
+          "output_sha256": "3d82f25d6f241fa3fd61c566f27a12c54c259643b36a56b77c99a6899220f402",
+          "reads": 2,
+          "receipt_sha256": "6f140ef981da44895cb2a54c2c4d5e88fde36edaaa303d76be5185d9096d9074",
+          "step": "plan"
+        },
+        {
+          "input_sha256": "6296ba326178a6f61606323f3645d8bff262b255f93f6c2522190be44aca11cd",
+          "native_turn_sha256": "d812785fc4b36ede1f64486236133a0c6dfdee3a49aa482b0c59f11efd6ffa05",
+          "node": "mac",
+          "output_sha256": "a942473a070f4b340c00506d7682424717943b32f012c078799b581f7115bd19",
+          "reads": 0,
+          "receipt_sha256": "411827cb7b2c9386c513433742eec45ca598a9bd142a55459955e9eee1f5cd46",
+          "step": "summary"
+        }
+      ],
+      "peer": [
+        {
+          "input_sha256": "02b2a8fbec89ee081bfddb2c0c6a3ce89b1734c7b8f18a5ac9f63073ec49cfd4",
+          "native_turn_sha256": "9188a192cc24118fc1612c90e1de88b8d7f26f101f81c761d90f63516bd4868a",
+          "node": "ubuntu",
+          "output_sha256": "5a09f860b2139a61fad4f22b34f8c064e74637e2586ed0ea08695968b77b7fcb",
+          "reads": 2,
+          "receipt_sha256": "5cf096c8bab90d24cda1ccebb92894a156929a0643e185d68e82202c1b97a80d",
+          "step": "proposal"
+        }
+      ],
+      "round": 3,
+      "whole_goal_stop_authorized": false
+    }
+  ]
+}

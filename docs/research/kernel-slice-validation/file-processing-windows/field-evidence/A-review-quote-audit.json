@@ -1,0 +1,26 @@
+{
+  "release": "7312df538992b39218d6c66034474f65f0eca5d0685fa1f78c7bb96019560699",
+  "window": "A",
+  "native_initial_vote": "PASS",
+  "initial_vote_contained_quote": false,
+  "same_original_independent_reviewer": true,
+  "repair_turns": 1,
+  "new_native_gets": 0,
+  "source_identity_verified": true,
+  "source_sha256": "986180562203e2d6ce04faab70ba71c5e18f1c98ef225483bad95daf4b34805f",
+  "excerpt_sha256": "cdf771ca2b245d1f78d804d1f534e7d3ba6d55107a91ad541c0fbf72d595b5c8",
+  "excerpt_characters": 686,
+  "checked_repair_receipt_sha256": "7511a031891d5b44eca3c0bd80a1569e33ee296f95875cb4ebce8072652bc6f2",
+  "rejected_quote_sha256": "8c399c9d36fd133f7b63bc4fe9bac6f05c07e304af26dd8ca518528284975b5b",
+  "rejected_quote_characters": 157,
+  "exact_contiguous_match": false,
+  "normalized_match": false,
+  "component_passage_lengths": [
+    108,
+    48
+  ],
+  "intervening_visible_characters": 231,
+  "reason": "quote supplement did not establish a literal primary request quote",
+  "advertised_request_scope": "integration into an existing repository checking workflow",
+  "actual_outcome": "invalid_quote_blocked_admission"
+}

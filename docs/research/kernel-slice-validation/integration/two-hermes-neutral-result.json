@@ -1,0 +1,199 @@
+{
+  "mission": "neutral-e05830d9cf9d053312b58d1e",
+  "turns": {
+    "lead": {
+      "attempt": "planning:5ca204e4349d95e403c9f039387a18f91b74a4683d39348b9543e90dd255e9c6",
+      "binding": "neutral-e05830d9cf9d053312b58d1e:lead:370ccc0fb313cf8fe38a54e59cf0ee6bb6da482e747270d3c2a37859510b30db",
+      "payload_hash": "5f9dc6eec68918cc01fccc433ac560d57fa4572d0b2c0793a3b5b3995526dabb",
+      "hostname": "seasondeMac-Mini.local",
+      "source_sha256": "370ccc0fb313cf8fe38a54e59cf0ee6bb6da482e747270d3c2a37859510b30db",
+      "native_id": "5f52e448c3764872a74c945d8880deb7",
+      "session_id": "local-c8ac246c492d83fedf07265ce4f668f3983d76a36d3309c7117afcbc1a148955",
+      "receipt_replay": true,
+      "native_entry": "gateway.prompt.receipt",
+      "model_mode": "loopback_fixture",
+      "provider_requests": 1,
+      "native_action": {
+        "action": "request",
+        "body": "REQUEST e05830d9cf9d053312b58d1e",
+        "message_id": "ask-e05830d9cf9d053312b58d1e",
+        "recipient": "peer",
+        "request_id": "req-e05830d9cf9d053312b58d1e"
+      }
+    },
+    "peer": {
+      "attempt": "neutral-e05830d9cf9d053312b58d1e:peer-turn",
+      "binding": "neutral-e05830d9cf9d053312b58d1e:peer:370ccc0fb313cf8fe38a54e59cf0ee6bb6da482e747270d3c2a37859510b30db",
+      "payload_hash": "a5cce11635860503369214832b9db20d5e53cd2b0fada54e81e1041ac89081cd",
+      "hostname": "iv-yefoz78bnkz5gcnlf3ug",
+      "source_sha256": "370ccc0fb313cf8fe38a54e59cf0ee6bb6da482e747270d3c2a37859510b30db",
+      "native_id": "20261120_082334_5726e3:6b51ab07-e3d5-41e9-9e6e-cd196b2b4223:41ac1da5",
+      "session_id": "20261120_082334_5726e3",
+      "receipt_replay": true,
+      "native_entry": "AIAgent.run_conversation",
+      "model_mode": "loopback_fixture",
+      "provider_requests": 1,
+      "native_action": {
+        "action": "reply",
+        "body": "REPLY e05830d9cf9d053312b58d1e",
+        "message_id": "answer-e05830d9cf9d053312b58d1e",
+        "reply_to": "ask-e05830d9cf9d053312b58d1e",
+        "response_status": "answered"
+      }
+    },
+    "resume": {
+      "attempt": "planning:177ccb129e013f6923983385a5aaf6a58e5f519101f6a8d933cb3dcc6a5c3734",
+      "binding": "neutral-e05830d9cf9d053312b58d1e:lead:370ccc0fb313cf8fe38a54e59cf0ee6bb6da482e747270d3c2a37859510b30db",
+      "payload_hash": "62e8fdc4865e344fb1ae91b6d866f779bf1e5dfe3f34684c7daa0f91d9164382",
+      "hostname": "seasondeMac-Mini.local",
+      "source_sha256": "370ccc0fb313cf8fe38a54e59cf0ee6bb6da482e747270d3c2a37859510b30db",
+      "native_id": "229d63db3523477d9fc190b2a6acef35",
+      "session_id": "local-2794f632e7f1e51ccfcf51fa96a7fd2f948167a8c1af850c5fcc87b651bb1942",
+      "receipt_replay": false,
+      "native_entry": "gateway.prompt.receipt",
+      "model_mode": "loopback_fixture",
+      "provider_requests": 1,
+      "native_action": {
+        "action": "complete",
+        "body": "COMPLETE e05830d9cf9d053312b58d1e",
+        "reply_id": "answer-e05830d9cf9d053312b58d1e"
+      }
+    }
+  },
+  "observations": {
+    "mission": "neutral-e05830d9cf9d053312b58d1e",
+    "requests": [
+      {
+        "message": {
+          "body": "REQUEST e05830d9cf9d053312b58d1e",
+          "collaboration_id": "neutral-exchange",
+          "contract_revision": 1,
+          "kind": "request",
+          "message_id": "ask-e05830d9cf9d053312b58d1e",
+          "mission_id": "neutral-e05830d9cf9d053312b58d1e",
+          "protocol_version": 1,
+          "recipient_agent_id": "peer",
+          "recipient_step": {
+            "step_id": "peer:9ba3851c58d27d599af0f15afb23875e4e2182954757bfbed18868d30ccab611",
+            "step_revision": 1
+          },
+          "request_id": "req-e05830d9cf9d053312b58d1e",
+          "sender_agent_id": "lead",
+          "sender_step": {
+            "step_id": "planning",
+            "step_revision": 1
+          }
+        },
+        "receipt": {
+          "collaboration_id": "neutral-exchange",
+          "contract_revision": 1,
+          "in_reply_to": "ask-e05830d9cf9d053312b58d1e",
+          "kind": "receipt",
+          "message_id": "receipt:9a71e4f14c435864d061bc090f719705b74009749d6c6e5853b6a2b0a5fc19fa",
+          "mission_id": "neutral-e05830d9cf9d053312b58d1e",
+          "protocol_version": 1,
+          "recipient_step": {
+            "step_id": "peer:9ba3851c58d27d599af0f15afb23875e4e2182954757bfbed18868d30ccab611",
+            "step_revision": 1
+          },
+          "request_id": "req-e05830d9cf9d053312b58d1e",
+          "status": "runtime_recorded"
+        },
+        "source_attempt": "planning:5ca204e4349d95e403c9f039387a18f91b74a4683d39348b9543e90dd255e9c6",
+        "consumed_by_attempt": "neutral-e05830d9cf9d053312b58d1e:peer-turn",
+        "recorded_at_ns": 1795134207591326000,
+        "deliverable": true,
+        "response_id": "answer-e05830d9cf9d053312b58d1e",
+        "deadline": null,
+        "wait_status": "response_recorded",
+        "sender_step_state": "result_pending",
+        "replies": [
+          {
+            "message": {
+              "body": "REPLY e05830d9cf9d053312b58d1e",
+              "collaboration_id": "neutral-exchange",
+              "contract_revision": 1,
+              "kind": "reply",
+              "message_id": "answer-e05830d9cf9d053312b58d1e",
+              "mission_id": "neutral-e05830d9cf9d053312b58d1e",
+              "protocol_version": 1,
+              "recipient_agent_id": "lead",
+              "recipient_step": {
+                "step_id": "planning",
+                "step_revision": 1
+              },
+              "reply_to": "ask-e05830d9cf9d053312b58d1e",
+              "request_id": "req-e05830d9cf9d053312b58d1e",
+              "response_status": "answered",
+              "sender_agent_id": "peer",
+              "sender_step": {
+                "step_id": "peer:9ba3851c58d27d599af0f15afb23875e4e2182954757bfbed18868d30ccab611",
+                "step_revision": 1
+              }
+            },
+            "receipt": {
+              "collaboration_id": "neutral-exchange",
+              "contract_revision": 1,
+              "in_reply_to": "answer-e05830d9cf9d053312b58d1e",
+              "kind": "receipt",
+              "message_id": "receipt:48157cc7aa95452793865c7209cb75e5a0c81217c928aa1ede2158d1e19ccc47",
+              "mission_id": "neutral-e05830d9cf9d053312b58d1e",
+              "protocol_version": 1,
+              "recipient_step": {
+                "step_id": "planning",
+                "step_revision": 1
+              },
+              "request_id": "req-e05830d9cf9d053312b58d1e",
+              "status": "runtime_recorded"
+            },
+            "source_attempt": "neutral-e05830d9cf9d053312b58d1e:peer-turn",
+            "consumed_by_attempt": "planning:177ccb129e013f6923983385a5aaf6a58e5f519101f6a8d933cb3dcc6a5c3734",
+            "recorded_at_ns": 1795134222132737000,
+            "deliverable": true,
+            "request_to_reply_ns": 14541411000
+          }
+        ]
+      }
+    ]
+  },
+  "completed_attempts": 3,
+  "kernel_fixture_units": {
+    "budget": 3,
+    "used": 0,
+    "reserved": 3
+  },
+  "duplicate_deliveries_returned_original_receipts": true,
+  "planning_continuations": 1,
+  "peer_return_recovered_from_worker_receipt": true,
+  "ssh_disconnect_injected": true,
+  "cold_replay": {
+    "queried_roles": [
+      "lead",
+      "peer",
+      "resume"
+    ],
+    "all_original_native_ids": true,
+    "all_original_message_receipts": true,
+    "all_lookup_only": true,
+    "ledger_event_counts": {
+      "acceptance_unknown": 1,
+      "attempt_registered": 3,
+      "binding_registered": 2,
+      "claimed": 3,
+      "goal_registered": 1,
+      "mission_created": 1,
+      "planning_continued": 1,
+      "runtime_recorded": 2,
+      "step_created": 1,
+      "terminal": 3,
+      "transport_accepted": 3
+    }
+  },
+  "scope": {
+    "transport": "test SSH channel; controller on Mac mini; private per-host receipt directories",
+    "model": "isolated local HTTP fixture on each host",
+    "feishu_projection_tested": false,
+    "ordinarily_running_gateways_executed_turns": false,
+    "resumed_in_original_native_session": false
+  }
+}

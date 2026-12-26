@@ -1,0 +1,47 @@
+{
+  "authenticated_start_projection_count": 1,
+  "exact_reply_body_verified": true,
+  "exact_test_goal_verified": true,
+  "group_matches": true,
+  "live_feishu_get_count": 2,
+  "mission": "season-private-test-dea132afa1fa1d35",
+  "native_parent_matches": true,
+  "native_thread_count_available": false,
+  "operator_redrives": 0,
+  "original_reply_id_count": 1,
+  "reply_body_sha256": "6a01287824919f920ea01a4f37dc3bbfdc3ff934f4160b6b4bcd43e109d98376",
+  "reply_sha256": "aaf4502c47eb16031a34e472e3cedb0d681c13a1b16abbebb703a33ada2471a3",
+  "replying_mac_app_verified": true,
+  "sender_ubuntu_app_verified": true,
+  "shared_transitions": {
+    "private_group_reply_delivered": 1,
+    "private_work_queued": 1,
+    "private_work_returned": 1
+  },
+  "trigger_sha256": "f1155f112935c2db4e795a73ea9bd157859553f566835f45d72f8a760009988e",
+  "ubuntu_readback": {
+    "body_hash": "6a01287824919f920ea01a4f37dc3bbfdc3ff934f4160b6b4bcd43e109d98376",
+    "mission": "season-private-test-dea132afa1fa1d35",
+    "native_parent_verified": true,
+    "ubuntu_gateway_start_ack": 1,
+    "ubuntu_native_reads": 2,
+    "ubuntu_native_start_and_reply_verified": true
+  },
+  "private_channel": {
+    "mission": "season-private-test-dea132afa1fa1d35",
+    "old_channel_rows_unchanged": true,
+    "signed_packages": {}
+  },
+  "controller_release": "61245cd075c085d79783e957213401f6abbec8c2478fb8305fcf80611493d57b",
+  "archived_replay_sha256": "33fbcf31263ef3a1c50802e60f557f58300548e881ffed6736ebe89e21cc019c",
+  "sealed_replay": {
+    "completed": 11,
+    "blocked": 2,
+    "network_or_process_calls": 0
+  },
+  "regression": {
+    "test_files": 80,
+    "passed": 480,
+    "failed": 0
+  }
+}

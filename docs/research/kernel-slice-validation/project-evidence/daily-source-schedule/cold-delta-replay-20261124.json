@@ -1,0 +1,58 @@
+{
+  "schema": "hermes-d5-independent-capture-replay-v1",
+  "real_first_day": {
+    "authorized_daily_windows": 1,
+    "coverage": {
+      "github": "captured",
+      "softwarerecs": "partial"
+    },
+    "new_records": 12,
+    "observed_records": 12,
+    "original_report_equal": true,
+    "public_requests": 0,
+    "source_pin": {
+      "db": "f1194f546d809b16d6ace3b07b094614cde30163052ed9431c8c6e3de8765f8b",
+      "manifest": "a4533c88ab5f9b3ec74fca777b1c0b3838d7d47bfb06cdb91546fb17eb314f7b",
+      "report": "a28bf80b1cb2a052ec3b5a98a5feba48108a3a4f231c10576389549ae16c6ae8"
+    },
+    "source_records_mutated": false
+  },
+  "current_calendar": {
+    "day1_verified": true,
+    "day2_windows": 0,
+    "launchd": {
+      "last_exit": null,
+      "registration": "com.hermes.d5-source-capture.268435471",
+      "runs": 0,
+      "state": "not running"
+    },
+    "observed_at_utc": "2026-11-23T18:54:05Z",
+    "plist_sha256": "01e1ddd50fe05c482dd7a7e06ac5ba4035da43e530c9a5fe08007c98256d4752",
+    "reason": "before_calendar",
+    "scheduled_utc": "2026-11-24T01:58:00Z",
+    "state": "pending",
+    "trigger": "unobserved"
+  },
+  "tested_source_sha256": {
+    "observe.py": "643dac4bb93954c270fe64eec08471696326b283d2a327ec0edbb9241ecffd4f",
+    "test_observe.py": "4887c378e286f8ea835b9c7218832d1f65fdf7a370b1f62d0c5682e04bd7d4bb",
+    "schedule.py": "be5c5dfee77a272874039029638740c798a163a28ac91d007a796a1f77066c17",
+    "daily_source_capture.py": "ec0a182a7d1479129e204ca4fca8da1625e054a008dd9d97b8772f344fde8779"
+  },
+  "regression": {
+    "files": 4,
+    "passed": 41,
+    "failed": 0,
+    "synthetic_observed": 2,
+    "synthetic_repeated": 1,
+    "synthetic_new": 1,
+    "rejects_agreeing_log_and_db_with_unrecorded_identity": true
+  },
+  "field": {
+    "day2_verified": false,
+    "cross_platform_republication_verified": false,
+    "real_market_behavior_verified": false,
+    "public_requests_in_this_verification": 0,
+    "schedule_triggers_in_this_verification": 0
+  }
+}

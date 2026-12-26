@@ -1,0 +1,45 @@
+{
+  "changed": [
+    "private_empty_summary.py",
+    "private_feishu_observation.py",
+    "private_feishu_service.py",
+    "private_group_rounds.py",
+    "private_group_selector.py",
+    "private_ledger_summary.py",
+    "private_mission.py",
+    "private_mission_portfolio.py"
+  ],
+  "cold_replay_sha256": "12174f8b1645c93c76fa8c1a6c93de043a6fd0d17aaddd5442b247cabaa39142",
+  "files": 96,
+  "fixture_sha256": "e71bfa8b9a777083ac2d390382e82687c45401f3893be1c816f340d9e319da98",
+  "historical_input_files": 1117,
+  "historical_jobs": 27,
+  "history_unchanged": true,
+  "imports": {
+    "all_local_import_origins_verified": true,
+    "ed25519_sign_verify": true,
+    "files": 96,
+    "machine": "arm64",
+    "os": "Darwin",
+    "python": "3.14.9",
+    "python_modules_imported": 91,
+    "sqlite": "3.53.1",
+    "tree_sha256": "c7ffb979523c3ce9e30f9bece66ae56b985a89aff9eb89ef06e9b9c1313c5b5f",
+    "venv_distributions": {
+      "cffi": "2.1.1",
+      "cryptography": "50.0.2",
+      "pip": "26.2.2",
+      "pycparser": "3.11"
+    }
+  },
+  "new": [
+    "private_empty_summary.py"
+  ],
+  "previous": "bcceea8147759ad2888e0e5d8009cc0c8ce06aac58373b6da88cdfa4aaaea073",
+  "prospective_flag": "group_empty_summary_settlement_v1",
+  "release": "c7ffb979523c3ce9e30f9bece66ae56b985a89aff9eb89ef06e9b9c1313c5b5f",
+  "source_archive_sha256": "3520d8ec23185f06bd4ec743bbfe495f676e792e7d9b252a0eee55a92f9831a0",
+  "standalone_source_pins": {
+    "private_empty_summary.py": "51eb9ce126bb66a9e188fe0e10d09373d9a99003fc48c3f6440c37a6432d5b70"
+  }
+}

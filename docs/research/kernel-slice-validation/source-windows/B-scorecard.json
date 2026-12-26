@@ -1,0 +1,108 @@
+{
+  "window": "B",
+  "mission": "season-private-test-26a430c167afc408",
+  "release": "ecffc4cf05c2a764f45956fbaeab1441126f54f4dcd015c90d8a3bf53577ce29",
+  "trigger_sha256": "74c62aae27ae3c9f56290f56bdec300a5abf53f4f46c45d758239b20ad857378",
+  "reply_sha256": "c81e5f6bc6faf864e353a5dc22fe374a22196c0190d25898e8d800cbcb8f4e77",
+  "registered_members": 6,
+  "in_authenticated_native_capture": 6,
+  "rounds": [
+    {
+      "mission": "season-private-test-26a430c167afc408",
+      "verified_result_sha256": "3a9a0e964292f1a8879ff50bcf624e5ec55fb84a2b92ebb10e40630aad79fb40",
+      "stop_peer": null,
+      "stop_further_rounds": false,
+      "projects": [
+        {
+          "child": "season-private-test-26a430c167afc408.1",
+          "owner": "ubuntu",
+          "request_key": "se:softwarerecs:95026",
+          "identification": "primary_record",
+          "in_precommit_and_native": true,
+          "in_this_planner_projection": true,
+          "previously_proposed": false,
+          "work_sha256": "08b28a788c7ee75bd1465846e6f705b737d35ec706ba2b99af55a0edb8c3123d",
+          "raw_vote": null,
+          "effective_admission": "not_admitted",
+          "finding": "证据回执没有逐项对应原提案引用",
+          "package_sha256": [],
+          "development_starts": 0,
+          "private_preflight": "not_run"
+        }
+      ]
+    },
+    {
+      "mission": "season-private-test-26a430c167afc408.r1",
+      "verified_result_sha256": "4a895d282947f6ea2751d0a0510b5af58ff75c702b7868a0040a9fad61598094",
+      "stop_peer": null,
+      "stop_further_rounds": false,
+      "projects": [
+        {
+          "child": "season-private-test-26a430c167afc408.r1.1",
+          "owner": "ubuntu",
+          "request_key": "se:softwarerecs:95026",
+          "identification": "primary_record",
+          "in_precommit_and_native": true,
+          "in_this_planner_projection": false,
+          "previously_proposed": false,
+          "work_sha256": "cd6f3f0c899d8bc00db6ae875f040d8c02a603c5955ba0afee28243f736d144a",
+          "raw_vote": null,
+          "effective_admission": "not_admitted",
+          "finding": "证据回执没有逐项对应原提案引用",
+          "package_sha256": [],
+          "development_starts": 0,
+          "private_preflight": "not_run"
+        }
+      ]
+    },
+    {
+      "mission": "season-private-test-26a430c167afc408.r2",
+      "verified_result_sha256": "91d427f4004e72e6896a8df9dc393962f28d5c177dece202bec662ce0d29b1d4",
+      "stop_peer": null,
+      "stop_further_rounds": false,
+      "projects": [
+        {
+          "child": "season-private-test-26a430c167afc408.r2.1",
+          "owner": "ubuntu",
+          "request_key": "se:softwarerecs:95026",
+          "identification": "primary_record",
+          "in_precommit_and_native": true,
+          "in_this_planner_projection": true,
+          "previously_proposed": false,
+          "work_sha256": "a9c072f4750ff05d0f9c3375dd63fe29c3bc51eac26a48ea51c9a2a58ea0d373",
+          "raw_vote": "PASS",
+          "effective_admission": "not_admitted",
+          "finding": "重复调查同一原始需求，未核实能解决此前疑点的新证据",
+          "package_sha256": [],
+          "development_starts": 0,
+          "private_preflight": "not_run"
+        }
+      ]
+    }
+  ],
+  "authenticated_seed_count": 1,
+  "original_reply_count": 1,
+  "operator_redrives": 0,
+  "cold_replay": {
+    "scope": "private copy of full shared SQLite with relocated lock directory",
+    "result": "ignore",
+    "redelivery_fresh_nonce": "ignore",
+    "same_sender_ack_replayed": true,
+    "same_sql_dump": true,
+    "new_private_dispatches": 0,
+    "new_group_sends": 0,
+    "new_native_or_provider_requests": 0
+  },
+  "elapsed_seconds": 367.937,
+  "native_private_preflight_passes": 0,
+  "original_task_verification": "no_artifact_for_unseen_input",
+  "totals": {
+    "provider_requests": 23,
+    "reported_tokens": 175447,
+    "native_gets": 11,
+    "development_starts": 0,
+    "private_packages": 0,
+    "external_delivery_intents": 0
+  },
+  "invoice_amount": null
+}

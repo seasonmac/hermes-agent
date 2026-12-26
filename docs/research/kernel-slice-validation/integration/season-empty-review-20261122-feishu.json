@@ -1,0 +1,21 @@
+{
+  "authenticated_start_projection_count": 1,
+  "exact_reply_body_verified": true,
+  "exact_test_goal_verified": true,
+  "group_matches": true,
+  "live_feishu_get_count": 2,
+  "mission": "season-private-test-a3c6ac6ebaa5d4cf",
+  "native_parent_matches": true,
+  "operator_redrives": 0,
+  "original_reply_id_count": 1,
+  "reply_body_sha256": "9d5c4ab469906d90fbd47c27b0539c52b5df9d2447af8f8b524ca9a260c03a33",
+  "reply_sha256": "6eee248899244e2c28d6dd7e59695c0b89e0683ceaf5b375fe1d486711f89059",
+  "replying_mac_app_verified": true,
+  "sender_ubuntu_app_verified": true,
+  "shared_transitions": {
+    "private_group_reply_delivered": 1,
+    "private_work_queued": 1,
+    "private_work_returned": 1
+  },
+  "trigger_sha256": "13b02260f5d2e07a68f1774531c953ca071ff91f2e9f62ef08b86d269c290003"
+}

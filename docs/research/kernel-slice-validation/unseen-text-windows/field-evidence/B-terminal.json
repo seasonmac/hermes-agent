@@ -1,0 +1,65 @@
+{
+  "window": "B",
+  "release": "bcceea8147759ad2888e0e5d8009cc0c8ce06aac58373b6da88cdfa4aaaea073",
+  "status": "replied",
+  "authenticated_starts": 1,
+  "original_replies": 1,
+  "original_reply_dual_native_readback": true,
+  "controller_failures": 0,
+  "controller_error_class": null,
+  "operator_redrives": 0,
+  "coverage": {
+    "precommitted_member_count": 6,
+    "covered_precommitted_members": 6,
+    "native_index_captures": [
+      {
+        "status": 200,
+        "truncated": false,
+        "matching_members": true,
+        "receipt_sha256": "11ae2290a6c66d8f600e29df2940a7bfb57d0625116628021cc3ab2c56381a24",
+        "index_sha256": "41ab3a9ae7ac4f11cc2c9a9edb5ba93b7595562f40773c802b7f1f531b9dc853",
+        "sealed_rows_in_capture": 6,
+        "shown_rows": 6
+      },
+      {
+        "status": 200,
+        "truncated": false,
+        "matching_members": true,
+        "receipt_sha256": "e73bea15260ea407640115cf5f91c10c05b581cec865a04be01024856cfaccbd",
+        "index_sha256": "1ede5a8dff791b0fffee889feff7b032331925a93ddf68b90b7ae889adeff676",
+        "sealed_rows_in_capture": 6,
+        "shown_rows": 6
+      }
+    ]
+  },
+  "independent_reviews": [
+    {
+      "step": "independent-review",
+      "state": "completed",
+      "receipt_sha256": "bc7a8ba4b1f777a9f491102fbb8fa64de4fb82aa6b31f221f0c4067d2ac7e964",
+      "native_exit_reason": "text_response(finish_reason=stop)",
+      "provider_requests": 1,
+      "wire": [
+        {
+          "http_status": 200,
+          "finish_reason": "stop",
+          "visible_bytes": 5018,
+          "tool_calls": false
+        }
+      ]
+    }
+  ],
+  "signed_private_packages": 0,
+  "exact_package_unseen_input_passes": 0,
+  "credited_delivery_receipts": [],
+  "totals": {
+    "provider_requests": 19,
+    "reported_tokens": 155395,
+    "requests_with_reported_tokens": 19,
+    "native_gets": 14,
+    "development_starts": 0,
+    "candidate_packages": 0,
+    "release_acceptance_rows": 0,
+    "invoice_amount": null
+  }
+}

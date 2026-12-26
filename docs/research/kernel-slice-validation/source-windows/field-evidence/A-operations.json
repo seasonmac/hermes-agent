@@ -1,0 +1,165 @@
+{
+  "admission": {
+    "contract_sha256": "d09a93171190f236a1bce00fc69533d365544adc39b6cfefc71bfcbe6a1ee462",
+    "mission": "season-private-test-fb7b195aa52586da",
+    "pre_dispatch": true,
+    "prior_entries": 0,
+    "prior_rounds": 0,
+    "received_at": "2026-11-22T13:22:59.681104+00:00"
+  },
+  "service_restored": {
+    "original_plist": true,
+    "original_release": "ecffc4cf05c2a764f45956fbaeab1441126f54f4dcd015c90d8a3bf53577ce29",
+    "original_template": true,
+    "prior_private_contracts": 15,
+    "restored_at": "2026-11-22T13:23:02.334771+00:00"
+  },
+  "membership": {
+    "matching_index_captures": 2,
+    "mission": "season-private-test-fb7b195aa52586da",
+    "native_exact_url_reads": [
+      {
+        "attempt": "turn:bb259a78cddcb52acc12a3c5f122804feb359aa48d17e783b94ebe472ebf14c6",
+        "bytes": 32094,
+        "capture_ordinal": 1,
+        "matching_members": true,
+        "members_sha256": [
+          "4b0df5ed433a97e7dfadc53ff17107b7eeb6209d90316e1497a87f267600da66",
+          "9f53d77392f877c274f6417aed8b993f003a3899aeaddeb5f3940d89d0bb0170",
+          "2fcb7edba1782e9947eb2898dc2e219fa3e449b5863c499cbfd08486dba723af",
+          "56849e57a8ea45b9667d2f8b5b18ac219f98d76a1a447c4fd153c15c48145647",
+          "12696608d96ca3132be3f03fe6dc2309843a80874df3155b52c0bf4414af4595",
+          "dd53ff7a7226e0e9d3a650d01b7f9ff82d6e783919a6eb1d4fb8505882b3837e"
+        ],
+        "mission": "season-private-test-fb7b195aa52586da",
+        "native_turn": "hm-5b198a1a6e431ab44e83b1c49e01b772c81b8ea687cc779b0ee29c8a0a066a0b:638200a5-b468-478a-99d5-e628257507a6:10f5bb19",
+        "node": "mac",
+        "receipt_sha256": "62598cb4216eaf398ce5783117d491eba45abb90bdf719220f4c50aa6e628b6f",
+        "retrieved_at": "2026-11-22T13:23:14.180923+00:00",
+        "sha256": "2692a290a1b03f097506d7f115cc60ee5ebbc58765ce1cbff22bda1c50141f7c",
+        "status": 200,
+        "step": "plan",
+        "truncated": false
+      },
+      {
+        "attempt": "turn:b5b5a5cb4ca9755a517490f1fbe4bbdcc35f6c21faa65d601f1d5c2907c2ef95",
+        "bytes": 32094,
+        "capture_ordinal": 1,
+        "matching_members": true,
+        "members_sha256": [
+          "4b0df5ed433a97e7dfadc53ff17107b7eeb6209d90316e1497a87f267600da66",
+          "9f53d77392f877c274f6417aed8b993f003a3899aeaddeb5f3940d89d0bb0170",
+          "2fcb7edba1782e9947eb2898dc2e219fa3e449b5863c499cbfd08486dba723af",
+          "56849e57a8ea45b9667d2f8b5b18ac219f98d76a1a447c4fd153c15c48145647",
+          "12696608d96ca3132be3f03fe6dc2309843a80874df3155b52c0bf4414af4595",
+          "dd53ff7a7226e0e9d3a650d01b7f9ff82d6e783919a6eb1d4fb8505882b3837e"
+        ],
+        "mission": "season-private-test-fb7b195aa52586da.r1",
+        "native_turn": "hm-9f708c17655f7eb747811cfcb6447ea7b7c4e0e8f59204977c6399b550969184:54a53578-92d2-445a-8526-9cc45cf4baaa:ba316418",
+        "node": "mac",
+        "receipt_sha256": "b9ea870cfd8f2ce7db3cf16be2acde353280003e9f8cbacec34d28076b93bba0",
+        "retrieved_at": "2026-11-22T13:24:36.663036+00:00",
+        "sha256": "2692a290a1b03f097506d7f115cc60ee5ebbc58765ce1cbff22bda1c50141f7c",
+        "status": 200,
+        "step": "plan",
+        "truncated": false
+      }
+    ],
+    "precommit_members": 6,
+    "window": "A"
+  },
+  "channel": {
+    "mission": "season-private-test-fb7b195aa52586da",
+    "old_channel_rows_unchanged": true,
+    "signed_packages": {}
+  },
+  "native_mac": {
+    "authenticated_start_projection_count": 1,
+    "exact_reply_body_verified": true,
+    "exact_test_goal_verified": true,
+    "group_matches": true,
+    "live_feishu_get_count": 2,
+    "mission": "season-private-test-fb7b195aa52586da",
+    "native_parent_matches": true,
+    "native_thread_count_available": false,
+    "operator_redrives": 0,
+    "original_reply_id_count": 1,
+    "reply_body_sha256": "b4f14f3e169d787686c207593f66947c9b5f3a0c975b11d100fd2557310927cf",
+    "reply_sha256": "e5b50f264622a01de944740f2fafd1bd14bd1553374ae69ae1acf34a11c3b3db",
+    "replying_mac_app_verified": true,
+    "sender_ubuntu_app_verified": true,
+    "shared_transitions": {
+      "private_group_reply_delivered": 1,
+      "private_work_queued": 1,
+      "private_work_returned": 1
+    },
+    "trigger_sha256": "3207eeffa7185fb7360b174fb001e80973fd4e1e561f052275fe1bb54768cd25"
+  },
+  "native_ubuntu": {
+    "body_hash": "b4f14f3e169d787686c207593f66947c9b5f3a0c975b11d100fd2557310927cf",
+    "mission": "season-private-test-fb7b195aa52586da",
+    "native_parent_verified": true,
+    "ubuntu_gateway_start_ack": 1,
+    "ubuntu_native_reads": 2,
+    "ubuntu_native_start_and_reply_verified": true
+  },
+  "ledger_readout": {
+    "mission": "season-private-test-fb7b195aa52586da",
+    "rounds": [
+      {
+        "round_path": ".",
+        "review": [
+          {
+            "owner": "mac",
+            "step": "independent-review",
+            "state": "completed",
+            "verdict": "HOLD"
+          }
+        ],
+        "effective_decisions": [
+          "HOLD"
+        ],
+        "counts": {
+          "release_candidates": 0,
+          "release_acceptance": 0
+        }
+      },
+      {
+        "round_path": "opportunity-round-1",
+        "review": [
+          {
+            "owner": "mac",
+            "step": "independent-review",
+            "state": "completed",
+            "verdict": "HOLD"
+          }
+        ],
+        "effective_decisions": [
+          "HOLD"
+        ],
+        "counts": {
+          "release_candidates": 0,
+          "release_acceptance": 0
+        }
+      },
+      {
+        "round_path": "opportunity-round-2",
+        "review": [],
+        "effective_decisions": [],
+        "counts": {
+          "release_candidates": 0,
+          "release_acceptance": 0
+        }
+      },
+      {
+        "round_path": "opportunity-round-2.stop-review",
+        "review": [],
+        "effective_decisions": [],
+        "counts": {
+          "release_candidates": 0,
+          "release_acceptance": 0
+        }
+      }
+    ]
+  }
+}

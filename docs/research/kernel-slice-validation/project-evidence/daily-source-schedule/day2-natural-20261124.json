@@ -1,0 +1,35 @@
+{
+  "calendar_observed_utc": "2026-11-24T01:58:03Z",
+  "coverage": {
+    "github": {
+      "sha256": "49341ee2e247944f2bcaa0b9932f2a7b5334e2c2c7d7a8b4bc06e1d570970243",
+      "status": "captured"
+    },
+    "softwarerecs": {
+      "sha256": "6581948ec50e3e4c468dfef8906dda8a2c8d3a458d299484eb21f8173ece4099",
+      "status": "partial"
+    }
+  },
+  "day1_verified": true,
+  "day2_manifest_sha256": "e8b879a48499fe354f388750a8199a3d7ea98e6bde87fb15e0f22cbec955fa74",
+  "day2_observed_utc": "2026-11-24T01:58:03Z",
+  "day2_windows": 1,
+  "delta_replay_verified": true,
+  "launchd": {
+    "last_exit": 0,
+    "registration": "com.hermes.d5-source-capture.268435471",
+    "runs": 1,
+    "state": "not running"
+  },
+  "new_records": 4,
+  "observed_at_utc": "2026-11-24T02:01:53Z",
+  "observed_records": 12,
+  "plist_sha256": "01e1ddd50fe05c482dd7a7e06ac5ba4035da43e530c9a5fe08007c98256d4752",
+  "reason": "source_coverage_partial",
+  "repeated_records": 8,
+  "scheduled_utc": "2026-11-24T01:58:00Z",
+  "state": "partial",
+  "trigger": "calendar_confirmed",
+  "real_market_behavior_verified": false,
+  "cross_platform_republication_verified": false
+}

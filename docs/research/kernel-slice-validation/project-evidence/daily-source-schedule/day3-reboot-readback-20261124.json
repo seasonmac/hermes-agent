@@ -1,0 +1,62 @@
+{
+  "schema": "hermes-d5-post-reboot-calendar-readback-v1",
+  "scheduled_utc": "2026-11-25T01:58:00Z",
+  "boot_observation": {
+    "latest_boot_minute_utc": "2026-11-24T12:08:00Z",
+    "native_last_line_utc": "reboot time                                Tue Nov 24 2026 12:08",
+    "native_who_line_utc": "system boot  Nov 24 12:08",
+    "precision_seconds": 60
+  },
+  "launchd": {
+    "registration": "com.hermes.d5-source-capture.268435471",
+    "calendar_local": "09:58 Asia/Shanghai",
+    "runs": 0,
+    "last_exit": null,
+    "state": "not running"
+  },
+  "installed_plist_sha256": "01e1ddd50fe05c482dd7a7e06ac5ba4035da43e530c9a5fe08007c98256d4752",
+  "installed_schedule_sha256": "be5c5dfee77a272874039029638740c798a163a28ac91d007a796a1f77066c17",
+  "before": {
+    "observed_at_utc": "2026-11-24T12:27:56Z",
+    "observer_sha256": "9f4c6e1a8fe148fd4ac7edabd5338e857c4a593169985fe381f9087de62b42b1",
+    "exit_code": 1,
+    "reason": "calendar_or_archive_evidence_invalid",
+    "validation_error": "native calendar receipt differs from this capture"
+  },
+  "after": {
+    "observed_at_utc": "2026-11-24T12:28:59Z",
+    "observer_sha256": "d1885de63649a7fa8f8cfb896d8a2f07faff85a1db8c9859f1350834d39b30b8",
+    "exit_code": 0,
+    "state": "pending",
+    "reason": "before_calendar",
+    "trigger": "unobserved",
+    "day3_windows": 0,
+    "day3_original_receipt_present": false,
+    "day3_archive_present": false
+  },
+  "retained_day2": {
+    "historical_native_receipt_sha256": "e177d323d766578451a5a7dbb8370de0ec138584073ae2eae2b122bd3b071e25",
+    "sealed_terminal_proof_sha256": "7bd0d91e749f5777e858ccf45fb13f31f6d85ab074b28e2d60bda0c4acbc7da6",
+    "manifest_sha256": "e8b879a48499fe354f388750a8199a3d7ea98e6bde87fb15e0f22cbec955fa74",
+    "scheduler_log_sha256": "8f53a58a97fce78c811b20c41ce53c1b2367fa69c78a11cd834c89128904c96f",
+    "history_sqlite_sha256": "ced798841bba9946defc2f3182fe447544ea5a43e15d931e291d220a187e4058",
+    "cold_replay_verified": true,
+    "observed_records": 12,
+    "new_records": 4,
+    "repeated_records": 8
+  },
+  "tests": {
+    "test_observe_next_sha256": "7ec3614438a46267a91d3368072f6682b9126a864b97445f026fee33769da92e",
+    "files": 3,
+    "passed": 47,
+    "failed": 0
+  },
+  "effects": {
+    "collector_runs_requested": 0,
+    "loaded_job_changes": 0,
+    "source_requests": 0
+  },
+  "day3_natural_capture_verified": false,
+  "cross_platform_attribution_verified": false,
+  "market_behavior_verified": false
+}

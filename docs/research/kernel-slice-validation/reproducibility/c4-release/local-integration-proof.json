@@ -1,0 +1,105 @@
+{
+  "canonical_rebuild_proof_sha256": "32cfa99eb8426a1c7d269c6fded3d6840ccb5568b4a8cc874af32b69df0f082d",
+  "clean_core_import_proof_sha256": "0d39af64c1a6aba880e73515a4d62b2055ebe4492f3902b5951c857c965c46f5",
+  "clean_core_imports": {
+    "ambient_development_imports": 0,
+    "bound_hermes_core_sources": {
+      "hermes_constants.py": "d2f4392d910ab29974bdea6a447f99aae1b996cf66fdc191cfc35bcc6e8e9fdb"
+    },
+    "files": 35,
+    "imported_release_modules": 34,
+    "network_or_process_attempts": 0,
+    "release": "18391148ce6dd227385c0d2a4c471e3af59fd9fda68cbae45a416a2d6243812e",
+    "schema_version": 6,
+    "scope": "empty working directory, isolated venv, frozen C4 tree and explicitly bound Hermes core"
+  },
+  "migration": {
+    "events_preserved": true,
+    "new_schema": 6,
+    "new_tree_sha256": "18391148ce6dd227385c0d2a4c471e3af59fd9fda68cbae45a416a2d6243812e",
+    "old_schema": 5,
+    "old_tree_sha256": "2c2a12b4a15cedf73f7160b967db0195d5f71b91d8e98da9356a23af37c11197",
+    "only_one_column_appended": "bindings.submission_principal",
+    "ordinary_mission_preserved": true,
+    "original_attempt_and_reserve_preserved": true,
+    "scope": "disposable ordinary ledger on a single Mac",
+    "stale_store_rejected_without_mutation": true
+  },
+  "migration_proof_sha256": "c411c5a4a259c1d5d969f93a4252deb18291ca1ebd8c3ab2bf0b4d7670dbc778",
+  "new_field_missions": 0,
+  "packaged_fixture_tests": {
+    "failed": 0,
+    "files": 5,
+    "passed": 58
+  },
+  "production_enabled": false,
+  "provider_calls": 0,
+  "recorded_at_utc": "2026-11-23T18:09:01.054832+00:00",
+  "release_tree_sha256": "18391148ce6dd227385c0d2a4c471e3af59fd9fda68cbae45a416a2d6243812e",
+  "restricted_worker_fixture": {
+    "dependency_file_count": 688,
+    "dependency_versions": {
+      "anyio": "4.15.1",
+      "certifi": "2026.10.19",
+      "h11": "0.16.0",
+      "httpcore": "1.0.9",
+      "httpx": "0.28.1",
+      "idna": "3.20",
+      "iniconfig": "2.3.1",
+      "packaging": "26.3",
+      "pluggy": "1.7.0",
+      "pygments": "2.21.0",
+      "pytest": "9.1.1",
+      "typing-extensions": "4.16.0"
+    },
+    "development_worktree_reads_denied": 2,
+    "evidence_sha256": {
+      "clean-rebuild-tests.log": "793d6dad4e598572e149235061b815f52c22fcd601f1e6032a996838002385a6",
+      "deny-network-and-worktrees.sb": "07111a11a8adf1db9f47cbfcb7b7f02493ee2fe51e5720857e1370866d6902dc",
+      "dependency-custody.json": "d7fdac2e4392db2aa8077bebe15a54e8a3b05dd3dddae100a45488bcac24d6a2",
+      "os-and-imports-readback.json": "fd742e2ea0048d6aae6089cc078318e9a9c0a0c10eb2d8e67b2aedb5df7ec608",
+      "test-inputs.json": "0ae7d4f5243ab88022c4609c53f2ee48095d0ac60b3651b436f052fe5f88ed84"
+    },
+    "kernel_network_denies": {
+      "network-inbound": 1,
+      "network-outbound": 1
+    },
+    "original_rebuilt_tree_untouched": true,
+    "package_verified_before_after": true,
+    "production_writes": 0,
+    "provider_calls": 0,
+    "real_hermes_core_imported": false,
+    "recorded_at_utc": "2026-11-23T18:07:39.381036+00:00",
+    "release_files": 35,
+    "release_tree_sha256": "18391148ce6dd227385c0d2a4c471e3af59fd9fda68cbae45a416a2d6243812e",
+    "runtime": "isolated local v6 controller and sealed worker process; synthetic AIAgent fixture with HTTPX MockTransport",
+    "sandbox_inherited_by_subprocess": true,
+    "schema": "hermes-c4-clean-rebuilt-worker-fixture-proof-v1",
+    "sealed_worker_sha256": "80943596402b721aaa33a8e1366440ea5d8600b9778605f0ffbf3f033ae48d36",
+    "source_archive_sha256": "bdd0e4b21ab5d4ebdec0efbea3a9c0b22ee52d2e8f7d85e89289f27494ae7f17",
+    "source_lock_sha256": "43842346586974b2ca2a5adbaf31c399d3ec270ea49f44f0c4d50925419a566e",
+    "test_passes": {
+      "controller_worker_end_to_end": 4,
+      "sealed_worker": 8,
+      "total": 12
+    },
+    "test_view_product_bytes_identical": true,
+    "unmodified_fixture_sha256": {
+      "test_c4_advisory_transport_end_to_end.py": "22c0c783918375298323d1b5b0cc1b424193a85c9e354e30d57c0cc329a03030",
+      "test_c4_advisory_worker.py": "e41940cf87063ea118202ea0e178efbdc89a6e53c620e068685b435c19498fc9"
+    },
+    "workspace_pth_files": 0
+  },
+  "restricted_worker_fixture_proof_sha256": "c07fc9807092f788430e45b6f27107f4f12cfe564c5c1fb639ec07d8d79b863b",
+  "schema": "hermes-c4-release-independent-integration-v1",
+  "scope": "Separate clean builds of exact C4 kit on Mac. v6 controller and sealed subprocess use synthetic HTTP/node fixtures, observer exercises packaged source paths, and v5 migration uses disposable ordinary ledger. Production remains untested.",
+  "source_archive_sha256": "bdd0e4b21ab5d4ebdec0efbea3a9c0b22ee52d2e8f7d85e89289f27494ae7f17",
+  "source_lock_sha256": "43842346586974b2ca2a5adbaf31c399d3ec270ea49f44f0c4d50925419a566e",
+  "source_observer": {
+    "failed": 0,
+    "network_denied_in_test_process": true,
+    "passed": 46,
+    "stdout_sha256": "388204492ec975be66f16a261855f43ce2fe501dbde548a74e73817d7447ccfd",
+    "test_files": 3
+  }
+}

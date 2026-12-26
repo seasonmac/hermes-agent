@@ -1,0 +1,95 @@
+{
+  "schema": "hermes-d5-o1-source-attribution-local-v1",
+  "verified_at_utc": "2026-11-23T19:33:05Z",
+  "d5": {
+    "dry_candidate_replay": {
+      "baseline_release": "d6f93a330e986a6ef9c3bab8e7268c7b9d0e64f64bc77b0f16b4455e544abf95",
+      "candidate_replay_sha256": "85b909b9290c2649e8de8bfc89be8b12d4a9f30f71cb89ca9d46b7be6ca9f5cf",
+      "file_count": 98,
+      "fixture_sha256": "e71bfa8b9a777083ac2d390382e82687c45401f3893be1c816f340d9e319da98",
+      "forbidden_events": [],
+      "legacy_missions": 27,
+      "only_release_metadata_changed": true,
+      "overlay_sha256": {
+        "d5_source_republication.py": "dd547031fd96fdfc3913b4fafbc7ae9462d999abdad2c36461166f31ff3bd4de",
+        "incremental_source_history.py": "30521522c0780ad416291a8423f45f767bb67a6e3fce3ae2b428631a7a6afec7",
+        "private_investigation_history.py": "60dfe4b41d7986566de96f9f327e159867b5af3cc3fbe8599e1edb9fc13c6fbf"
+      },
+      "release": "92a4a4bb8191dcaaf787737aa6ab644359217c6874e318df4baf41937acfad78",
+      "release_file_counts": [
+        96,
+        98
+      ],
+      "replay_bytes_identical": true
+    },
+    "source_lock_base_sha256": "3834a7f3d5ae70085db37f6669bd44be91e58712cb194276a08db4877746ff96",
+    "canonical_regression": {
+      "files": 6,
+      "passed": 86,
+      "failed": 0,
+      "feature_tests": 22,
+      "test_source_sha256": "24b476b1be8e0be9892b81936bc092d3944b9445e282530b7cbb9a5d56ed3718"
+    },
+    "synthetic_native_pass_republication": {
+      "admitted_builds": 0,
+      "read_only_recheck": true
+    },
+    "real_first_day": {
+      "records": 12,
+      "verified_cross_platform_republication_examples": 0
+    },
+    "calendar": {
+      "day1_verified": true,
+      "day2_windows": 0,
+      "launchd": {
+        "last_exit": null,
+        "registration": "com.hermes.d5-source-capture.268435471",
+        "runs": 0,
+        "state": "not running"
+      },
+      "observed_at_utc": "2026-11-23T19:33:05Z",
+      "plist_sha256": "01e1ddd50fe05c482dd7a7e06ac5ba4035da43e530c9a5fe08007c98256d4752",
+      "reason": "before_calendar",
+      "scheduled_utc": "2026-11-24T01:58:00Z",
+      "state": "pending",
+      "trigger": "unobserved"
+    },
+    "new_live_capture_or_mission_count": 0,
+    "deployed": false,
+    "field_enabled": false,
+    "field_plan_resealed": false
+  },
+  "o1": {
+    "sources_sha256": {
+      "observability.py": "62806e2dbf632fcd618940eaa21f5fdfe9c87383c98b93ce1503c215ef5b2c1d",
+      "private_provider_statement.py": "2c9bdd99aa6a5c2586028504388a78f195213f332946926a66e4794da89d6076",
+      "test_observability.py": "f068b4c85ea44c80872a4d559d6ce9cdf1304854c06dfe3cda61db55b8a5eb16"
+    },
+    "canonical_regression": {
+      "files": 7,
+      "passed": 108,
+      "failed": 0,
+      "attribution_and_observation_tests": 52
+    },
+    "audit_scope": "synthetic raw timestamped provider receipts, statement CSVs, and externally pinned coverage witnesses",
+    "settlement_requires_original_http_trajectory": true,
+    "no_fallback_to_historical_totals_for_frozen_field_plans": true,
+    "insufficient_coverage_leaves_affected_windows_unsettled": true,
+    "actual_provider_statement_read": false,
+    "actual_paid_amount": null,
+    "formal_observation_started": false
+  },
+  "o2": {
+    "boundary_proof_sha256": "f53b4d7bb6c8cc7012029b07c1d65b1b74920bc2624320192c24c4f9d55489ff",
+    "dedicated_production_uid_verified": false,
+    "actual_independent_receiver_verified": false
+  },
+  "field": {
+    "cards_total": 20,
+    "cards_accepted": 7,
+    "e3_qualified_deliveries": 0,
+    "e3_started_windows": 12,
+    "public_actions": 0,
+    "paid_model_calls": 0
+  }
+}

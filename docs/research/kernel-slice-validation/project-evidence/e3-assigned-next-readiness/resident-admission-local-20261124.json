@@ -1,0 +1,108 @@
+{
+  "schema": "hermes-e3-resident-admission-local-v1",
+  "observed_utc": "2026-11-24T05:07:38Z",
+  "scope": "real authenticated loopback controller, synthetic retained Gateway evidence, isolated SQLite and model/reply substitutes",
+  "sources": {
+    "private_field_admission.py": "57777873df8f048ff3bdd939b708727e87e26273378ee5822673ca980c6c225c",
+    "private_feishu_service.py": "79592c66200aaca754634a01442d3efaf7fee6cc2476d3f7fcafcc869abdbad4",
+    "test_private_field_admission.py": "4ac8aa53a8e4241d6acd0f31f32794bbbd0689c45b53c7a7955672128bd346e4",
+    "field_sender_operator.py": "2f82312121d419c4bd62718323540f94332b2e5f69a11d110b65826fc710f859",
+    "test_field_sender_operator.py": "c9ef17b4c1753be16d4753e6a9bd2d67f84594f58da3d86ed92ce73a78f71d2a",
+    "field_legacy_cutover_guard.py": "957de75abc82c56c55ddbb47b677802b7528e80d96010ebe9910de2ac7045cb0",
+    "field_legacy_reconciliation.py": "df8a757b45bfebb7f3c8a91143a3ad71a8d087b605d6bcee921f7f9692f9ad8f",
+    "field_legacy_delivery.py": "8d93af5157b5651fa55d10562111a00a5e0fee7117317d31588daea5c9b63537",
+    "test_field_legacy_delivery.py": "7583b9cda0ccc802dcd53905bdd02e293bfb26952da10d465451d9d93a24f802",
+    "field_admission.py": "6ca725568723455a69e05a708e3ccb65ca5be78444314f981f75c2459f563637",
+    "field_resident_operator.py": "5df4246cb07dd25649f84a327fe3bb65f243e58f024387701790e7e870483fc0",
+    "test_field_resident_operator.py": "dfabce232373ed97f9bbc35b8a208a24b59a3280b0efd0909690832e605cc525",
+    "field_rollback_compatibility.py": "3877520d3bc535558a5dbc778d0bb4f5bc4fbdc7defedbdeb5128bbc297077a2",
+    "test_field_rollback_compatibility.py": "d229123bab584b4df5d956217ff163d4aa2c86f73b8a5caf341614f44a9c4f04",
+    "independent_driver_sha256": "556ab26af1ac1c3b8dfab2ac4ad3c4ed26dda4b47262b745364415a86e6866cd"
+  },
+  "cold_legacy_guard": {
+    "frozen_v5_source_release": "c7ffb979523c3ce9e30f9bece66ae56b985a89aff9eb89ef06e9b9c1313c5b5f",
+    "frozen_v5_runtime_package_files": 28,
+    "frozen_v5_runtime_package_sha256": "00d98af487f62fd1631f5126c2d2f52be0ae01e8b19b9eff8324948b28db3a5b",
+    "workspace_v6_runtime_package_sha256": "710a54f3bd64127bcf8b2a069921c13d0571f6d0768e9fe151f82751e4a596e2",
+    "frozen_v5_driver_sha256": "e26ac0d7eba346469cc44f469cc351d4e12413c961841e846ca76df051240e18",
+    "frozen_v5_and_workspace_v6_fixture_outputs_match": true,
+    "historical_original_completion_observed": false
+  },
+  "independent_loopback": {
+    "raw_stdout_sha256": "1b450e04caf25c54f494bf1a84a5b6dd2ca3ef97891283a9e838f32267a5d012",
+    "same_authenticated_listener": true,
+    "old_provenance_rebuilt_from_pinned_gateway_snapshot": true,
+    "legacy_typed_delta_accepted": true,
+    "old_reserved_units": 5000,
+    "sender_ack_commit_gap_rejected": true,
+    "retained_early_callback_recovered_without_resend": true,
+    "synthetic_feishu_sends": 1,
+    "a_held_until_original_ack_and_proof": true,
+    "a_dispatches_after_release": 1,
+    "a_original_replies_in_fixture": 1,
+    "a_release_replay_returns_original_proof": true,
+    "b_armed_after_a_original_reply": true
+  },
+  "regressions": {
+    "combined_log_sha256": "cf6d4d72fe91ac7418a20b56b034ea1868a561d8c67bb9eee66ca45c4ae27aab",
+    "combined_files": 7,
+    "combined_passed": 142,
+    "combined_failed": 0,
+    "direct_dispatch_is_inert_before_original_callback": true,
+    "pause_or_close_before_release_blocks_new_work": true,
+    "pause_before_dispatch_claim_blocks_new_work": true,
+    "already_saved_result_retries_only_original_reply": true
+  },
+  "final_combined_regressions": {
+    "log_sha256": "85c74131ba445b2732f50de6ffac1ffb3aaf31fef99e12ceab65a82111782df3",
+    "files": 15,
+    "passed": 227,
+    "failed": 0
+  },
+  "rollback_boundary": {
+    "independent_driver_sha256": "0154d09a42da95914f857902e57219e665e4aeb6e88b071654d48d236f9fab86",
+    "raw_stdout_sha256": "0756913746b6dd5da404bef22a10aa519df9485f60c5da847f172c751a58e515",
+    "candidate_preserved_hold_with_policy_disabled": true,
+    "frozen_c7ffb979_source_sha256": "3520d8ec23185f06bd4ec743bbfe495f676e792e7d9b252a0eee55a92f9831a0",
+    "frozen_4f21b4e6_source_sha256": "646cb6a4076c0a9cc5c32350b81e8bbf1b08a1f9c7e5807fc0c69383473d9feb",
+    "both_frozen_revisions_invoked_substitute_worker_on_v5_held_job": true,
+    "both_frozen_revisions_rejected_v6_before_worker_callback": true,
+    "read_only_compatibility_requires_independent_original_a_b_scope": true,
+    "held_job_refused_after_gate_row_or_table_removal": true,
+    "scheduler_block_without_original_terminal_and_reply_refused": true,
+    "failed_native_with_delivered_reply_refused_for_legacy_reuse": true,
+    "original_success_and_delivery_require_causal_journal_order": true,
+    "compatibility_fixture_v5_snapshots_shaped_from_isolated_controller": true
+  },
+  "single_retained_legacy_result_delivery": {
+    "exact_original_scope_over_real_authenticated_loopback": true,
+    "connection_refused_before_listener_started": true,
+    "wire_ack_lost_after_normal_commit": true,
+    "cold_retry_leaves_same_logical_state": true,
+    "wrong_original_node_credential_refused": true,
+    "evidence_snapshots_preserved": true,
+    "automatic_retry_or_gateway_registered_mutation": false,
+    "fixture_retained_units": 5,
+    "historical_result_not_supplied": true
+  },
+  "resident_owner_operator": {
+    "independent_driver_sha256": "a61322ca59cd089673d9e1ad7798a32b2e6b8b2c4de7f7b0bb92f4b6056e1b7b",
+    "raw_stdout_sha256": "56aef7a97d1abfee7787f2d2707fa91291775e79a0b041ef03504db554ef3af3",
+    "historical_plan_shape_retains_original_frozen_bytes": true,
+    "independent_transition_approval_required_and_verified": true,
+    "real_gateway_outbox_and_same_authenticated_listener": true,
+    "unrecorded_original_ack_blocks_release": true,
+    "readback_reconciliation_resends": 0,
+    "synthetic_original_sends": 1,
+    "release_replay_matches_original": true,
+    "trusted_live_running_broker_observer_wired": false,
+    "operator_release_disabled_until_authorized_separate_transition": true
+  },
+  "field": {
+    "resident_operator_cutover_wired": false,
+    "production_updates": 0,
+    "external_messages": 0,
+    "model_calls": 0,
+    "new_missions_started": 0
+  }
+}

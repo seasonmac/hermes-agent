@@ -96,7 +96,7 @@ def _log_storage_failure(profile, method, session_id, exc: sqlite3.Error) -> Non
 _END_REASON = re.compile(r'[a-z][a-z_]{0,31}')
 # Verbs whose param sets are closed and never carried a ``profile`` key.
 _PROFILE_IMPLICIT = frozenset({'session.create', 'session.list', 'session.info', 'session.resume', 'session.detach',
-                               'prompt.submit', 'prompt.receipt', 'prompt.cancel', 'prompt.resolve_unknown',
+                               'prompt.submit', 'prompt.receipt', 'prompt.lookup_receipt', 'prompt.cancel', 'prompt.resolve_unknown',
                                'prompt.steer_queued', 'prompt.replace_queued',
                                'session.interrupt', 'session.events.since', 'session.mutate', 'session.stats',
                                'session.account_usage',
@@ -271,6 +271,8 @@ class AuthorityConnection:
         from gateway.session_usage import account_usage, stats
         handlers['session.stats'] = partial(stats, self)
         handlers['session.account_usage'] = partial(account_usage, self)
+        from gateway.session_admission_lookup import lookup_receipt
+        handlers['prompt.lookup_receipt'] = partial(lookup_receipt, self)
         from gateway.session_active_list import active_list
         handlers['session.active_list'] = partial(active_list, self)
         from gateway.session_viewer_automation import automation
@@ -342,7 +344,8 @@ class AuthorityConnection:
         original_params = dict(params)
         contract = contract or METHODS.get(method)
         authority = self.authority
-        if (isinstance(ref.session_id, str) and ref.session_id and not getattr(authority, 'retiring', False)
+        if (method != 'prompt.lookup_receipt'
+                and isinstance(ref.session_id, str) and ref.session_id and not getattr(authority, 'retiring', False)
                 and ref.profile_id == getattr(authority, 'profile_id', None)
                 and ref.session_id not in getattr(authority, 'sessions', {ref.session_id: None})):
             # A first read of a session recovery never restored: its compression catch-up (#140060)
@@ -565,7 +568,7 @@ class AuthorityConnection:
                 'authority_epoch': self.authority.epoch,
                 'capabilities': ['durable-admission-v1', 'event-replay-v1', 'local-cli-create-v1', 'acp-editor-policy-v1',
                                  'acp-session-mcp-v1', 'clarify-batch-v1', 'plugin-rpc-v1', 'session-client-v1', 'session-transcript-v1', 'session-list-picker-v1',
-                                 'session-list-cursor-v1'],
+                                 'session-list-cursor-v1', 'prompt-receipt-lookup-v1'],
                 'session_create': {'sources': sorted(SURFACES),
                                    'parameters': sorted(CREATE_FIELDS | {'title'})},
                 # Main's ``gateway.ready.skin``: the canonical client's own ready carries it.
@@ -802,6 +805,11 @@ class AuthorityConnection:
         return {**replay, 'open_requests': open_requests(stream, ref.session_id)}
 
     async def submit(self, ref, params):
+        principal = params.get('submission_principal')
+        if principal is not None and (not isinstance(principal, str) or not principal):
+            raise RuntimeStoreError('invalid_params')
+        if principal is not None and principal != self.actor.subject:
+            raise RuntimeStoreError('permission_denied')
         if self._voice_stop_replay(ref, params) or await self._typed_voice_stop(ref, params):
             self._record_voice_stop(ref, params)
             return {'voice_stopped': True}
@@ -865,7 +873,8 @@ class AuthorityConnection:
         """The admission a ``prompt.submit``-shaped request asks for (``prompt.replace_queued`` too)."""
         if ref.session_id not in self.subscriptions:
             raise RuntimeStoreError('permission_denied')
-        forbidden = set(params) - {'session_id', 'text', 'submission_id', 'input_id', 'queued', 'attachments', 'finite', 'unattended',
+        forbidden = set(params) - {'session_id', 'text', 'submission_id', 'input_id', 'submission_principal',
+                                   'queued', 'attachments', 'finite', 'unattended',
                                    'surface', 'voice_context', 'interrupted', 'voice_turn', 'display_kind', 'title_preview',
                                    'turn_author', 'api_text', 'model_override', 'clarify_batch'}
         if forbidden:
@@ -907,18 +916,9 @@ class AuthorityConnection:
         return result
 
     async def receipt(self, ref, params):
+        from gateway.session_results import receipt_payload
         receipt = await self.authority.receipt(self.actor, ref, params.get('admission_id'))
-        out = asdict(receipt)
-        if params.get('include_result') is True and receipt.status == 'terminal':
-            # The exact structured result the turn committed with settlement (`finish_result`):
-            # a finite viewer reads its ledger (tokens, cost, model, exit reason) from here, the same
-            # dict the in-process one-shot wrote from `run_conversation`.
-            from gateway.session_results import admission_result
-            saved = admission_result(self.authority.db, receipt.admission_id)
-            if saved is not None:
-                out['result'] = saved['result']
-                out['usage'] = saved.get('usage') or {}
-        return out
+        return receipt_payload(self.authority.db, receipt, include_result=params.get('include_result') is True)
 
     async def cancel(self, ref, params):
         admission_id = params.get('admission_id')

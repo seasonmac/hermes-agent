@@ -1,0 +1,37 @@
+{
+  "schema": "hermes-e3-legacy-claim-mac-routing-mirror-v1",
+  "checked_at_utc": "2026-11-24T09:51:36.379250+00:00",
+  "scope": "One retained default Mac Gateway routing index, two already pinned identity archives, and metadata only. Neither message bodies nor individual session documents were opened.",
+  "original": {
+    "attempt_sha256_raw_utf8": "8ad6a1afa8c4d78ba85efe124d03365447565e5df9dd2ea7edaa08be7eebbe38",
+    "trigger_sha256_raw_utf8": "70d30cb1f71811fec071e81ca8647f665cff19594c637ca29be434985ae13aa5",
+    "roster_sha256_canonical_json": "072072381a00499e8ebb357f2beec2f67f0f7ae42be7e64e14dcd4f949e0837b",
+    "controller_archive_sha256": "49833ee01dea60675581602f6b617a3debc3e9221ac1391008404df367c90918",
+    "gateway_archive_sha256": "fd0c85ed424197e05f345e9d81477203b411bdea9213597e87c0c9e9cb7c9df4",
+    "dispatch_utc_from_prior_readback": "2026-11-20T07:20:58.468944+00:00"
+  },
+  "mirror": {
+    "path_relative_to_original_default_profile": "sessions/sessions.json",
+    "sha256": "b5a68f44f052efb603e0970778a93889e01355d73968a01d7e27cb0f4c07c7f9",
+    "bytes": 34382,
+    "owner_mode": "0600",
+    "file_identity_stable_during_read": true,
+    "mtime_utc": "2026-11-20T08:02:21.948470+00:00",
+    "exact_feishu_group_routes": 1,
+    "routes_with_origin_message_id": 1,
+    "matching_route_created_utc": "2026-11-19T05:40:19.710519+00:00",
+    "matching_route_updated_utc": "2026-11-20T08:02:21.941553+00:00",
+    "routes_matching_the_predecessor_mac_native_session": 1,
+    "routes_with_original_trigger_as_origin": 0,
+    "routes_with_predecessor_mac_trigger_as_origin": 0
+  },
+  "method": "Verify both sealed SQLite source digests and deserialize in query-only memory. Resolve the exact original Mac continue by raw attempt and trigger SHA-256 and the Feishu group from the sealed roster. Select the mirror row by origin platform, group, and chat ID. Compare its origin message ID to the exact trigger and its session ID to the earlier Mac turn from the same Mission. Re-read the same mirror digest for the two route timestamps.",
+  "limits": "The pinned Gateway source eb57ec50318e reuses the existing origin when the route already has one. The mirror records routing metadata and has no per-turn history or completeness assertion. The earlier session match confirms the route only. The original acceptance, terminal result, delivery and complete usage remain unknown.",
+  "reservation_remains_held_units": 5000,
+  "effects": {
+    "other_session_documents_opened": 0,
+    "provider_calls": 0,
+    "native_requests_submitted": 0,
+    "runtime_writes": 0
+  }
+}

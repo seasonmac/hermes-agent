@@ -1,0 +1,272 @@
+{
+  "schema": "hermes-o1-duration-readiness-v1",
+  "checked_at_utc": "2026-11-23T04:16:02Z",
+  "scope": "read-only local archive of twelve distinct authenticated field jobs; historical controller-queue-to-original-reply-or-technical-block intervals",
+  "last_archived_private_controller_sha256": "bcceea8147759ad2888e0e5d8009cc0c8ce06aac58373b6da88cdfa4aaaea073",
+  "source_pins": {
+    "archived_shared_sqlite_sha256": "310cc982c22241f34cdd78a1a3f68becb33f655f1c281cb1858ebba7b18daffc",
+    "archive_sqlite_open_mode": "ro&immutable=1",
+    "prior_billing_coverage": {
+      "path": "project-evidence/observability-usage-coverage-bcceea81.json",
+      "sha256": "79971d29098f79eb7b1811496d8381574da8cafd4190277bd3b09e8b6071c8d3"
+    },
+    "latest_field_settlement": {
+      "path": "unseen-text-windows/field-evidence/settlement.json",
+      "sha256": "2dd4a470e0d0a18d00c90c9478ac85c49c12c351c1c36a5aea31be9bb08e1ca2"
+    }
+  },
+  "windows": [
+    {
+      "field_source": {
+        "path": "source-windows/A-scorecard.json",
+        "sha256": "7baca5ede1951e4f1eb6db1a61d8e81097a844f45c6deba639f5339df00ff308"
+      },
+      "mission_sha256": "85dedcb070b83287690f834b25b5747adcb96f9aca921c20e873902c832fb6d4",
+      "contract_sha256": "d09a93171190f236a1bce00fc69533d365544adc39b6cfefc71bfcbe6a1ee462",
+      "started_at_utc": "2026-11-22T13:22:59.277011000Z",
+      "finished_at_utc": "2026-11-22T13:26:48.458507000Z",
+      "duration_seconds": 229.181496,
+      "begin_journal_event": "private_work_queued",
+      "end_journal_event": "private_group_reply_delivered",
+      "original_reply_confirmed_in_shared_ledger": true,
+      "controller_failures": 0,
+      "reported_provider_requests": 18,
+      "reported_tokens": 119621
+    },
+    {
+      "field_source": {
+        "path": "source-windows/B-scorecard.json",
+        "sha256": "ea57d1deb0ea4eed9225bbd846ee8b1349f5c4136fc4b1313707e443fddcafcb"
+      },
+      "mission_sha256": "382051c878b06b18e3e0f7a69f91e3b1f583ad0a5479d299c3469f7ef05e4f4f",
+      "contract_sha256": "26d6ec5965731d7f8729efaab262609fbbf70133a693287b1742c53929ccc650",
+      "started_at_utc": "2026-11-22T13:28:15.223553000Z",
+      "finished_at_utc": "2026-11-22T13:34:23.160422000Z",
+      "duration_seconds": 367.936869,
+      "begin_journal_event": "private_work_queued",
+      "end_journal_event": "private_group_reply_delivered",
+      "original_reply_confirmed_in_shared_ledger": true,
+      "controller_failures": 0,
+      "reported_provider_requests": 23,
+      "reported_tokens": 175447
+    },
+    {
+      "field_source": {
+        "path": "fresh-source-windows/A-scorecard.json",
+        "sha256": "f2f481e3356121b66b1650f361837a5bce2ec2de14b7e6d6be2e73b910bdad2c"
+      },
+      "mission_sha256": "8e742e05f74455d18eaa21c06381a0ea8c8629d2613fad76da6603a9f651d05d",
+      "contract_sha256": "d8465468e239d02857a53d63f2afd85e882263109709337ffcc8e07af141dda0",
+      "started_at_utc": "2026-11-22T14:53:54.251813000Z",
+      "finished_at_utc": "2026-11-22T14:57:32.918490000Z",
+      "duration_seconds": 218.666677,
+      "begin_journal_event": "private_work_queued",
+      "end_journal_event": "private_group_reply_delivered",
+      "original_reply_confirmed_in_shared_ledger": true,
+      "controller_failures": 0,
+      "reported_provider_requests": 19,
+      "reported_tokens": 162315
+    },
+    {
+      "field_source": {
+        "path": "fresh-source-windows/B-scorecard.json",
+        "sha256": "ce40d3ebfad4e8a7d2d62fcd5f08d879ef0b160d42d36665f232e5ee14e7b3d9"
+      },
+      "mission_sha256": "75524fe678a698974334f16fdeb9ed2c07c00e5e9c329f05a23e4c1f7c87cab3",
+      "contract_sha256": "a98249a490c1255d777e0863aad167768230936db3a5b54782198bc993653fbb",
+      "started_at_utc": "2026-11-22T14:58:09.322010000Z",
+      "finished_at_utc": "2026-11-22T15:01:28.849667000Z",
+      "duration_seconds": 199.527657,
+      "begin_journal_event": "private_work_queued",
+      "end_journal_event": "private_group_reply_delivered",
+      "original_reply_confirmed_in_shared_ledger": true,
+      "controller_failures": 0,
+      "reported_provider_requests": 14,
+      "reported_tokens": 89603
+    },
+    {
+      "field_source": {
+        "path": "prospective-index-windows/A-scorecard.json",
+        "sha256": "4b8ae5f71fb8c3552b7c06459681d8c8e4d15da26084320afac62c9ec726be08"
+      },
+      "mission_sha256": "53fb898b8b9eda0027409c8fc118fa3d54e81a68b2542706cd16f1629c352376",
+      "contract_sha256": "400d0910d70d3ef5b93785f468582838f14ef68ef55e3c843c80b28575711d53",
+      "started_at_utc": "2026-11-22T15:48:57.491234000Z",
+      "finished_at_utc": "2026-11-22T15:54:42.265975000Z",
+      "duration_seconds": 344.774741,
+      "begin_journal_event": "private_work_queued",
+      "end_journal_event": "private_group_reply_delivered",
+      "original_reply_confirmed_in_shared_ledger": true,
+      "controller_failures": 0,
+      "reported_provider_requests": 24,
+      "reported_tokens": 221682
+    },
+    {
+      "field_source": {
+        "path": "prospective-index-windows/B-scorecard.json",
+        "sha256": "646cf80fa5ef4107d62982e371da9d00aee91db0a7c15a5e703889b69201e14b"
+      },
+      "mission_sha256": "d3525f79d1edcc968a37b250aa2574db605fe685acb6e2fc740af55891ef5fcd",
+      "contract_sha256": "c99fd383a6512af646f943afdf108b6c836470c8117fe4b886a23340700ee054",
+      "started_at_utc": "2026-11-22T15:55:01.663885000Z",
+      "finished_at_utc": "2026-11-22T15:58:23.101059000Z",
+      "duration_seconds": 201.437174,
+      "begin_journal_event": "private_work_queued",
+      "end_journal_event": "private_group_reply_delivered",
+      "original_reply_confirmed_in_shared_ledger": true,
+      "controller_failures": 0,
+      "reported_provider_requests": 17,
+      "reported_tokens": 125246
+    },
+    {
+      "field_source": {
+        "path": "capability-filtered-2024-windows/A-scorecard.json",
+        "sha256": "931d36ac13e076887ac0bc0a4fdc2aa0e49c1c3b223dadb95ae43cdee905d963"
+      },
+      "mission_sha256": "8473491a526354ff63f55e040ae91a73e9bd6c5afc8beb9d5d3e4c33d2866b4f",
+      "contract_sha256": "8563c65e85ed53107a754d43cdc09f41714e9775459ccbf1cb0f3261f3f7b14b",
+      "started_at_utc": "2026-11-23T02:01:28.747505000Z",
+      "finished_at_utc": "2026-11-23T02:06:12.630074000Z",
+      "duration_seconds": 283.882569,
+      "begin_journal_event": "private_work_queued",
+      "end_journal_event": "private_group_reply_delivered",
+      "original_reply_confirmed_in_shared_ledger": true,
+      "controller_failures": 0,
+      "reported_provider_requests": 19,
+      "reported_tokens": 156651
+    },
+    {
+      "field_source": {
+        "path": "capability-filtered-2024-windows/field-evidence/B-technical-stop.json",
+        "sha256": "7654ccb7f82dd4da17bdade46d0d66900bc467b8f9496e85632aae521ff257af"
+      },
+      "mission_sha256": "74c9214fbe1a1ce6b7dda4a0d71139c2d66e0d07b65d2ac7f6e77ec295879264",
+      "contract_sha256": "0454d6d8a1b3c4f42b8b7942b2bc0600b0a64c2ff901b2fdaaee108f11a4c70f",
+      "started_at_utc": "2026-11-23T02:06:46.045560000Z",
+      "finished_at_utc": "2026-11-23T02:14:32.310044000Z",
+      "duration_seconds": 466.264484,
+      "begin_journal_event": "private_work_queued",
+      "end_journal_event": "private_work_blocked",
+      "original_reply_confirmed_in_shared_ledger": false,
+      "controller_failures": 6,
+      "reported_provider_requests": 12,
+      "reported_tokens": 74590
+    },
+    {
+      "field_source": {
+        "path": "file-processing-windows/A-scorecard.json",
+        "sha256": "ff4d1504acebf98b6a63b7388133b0d385b1a99d19dc87f5d4d625d805821625"
+      },
+      "mission_sha256": "7eb46e4d4f31610193afbc83cadf9befcdcd1fbaac7d9db124aae5a1cc7611c8",
+      "contract_sha256": "338e8d0eebee1e55511a81f31ee1b69c87d01dcf29a083ded52fe1267ca626f7",
+      "started_at_utc": "2026-11-23T02:36:09.377455000Z",
+      "finished_at_utc": "2026-11-23T02:39:49.543815000Z",
+      "duration_seconds": 220.16636,
+      "begin_journal_event": "private_work_queued",
+      "end_journal_event": "private_group_reply_delivered",
+      "original_reply_confirmed_in_shared_ledger": true,
+      "controller_failures": 0,
+      "reported_provider_requests": 20,
+      "reported_tokens": 156344
+    },
+    {
+      "field_source": {
+        "path": "file-processing-windows/B-scorecard.json",
+        "sha256": "2e52e1a184ac611de679ee395d76d980a4d2bea8f4064ab385cc4cefd8522d31"
+      },
+      "mission_sha256": "72e1111de14b8a2d7132ca25cb0459b7dbec6083db352e83154c1f75047cda98",
+      "contract_sha256": "f6817b83d576dc79f54cea86f469fa420f1f451868bc0e266e3913b753605ce2",
+      "started_at_utc": "2026-11-23T02:40:13.538753000Z",
+      "finished_at_utc": "2026-11-23T02:44:16.912870000Z",
+      "duration_seconds": 243.374117,
+      "begin_journal_event": "private_work_queued",
+      "end_journal_event": "private_group_reply_delivered",
+      "original_reply_confirmed_in_shared_ledger": true,
+      "controller_failures": 0,
+      "reported_provider_requests": 18,
+      "reported_tokens": 128007
+    },
+    {
+      "field_source": {
+        "path": "unseen-text-windows/field-evidence/A-terminal.json",
+        "sha256": "11c48fb1e290acc944d12fcbc843470b006c323d4993cd0b15d52146c58ce97e"
+      },
+      "mission_sha256": "5d69f86a27f918a566007f4d1ffb0ea40ae954b66604592cc766cf89f892dfab",
+      "contract_sha256": "26dd7a85d1f7a3c4919be5b2bbf059b2fb9e263c8a211e409cac1ac4940fd522",
+      "started_at_utc": "2026-11-23T03:37:13.080906000Z",
+      "finished_at_utc": "2026-11-23T03:48:00.864945000Z",
+      "duration_seconds": 647.784039,
+      "begin_journal_event": "private_work_queued",
+      "end_journal_event": "private_work_blocked",
+      "original_reply_confirmed_in_shared_ledger": false,
+      "controller_failures": 6,
+      "reported_provider_requests": 8,
+      "reported_tokens": 41756
+    },
+    {
+      "field_source": {
+        "path": "unseen-text-windows/B-scorecard.json",
+        "sha256": "cf0afb02332ab919ca92b643dd30b224214a0f36f63a42c0261e48abd4a16b0b"
+      },
+      "mission_sha256": "e5fc661350055d079ce35f99ca11e4a5c0e4bbacd2976ce9977a378ee97b472f",
+      "contract_sha256": "f4205533b982ebf1212810cd0f19828bbba4ef88511161aaff99a35ae15a7419",
+      "started_at_utc": "2026-11-23T03:48:12.901349000Z",
+      "finished_at_utc": "2026-11-23T03:54:13.318760000Z",
+      "duration_seconds": 360.417411,
+      "begin_journal_event": "private_work_queued",
+      "end_journal_event": "private_group_reply_delivered",
+      "original_reply_confirmed_in_shared_ledger": true,
+      "controller_failures": 0,
+      "reported_provider_requests": 19,
+      "reported_tokens": 155395
+    }
+  ],
+  "archive_wall_clock_span_seconds": 52274.041749,
+  "longest_replied_mission_seconds": 367.936869,
+  "longest_unreplied_technical_mission_seconds": 647.784039,
+  "native_receipts_observed": 123,
+  "total_observed_provider_requests": 211,
+  "total_reported_tokens": 1606657,
+  "billing": {
+    "status": "awaiting_statement",
+    "identifiable_requests": 211,
+    "ambiguous_response_ids": 0,
+    "unkeyed_requests": 0,
+    "incomplete_submission_log": true,
+    "amounts": null
+  },
+  "paid_amounts": null,
+  "formal_duration_gates": [
+    {
+      "gate": "72h",
+      "required_seconds": 259200,
+      "status": "not_started",
+      "frozen_start_utc": null,
+      "verified_end_utc": null
+    },
+    {
+      "gate": "7d",
+      "required_seconds": 604800,
+      "status": "not_started",
+      "frozen_start_utc": null,
+      "verified_end_utc": null
+    },
+    {
+      "gate": "30d",
+      "required_seconds": 2592000,
+      "status": "not_started",
+      "frozen_start_utc": null,
+      "verified_end_utc": null
+    }
+  ],
+  "minimum_ordered_elapsed_seconds_after_authorized_start": 3456000,
+  "blocking_prerequisites": [
+    "Verified cross-host and production-entry C3/C3a recovery on approved same-build endpoints",
+    "Authorized frozen longitudinal mission and purpose, versions, authorities, UTC sampling/fault/stop plan, owners and budget including unsettled tail",
+    "Authorized vendor exports for statement currency/period and independent paid settlement evidence"
+  ],
+  "new_live_observation_started": false,
+  "new_live_gateway_calls": 0,
+  "new_model_requests": 0,
+  "new_messages": 0
+}

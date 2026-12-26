@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "scope": "one local synthetic Chrome file case",
+  "mounted_storage": {
+    "capacity_bytes": 67108864,
+    "distinct_device": true,
+    "common_browser_and_case_root_verified": true,
+    "owner_only": true,
+    "empty_after_child": true
+  },
+  "host_cleanup_verified": true,
+  "detached": true,
+  "no_provider_or_mission_calls": true,
+  "provider_source_sha256": "979af0f90abe1cd3982eac07c357c51c7e832d71a0d6f055311d8db23e3fdeb1",
+  "native_receipt": {
+    "schema": "private-browser-file-case-v1",
+    "status": "passed",
+    "case_id": "case_alpha",
+    "candidate_sha256": "45c5e15aeae301f9ce060993a8b93f6df0f7e2e41f80df80ccd204687eb2aac0",
+    "artifact_sha256": "95260eb9eb6d0cb307f9959f8231b027529062636bfa98e67fa440cccac69047",
+    "authority_sha256": "03f04701189e04f2755c65fd45d36b7ceb34ce3a91d8a2cb842a3354f0feab33",
+    "plan_sha256": "9d7d5f8ab318c0a1004152170bf56d4bdd64ebd618727d16b4a3f6972895ad43",
+    "qa_attempt": "turn:review-alpha",
+    "source_sha256": "5d490f8fe70b126837137e23001d984831aab574de2223dd8d7f0b6d1e1a70ad",
+    "base_driver_sha256": "7882c4a3f68ca057b885dba20e79a9268e5511e5fa68021166a948b5165cc0de",
+    "browser": {
+      "product": "Chrome/158.0.8127.36",
+      "protocolVersion": "1.3"
+    },
+    "fixture": {
+      "id": "fixture_alpha",
+      "mime": "text/plain",
+      "bytes": 16,
+      "sha256": "c1f463a155bc72854cb0b0cefdb6cb80b0e47e6fb73315c5568935f1a473bae5",
+      "native_path_verified": true
+    },
+    "download": {
+      "bytes": 33,
+      "sha256": "53f98cdc1f7e62bcd55f0e4346b23f2ac562db0f16af27482aad83a93e010a28",
+      "guid": "141a83f0-a1d2-4de9-8695-3069dcc0fbc5",
+      "frame_sha256": "417059d1a9acf678d472a76eefc9963daa16ee947324ff44dcd1d3aee73788e3",
+      "completed": true,
+      "native_path_verified": true
+    },
+    "receipt_sha256": "a54eabc30c7295b6f185968069f5432c6e1afbf2c4deae7c72dc314fbbe5b138"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "release": "ebc954fbf3e588566509663c89d7a8aa2369eae1c47b97d3b8191c7995f550d3",
+  "active_and_healthy": true,
+  "previous_release": "ecffc4cf05c2a764f45956fbaeab1441126f54f4dcd015c90d8a3bf53577ce29",
+  "new_mission_only_flags": [
+    "group_proposer_citation_repair_v1",
+    "group_repeat_replan_v1"
+  ],
+  "deployment_history_sha256": "ae38a009cd0a5f53e560c86e33e1a9bd49c5af5be510f8c677a23eee379eeb09",
+  "fixture_sha256": "4289602f339a72590c2010f13c571a4cfbfdad3385da20b94507b36f0aacfa90",
+  "original_report_sha256": "a933ee1a42889405000d9ae2ae7cc71c6829d1e2ffc9f6fe6b6843aa8833361c",
+  "candidate_report_sha256": "2d279f29426f0753899339f9a26dcef25f164325262400dbfdea37d6798730ee",
+  "historical_replay_sha256": "97582564768d876e440e140c548c7d84079c8cb3aed8a34ad79e3442c14a5856",
+  "stable_input_files": 652,
+  "settled_unchanged": 15,
+  "blocked_unmodified": 2,
+  "replay_no_forbidden_events": true,
+  "replay_exact_missions_and_scorecards": true,
+  "changed_controller_files": [
+    "private_citation_handoff.py",
+    "private_evidence_handoff.py",
+    "private_feishu_observation.py",
+    "private_feishu_service.py",
+    "private_group_rounds.py",
+    "private_investigation_history.py",
+    "private_ledger_summary.py",
+    "private_mission.py",
+    "private_proposer_citation_repair.py",
+    "private_proposer_recheck.py",
+    "private_repeat_replan.py"
+  ]
+}

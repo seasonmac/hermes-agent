@@ -1,0 +1,47 @@
+{
+  "controller_release": "7312df538992b39218d6c66034474f65f0eca5d0685fa1f78c7bb96019560699",
+  "protocol_sha256": "2446e32538a7ab0b6d2ed86dbd0fa149a1a9b361223a3dd523b6d6c51e7a0d75",
+  "experiment": "season-p0-file-processing-windows-20261123",
+  "archived_after_genuine_terminal": true,
+  "totals": {
+    "authenticated_starts": 2,
+    "original_replies": 2,
+    "dual_native_verified_replies": 2,
+    "operator_redrives": 0,
+    "controller_failures": 0,
+    "model_visible_members_by_window": {
+      "A": 6,
+      "B": 6
+    },
+    "provider_requests": 38,
+    "reported_tokens": 284351,
+    "native_gets": 19,
+    "development_starts": 0,
+    "signed_private_packages": 0,
+    "exact_package_unseen_input_passes": 0,
+    "invoice_amount": null
+  },
+  "d3_natural_positive_correction_and_independent_review": true,
+  "independent_review_zero_visible_retry_activated": false,
+  "e3": "open_no_qualifying_deliveries",
+  "findings": {
+    "A": "valid firsthand source; independent reviewer returned a noncontiguous quotation, admission blocked",
+    "B": "versioned same-author coordinate correction passed; independent reviewer held for unverifiable real document workflow"
+  },
+  "cumulative_field_admissions": 10,
+  "cumulative_field_original_replies": 9,
+  "cumulative_qualifying_deliveries": 0,
+  "verification_seals_sha256": {
+    "A-scorecard.json": "ff4d1504acebf98b6a63b7388133b0d385b1a99d19dc87f5d4d625d805821625",
+    "B-scorecard.json": "2e52e1a184ac611de679ee395d76d980a4d2bea8f4064ab385cc4cefd8522d31",
+    "field-evidence/A-operations.json": "df3ceb40d0ed0bd3203b3a5ca8a5fb41795b70df101e3300a7075eb73c691450",
+    "field-evidence/B-operations.json": "0bc4bc0b6bd327c5038d46e9b26c6642b20c4e5abbe2860c081514f41781855b",
+    "field-evidence/A-terminal.json": "1362fa2ec0dd6a6f79cf519df578e4f5c42b5a93a960eba96882a88b18bd9847",
+    "field-evidence/B-terminal.json": "9e83338769a4afa3f3ef1d52de456d60a487b66de73a034ff7edf9bf9e0c81aa",
+    "field-evidence/source-coverage.json": "f3330785168876a47f277afa70131efe542661f9abc94ba8274da8a52f558179",
+    "field-evidence/A-citation-audit.json": "e8fe61e2eceaf29c30f16a10959344057a6b9ca413de8015eeaf2fa7a8f4001b",
+    "field-evidence/B-citation-audit.json": "a071a11fd5821790158b94265ae9aa125ce6f4c4543d133c0c620d059a0043ed",
+    "field-evidence/A-review-quote-audit.json": "ad86be0ee285e0403205f1ad7ba35352fe7dbd60e23a20611b28eff68b91092a",
+    "field-evidence/B-file-capability-audit.json": "aa78ee76019297a42c51992aa72a491ca7e098564207ad2bc3f65f998ce09561"
+  }
+}

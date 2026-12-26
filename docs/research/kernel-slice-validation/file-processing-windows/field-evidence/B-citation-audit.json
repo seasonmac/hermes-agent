@@ -1,0 +1,48 @@
+{
+  "release": "7312df538992b39218d6c66034474f65f0eca5d0685fa1f78c7bb96019560699",
+  "exact_private_receipts": true,
+  "windows": {
+    "B": {
+      "source_rechecks": [
+        {
+          "round": "main",
+          "original_and_recheck_same_investigator": true,
+          "original_receipt_sha256": "41e7056839fd734ceff035ec5207456c35db407d0efece2a1caf889078ac430a",
+          "recheck_receipt_sha256": "72e9b7d9db4772599675f42cf5d9b6eb37b55c087ac8ed4196cb90b6a43c8d38",
+          "cited_urls": 2,
+          "recheck_authorized_urls": 2,
+          "recheck_attempted_urls": 2,
+          "recheck_exact_capture_urls": 2,
+          "correction_authorized": true,
+          "independent_reviews_completed": 1,
+          "source_recheck_blocked": false,
+          "correction_trigger": "selector",
+          "observations_match_count": true,
+          "correction_attempt_count": 1,
+          "correction_by_original_investigator": true,
+          "correction_new_gets": 0,
+          "correction_receipt_sha256": "b0fe4f6ffb5b70eef8a8baf113182fb8025c263dda44f9acc310ca3d27521ef9",
+          "correction_targeted_urls": 1,
+          "coordinate_contract_present": true,
+          "correction_evidence_verified": true,
+          "corrected_observations": 2,
+          "displayed_range_selections": 1
+        }
+      ],
+      "firsthand_primary_records": [
+        {
+          "round": "main",
+          "supported_primary_binding": true,
+          "primary_endpoint_sha256": "28aef9e999340ed46f24dc29a86863843be0859b4b12e349fffbafc17fa3f275",
+          "exact_primary_read": true,
+          "source_bytes_verify_identity": true,
+          "original_exact_primary_reads": 0,
+          "recheck_exact_primary_reads": 1,
+          "primary_read_receipt_sha256": [
+            "72e9b7d9db4772599675f42cf5d9b6eb37b55c087ac8ed4196cb90b6a43c8d38"
+          ]
+        }
+      ]
+    }
+  }
+}

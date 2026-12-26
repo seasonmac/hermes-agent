@@ -1,0 +1,36 @@
+{
+  "schema": "hermes-e3-legacy-cutover-boundary-local-v1",
+  "scope": "synthetic classic Feishu continuation, exact rebuilt controller releases, temporary local ledgers",
+  "history_pin_code_sha256": "a7d4f9f3241f3fdcfe7f5c15a4b04f6273452f0668799f90a3db35da1ca5507c",
+  "independent_fixture_driver_sha256": "fe0ff856de9f9ec54d0d28698dc2ab92effe42d8e4dbe164da51df33b41ad288",
+  "sealed_releases": {
+    "c7ffb979523c3ce9e30f9bece66ae56b985a89aff9eb89ef06e9b9c1313c5b5f": {
+      "rebuilt_files": 96,
+      "raw_replay_sha256": "062bf79c706c98bcbd7886d9666d08fe8ef6abb8053b7fc459ee09370b9e763a"
+    },
+    "4f21b4e69f41bff64eb81ef56cdfb1075188c7cbad98860f15cec3e19eeb7c99": {
+      "rebuilt_files": 96,
+      "raw_replay_sha256": "bec456b86351d5e40b78649ccdb4d4b7a8869063b6c348483b8017d92d554c5e"
+    }
+  },
+  "same_in_both_releases": {
+    "history_pin_changed_by_authorized_completion": true,
+    "duplicate_preserved_history": true,
+    "wrong_route_preserved_history": true,
+    "late_terminal_writes": 1,
+    "new_attempts": 0,
+    "new_projections": 0,
+    "original_attempt_usage_records": 0,
+    "retained_synthetic_reservation_units": 5000,
+    "paid_model_calls": 0,
+    "external_messages": 0,
+    "historical_attempt_replayed": false
+  },
+  "field": {
+    "historical_execution_outcome_established": false,
+    "historical_reservation_released": false,
+    "existing_cutover_gate_changed": false,
+    "new_missions_started": 0,
+    "production_updates": 0
+  }
+}

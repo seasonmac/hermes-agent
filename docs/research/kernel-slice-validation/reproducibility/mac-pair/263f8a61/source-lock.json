@@ -1,0 +1,19 @@
+{
+  "schema": "hermes-mac-pair-mission-source-lock-v1",
+  "plugin_id": "mission-feishu-local-pair",
+  "plugin_source_sha256": "263f8a61bd358a457a1fc7a7251101e56e679ca0a5bbe6c7e67c47c2042cd082",
+  "source_archive": "source-f2ea1e48ddc940aafe50b992e7d19a8554523b7845dcf50f0acf5db4f0cf9f1b.zip",
+  "source_archive_sha256": "f2ea1e48ddc940aafe50b992e7d19a8554523b7845dcf50f0acf5db4f0cf9f1b",
+  "members": {
+    "__init__.py": {
+      "bytes": 47153,
+      "sha256": "263f8a61bd358a457a1fc7a7251101e56e679ca0a5bbe6c7e67c47c2042cd082"
+    },
+    "plugin.yaml": {
+      "bytes": 263,
+      "sha256": "c3ac3ff8006b4b560cd9e10a2f75698790fece98b235ac1cce9b209ec9296116"
+    }
+  },
+  "isolated_controller_release_sha256": "c7ffb979523c3ce9e30f9bece66ae56b985a89aff9eb89ef06e9b9c1313c5b5f",
+  "scope": "Same-room Mac pair integration candidate. Source and a distinct plugin manifest only. No gateway settings, production credentials, native receipts, controller ledger or live activation."
+}

@@ -1,0 +1,35 @@
+{
+  "field_enabled": false,
+  "implementation_sha256": {
+    "c4_advisory_boundary.py": "389298ff88314a994f38f8cf5ae389fe9ffc779a244f336faa6e80b4baf944bd",
+    "c4_advisory_wire.py": "553c2c1525334f2e385fef6c8e9cdd41bd50f557735ddfb1486cac15ecd678a7",
+    "test_c4_advisory_boundary.py": "d720b4fcf4feacb24fba7c92d516e6843b0351e3a6479aa49cb0eb39ac6aec94",
+    "test_c4_advisory_wire.py": "a3e227b8c8f9bc708c38b1a8bc4c46d58f6724b7663ac4cb93ab51ae518ee1fe"
+  },
+  "preserved_e3_source_sha256": {
+    "native_generation_worker.py": "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046",
+    "native_mission_worker.py": "80943596402b721aaa33a8e1366440ea5d8600b9778605f0ffbf3f033ae48d36"
+  },
+  "production_counter_enrolled": false,
+  "production_router_field_acceptance": false,
+  "provider_calls": 0,
+  "recorded_at_utc": "2026-11-23T17:22:42.240744+00:00",
+  "regression": {
+    "failed": 0,
+    "files": 5,
+    "passed": 118,
+    "stdout_sha256": "77dd457d25a43122402bf7358f31b44e1872e98bfc6415bbb94aca1be506c6d3"
+  },
+  "review_red": {
+    "body_timeout_lost_headers": {
+      "failed": 1,
+      "stdout_sha256": "8b07e406f9b50b2073816747640aa6fba83ecc4d3dff388aa8675522444bf5cc"
+    },
+    "malformed_provider_choices": {
+      "failed": 2,
+      "stdout_sha256": "7ac4efe7984eb6c1c62be31b0658cc1dc690cce58d6f4728c4a69df5998cf459"
+    }
+  },
+  "schema": "hermes-c4-advisory-wire-boundary-local-v1",
+  "scope": "Dedicated C4 request preparation and final synchronous HTTP boundary exercised through the existing ProviderEvidence with in-memory HTTPX responses and no network."
+}

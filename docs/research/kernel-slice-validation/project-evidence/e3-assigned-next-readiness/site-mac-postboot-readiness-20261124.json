@@ -1,0 +1,35 @@
+{
+  "schema": "hermes-e3-mac-postboot-readiness-v1",
+  "checked_at_utc": "2026-11-24T12:37:04.229579+00:00",
+  "predecessor_receipt_sha256": "aa0f81aeda61e3cf1713bb2921f094aa34c90ca18a71579d10ab1af46e45557c",
+  "registered_controller": {
+    "pid": 1165,
+    "previous_observed_pid": 68670,
+    "same_pid_before_and_after": true,
+    "accepted_launchd_command_matches_verified_plist": true,
+    "four_preserved_file_digests_match": true,
+    "installed_release_sha256": "c7ffb979523c3ce9e30f9bece66ae56b985a89aff9eb89ef06e9b9c1313c5b5f",
+    "source_files": 96,
+    "source_owner_writable": 96,
+    "settings_owner_writable": 3
+  },
+  "original_store": {
+    "journal_mode": "delete",
+    "user_version": 5,
+    "empty_gate_table_present": false,
+    "query_only": true
+  },
+  "candidate": {
+    "release_sha256": "e0a0ed92b7c5832c18790c636182bc1bb19d097b514b9d992b458297dfee91e5",
+    "source_lock_sha256": "1772cb5d045803bb619a7eec61d52f31276ec79821ae2fc025acd305549527d6",
+    "rebuild_verified_file_count": 98,
+    "present_in_live_release_parent": false
+  },
+  "effects": {
+    "production_writes": 0,
+    "service_starts": 0,
+    "messages": 0,
+    "model_calls": 0,
+    "source_transfers": 0
+  }
+}

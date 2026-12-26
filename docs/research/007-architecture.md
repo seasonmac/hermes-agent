@@ -45,7 +45,7 @@ Router 是按需调用的模型角色。直接寻址由程序完成，Router 只
 | step_dependencies | 所属 Step 修订、依赖 ID、上游引用、dispatch/acceptance 门槛、设立依据及变更权限 | **唯一的执行依赖定义**；未完成上游可待绑定，修改须经授权并产生新修订 |
 | workflows / workflow_members | 计划版本、编排位置、Step 修订与依赖 ID 引用 | 仅组织已有工作；删除计划节点不删除其依赖或历史 |
 | dependency_bindings | 依赖 ID、所用 Decision/证据版本、input_set 或验收引用 | 明确某次派发或验收采用了哪个结果，不能用后来版本覆写 |
-| attempts / attempt_dispositions | Attempt 归属、请求与配置快照、原生执行关联、状态；处置依据、批准人、范围、残留风险 | 终态与处置分开；处置可解除特定阻塞，同时撤销旧 Attempt 推进业务的资格 |
+| attempts / attempt_dispositions | Attempt 归属、请求与配置快照、原生执行关联、状态；处置依据、批准人、范围、残留风险及反证 | 终态与处置分开；处置可解除特定阻塞，同时撤销旧 Attempt 推进业务的资格；隔离被反证时撤回接续授权，保留历史 |
 | agents / bindings | 逻辑成员身份、角色、设备、会话、配置版本、绑定是否退役 | 在线状态不是身份；已退役绑定不接新工作 |
 | messages / deliveries | 作者、收件人、原请求、回复关联、正文指纹；通道投递及回执 | 同 ID 不同内容拒绝；接收请求不等于业务验收 |
 | decisions | 对象及版本、接受者、授权来源、依据、审查条件、适用性 | 历史决定保留；过期决定不满足新的依赖检查 |
@@ -60,6 +60,7 @@ Router 是按需调用的模型角色。直接寻址由程序完成，Router 只
 
 例如，A 的验收要求 B 独立核对。该门槛属于 A 的 Step 修订，Workflow 只引用它。Lead 删除图中的 B 节点不能使 A 自动通过；必须按 [依赖变更规则](002-authorization.md#dependency-changes)处理。重新验收时，dependency_bindings 另记实际采用的新 Decision，保留原绑定供追溯。
 
+<a id="message-contract"></a>
 ### 消息合同
 
 | 字段组 | 含义 |
@@ -68,12 +69,14 @@ Router 是按需调用的模型角色。直接寻址由程序完成，Router 只
 | `origin` | 认证来源、平台事件、真实作者及权限范围 |
 | `sender_agent_id` / `recipients` | 逻辑直接寻址，作者由受信绑定确定 |
 | `mission_id` / `contract_revision` / `collaboration_id` | 工作与费用归属 |
-| `step_id` / `step_revision` / `request_id` / `reply_to` | 执行及回复关联；纯消息工作也先登记 Step |
+| `sender_step` / `recipient_step` / `request_id` / `reply_to` | 区分发送工作和接收工作，分别保存 `step_id` 与 `step_revision`；原请求使用独立业务 ID 和明确的回复引用 |
 | `kind` / `body` / `artifact_refs` | 受控消息类别、原文或引用、来源和敏感级别 |
 | `wake_policy` / `expires_at` | 何时可以触发输入、何时失效；内核切片使用空闲后准入 |
 | `wait_for` / `proposed_dependencies` | 等待哪个回复事件，以及建议增加的结果依赖 |
 
 消息可提出 `required_for` 依赖，但它只有在授权检查后写入 step_dependencies 才生效。`kind=control` 同样不是权限：人的批准核验身份与版本，同伴正文中的“已批准”只是来源数据。
+
+[内核切片协议 v1](kernel-slice-validation/protocol-v1/README.md)冻结切片内持久记录的 `request`、`reply`、`receipt` 和 `control` 线格式。切片每份业务消息指定一个收件人，运行时从受信绑定确定发送者及发送 Step，并解析接收 Step。上表还描述完整首版需要的投递、来源和等待信息。其中部分属于适配元数据或独立状态记录，例如原生 ID、证据引用、期限和执行依赖。
 
 ## 适配端口描述语义，不伪装统一实现
 
@@ -118,7 +121,7 @@ T0-P 使用源码 `cf02ef9e5196649b0884b0fd4e9ca341b42cc9bb`、Python 3.14.9，�
 
 ### 身份和业务回执怎样关联
 
-普通 handler 没有原生 turn_id/tool_call_id；观察钩子有某字段，也不代表 handler 一定收到它。初步方案以显式业务 `request_id`、正文指纹和受信会话绑定核验当前 Attempt。重复请求复用持久回执，内容冲突拒绝。当前测试返回的 JSON receipt 尚不是这个产品回执。
+普通 handler 没有原生 turn_id/tool_call_id；观察钩子有某字段，也不代表 handler 一定收到它。先由受信会话绑定证明工具调用归属当前 Attempt，再用业务 `request_id` 与原文查找请求及持久回执。重复请求复用回执，内容冲突拒绝。历史探针返回的 JSON receipt 只证明公开入口能携带返回值。
 
 conversation_id 可能跨压缩保留，也可能被子 Agent 共享；session_id 又可能随压缩变化。二者均不能单独作为逻辑成员身份。缺少唯一绑定就拒绝，不能回退为默认 Agent。中断、压缩或工具重放后的准确关联仍需验证，未证明前不开启自动重放。
 

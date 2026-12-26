@@ -1,0 +1,59 @@
+{
+  "interpretation": {
+    "actual_pm_currency_proved": false,
+    "automatic_restart_policy_active": true,
+    "candidate_started": false,
+    "managed_self_update_mechanism_proved": false,
+    "scope": "same checkout and default launch home as indicated by the running unit; known markers only",
+    "self_managed_lexical_relaunch_is_conditional": true
+  },
+  "marker_readback": {
+    "executed_candidate": false,
+    "native_selected_fields": {
+      "ActiveState": "active",
+      "MainPID": "2472373",
+      "NRestarts": "0",
+      "NeedDaemonReload": "no",
+      "Restart": "always",
+      "Result": "success",
+      "committed_install_facts": "present",
+      "git_pull_marker": "absent",
+      "home_update_marker": "absent",
+      "install_.repair-incomplete": "absent",
+      "install_publication.json": "absent",
+      "install_source-completion-pending": "absent",
+      "tree_.hermes-update-zip-swap": "absent",
+      "tree_.lazy-refresh-incomplete": "absent",
+      "tree_.update-incomplete": "absent",
+      "tree_dependency_config": "present",
+      "tree_install_stamp": "absent",
+      "update_mechanism": "unknown"
+    },
+    "observed_utc": "2026-11-24T08:54:45.838897+00:00",
+    "pm_selected_generation_proved": false,
+    "pm_worker_currency_executed": false,
+    "same_running_process_invocation_sha256": "e2ae6c6aab3f3657c3e92728f263c1b47f19717433a0d6445e39557e82b7b8f2",
+    "schema": "hermes-e3-native-readable-pm-startup-marker-scope-v1",
+    "source_transfers": 0,
+    "writes": 0
+  },
+  "marker_readback_sha256": "e65f91530423f9755dee104853060138d5aef3c3994d86bcd752e01c77460de9",
+  "root_and_dependency_readback": {
+    "native_selected_fields": {
+      "ActiveState": "active",
+      "MainPID": "2472373",
+      "dependency_generation": "recorded_and_present",
+      "profile_blessed_root": "other",
+      "recorded_dependency_facts_sha256": "a155a6b25a1c15cf6c674f2a3ec6aa27afe9738eba6f2a788af4a9e0c53a1250",
+      "system_blessed_root": "other"
+    },
+    "observed_utc": "2026-11-24T08:57:10.600321+00:00",
+    "pm_worker_currency_executed": false,
+    "running_invocation_sha256": "e2ae6c6aab3f3657c3e92728f263c1b47f19717433a0d6445e39557e82b7b8f2",
+    "schema": "hermes-e3-native-stampless-root-and-dependency-readonly-v1",
+    "source_transfers": 0,
+    "writes": 0
+  },
+  "root_and_dependency_readback_sha256": "ad6e1bae80f7a98bbb7dbf51d28b1ea6b96b35402fe4b5457803ef78f27a05b8",
+  "schema": "hermes-e3-native-stock-pm-readback-v1"
+}

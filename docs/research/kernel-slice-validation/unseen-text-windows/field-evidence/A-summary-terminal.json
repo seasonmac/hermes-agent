@@ -1,0 +1,30 @@
+{
+  "window": "A",
+  "controller_release": "bcceea8147759ad2888e0e5d8009cc0c8ce06aac58373b6da88cdfa4aaaea073",
+  "worker_sha256": "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046",
+  "claimed_native_summary_attempts": 1,
+  "original_worker_envelope_sha256": "70896c8e0186b50eabdfc85f6ea72428000edbe16be9d5865a702b9fa4703651",
+  "original_worker_packet_sha256": "c796eec53ebc9797c0d5caa52718a53bf840db495334f36dc5d2214b0c2096e6",
+  "normalized_controller_receipt_sha256": "4329ee0c4ddd2fad06038a304ac0d2e3e189fc516a835bd8c2a382076ab7dc18",
+  "controller_replayed_exact_worker_envelope": true,
+  "native_terminal_status": "failed",
+  "native_error_class": "RuntimeError",
+  "native_detail": "native turn unspecified",
+  "native_exit_reason": "unspecified",
+  "observed_worker_turn_id": true,
+  "matching_final_response": false,
+  "classified_terminal_receipt": false,
+  "controller_attempt_state": "unknown",
+  "native_summary_provider_requests": 1,
+  "wire": {
+    "http_status": 200,
+    "finish_reason": "stop",
+    "visible_bytes": 0,
+    "visible_sha256": null,
+    "tool_calls": false
+  },
+  "final_group_failure_count": 6,
+  "final_group_error": "NativeTurnFailed",
+  "original_reply": false,
+  "operator_redrives": 0
+}

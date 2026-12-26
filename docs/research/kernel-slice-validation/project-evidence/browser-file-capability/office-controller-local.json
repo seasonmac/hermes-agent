@@ -1,0 +1,33 @@
+{
+  "scope": "local normal private controller; synthetic authenticated native receipts; actual Chrome",
+  "opt_in": "private_office_acceptance_v1",
+  "tests": {
+    "files": 7,
+    "passed": 80,
+    "failed": 0,
+    "log_sha256": "7e8ddbec22c3250e7a51abe2e2e118341d121c08a71163fd8ef8bb0a01113729"
+  },
+  "local_source_pins": {
+    "integration/private_mission.py": "63a2d21f3fb056668981e536c5855c02710ac5eca5205b9e10f8342ffd123ace",
+    "integration/private_demand_alignment.py": "4160333a35f1c6263ff17a81ec1d6b5caf14bf1248fd01b747c8f9213c607c91",
+    "integration/private_file_acceptance.py": "6224a27067fd5c5f1cad846af2611e8817c4dc4359c45a751344d1516a6d54b5",
+    "integration/private_office_acceptance.py": "fde344b8c5b84f0491bbd64a60b27491a17c83b7b615bc3302b9b135363ad47f",
+    "integration/private_office_fixture.py": "da60837a7ee78c7e59900ff84a0c5c9e5f6a853513586d492995831183c41acb",
+    "integration/private_office_file_semantics.py": "52458768fc3701dd9ca77ea10c18fc317a212976a6e60e9eb8a3adc395a08e74",
+    "integration/private_browser_file_case.py": "c7e6498f4850fc8e3b736258802a2a1efa3bf312a8ef348873a871c8bae194f0",
+    "integration/test_private_file_acceptance.py": "829369d85a9b2771f1432a8deb72f3c009fe9d692a1a00fcea79f64dab80ac70",
+    "integration/test_private_office_acceptance.py": "737d83dbad42ba8b27909577c9509563620233d74fcdda5cb298f4218a94b923",
+    "integration/test_private_office_controller_fixture.py": "831733267298dcbea4adff8913b9c3e32eaced20897b0123ff112d63fa09813e"
+  },
+  "verified": [
+    "reviewer-only seal before development",
+    "exact original input BLOB and prebuild journal in one transaction",
+    "isolated Chrome same-bundle download and independent structure",
+    "cold signed package and access replay with ZIP writing disabled",
+    "missing archive or journal blocks before development",
+    "original invalid-case outcome replays with ZIP writing disabled",
+    "text lane and exact signed access regression"
+  ],
+  "field_missions_started": 0,
+  "field_deployed": false
+}

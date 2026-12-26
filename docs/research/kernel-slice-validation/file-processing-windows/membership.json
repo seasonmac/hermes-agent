@@ -1,0 +1,48 @@
+{
+  "sampling_sha256": "694024da960f2939ec36d98cc46a6889745f8d77fc15180baf68c82fe69eda38",
+  "prior_primary_identity_count": 12,
+  "prior_primary_sha256": [
+    "0c1f4532fda0b6c86c2e8f5fd62bcd34da55f1ed2406a4a536957bce429c8824",
+    "21dc74cb3e80f2192799ea5850789947c2543359aba343dfe159404b105ec4a3",
+    "2fcb7edba1782e9947eb2898dc2e219fa3e449b5863c499cbfd08486dba723af",
+    "30e23fbad0ca7025c452ed0ef379e9522640efcd6b1fb008ecd7707b203dcc49",
+    "4b0df5ed433a97e7dfadc53ff17107b7eeb6209d90316e1497a87f267600da66",
+    "4f41a5448126715cc7cce6c59b04a7446e6cc0119b420d532092ed7a5f164a4b",
+    "94f5cb79fd08af47c23f74d1613694167b25773598dbcbd1a5ce97c624a00901",
+    "c560d6da671b94345e86024d40a344e05995c38995d477decfb8c1d537bca4fe",
+    "cbeb5f0cd551a8c16000a8a2d2ec3abf07e4eb81a05f1b170bd78c2909135b4f",
+    "d5418e107db43bb9bdf27c55ece5be1187c0f7467c72e2412597783fc1360c2b",
+    "f3c8e7ac701f56604520ff101e175254a95854244501546953ceca23ad83ae96",
+    "f8dd45626c375e666d1fa225a5573333f6ba5fd6661d55fb0835652f7aed4223"
+  ],
+  "windows": {
+    "A": {
+      "retrieved_utc": "2026-11-23T02:26:25.147196+00:00",
+      "body_sha256": "4c25ecc152763ca1141a3dbe17f1a0221b18eda0259e8162c8b1b7379c65e666",
+      "members_sha256": [
+        "1324a4d45f2e417b809a15c418b3300c966fa09e3978215b1107a63211905dd2",
+        "2850e25749ac9f3331bcd4dc750bdb400f177de697f2c6f8b55f4fc2f9c4fc1d",
+        "ae0fe51a376176a5986d92fe79201cc80322b9f9c5a1c63c92c77457486c1ec5",
+        "98555857de7410def9cf695e50bb17959a8c014f19e8ef320b48d8ae9466ce55",
+        "d9d3dfdbbf210d67e79a79ba7b1f91fcf00a4ad68dd6e013d23670d8f94f67a3",
+        "60f1da302cce287d5dc450d72a34c9ca85ed1e3702be725f644392dff54f67c6"
+      ],
+      "previously_proposed_count": 0,
+      "previously_sampled_count": 0
+    },
+    "B": {
+      "retrieved_utc": "2026-11-23T02:26:26.219574+00:00",
+      "body_sha256": "c3c2898d7a70a54a581e707118893c79972dbde5e7e21b2cdf0dd8db331fa7e4",
+      "members_sha256": [
+        "7efde65972a60295638cc2b217b533fed8f9cab4400aae9b8cb5eb791e780a9c",
+        "c1a9793e4f14df03c25fdba53aa2d01d4d59158676e83b9a531a6a3e3ad4c6fe",
+        "56fcbad17a3e820709857af2f5cd66b13331ecfbf90eaa23e4bd06b7efcaeb08",
+        "7012bc670eedbee9f797a08e9ba79bc8565f2d6cf366422bc564f649a54bc5ae",
+        "fb03286ac98aa4328de0a5224cabe3e0c1d0b378b503a1ab2951349698bfdd3a",
+        "5c5e00e541d186c17bc4fc92a0efa3c00639f4cbca81b81c5cbba15c2258865a"
+      ],
+      "previously_proposed_count": 0,
+      "previously_sampled_count": 0
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "scope": "local synthetic native reviewer routes; real Chrome through the isolated file-case worker; test-only owner storage",
+  "bounded_volume_mocked": true,
+  "deployed": false,
+  "model_or_provider_calls": 0,
+  "results": {
+    "valid": {
+      "development_starts": 1,
+      "signed_releases": 1,
+      "case_receipts": 2,
+      "proof": {
+        "status": "passed",
+        "candidate_sha256": "aefae7fc1a772ca29030ef8d3b3cfaae9008bf67684d9441e3108c3921300d4d",
+        "commitment": "b8b339e48005a60a299b8561f272a91825b1a819325749b71ab763824f3a8639",
+        "qa_attempt": "turn:d881c180c2557862056b23959df5537da18c799b2a49a3883e515ae9fad871a1",
+        "reviewer": "mac",
+        "cases": {
+          "first": {
+            "condition": 1,
+            "receipt_sha256": "13f77272a8e51ba605d05ae478d5acd96200f079b54d192de7e96993f3402dcf"
+          },
+          "second": {
+            "condition": 1,
+            "receipt_sha256": "8fd1997d2506cbcc9660df1e2741fe5e3d4fab198e6ac2ef326edd2b519d3bd6"
+          }
+        }
+      },
+      "case_seal": {
+        "admission_attempt": "turn:5e974aa5ea32023f55d10515c0e3244a911d0e4b9e7ae83ee42d10c981aebf08",
+        "case_native_receipt_sha256": "fbfbd3046849e32505cabc65b4ad8d208a53d99c88794363c0c5bee97125e955",
+        "commitment": "b8b339e48005a60a299b8561f272a91825b1a819325749b71ab763824f3a8639",
+        "revision": "cd57843fd6cd30e794da86a03e70ae77cf369a038f90692b838c18af213aafc0"
+      },
+      "driver_seal": {
+        "base_driver_sha256": "7882c4a3f68ca057b885dba20e79a9268e5511e5fa68021166a948b5165cc0de",
+        "candidate": "aefae7fc1a772ca29030ef8d3b3cfaae9008bf67684d9441e3108c3921300d4d",
+        "plan_native_receipt_sha256": "e4c7d71f5df408041231c5632f5ee077b527eabfde027ff7af0ec461fb9085b2",
+        "source_sha256": "5d490f8fe70b126837137e23001d984831aab574de2223dd8d7f0b6d1e1a70ad",
+        "storage_driver_sha256": "979af0f90abe1cd3982eac07c357c51c7e832d71a0d6f055311d8db23e3fdeb1"
+      },
+      "cases": [
+        {
+          "case_id": "first",
+          "input_bytes": 11,
+          "output_bytes": 11,
+          "output_sha256": "9f99775149acb054e78ff7632c1540ffdbe52eaa1b03d131f79b8563a27465d5",
+          "native_upload": true,
+          "native_download": true,
+          "browser": {
+            "product": "Chrome/158.0.8127.36",
+            "protocolVersion": "1.3"
+          },
+          "receipt_sha256": "13f77272a8e51ba605d05ae478d5acd96200f079b54d192de7e96993f3402dcf"
+        },
+        {
+          "case_id": "second",
+          "input_bytes": 14,
+          "output_bytes": 14,
+          "output_sha256": "9c1d9f6b0cc7c27a9ad97d6e0ee4d4cc205ad52473da0e525efd6d375af01837",
+          "native_upload": true,
+          "native_download": true,
+          "browser": {
+            "product": "Chrome/158.0.8127.36",
+            "protocolVersion": "1.3"
+          },
+          "receipt_sha256": "8fd1997d2506cbcc9660df1e2741fe5e3d4fab198e6ac2ef326edd2b519d3bd6"
+        }
+      ]
+    },
+    "echo": {
+      "development_starts": 1,
+      "signed_releases": 0,
+      "case_receipts": 0
+    },
+    "missing": {
+      "development_starts": 0,
+      "signed_releases": 0,
+      "case_receipts": 0
+    },
+    "storage_unavailable": {
+      "development_starts": 1,
+      "signed_releases": 0,
+      "case_receipts": 0
+    }
+  }
+}

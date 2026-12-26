@@ -1,0 +1,37 @@
+{
+  "exact_old_and_new_delivery_replay_sha256": "3c6ceae36393f74b6cb5929b577574c0f0dccdd22539f4c7c769fcab6214af00",
+  "external_messages": 0,
+  "field_remaining": [
+    "enroll actual regular sender and maintenance entry points",
+    "separately approved stable lock provisioning",
+    "complete stock scope and stopped proof",
+    "live baseline and maintenance approvals",
+    "original 11/20 unresolved attempt evidence and per-window A/B authorization"
+  ],
+  "model_calls": 0,
+  "native_profile_readback_sha256": "15f41887336179bb9e5b6be90ede701694a9e40f13e85d6f29e6157af9527b68",
+  "production_changes": 0,
+  "schema": "hermes-e3-same-unit-rollback-and-partial-writer-local-v1",
+  "scopes": {
+    "same_unit_rollback": "isolated maintenance; candidate original Job, authorizations, journal, original old selection and independent old load are verified",
+    "site_writer": "two native process/profile locks observed; exclusive writer across CLI and Gateway not proved",
+    "ubuntu_sender_fence": "local OS flock; sharing and inherited child custody verified; existing sender and maintenance endpoints not enrolled yet"
+  },
+  "source_sha256": {
+    "field_ubuntu_activation.py": "633cc881308c97c05296b971d1fba9e050d1087b83608949c198618ccd210f1c",
+    "field_ubuntu_maintenance_operator.py": "766cee56df88e377ddfb43190ed4b50699b568814c178f291c14c5fe97c2944f",
+    "field_ubuntu_sender_fence.py": "57c461a915e00161dc2b2103114cba7884aba469049121056e7deda85af82f06",
+    "field_ubuntu_writer_witness.py": "2958dc35c8919df3a27ed61cbbacb34dbdfbfe44d6b1be9875ee89e38c74dd55",
+    "test_field_ubuntu_maintenance_operator.py": "f343ead7d982cb18fada27291591277adf92bf4d63a5ae0765ca0e526847a2d7",
+    "test_field_ubuntu_sender_fence.py": "44ad9c994a22c3ed791257478358430b84a3b11ab56c76e4afdadf9b87980b5f",
+    "test_field_ubuntu_writer_witness.py": "5970ff43fb411049134aced4b8ec7cb776c3792a51b3a36d36269aa76ee336d4"
+  },
+  "source_transfers": 0,
+  "standard_regression": {
+    "failed": 0,
+    "files": 66,
+    "log_sha256": "acf95eab1fda0fbdac702ee7491eaf2f222b4c9d0918ef9399cec9413ba91b39",
+    "passed": 876,
+    "skipped": 5
+  }
+}

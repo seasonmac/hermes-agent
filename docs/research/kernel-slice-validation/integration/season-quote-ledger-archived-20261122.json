@@ -1,0 +1,75 @@
+{
+  "origin": "season-private-test-5e0bcb58223bc547",
+  "verified_original_receipts": {
+    "independent_review": {
+      "node": "mac",
+      "submission_sha256": "861b3be59b7a4dfc2e9676464cd4954ea9f356de87f69513fbe1053422b3e483",
+      "result_sha256": "64d37b486152acb05e60a5e18760186e4cd1d62677f23cfa9d3f9b57b9864f59",
+      "native_turn_sha256": "46b8cb72b652642b7ec97180b16a2943720692e1385c05e9ad91139d2b4d8c2b"
+    },
+    "lead_summary": {
+      "node": "mac",
+      "submission_sha256": "922a597a6d930f0faa13661b41ce4dfa599324ae26c418501d96567a32383284",
+      "result_sha256": "ae55756f0925958bf84859e645c97fb9d8e5c413231c7d434258a82ac65f6157",
+      "native_turn_sha256": "9775c03b24116ce4f61b7797f88216621643d6af26f92d2c887d1205dc5ccd43"
+    },
+    "next_plan": {
+      "node": "mac",
+      "submission_sha256": "d029f8b037e02f6ec435eb760584df2a367bf4f9b69738be30ab6fef603672f5",
+      "result_sha256": "7cdbed55136c0b0bf9b616401e991d9fe8549ba4392a1c927cc63ac6af1e33d2",
+      "native_turn_sha256": "4cb51d8074d97a10a64193e613386bf2845afee13cca8a1c84aa006e2c553ecc"
+    },
+    "stop_challenger": {
+      "node": "ubuntu",
+      "submission_sha256": "c694116d687b4d7f39b8ea18e4331b5e814d779d487d7cb51e76cff29e0cbe76",
+      "result_sha256": "bbe9ab3ed4358b69aabef4d8fa3305cc9235bde13369693946b54ded92feab07",
+      "native_turn_sha256": "57ccd3d73ff8e7c99bb1f1a9d3979412353888bbbfe1db36ab630867e14a28e8"
+    }
+  },
+  "native_verdict": "PASS",
+  "request_quote_present": false,
+  "original_history_carried_native_summary": true,
+  "registered_facts": {
+    "native_review_decisions": 0,
+    "native_development_attempts": 0,
+    "release_candidates": 0,
+    "release_acceptance": 0
+  },
+  "replayed_correction_input": {
+    "reviewer": "mac",
+    "revision": "e8e005c8492f2bed32d55633b14b5c19541a2f25b4de0f3efb2bdbd89db57d63",
+    "original_vote_sha256": "64d37b486152acb05e60a5e18760186e4cd1d62677f23cfa9d3f9b57b9864f59",
+    "primary_source_sha256": "6887f045aba2acc09eb85a28c20aa673c39996cd50dbace05d946941cfe6b362",
+    "newly_requested_reads": 0,
+    "native_dispatches": 0
+  },
+  "correction_eligible": true,
+  "new_ledger_facts": {
+    "mission": "season-private-test-5e0bcb58223bc547.r1",
+    "projects": [
+      {
+        "mission": "season-private-test-5e0bcb58223bc547.r1.1",
+        "independent_opinion": {
+          "attempt": "turn:1dfa7dfca823eb9ad6b46cbfb6ee27d76ddc95c975b9719156895c4d6e593886",
+          "native_turn": "hm-8ed4ab63d4130c63856f02e5dd1d00b5f4decca68259f0ed31ef99a342b1db30:7b886a98-9311-456e-b245-403856bd8e3f:4cf5ff77",
+          "reviewer": "mac",
+          "verdict": "PASS",
+          "response_sha256": "64d37b486152acb05e60a5e18760186e4cd1d62677f23cfa9d3f9b57b9864f59"
+        },
+        "admission_attempt": null,
+        "finding": "独立评审未能从原始资料中核实所引需求",
+        "admission": "not_admitted",
+        "development_starts": 0,
+        "package_sha256": [],
+        "private_preflight": "not_run",
+        "release_blocked": "unverified_new_opportunity"
+      }
+    ],
+    "development_starts": 0,
+    "packages": 0,
+    "private_preflight_passes": 0
+  },
+  "new_summary": "season-private-test-5e0bcb58223bc547.r1.1：独立原生意见 PASS，有效准入 未获准入，私有预检未运行。独立评审未能从原始资料中核实所引需求。研发启动 0 次，已打包 0 个，私有预检通过 0 个。",
+  "original_native_claims_excluded_from_planner_history": true,
+  "native_or_provider_requests_in_replay": 0
+}

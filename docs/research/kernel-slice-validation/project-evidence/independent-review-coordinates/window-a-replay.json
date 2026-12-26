@@ -1,0 +1,15 @@
+{
+  "original_release_sha256": "7312df538992b39218d6c66034474f65f0eca5d0685fa1f78c7bb96019560699",
+  "original_repair_receipt_sha256": "7511a031891d5b44eca3c0bd80a1569e33ee296f95875cb4ebce8072652bc6f2",
+  "original_source_sha256": "986180562203e2d6ce04faab70ba71c5e18f1c98ef225483bad95daf4b34805f",
+  "legacy_outcome_and_input_unchanged": true,
+  "candidate_module_sha256": "afcaf5e78770bdd0ab4d49383126e6962aa6a33d825efe06e634a69af7c7596d",
+  "frozen_material_sha256": "7e4836fd2392e42c29e4ddbafcea3da1f104b6f3bdf969aa3f868ff8fc83ea87",
+  "historical_response_rejected_in_both_contracts": true,
+  "spliced_coordinates_rejected": true,
+  "test_only_contiguous_subselection_verified": true,
+  "original_vote_changed": false,
+  "actual_builds_or_admissions": 0,
+  "native_queries_or_model_calls": 0,
+  "external_sends": 0
+}

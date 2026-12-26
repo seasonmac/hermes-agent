@@ -1,0 +1,40 @@
+{
+  "schema": "hermes-c4-native-command-intake-local-v1",
+  "scope": "Feishu SDK classes and receiving app request builder with injected local readback, ordinary v6 temporary ledger",
+  "observed_utc": "2026-11-24T04:04:50Z",
+  "sdk": {"name": "lark-oapi", "version": "1.7.5"},
+  "sources": {
+    "c4_feishu_command_intake.py": "8180a1af180949ed0df261a524243847c7d26db168fc336151ae2a084dc36a6c",
+    "test_c4_feishu_command_intake.py": "9f8f45ba370d2fe7dac4749bec8e67acb343d1cc15fa62c25736c95625b950aa",
+    "independent_local_driver_sha256": "64c838c550f339d89eab24cb7caaf2cbc1d7efa47883c8e832779daa08ae2bf4"
+  },
+  "independent_handoff": {
+    "original_proposal_events": 1,
+    "original_acceptance_events": 1,
+    "owner_grant_as_successor_refused_without_readback": true,
+    "cold_replay_same_receipt": true,
+    "ledger_attempts_added": 0,
+    "sealed_c4_base_release": "18391148ce6dd227385c0d2a4c471e3af59fd9fda68cbae45a416a2d6243812e",
+    "new_intake_loaded_from_separate_local_staging": true,
+    "sealed_base_and_workspace_reports_byte_identical": true,
+    "raw_stdout_sha256": "6203253c3331d993fdd839f053dc8f3752437b22e80083af565aaad87cd56b04"
+  },
+  "regressions": {
+    "sdk_failure_red_log_sha256": "23a7ca83d50469d426bda8d5a07d57507613d8f5ed96aa89dca6cb5b0e4962f1",
+    "sdk_failure_red_cases": 4,
+    "combined_log_sha256": "90cb83fa7a4519bf15b1ac27fe405c644693082bc6b0e7a2c593a36384f9b969",
+    "combined_files": 3,
+    "combined_passed": 84,
+    "combined_failed": 0
+  },
+  "field": {
+    "authenticated_live_sdk_capture_wired": false,
+    "current_live_grant_registry_wired": false,
+    "private_recipient_route_verified": false,
+    "actual_operators_verified": false,
+    "production_updates": 0,
+    "external_reads": 0,
+    "external_messages": 0,
+    "model_calls": 0
+  }
+}

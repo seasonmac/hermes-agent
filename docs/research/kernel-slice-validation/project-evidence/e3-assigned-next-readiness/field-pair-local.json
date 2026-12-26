@@ -1,0 +1,36 @@
+{
+  "actual_field_qualifying_deliveries": 0,
+  "candidate_release": "4f21b4e69f41bff64eb81ef56cdfb1075188c7cbad98860f15cec3e19eeb7c99",
+  "cumulative_historical_field_windows": 12,
+  "exact_candidate_positive": {
+    "actual_isolated_chrome": true,
+    "actual_local_route_author_excerpt_archived": true,
+    "held_out_files": 2,
+    "same_package_signed_and_preflight": true,
+    "source_and_model_responses": "synthetic"
+  },
+  "field_deployed": false,
+  "historical_B_terminal": {
+    "native_creation_before_original_reply": true,
+    "native_start_and_dual_reply_reconciled": true,
+    "qualifying_delivery": false,
+    "raw_gateway_sha256": "64f99482de09b5561b12359d0519c7d81f97fcbbb0c1192340620744925c06ea",
+    "shared_original_sha256": "5e74c70f64bfa85f2703d63ce6c11469e6183e9f01d633c85727605e6e2d1ccc"
+  },
+  "local_source_pins": {
+    "pair_settlement.py": "6f67ce75c0b8e03416b4effc7d0551e86f20f60c7583168ff55e31c39dbac746",
+    "test_field_release_exact_candidate.py": "51cdd8f861947fc5176c1a30afe0b7e62454b18f3dad40fa6d9f7ac52bf9dab1",
+    "test_pair_settlement.py": "b92dcd86000fcda052d53e4bf4228acffaa119c516ca3a31db06641981df9daa"
+  },
+  "new_field_missions_started": 0,
+  "predeploy_readback_sha256": "2ed4b60789cc436013b15ebe18985bd2c46318616930c5f8e65d6b0e2765e2a7",
+  "scope": "local exact candidate positive control and offline structural pair checks",
+  "tests": {
+    "exact_candidate_positive_case_log_sha256": "a02198e3d4dab2161b6009bada57f853cd061b831758a0c2a49605d48eadb15f",
+    "failed": 0,
+    "files": 147,
+    "log_sha256": "43d1c2da8ceb858bb9f399777ffda563910cd0407feb4210ed52b319082e8566",
+    "pair_cases": 18,
+    "passed": 1044
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "actual_c3a_production_recovery_verified": false,
+  "approved_dedicated_profile_status": "unproved",
+  "c3a_candidate_source_pins_verified": 6,
+  "expected_lookup_gateway_implementation_present_in_this_loaded_version": false,
+  "mac_control_readback": {
+    "active_platform_count": 2,
+    "checked_at_utc": "2026-11-24T09:02:29.255184+00:00",
+    "code_version": "0.23.1",
+    "dedicated_ordinary_owner_proved": false,
+    "loaded_gateway_code_sha": "eb57ec50318eab4f3903fc362254d3b8f794a054",
+    "lookup_capability_advertised": false,
+    "same_runtime_observed_twice": true,
+    "same_status_and_control_pid": true,
+    "schema": "hermes-c3a-mac-running-baseline-control-only-v1",
+    "scope": "existing default Mac control identify/status, no tickets, submits or model calls",
+    "writes": 0
+  },
+  "mac_control_readback_sha256": "5845c2151ee9d97c38265ac313952d59e8e0a466d3d3a6c0578839ac982905df",
+  "schema": "hermes-c3a-exact-field-version-readonly-verification-v1",
+  "ubuntu_existing_control_version_evidence_sha256": "43fbc46960efea75a55d21b7de2f96e25a88c5ebf0b6aec4c3ae68023ec8d4e2"
+}

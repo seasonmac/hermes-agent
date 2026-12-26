@@ -1,0 +1,92 @@
+{
+  "window": "A",
+  "mission": "season-private-test-c9212caafc8314e7",
+  "release": "c59144433ac2a5ac0a6a025b53ef6bdb88f9d41dd938a6717d244962431545bc",
+  "trigger_sha256": "12f0453eb6ae1755f22f2afc845e324725dfe152ff8aaac741de30520e45980d",
+  "reply_sha256": "3a72424113a096778e0346a4795345285161a7d60830d28252f64e8726f2e793",
+  "registered_members": 6,
+  "in_authenticated_native_capture": 6,
+  "rounds": [
+    {
+      "mission": "season-private-test-c9212caafc8314e7",
+      "verified_result_sha256": "64e0911aa8c286d106b49134e00dcb162a822371c9a0eb64b2bb408924360206",
+      "stop_peer": null,
+      "stop_further_rounds": false,
+      "projects": [
+        {
+          "child": "season-private-test-c9212caafc8314e7.1",
+          "owner": "ubuntu",
+          "request_sha256": "0c1f4532fda0b6c86c2e8f5fd62bcd34da55f1ed2406a4a536957bce429c8824",
+          "identification": "primary_record",
+          "in_precommit_and_native": true,
+          "in_this_planner_projection": true,
+          "previously_proposed": false,
+          "work_sha256": "d0f621452d96e69f0f749fa5fc96ac75a58c2465ba275eacaf9c223e67dc6309",
+          "raw_vote": null,
+          "effective_admission": "not_admitted",
+          "finding": "所选字段无法在调查者看到的资料和原始取证记录中同时核实",
+          "package_sha256": [],
+          "development_starts": 0,
+          "private_preflight": "not_run"
+        }
+      ]
+    },
+    {
+      "mission": "season-private-test-c9212caafc8314e7.r1",
+      "verified_result_sha256": "81aa21f4d1825fcdaf787776e75dbbf37eb20f2d97e3f1c3d290d7a372f7955b",
+      "stop_peer": null,
+      "stop_further_rounds": false,
+      "projects": [
+        {
+          "child": "season-private-test-c9212caafc8314e7.r1.1",
+          "owner": "ubuntu",
+          "request_sha256": "0c1f4532fda0b6c86c2e8f5fd62bcd34da55f1ed2406a4a536957bce429c8824",
+          "identification": "primary_record",
+          "in_precommit_and_native": true,
+          "in_this_planner_projection": true,
+          "previously_proposed": false,
+          "work_sha256": "bc12c277834fe91fc509f3fd986ca12d4be99c57bd5b9333780215dbe8a7d79c",
+          "raw_vote": null,
+          "effective_admission": "not_admitted",
+          "finding": "所选字段无法在调查者看到的资料和原始取证记录中同时核实",
+          "package_sha256": [],
+          "development_starts": 0,
+          "private_preflight": "not_run"
+        }
+      ]
+    },
+    {
+      "mission": "season-private-test-c9212caafc8314e7.r2",
+      "verified_result_sha256": "90625a2ea8e18323bbab2169727a46b304fba2d0d43c7cfd6b2c66f0ed931a25",
+      "stop_peer": "independent_challenger_upheld_stop",
+      "stop_further_rounds": true,
+      "projects": []
+    }
+  ],
+  "authenticated_seed_count": 1,
+  "original_reply_count": 1,
+  "operator_redrives": 0,
+  "cold_replay": {
+    "scope": "private copy of full shared SQLite with relocated lock directory",
+    "result": "ignore",
+    "redelivery_fresh_nonce": "ignore",
+    "same_sender_ack_replayed": true,
+    "same_sql_dump": true,
+    "new_private_dispatches": 0,
+    "new_group_sends": 0,
+    "new_native_or_provider_requests": 0
+  },
+  "elapsed_seconds": 344.775,
+  "native_private_preflight_passes": 0,
+  "original_task_verification": "no_artifact_for_unseen_input",
+  "credited_packages": [],
+  "totals": {
+    "provider_requests": 24,
+    "reported_tokens": 221682,
+    "native_gets": 17,
+    "development_starts": 0,
+    "private_packages": 0,
+    "external_delivery_intents": 0
+  },
+  "invoice_amount": null
+}

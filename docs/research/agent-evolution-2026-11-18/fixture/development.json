@@ -1,0 +1,26 @@
+[
+  {
+    "id": "dev-01",
+    "rows": [
+      {"id": "d1a", "source": "orchard-a", "period": "2024", "unit": "EUR million", "value": 19},
+      {"id": "d1b", "source": "orchard-b", "period": "2024", "unit": "USD million", "value": 24}
+    ],
+    "expected": {"comparison": "unknown", "difference": null, "citations": ["d1a", "d1b"]}
+  },
+  {
+    "id": "dev-02",
+    "rows": [
+      {"id": "d2a", "source": "boathouse", "period": "2023", "unit": "GBP million", "value": 12},
+      {"id": "d2b", "source": "boathouse", "period": "2023", "unit": "GBP million", "value": 8}
+    ],
+    "expected": {"comparison": "comparable", "difference": -4, "citations": ["d2a", "d2b"]}
+  },
+  {
+    "id": "dev-03",
+    "rows": [
+      {"id": "d3a", "source": "quarry-a", "period": "2022", "unit": "USD thousand", "value": 130},
+      {"id": "d3b", "source": "quarry-b", "period": "2022", "unit": "USD thousand", "value": 170}
+    ],
+    "expected": {"comparison": "comparable", "difference": 40, "citations": ["d3a", "d3b"]}
+  }
+]

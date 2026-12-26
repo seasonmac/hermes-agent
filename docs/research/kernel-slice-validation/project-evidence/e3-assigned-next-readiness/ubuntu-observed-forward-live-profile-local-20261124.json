@@ -1,0 +1,35 @@
+{
+  "canonical_regression": {
+    "failed": 0,
+    "files": 64,
+    "log_sha256": "120ec71b9f5e072ff823b0edbcbeccf6fb0101612e35083cf0f50c2a0356fdc0",
+    "passed": 850,
+    "skipped": 4
+  },
+  "e3_live_windows": 12,
+  "e3_qualifying_live_deliveries": 0,
+  "formal_cards_accepted": 8,
+  "formal_cards_total": 20,
+  "preserved_bundle_manifest_sha256": "c90c8f3566a3e87a253e96965b9e1de5e80fff16fc2326bb2f39a99bf3a34c03",
+  "production_changes": 0,
+  "public_activation_accepts_forward_only": false,
+  "remaining": [
+    "integrated same-unit reverse composition",
+    "native exclusive writer and stopped or stock scope proof",
+    "independent service authorization",
+    "actual baseline and end-to-end field acceptance"
+  ],
+  "running_profile": "reads source only for ready observer; dependent on independently proved exact native writer",
+  "same_unit_forward": "isolated only; original observed baseline re-challenged, selector intent recoverable, original job bound",
+  "schema": "hermes-e3-observer-same-unit-forward-and-native-profile-local-v1",
+  "source_transfers": 0,
+  "test_source_sha256": {
+    "field_ubuntu_activation.py": "6395ba88090802393ee3d6955e599156a1d29c0bfb4ec9f098266bd38fc7a809",
+    "field_ubuntu_live_profile.py": "6f1012f693cff19e318c2b61ee8395c8874db89d9c8795ef996f184cb60da4ee",
+    "field_ubuntu_maintenance_operator.py": "7614067b9f7e0fc94c29482b40cde3eb2e1f86418f47cc71f1f1986644f96530",
+    "test_field_ubuntu_activation.py": "ee7cb4abe21cdc9ef7d88641b68801c781a55ad66070c04c2bfe3510868a8a89",
+    "test_field_ubuntu_live_profile.py": "60f5a37bb16cd9d8bbcb81b4d5b2d36cabdde31fef72f3bd29f8920a1eab0c9d",
+    "test_field_ubuntu_maintenance_operator.py": "0344e091181f36003dc75cb54bcdf0709dbbd19f7c753cf0a92d60de4ed978a4"
+  },
+  "user_group_test_messages": 0
+}

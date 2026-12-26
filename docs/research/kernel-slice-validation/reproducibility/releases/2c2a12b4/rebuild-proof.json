@@ -1,0 +1,33 @@
+{
+  "changed": [
+    "private_empty_review_retry.py",
+    "private_mission.py"
+  ],
+  "cold_replay_identical": true,
+  "cold_replay_sha256": "12de88d1f6f6b8dc194c213754b0dfb75f125f09cebf87c21398758efa23f59a",
+  "files": 92,
+  "fixture_sha256": "586d8b060d7bf62082147f7da2103b97c823ba53f97bb261f1fc235a24cb8c28",
+  "historical_input_files": 944,
+  "historical_jobs": 23,
+  "imports": {
+    "all_local_import_origins_verified": true,
+    "ed25519_sign_verify": true,
+    "files": 92,
+    "machine": "arm64",
+    "os": "Darwin",
+    "python": "3.14.9",
+    "python_modules_imported": 87,
+    "sqlite": "3.53.1",
+    "tree_sha256": "2c2a12b4a15cedf73f7160b967db0195d5f71b91d8e98da9356a23af37c11197",
+    "venv_distributions": {
+      "cffi": "2.1.1",
+      "cryptography": "50.0.2",
+      "pip": "26.2.2",
+      "pycparser": "3.11"
+    }
+  },
+  "previous": "8bd05353353f4180ea80e75de390cf335d21230390a058616f5c2af7d4b9b675",
+  "reasons_for_new_version": "verified zero-visible initial independent review output limit",
+  "release": "2c2a12b4a15cedf73f7160b967db0195d5f71b91d8e98da9356a23af37c11197",
+  "source_archive_sha256": "b81c92e03352b295bb15879dd93d8d31c32dff35658405af530784435a50da33"
+}

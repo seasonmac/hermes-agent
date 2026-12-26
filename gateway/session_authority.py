@@ -664,6 +664,7 @@ class SessionAuthority:
     async def recover_native_sessions(self, bindings):
         """Bind only server-observed native routes; unknown work stays paused."""
         from collections import Counter
+        from gateway.session_automation import expired_exact_automation
         from gateway.session_envelope import check_native_route
         bindings = list(bindings)
         counts = Counter(sid for sid, _, _ in bindings)
@@ -673,17 +674,21 @@ class SessionAuthority:
                 if counts[sid] != 1:
                     raise RuntimeStoreError('admission_conflict')
                 rows = list_session_admissions(self.db, session_id=sid, pending_only=False)
-                native = [row for row in rows if 'native_text_v1' in row['payload']]
+                target = self.physical_target(SessionRef(self.profile_id, sid))
+                # An expired producer cannot establish the binding or block valid native rows.
+                # Once a valid binding exists the drain cancels it through the usual preclaim path.
+                native = [row for row in rows if 'native_text_v1' in row['payload']
+                          and not expired_exact_automation(row['payload'], target)]
                 if not native:
                     raise RuntimeStoreError('not_found')
-                target = self.physical_target(SessionRef(self.profile_id, sid))
                 source, route = await check_native_route(self.runner, native[-1]['payload'], target,
                                                     available_source, adapter)
                 for row in rows:
                     if row['status'] != 'queued':
                         continue
                     if 'native_text_v1' in row['payload']:
-                        await check_native_route(self.runner, row['payload'], target, available_source, adapter)
+                        if not expired_exact_automation(row['payload'], target):
+                            await check_native_route(self.runner, row['payload'], target, available_source, adapter)
                     elif 'local_automation_v1' in row['payload']:
                         from gateway.session_automation import check_local_automation
                         check_local_automation(
@@ -797,11 +802,14 @@ class SessionAuthority:
         from gateway.owner_identity import same_owner
         if not same_owner(row['principal_id'], actor.subject) and 'session:control' not in actor.capabilities:
             raise RuntimeStoreError('permission_denied')
-        live = self.sessions[ref.session_id]
-        with live.event_stream.lock:
-            # Read after the row: a terminal row whose completion is not yet published reads as
-            # its claim, so a receipt poller never replays events that lack the completion frame.
-            row = live.settling.get(admission_id, row)
+        return self.project_receipt(ref, row)
+
+    def project_receipt(self, ref, row):
+        live = self.sessions.get(ref.session_id)
+        if live is not None:
+            with live.event_stream.lock:
+                # A terminal row whose completion has yet to publish reads as its claim.
+                row = live.settling.get(row['admission_id'], row)
         return self._receipt(row)
 
     async def cancel_queued(self, actor, ref, admission_id):

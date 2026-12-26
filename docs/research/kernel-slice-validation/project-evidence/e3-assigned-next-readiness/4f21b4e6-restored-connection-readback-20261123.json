@@ -1,0 +1,177 @@
+{
+  "scope": "Read-only live baseline checks after network recovery. No qualification of the proposed E3 build, release or starts.",
+  "candidate_controller_sha256": "4f21b4e69f41bff64eb81ef56cdfb1075188c7cbad98860f15cec3e19eeb7c99",
+  "candidate_public_worker_sha256": "80943596402b721aaa33a8e1366440ea5d8600b9778605f0ffbf3f033ae48d36",
+  "tailscale": {
+    "checked_at_utc": "2026-11-23T14:03:33.410461+00:00",
+    "backend_state": "Running",
+    "exact_ubuntu_peer_present": true,
+    "exact_ubuntu_peer_online": true,
+    "network_settings_changed": false
+  },
+  "dual_active_route_readback": {
+    "checked_at_utc": "2026-11-23T14:01:23.769518+00:00",
+    "scope": "read_only_bound_active_controller_and_worker_routes",
+    "observed_controller_release": "c7ffb979523c3ce9e30f9bece66ae56b985a89aff9eb89ef06e9b9c1313c5b5f",
+    "launch_service_matches_tree": true,
+    "authenticated_loopback_read_only": true,
+    "default_template_sha256": "156373e2b43e3a1332226039ad75f93603dfcf12333cf7904fcc9680da5325c2",
+    "future_field_optins_absent": true,
+    "same_configured_existing_private_chat": true,
+    "operator_allowlist_size_by_node": {
+      "mac": 0,
+      "ubuntu": 0
+    },
+    "controller_completed_history": {
+      "jobs": 27,
+      "replied": 23,
+      "technical_terminal_no_reply": 4
+    },
+    "inflight_controller_jobs": 0,
+    "unconsumed_current_human_grants": 0,
+    "unacknowledged_projections": 0,
+    "nodes": {
+      "mac": {
+        "transport_connected": true,
+        "provider": "custom",
+        "model": "glm-5.3",
+        "configured_workers_match": true,
+        "worker_sha256": [
+          "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990",
+          "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046"
+        ],
+        "gateway_sha256": "af7a9224dbf694e575f454a787aab75b6d1155dae46a159694d1be5b2d3a8c33",
+        "private_roster_matches_controller": true,
+        "local_gateway_pending_outbound": 0,
+        "local_unregistered_terminal_turns": 0,
+        "candidate_versioned_target_present": false,
+        "candidate_versioned_target_matches": false
+      },
+      "ubuntu": {
+        "transport_connected": true,
+        "provider": "alibaba-cn",
+        "model": "glm-5.2",
+        "configured_workers_match": true,
+        "worker_sha256": [
+          "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990",
+          "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046"
+        ],
+        "gateway_sha256": "af7a9224dbf694e575f454a787aab75b6d1155dae46a159694d1be5b2d3a8c33",
+        "private_roster_matches_controller": true,
+        "local_gateway_pending_outbound": 0,
+        "local_unregistered_terminal_turns": 0,
+        "candidate_versioned_target_present": false,
+        "candidate_versioned_target_matches": false
+      }
+    },
+    "candidate_active": false,
+    "send_ready": false,
+    "source_refetches": 0,
+    "messages_sent": 0,
+    "models_called": 0,
+    "worker_transfers": 0,
+    "controller_switches": 0
+  },
+  "dual_active_route_versioned_target_fields_apply_to_older_worker_sha256": "aab95e07b6785a12fc1ef9a1f82b6abce3f17ff3b71ee75f573e2f550bb6ec5f",
+  "ubuntu_current_candidate_and_environment_readback": {
+    "public": "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990",
+    "closed": "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046",
+    "proposed": null,
+    "python": "3.14.9",
+    "pytest": null,
+    "gateway_active_state": "active",
+    "checked_at_utc": "2026-11-23T13:57:43.597639+00:00",
+    "scope": "authorized SSH read-only metadata",
+    "current_pins_match": true,
+    "readback": true,
+    "ssh_returncode": 0,
+    "messages_sent": 0,
+    "worker_transfers": 0,
+    "model_calls": 0,
+    "remote_writes": 0
+  },
+  "d5_schedule_readback": {
+    "day1_verified": true,
+    "day2_windows": 0,
+    "launchd": {
+      "last_exit": null,
+      "registration": "com.hermes.d5-source-capture.268435471",
+      "runs": 0,
+      "state": "not running"
+    },
+    "observed_at_utc": "2026-11-23T14:01:57Z",
+    "plist_sha256": "01e1ddd50fe05c482dd7a7e06ac5ba4035da43e530c9a5fe08007c98256d4752",
+    "reason": "before_calendar",
+    "scheduled_utc": "2026-11-24T01:58:00Z",
+    "state": "pending",
+    "trigger": "unobserved"
+  },
+  "independent_mac_runtime_and_windows_readback": {
+    "active_default_template_sha256": "156373e2b43e3a1332226039ad75f93603dfcf12333cf7904fcc9680da5325c2",
+    "active_policy_sha256": "7383ec66398a93fc84af6e0fab6554b850436f074985ac468d4ac0af772bf43e",
+    "active_tree": {
+      "exists": true,
+      "files": 96,
+      "sha256": "c7ffb979523c3ce9e30f9bece66ae56b985a89aff9eb89ef06e9b9c1313c5b5f"
+    },
+    "candidate_local_public_present": false,
+    "checked_at_utc": "2026-11-23T14:00:32.867386+00:00",
+    "frozen_baseline_matches": {
+      "controller_config": true,
+      "default_template": true,
+      "launch_plist": true,
+      "policy": true
+    },
+    "health": {
+      "authenticated": true,
+      "http_status": 200,
+      "outbox_pending": 0
+    },
+    "known_scratch_or_handoff_has_go": false,
+    "ledger": {
+      "blocked": 4,
+      "jobs": 27,
+      "nonterminal": 0,
+      "replies": 23,
+      "unacknowledged_projections": 0,
+      "unconsumed_grants": 0
+    },
+    "loaded_program_matches_plist": true,
+    "local_workers": {
+      "closed_nodes": {
+        "matches_active_template": true,
+        "sha256": "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046"
+      },
+      "nodes": {
+        "matches_active_template": true,
+        "sha256": "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990"
+      }
+    },
+    "prospective_installed_tree": {
+      "exists": false,
+      "files": 0,
+      "sha256": null
+    },
+    "running": true,
+    "windows": {
+      "A": {
+        "feishu_contracts": 0,
+        "feishu_projections": 0,
+        "native_mission_rows": 0,
+        "private_group_jobs": 0,
+        "private_human_grants": 0,
+        "private_state_present": false,
+        "scratch_start_marker": false
+      },
+      "B": {
+        "feishu_contracts": 0,
+        "feishu_projections": 0,
+        "native_mission_rows": 0,
+        "private_group_jobs": 0,
+        "private_human_grants": 0,
+        "private_state_present": false,
+        "scratch_start_marker": false
+      }
+    }
+  }
+}

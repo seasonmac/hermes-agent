@@ -1,0 +1,10 @@
+{
+  "actual_new_model_requests": 0,
+  "actual_original_provider_requests": 1,
+  "bound_native_receipt": true,
+  "external_gets": 0,
+  "external_sends": 0,
+  "original_receipt_sha256": "de54b5a61e4d2d00ffd09318ce601b88916896d1c6ecdf13613ac2288e386d2d",
+  "release": "8bd05353353f4180ea80e75de390cf335d21230390a058616f5c2af7d4b9b675",
+  "retry_eligible": false
+}

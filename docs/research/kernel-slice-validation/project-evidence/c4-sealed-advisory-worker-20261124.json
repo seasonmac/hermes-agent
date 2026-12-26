@@ -1,0 +1,76 @@
+{
+  "actual_native_worker_smoke": {
+    "actual_aia_agent": true,
+    "actual_provider_calls": 0,
+    "base_sha256": "80943596402b721aaa33a8e1366440ea5d8600b9778605f0ffbf3f033ae48d36",
+    "component_sha256": {
+      "c4_advisory_boundary.py": "389298ff88314a994f38f8cf5ae389fe9ffc779a244f336faa6e80b4baf944bd",
+      "c4_advisory_wire.py": "553c2c1525334f2e385fef6c8e9cdd41bd50f557735ddfb1486cac15ecd678a7"
+    },
+    "direct_network_access_attempts": 0,
+    "fixture_provider_calls": [
+      {
+        "body_sha256": "8e678988c6503435dd6821680611289bc8f6375b577fc1a92b02fc4e4ee893b1",
+        "cap": 12
+      }
+    ],
+    "native_exit_reason": "text_response(finish_reason=stop)",
+    "native_status": "completed",
+    "scope": "sealed worker and real Hermes with synthetic HTTP transport",
+    "wire_shapes": [
+      {
+        "keys": [
+          "enable_thinking",
+          "max_tokens",
+          "messages",
+          "model",
+          "response_format"
+        ],
+        "roles": [
+          "system",
+          "user"
+        ]
+      }
+    ]
+  },
+  "actual_native_worker_smoke_proof_sha256": "8715c0508eb8cf43802b7cdf97c2314f23fea269113cf64778449abfd7b56eb1",
+  "actual_native_worker_smoke_stdout_sha256": "4456ec09e8b17b5a4f8ce61b82c9f86a9781088ea8ea11ee5d4c98f10c3c31e0",
+  "c4_field_accepted": false,
+  "controller_raw_receipt_integration_complete": false,
+  "dedicated_worker_cold_lookup_redispatches": 0,
+  "deployed": false,
+  "new_e3_field_missions": 0,
+  "original_unscoped_native_wire": {
+    "fixture_dispatches": 0,
+    "observed_input_fields": [
+      "enable_thinking",
+      "max_tokens",
+      "messages",
+      "model",
+      "reasoning_effort",
+      "response_format"
+    ],
+    "proof_sha256": "d941e5c708b5c5a6ce33e3f8652861eeea78b665d92cd01c9fd7331da93ce38f"
+  },
+  "production_model_counter_registered": false,
+  "provider_calls": 0,
+  "recorded_at_utc": "2026-11-23T17:37:34.936810+00:00",
+  "regression": {
+    "failed": 0,
+    "files": 7,
+    "passed": 127,
+    "stdout_sha256": "89d64f6669960d1fc0dc771e29ab0e4e2860f0106184e447c7cbcd1fc181ba4c"
+  },
+  "schema": "hermes-c4-sealed-advisory-worker-local-v1",
+  "scope": "Local dedicated worker submit and cold query with isolated subprocess fixtures; separate actual Hermes AIAgent smoke uses in-memory HTTP and a fixture counter.",
+  "sealed_native_worker_sha256": "80943596402b721aaa33a8e1366440ea5d8600b9778605f0ffbf3f033ae48d36",
+  "sources_sha256": {
+    "c4_advisory_boundary.py": "389298ff88314a994f38f8cf5ae389fe9ffc779a244f336faa6e80b4baf944bd",
+    "c4_advisory_wire.py": "553c2c1525334f2e385fef6c8e9cdd41bd50f557735ddfb1486cac15ecd678a7",
+    "c4_advisory_worker.py": "a8a2b886d1d0a4a6277bed75bbf3692ea3f9edd32c4e182ed740fa6227cd7939",
+    "test_c4_advisory_actual_wire.py": "cb6de6f2b82f90d155ff054561f381e88766979bde0abb892841ab583240c6cb",
+    "test_c4_advisory_boundary.py": "d720b4fcf4feacb24fba7c92d516e6843b0351e3a6479aa49cb0eb39ac6aec94",
+    "test_c4_advisory_wire.py": "a3e227b8c8f9bc708c38b1a8bc4c46d58f6724b7663ac4cb93ab51ae518ee1fe",
+    "test_c4_advisory_worker.py": "d0769e288d1e47d8d9e4e1eeaa507b83bfdd4e486aca3b420381531d1c02a73e"
+  }
+}

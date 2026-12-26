@@ -1,0 +1,34 @@
+{
+  "candidate_release": "4f21b4e69f41bff64eb81ef56cdfb1075188c7cbad98860f15cec3e19eeb7c99",
+  "field_deployed": false,
+  "field_missions_started": 0,
+  "fixture_limit": "normal signed controller fixture omits complete original public mode/fingerprint. Composition with real scorer correctly fails closed; original Route scoring is exercised separately with a complete synthetic wire receipt.",
+  "local_source_pins": {
+    "field_review.py": "f1ef24c488e41cc93427fd7b44659dc036fec985cf158e35f4cf3c49dd2dc592",
+    "field_score.py": "b36e7c92c325ce40b2a9d5c36e66bc23d1582989aa0586f01cd5d55261390693",
+    "observe.py": "9834ddb4191dddd0cfccb83848a2c0c4d5c0c979b8e69bb9bc50fc97d2ce13a0",
+    "test_field_review.py": "8a61861217f2699e4be9ee79874e3871ab51f93b16a579dd05219a8e44f6ee51",
+    "test_field_score.py": "2008f4d01da2303af48341d5c8d42d05d2e4ebee58b05d046b48a31991eb41b6",
+    "test_observe.py": "332198b3e0b2074ffbb55da782f32c74ea48be05131a3eadde885c2ff1f386e7"
+  },
+  "private_handoff_receipt_sha256": "800961a89769a0660ef54eefd9b637c23c992a9dfcf93cd8c6dbe9227ef9bc68",
+  "rebuild_proof_sha256": "146fdae2e8f8ba1e99a165b25d60975297116b8cd661ba1fbc33d789832e8a76",
+  "scope": "local isolated test and historical replay. No real E3 window initiated",
+  "tests": {
+    "daily_source_acceptance_cases": 26,
+    "failed": 0,
+    "files": 145,
+    "frozen_scorer_log_sha256": "7aba725701ef3be826b1d1fa06d3595210b24313404374fe9b6775828395cc61",
+    "frozen_scorer_passed": 20,
+    "log_sha256": "fa7eda5e34e4f5ecca42cb724b8fe6a6321f0507f764e87a6e558bd97a52deff",
+    "observer_and_reviewer_cases": 24,
+    "passed": 1025
+  },
+  "verified": [
+    "retained original SHA-pinned ledger and contract before signed same-package QA",
+    "normal synthetic privately signed package derives the two exact independently sealed file inputs",
+    "invalid signature or changed contract rejected before author excerpt retrieval",
+    "original authorized local Route archive and cold score of exact excerpt",
+    "D5 calendar replay distinguished from a capture whose actual timestamp matches the calendar receipt"
+  ]
+}

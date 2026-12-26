@@ -1,0 +1,77 @@
+{
+  "schema": "hermes-local-pair-feishu-smoke-v1",
+  "checked_at_utc": "2026-11-24T12:57:41.649965+00:00",
+  "room": "season",
+  "room_sha256": "19ba2a405a46d523d0df1f4abad9ad50a15be734464273a3220fd1668771c85e",
+  "topology": "Two Hermes profiles with distinct apps under one Mac Gateway. Observed independently from the private Mission controller, whose enrolled peer remains Ubuntu.",
+  "windows": {
+    "LH-20261124-MAC-B2A-01": {
+      "sender_profile": "reverse-engineering",
+      "receiver_profile": "default",
+      "root_message_sha256": "a8f140641bf679bdb9e3896be592c8ba5752477b9fa78e5a6af9709b25226cb8",
+      "receiver_session_sha256": "7ea33e156636e1dd5f139f61976d6713d72cb4f2845f9fe5c50658150b42698c",
+      "system_prompt_fingerprint_sha256": "3399b10a733bf1bb82c0a68871f2794acd0ca7a5b12525803d750aa91bb7e26e",
+      "native_user_row_utc": "2026-11-24T12:51:17.782339+00:00",
+      "assistant_row_utc": "2026-11-24T12:51:30.748088+00:00",
+      "native_user_rows_for_exact_root": 1,
+      "other_profile_test_rows": 0,
+      "exact_reply_rows": 1,
+      "delivery_obligation_bound_to_root": true,
+      "delivery_obligation_sha256": "47f20715f99731d3badeb8c94dd67e81ba820173bb51feb74961400f7c4332e6",
+      "delivery_state": "delivered",
+      "delivery_retries": 0,
+      "usage": {
+        "requests": 1,
+        "uncached_input_tokens": 15263,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "full_input_tokens": 15263,
+        "output_tokens": 517,
+        "reasoning_tokens_in_output": 501,
+        "total_input_plus_output_tokens": 15780,
+        "tool_calls": 0
+      }
+    },
+    "LH-20261124-MAC-A2B-01": {
+      "sender_profile": "default",
+      "receiver_profile": "reverse-engineering",
+      "root_message_sha256": "18a94e29a81af371b309436b5d41eb34c7e9c91638972f950d50f6ce2edeeced",
+      "receiver_session_sha256": "145d0b55d162979e515fa47a3489d48d44a61e656813f1453454f5e77acd2da6",
+      "system_prompt_fingerprint_sha256": "5d6e32e9f2364d9c5d1d2c23ec3d23a61f7ed2a2f29b5728a787a012917dcc26",
+      "native_user_row_utc": "2026-11-24T12:53:21.269338+00:00",
+      "assistant_row_utc": "2026-11-24T12:53:25.421638+00:00",
+      "native_user_rows_for_exact_root": 1,
+      "other_profile_test_rows": 0,
+      "exact_reply_rows": 1,
+      "delivery_obligation_bound_to_root": true,
+      "delivery_obligation_sha256": "7de1c73ad10116f2febd6f4814c4b0253e8d774b7e5c613387664e0794a41152",
+      "delivery_state": "delivered",
+      "delivery_retries": 0,
+      "usage": {
+        "requests": 1,
+        "uncached_input_tokens": 11851,
+        "cache_read_tokens": 1024,
+        "cache_write_tokens": 0,
+        "full_input_tokens": 12875,
+        "output_tokens": 115,
+        "reasoning_tokens_in_output": 99,
+        "total_input_plus_output_tokens": 12990,
+        "tool_calls": 0
+      }
+    }
+  },
+  "independent_platform_history": {
+    "api": "Feishu ListMessage (same room and bounded test time interval)",
+    "response_code": 230027,
+    "reply_ids_obtained": false
+  },
+  "effects": {
+    "test_messages_with_native_acks": 2,
+    "authorized_real_model_calls_in_test_profiles": 2,
+    "gateway_configuration_writes": 0,
+    "restarts": 0,
+    "original_private_mission_dispatches_by_codex": 0,
+    "public_operations": 0
+  },
+  "total_input_plus_output_tokens": 28770
+}

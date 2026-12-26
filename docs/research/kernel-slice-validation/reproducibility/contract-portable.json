@@ -1,0 +1,95 @@
+{
+  "browser_python": "${BROWSER_PYTHON}",
+  "closed_nodes": {
+    "mac": {
+      "hostname": "${MAC_CLOSED_NODES_HOSTNAME}",
+      "python": "${MAC_CLOSED_NODES_PYTHON}",
+      "repo": "${MAC_CLOSED_NODES_REPO}",
+      "sha256": "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046",
+      "state": "${MAC_CLOSED_NODES_STATE}",
+      "worker": "${MAC_WORKERS}/native_generation_worker.py"
+    },
+    "ubuntu": {
+      "hostname": "${UBUNTU_CLOSED_NODES_HOSTNAME}",
+      "python": "${UBUNTU_CLOSED_NODES_PYTHON}",
+      "repo": "${UBUNTU_CLOSED_NODES_REPO}",
+      "sha256": "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046",
+      "ssh": "${UBUNTU_CLOSED_NODES_SSH}",
+      "state": "${UBUNTU_CLOSED_NODES_STATE}",
+      "worker": "${UBUNTU_WORKERS}/native_generation_worker.py"
+    }
+  },
+  "development_max_output_tokens": 12288,
+  "evidence_scope": "A real, attributable public request can support a narrow private prototype without establishing wider market demand. Assess the actual workflow, existing alternatives, evidence limits and testable acceptance criteria. Use only the authorized existing model providers and anonymous public evidence. No public release, promotion, purchases, or external posts.",
+  "group_citation_handoff_v1": true,
+  "group_demand_alignment_v1": true,
+  "group_empty_review_retry_v1": true,
+  "group_evidence_handoff_v1": true,
+  "group_goal_research_v1": true,
+  "group_ledger_summary_v1": true,
+  "group_novelty_review_shape_v2": true,
+  "group_opportunity_rounds_v1": {
+    "additional_rounds": 2
+  },
+  "group_plan_owner_repair_v1": true,
+  "group_primary_evidence_identity_v1": true,
+  "group_review_evidence_handoff_v2": true,
+  "group_review_quote_repair_v1": true,
+  "group_selector_preflight_v2": true,
+  "group_source_supplement_v1": true,
+  "group_stack_question_identity_v1": true,
+  "independent_browser_qa": true,
+  "independent_stop_review_v1": {
+    "slots": 8
+  },
+  "lead": "mac",
+  "nodes": {
+    "mac": {
+      "hostname": "${MAC_NODES_HOSTNAME}",
+      "python": "${MAC_NODES_PYTHON}",
+      "repo": "${MAC_NODES_REPO}",
+      "sha256": "c8f02ad4d2849ecdeb146bccb2e2c7199a1562abd3a81e5e6d39d6383669fa69",
+      "state": "${MAC_NODES_STATE}",
+      "worker": "${MAC_WORKERS}/native_mission_worker.py"
+    },
+    "ubuntu": {
+      "hostname": "${UBUNTU_NODES_HOSTNAME}",
+      "python": "${UBUNTU_NODES_PYTHON}",
+      "repo": "${UBUNTU_NODES_REPO}",
+      "sha256": "c8f02ad4d2849ecdeb146bccb2e2c7199a1562abd3a81e5e6d39d6383669fa69",
+      "ssh": "${UBUNTU_NODES_SSH}",
+      "state": "${UBUNTU_NODES_STATE}",
+      "worker": "${UBUNTU_WORKERS}/native_mission_worker.py"
+    }
+  },
+  "numbered_public_indexes_v1": true,
+  "parent_source_handoff": true,
+  "peer_browser_revision_v1": {
+    "required_acceptance": [
+      "Exercise each condition of the approved work item against the actual private package. Keep tests in separate cases when state must be reset."
+    ]
+  },
+  "planner_research": true,
+  "private_acceptance_coverage_v1": true,
+  "private_development_resubmit_v1": true,
+  "private_ordered_inputs_v1": true,
+  "private_ordered_selectors_v1": true,
+  "private_release_channel": {
+    "directory": "${PRIVATE_RELEASE_DIRECTORY}",
+    "signing_key": "${PRIVATE_RELEASE_SIGNING_KEY}"
+  },
+  "private_research_v2": true,
+  "public_record_identity_v1": true,
+  "public_request_channels": [
+    {
+      "name": "Public first-person feature requests mentioning offline use, ordered by reactions. Pick your own record and inspect its original discussion.",
+      "url": "https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement+offline+in%3Atitle+comments%3A%3E1&sort=reactions&order=desc&per_page=6"
+    },
+    {
+      "name": "Software Recommendations public unanswered requests in the last year, ordered by votes.",
+      "url": "https://api.stackexchange.com/2.3/questions/no-answers?site=softwarerecs&fromdate=1763596800&sort=votes&order=desc&pagesize=5&filter=withbody"
+    }
+  ],
+  "slots": 10,
+  "summarize_planning_reads": true
+}

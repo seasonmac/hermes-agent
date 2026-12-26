@@ -1,0 +1,1655 @@
+{
+  "scope": "Six independent blind cohorts, two original live windows per cohort. Each original mission is checked against archived raw inventory, source membership, group settlement and signed private-channel delta.",
+  "source_slots": {
+    "sealed": 72,
+    "verified_visible": 68,
+    "full_visibility_windows": 10,
+    "matching_exact_index_capture_count": 26
+  },
+  "funnel": {
+    "authenticated_starts": 12,
+    "original_replies": 10,
+    "dual_native_replies": 10,
+    "technical_stops_without_reply": 2,
+    "operator_redrives": 0,
+    "main_windows_with_original_concrete_proposal": 9,
+    "main_original_concrete_proposals": 9,
+    "replan_original_concrete_proposals": 6,
+    "challenger_original_concrete_proposals": 1,
+    "challenger_explicit_stops": 17,
+    "original_proposer_rechecks": 9,
+    "rechecks_with_all_assigned_exact_captures": 7,
+    "proposer_rechecks_blocked": 8,
+    "proposer_citation_repairs": 2,
+    "original_independent_review_attempts": 8,
+    "original_independent_review_raw_outcomes": {
+      "HOLD": 3,
+      "PASS": 4,
+      "no_business_verdict": 1
+    },
+    "independent_quote_corrections": 2,
+    "ledger_admission_verdicts": {
+      "PASS": 0,
+      "HOLD": 3,
+      "REJECT": 0
+    },
+    "native_development_starts": 0,
+    "candidate_packages": 0,
+    "signed_private_packages": 0,
+    "file_gate_enabled_windows": 2,
+    "typed_file_case_attempts": 0,
+    "verified_same_package_unseen_input_passes": 0,
+    "qualifying_deliveries": 0
+  },
+  "proposer_block_categories": {
+    "selection_count_mismatch": 2,
+    "index_field_not_original_text": 1,
+    "field_outside_displayed_view": 1,
+    "missing_exact_get": 2,
+    "quote_not_verified": 1,
+    "unassigned_url": 1
+  },
+  "verified_novelty_blocks": [
+    {
+      "cohort": "source-windows",
+      "window": "B",
+      "native_raw_pass_blocked": 1
+    },
+    {
+      "cohort": "capability-filtered-2024-windows",
+      "window": "A",
+      "native_raw_pass_blocked": 1
+    },
+    {
+      "cohort": "unseen-text-windows",
+      "window": "B",
+      "native_raw_pass_blocked": 1
+    }
+  ],
+  "locked_worker_counterfactual": {
+    "locked_release": "c7ffb979523c3ce9e30f9bece66ae56b985a89aff9eb89ef06e9b9c1313c5b5f",
+    "locked_worker_sha256": "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990",
+    "prior_exact_worker_behavior_reproduced": true,
+    "case_count": 2,
+    "cases": [
+      {
+        "cohort": "capability-filtered-2024-windows",
+        "window": "A",
+        "worker_author": "ubuntu",
+        "original_receipt_file_sha256": "0dd1dbe5798fb0197e5f03adb09444d62f1d218d8ee5eef291e8b9c044546f16",
+        "original_read_ids": [
+          1,
+          2
+        ],
+        "pending_id_at_premature_final": 3,
+        "exact_capture_ids": [
+          1,
+          2
+        ],
+        "frozen_max_reads": 3,
+        "frozen_max_turns": 5,
+        "premature_final_turn_one_based": 2,
+        "controller_reason": "missing_exact_get",
+        "remaining_read_allowed_after_one_format_correction": true,
+        "locked_c7_classifies_original_final_as_terminal": true,
+        "candidate_rejects_premature_final_with_prospective_flag": true,
+        "candidate_allows_author_to_attempt_pending_id_with_existing_ceilings": true,
+        "candidate_allows_honest_stop": true,
+        "flagless_state_and_classifier_reproduce_original": true
+      },
+      {
+        "cohort": "unseen-text-windows",
+        "window": "A",
+        "worker_author": "ubuntu",
+        "original_receipt_file_sha256": "4511823b4bd4abecc1679b5fe3247c9a41fea44c802d593571562157b5a3577a",
+        "original_read_ids": [
+          1,
+          2
+        ],
+        "pending_id_at_premature_final": 3,
+        "exact_capture_ids": [
+          1,
+          2
+        ],
+        "frozen_max_reads": 3,
+        "frozen_max_turns": 5,
+        "premature_final_turn_one_based": 2,
+        "controller_reason": "missing_exact_get",
+        "remaining_read_allowed_after_one_format_correction": true,
+        "locked_c7_classifies_original_final_as_terminal": true,
+        "candidate_rejects_premature_final_with_prospective_flag": true,
+        "candidate_allows_author_to_attempt_pending_id_with_existing_ceilings": true,
+        "candidate_allows_honest_stop": true,
+        "flagless_state_and_classifier_reproduce_original": true
+      }
+    ]
+  },
+  "local_candidate": {
+    "config_flag": "group_proposer_assigned_reads_v1",
+    "worker_limit_flag": "require_assigned_read_attempts",
+    "no_live_dispatches": true,
+    "automatic_gets": false,
+    "capture_and_admission_gates_unchanged": true,
+    "additional_slots": 0,
+    "red": {
+      "failed": 12,
+      "passed": 17
+    },
+    "green": {
+      "files": 8,
+      "passed": 73,
+      "failed": 0,
+      "canonical_log_sha256": "a9fc21852e9da42dd4f7366fbaf30d722a6b74b5f39ee5cce25dba5a94c8c17d"
+    },
+    "candidate_files_sha256": {
+      "native_mission_worker.py": "aab95e07b6785a12fc1ef9a1f82b6abce3f17ff3b71ee75f573e2f550bb6ec5f",
+      "private_proposer_recheck.py": "053624f909362e8b463fa51ee70ce7ef065cd11f7354864f21a5a79d81b98fef",
+      "private_mission.py": "a82289b20a5e83f9e6398957afbb3f9592a2c911393a66c035785d90de75307b",
+      "test_native_assigned_reads.py": "ad6d2233473be21d3f819150048e74c1508e060da782c0a2e6a20b7d3f4a4b48",
+      "test_private_citation_handoff.py": "9087e1a1e326d69f2f57cf5838334f9c0d306891a970bd0a1edd14dee4628d1a"
+    }
+  },
+  "windows": [
+    {
+      "cohort": "source-windows",
+      "window": "A",
+      "controller_release": "ecffc4cf05c2a764f45956fbaeab1441126f54f4dcd015c90d8a3bf53577ce29",
+      "authenticated_starts": 1,
+      "original_replies": 1,
+      "dual_native_reply": true,
+      "operator_redrives": 0,
+      "controller_failures": 0,
+      "controller_error_class": null,
+      "typed_file_gate_enabled": false,
+      "precommitted_members": 6,
+      "matched_index_reads": 2,
+      "verified_visible_members": 4,
+      "verified_individual_members_read": null,
+      "native_development_starts": 0,
+      "recorded_admission_decisions": 2,
+      "recorded_admission_verdicts": {
+        "PASS": 0,
+        "HOLD": 2,
+        "REJECT": 0
+      },
+      "candidate_packages": 0,
+      "release_acceptance_rows": 0,
+      "signed_private_packages": 0,
+      "verified_same_package_unseen_input_passes": null,
+      "stop_events": {},
+      "proposal_rechecks": [],
+      "review_turns": [
+        {
+          "role": "main",
+          "step": "independent-review",
+          "state": "completed",
+          "raw_verdict": "HOLD"
+        },
+        {
+          "role": "replan",
+          "step": "independent-review",
+          "state": "completed",
+          "raw_verdict": "HOLD"
+        }
+      ],
+      "steps_by_role": [
+        {
+          "role": "main",
+          "step": "independent-review",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "plan",
+          "state": "assignments_returned",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "plan",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "plan-owner-revision",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "proposal",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "proposal",
+          "state": "proposal",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "summary",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "independent-review",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "plan",
+          "state": "assignments_returned",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "plan",
+          "state": "completed",
+          "count": 2
+        },
+        {
+          "role": "replan",
+          "step": "plan",
+          "state": "no_assignments_returned",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "proposal",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "proposal",
+          "state": "proposal",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "summary",
+          "state": "completed",
+          "count": 2
+        },
+        {
+          "role": "stop_challenger",
+          "step": "proposal",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "stop_challenger",
+          "step": "proposal",
+          "state": "stop",
+          "count": 1
+        }
+      ],
+      "inventory_sha256": "1915b34aabe1c24d076781ebac3828cc2b9b018fdd9a8826ddb0cc7cdf6ed509",
+      "ops_evidence_sha256": "24300e46ec7de3f83e1333c9d25582d9197e38a0f7b7a3567ac82f7642246dfe",
+      "evidence_sha256": {
+        "source-windows/field-evidence/A-operations.json": "24300e46ec7de3f83e1333c9d25582d9197e38a0f7b7a3567ac82f7642246dfe",
+        "source-windows/A-scorecard.json": "7baca5ede1951e4f1eb6db1a61d8e81097a844f45c6deba639f5339df00ff308"
+      }
+    },
+    {
+      "cohort": "source-windows",
+      "window": "B",
+      "controller_release": "ecffc4cf05c2a764f45956fbaeab1441126f54f4dcd015c90d8a3bf53577ce29",
+      "authenticated_starts": 1,
+      "original_replies": 1,
+      "dual_native_reply": true,
+      "operator_redrives": 0,
+      "controller_failures": 0,
+      "controller_error_class": null,
+      "typed_file_gate_enabled": false,
+      "precommitted_members": 6,
+      "matched_index_reads": 3,
+      "verified_visible_members": 6,
+      "verified_individual_members_read": null,
+      "native_development_starts": 0,
+      "recorded_admission_decisions": 0,
+      "recorded_admission_verdicts": {
+        "PASS": 0,
+        "HOLD": 0,
+        "REJECT": 0
+      },
+      "candidate_packages": 0,
+      "release_acceptance_rows": 0,
+      "signed_private_packages": 0,
+      "verified_same_package_unseen_input_passes": null,
+      "stop_events": {
+        "selection_count_mismatch": 2
+      },
+      "proposal_rechecks": [
+        {
+          "role": "main",
+          "requested_exact_citations": 2,
+          "attempted_assigned_citations": 2,
+          "authenticated_assigned_citations": 2,
+          "complete_nonstop_response": true,
+          "original_citations": 2,
+          "unassigned_observation_rows": 0
+        },
+        {
+          "role": "replan",
+          "requested_exact_citations": 1,
+          "attempted_assigned_citations": 1,
+          "authenticated_assigned_citations": 1,
+          "complete_nonstop_response": true,
+          "original_citations": 1,
+          "unassigned_observation_rows": 0
+        }
+      ],
+      "review_turns": [
+        {
+          "role": "replan",
+          "step": "independent-review",
+          "state": "completed",
+          "raw_verdict": "PASS"
+        },
+        {
+          "role": "replan",
+          "step": "independent-review-quote",
+          "state": "completed",
+          "raw_verdict": "PASS"
+        }
+      ],
+      "steps_by_role": [
+        {
+          "role": "main",
+          "step": "plan",
+          "state": "assignments_returned",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "plan",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "proposal",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "proposal",
+          "state": "proposal",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "proposal-revision",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "summary",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "independent-review",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "independent-review-quote",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "plan",
+          "state": "assignments_returned",
+          "count": 2
+        },
+        {
+          "role": "replan",
+          "step": "plan",
+          "state": "completed",
+          "count": 2
+        },
+        {
+          "role": "replan",
+          "step": "plan-owner-revision",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "proposal",
+          "state": "completed",
+          "count": 2
+        },
+        {
+          "role": "replan",
+          "step": "proposal",
+          "state": "proposal",
+          "count": 2
+        },
+        {
+          "role": "replan",
+          "step": "proposal-revision",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "summary",
+          "state": "completed",
+          "count": 2
+        }
+      ],
+      "inventory_sha256": "34bbd1d569037fb3112b0b9e8a787319ab53aa8d7dbd0d3a4e2474f90bf851b7",
+      "ops_evidence_sha256": "8e919c6982a78050fd4c23af17138e1f5b3d0dcec61096c35fcdb80a75b62e2f",
+      "evidence_sha256": {
+        "source-windows/field-evidence/B-operations.json": "8e919c6982a78050fd4c23af17138e1f5b3d0dcec61096c35fcdb80a75b62e2f",
+        "source-windows/B-scorecard.json": "ea57d1deb0ea4eed9225bbd846ee8b1349f5c4136fc4b1313707e443fddcafcb"
+      }
+    },
+    {
+      "cohort": "fresh-source-windows",
+      "window": "A",
+      "controller_release": "ebc954fbf3e588566509663c89d7a8aa2369eae1c47b97d3b8191c7995f550d3",
+      "authenticated_starts": 1,
+      "original_replies": 1,
+      "dual_native_reply": true,
+      "operator_redrives": 0,
+      "controller_failures": 0,
+      "controller_error_class": null,
+      "typed_file_gate_enabled": false,
+      "precommitted_members": 6,
+      "matched_index_reads": 4,
+      "verified_visible_members": 4,
+      "verified_individual_members_read": 4,
+      "native_development_starts": 0,
+      "recorded_admission_decisions": 0,
+      "recorded_admission_verdicts": {
+        "PASS": 0,
+        "HOLD": 0,
+        "REJECT": 0
+      },
+      "candidate_packages": 0,
+      "release_acceptance_rows": 0,
+      "signed_private_packages": 0,
+      "verified_same_package_unseen_input_passes": 0,
+      "stop_events": {},
+      "proposal_rechecks": [],
+      "review_turns": [],
+      "steps_by_role": [
+        {
+          "role": "main",
+          "step": "plan",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "plan",
+          "state": "no_assignments_returned",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "summary",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "plan",
+          "state": "completed",
+          "count": 2
+        },
+        {
+          "role": "replan",
+          "step": "plan",
+          "state": "no_assignments_returned",
+          "count": 2
+        },
+        {
+          "role": "replan",
+          "step": "summary",
+          "state": "completed",
+          "count": 2
+        },
+        {
+          "role": "stop_challenger",
+          "step": "proposal",
+          "state": "completed",
+          "count": 3
+        },
+        {
+          "role": "stop_challenger",
+          "step": "proposal",
+          "state": "stop",
+          "count": 3
+        }
+      ],
+      "inventory_sha256": "561e2a868ca3f08d54bcdd7956b4a3b7673909d4fe3efa3ec085005031495684",
+      "ops_evidence_sha256": "627f2d6bb6cf505c96a13dba447cf71e8698325f107ffc49f29f2c4300058e67",
+      "evidence_sha256": {
+        "fresh-source-windows/field-evidence/A-operations.json": "627f2d6bb6cf505c96a13dba447cf71e8698325f107ffc49f29f2c4300058e67",
+        "fresh-source-windows/field-evidence/A-inventory.json": "cff90369540128211c658c8f2a4d9308ea897c6845464705977cfc980faf12ea",
+        "fresh-source-windows/field-evidence/source-coverage.json": "78dfa861fdffb572526256c7ad51d02d876ddf79f3a0fb32ab0ef90e40c000f5",
+        "fresh-source-windows/A-scorecard.json": "f2f481e3356121b66b1650f361837a5bce2ec2de14b7e6d6be2e73b910bdad2c"
+      }
+    },
+    {
+      "cohort": "fresh-source-windows",
+      "window": "B",
+      "controller_release": "ebc954fbf3e588566509663c89d7a8aa2369eae1c47b97d3b8191c7995f550d3",
+      "authenticated_starts": 1,
+      "original_replies": 1,
+      "dual_native_reply": true,
+      "operator_redrives": 0,
+      "controller_failures": 0,
+      "controller_error_class": null,
+      "typed_file_gate_enabled": false,
+      "precommitted_members": 6,
+      "matched_index_reads": 1,
+      "verified_visible_members": 6,
+      "verified_individual_members_read": 3,
+      "native_development_starts": 0,
+      "recorded_admission_decisions": 0,
+      "recorded_admission_verdicts": {
+        "PASS": 0,
+        "HOLD": 0,
+        "REJECT": 0
+      },
+      "candidate_packages": 0,
+      "release_acceptance_rows": 0,
+      "signed_private_packages": 0,
+      "verified_same_package_unseen_input_passes": 0,
+      "stop_events": {},
+      "proposal_rechecks": [],
+      "review_turns": [],
+      "steps_by_role": [
+        {
+          "role": "main",
+          "step": "plan",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "plan",
+          "state": "no_assignments_returned",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "summary",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "plan",
+          "state": "completed",
+          "count": 2
+        },
+        {
+          "role": "replan",
+          "step": "plan",
+          "state": "no_assignments_returned",
+          "count": 2
+        },
+        {
+          "role": "replan",
+          "step": "summary",
+          "state": "completed",
+          "count": 2
+        },
+        {
+          "role": "stop_challenger",
+          "step": "proposal",
+          "state": "completed",
+          "count": 3
+        },
+        {
+          "role": "stop_challenger",
+          "step": "proposal",
+          "state": "stop",
+          "count": 3
+        }
+      ],
+      "inventory_sha256": "7271ed75d3fda6920a2ea193e5593c6e04d0ec85b290ed1a6d522be8c79f6013",
+      "ops_evidence_sha256": "bf2f7f18c067c0a3a0b3fcf4058e34a0295c750a35fcdcc380e051b4b3db78ce",
+      "evidence_sha256": {
+        "fresh-source-windows/field-evidence/B-operations.json": "bf2f7f18c067c0a3a0b3fcf4058e34a0295c750a35fcdcc380e051b4b3db78ce",
+        "fresh-source-windows/field-evidence/B-inventory.json": "4dbb6b2fd0a46088ccf295f6041da7b69b7b42a49548ae37a68a33ede2d3d416",
+        "fresh-source-windows/field-evidence/source-coverage.json": "78dfa861fdffb572526256c7ad51d02d876ddf79f3a0fb32ab0ef90e40c000f5",
+        "fresh-source-windows/B-scorecard.json": "ce40d3ebfad4e8a7d2d62fcd5f08d879ef0b160d42d36665f232e5ee14e7b3d9"
+      }
+    },
+    {
+      "cohort": "prospective-index-windows",
+      "window": "A",
+      "controller_release": "c59144433ac2a5ac0a6a025b53ef6bdb88f9d41dd938a6717d244962431545bc",
+      "authenticated_starts": 1,
+      "original_replies": 1,
+      "dual_native_reply": true,
+      "operator_redrives": 0,
+      "controller_failures": 0,
+      "controller_error_class": null,
+      "typed_file_gate_enabled": false,
+      "precommitted_members": 6,
+      "matched_index_reads": 3,
+      "verified_visible_members": 6,
+      "verified_individual_members_read": 3,
+      "native_development_starts": 0,
+      "recorded_admission_decisions": 0,
+      "recorded_admission_verdicts": {
+        "PASS": 0,
+        "HOLD": 0,
+        "REJECT": 0
+      },
+      "candidate_packages": 0,
+      "release_acceptance_rows": 0,
+      "signed_private_packages": 0,
+      "verified_same_package_unseen_input_passes": 0,
+      "stop_events": {
+        "index_field_not_original_text": 1,
+        "field_outside_displayed_view": 1
+      },
+      "proposal_rechecks": [
+        {
+          "role": "main",
+          "requested_exact_citations": 2,
+          "attempted_assigned_citations": 2,
+          "authenticated_assigned_citations": 2,
+          "complete_nonstop_response": true,
+          "original_citations": 2,
+          "unassigned_observation_rows": 0
+        },
+        {
+          "role": "replan",
+          "requested_exact_citations": 1,
+          "attempted_assigned_citations": 1,
+          "authenticated_assigned_citations": 1,
+          "complete_nonstop_response": true,
+          "original_citations": 3,
+          "unassigned_observation_rows": 0
+        }
+      ],
+      "review_turns": [],
+      "steps_by_role": [
+        {
+          "role": "main",
+          "step": "plan",
+          "state": "assignments_returned",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "plan",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "proposal",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "proposal",
+          "state": "proposal",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "proposal-revision",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "summary",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "plan",
+          "state": "assignments_returned",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "plan",
+          "state": "completed",
+          "count": 2
+        },
+        {
+          "role": "replan",
+          "step": "plan",
+          "state": "no_assignments_returned",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "proposal",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "proposal",
+          "state": "proposal",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "proposal-revision",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "summary",
+          "state": "completed",
+          "count": 2
+        },
+        {
+          "role": "stop_challenger",
+          "step": "proposal",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "stop_challenger",
+          "step": "proposal",
+          "state": "stop",
+          "count": 1
+        }
+      ],
+      "inventory_sha256": "8acb8808b08e4ae6fd0f5b0b58ee5325bdf3fff38287bc422dc6c81ac035085b",
+      "ops_evidence_sha256": "667b8a35dbdce0fc2da9954af620fc2de61db9552f6dd3c19119bd9840a4cef9",
+      "evidence_sha256": {
+        "prospective-index-windows/field-evidence/A-operations.json": "667b8a35dbdce0fc2da9954af620fc2de61db9552f6dd3c19119bd9840a4cef9",
+        "prospective-index-windows/field-evidence/A-inventory.json": "2fa17fd66ff5a8390b3fb5cd1249b759e65bbcea5e78e3433079cc6760143875",
+        "prospective-index-windows/field-evidence/source-coverage.json": "a07e2dd9041ea04a30b845cbe4b995a530200562bac9155ad85ea0ac6d609e6a",
+        "prospective-index-windows/A-scorecard.json": "4b8ae5f71fb8c3552b7c06459681d8c8e4d15da26084320afac62c9ec726be08"
+      }
+    },
+    {
+      "cohort": "prospective-index-windows",
+      "window": "B",
+      "controller_release": "c59144433ac2a5ac0a6a025b53ef6bdb88f9d41dd938a6717d244962431545bc",
+      "authenticated_starts": 1,
+      "original_replies": 1,
+      "dual_native_reply": true,
+      "operator_redrives": 0,
+      "controller_failures": 0,
+      "controller_error_class": null,
+      "typed_file_gate_enabled": false,
+      "precommitted_members": 6,
+      "matched_index_reads": 3,
+      "verified_visible_members": 6,
+      "verified_individual_members_read": 6,
+      "native_development_starts": 0,
+      "recorded_admission_decisions": 0,
+      "recorded_admission_verdicts": {
+        "PASS": 0,
+        "HOLD": 0,
+        "REJECT": 0
+      },
+      "candidate_packages": 0,
+      "release_acceptance_rows": 0,
+      "signed_private_packages": 0,
+      "verified_same_package_unseen_input_passes": 0,
+      "stop_events": {},
+      "proposal_rechecks": [],
+      "review_turns": [],
+      "steps_by_role": [
+        {
+          "role": "main",
+          "step": "plan",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "plan",
+          "state": "no_assignments_returned",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "summary",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "plan",
+          "state": "completed",
+          "count": 2
+        },
+        {
+          "role": "replan",
+          "step": "plan",
+          "state": "no_assignments_returned",
+          "count": 2
+        },
+        {
+          "role": "replan",
+          "step": "summary",
+          "state": "completed",
+          "count": 2
+        },
+        {
+          "role": "stop_challenger",
+          "step": "proposal",
+          "state": "completed",
+          "count": 3
+        },
+        {
+          "role": "stop_challenger",
+          "step": "proposal",
+          "state": "stop",
+          "count": 3
+        }
+      ],
+      "inventory_sha256": "80ff2eeb5a0253d2253148f7d4a73621cd80464c5f27eb606b69c2857bbbbdac",
+      "ops_evidence_sha256": "c12f7c77f37d6d4a09ed8119cd84da92ec105fa5d5943538087df49c21a9fee9",
+      "evidence_sha256": {
+        "prospective-index-windows/field-evidence/B-operations.json": "c12f7c77f37d6d4a09ed8119cd84da92ec105fa5d5943538087df49c21a9fee9",
+        "prospective-index-windows/field-evidence/B-inventory.json": "c80453943b61cd23ad3a548d8df2125c25a5bd20593417d04a91b61f0c958380",
+        "prospective-index-windows/field-evidence/source-coverage.json": "a07e2dd9041ea04a30b845cbe4b995a530200562bac9155ad85ea0ac6d609e6a",
+        "prospective-index-windows/B-scorecard.json": "646cf80fa5ef4107d62982e371da9d00aee91db0a7c15a5e703889b69201e14b"
+      }
+    },
+    {
+      "cohort": "capability-filtered-2024-windows",
+      "window": "A",
+      "controller_release": "8bd05353353f4180ea80e75de390cf335d21230390a058616f5c2af7d4b9b675",
+      "authenticated_starts": 1,
+      "original_replies": 1,
+      "dual_native_reply": true,
+      "operator_redrives": 0,
+      "controller_failures": 0,
+      "controller_error_class": null,
+      "typed_file_gate_enabled": false,
+      "precommitted_members": 6,
+      "matched_index_reads": 3,
+      "verified_visible_members": 6,
+      "verified_individual_members_read": 2,
+      "native_development_starts": 0,
+      "recorded_admission_decisions": 0,
+      "recorded_admission_verdicts": {
+        "PASS": 0,
+        "HOLD": 0,
+        "REJECT": 0
+      },
+      "candidate_packages": 0,
+      "release_acceptance_rows": 0,
+      "signed_private_packages": 0,
+      "verified_same_package_unseen_input_passes": 0,
+      "stop_events": {
+        "missing_exact_get": 1
+      },
+      "proposal_rechecks": [
+        {
+          "role": "main",
+          "requested_exact_citations": 3,
+          "attempted_assigned_citations": 2,
+          "authenticated_assigned_citations": 2,
+          "complete_nonstop_response": true,
+          "original_citations": 3,
+          "unassigned_observation_rows": 0
+        }
+      ],
+      "review_turns": [
+        {
+          "role": "replan",
+          "step": "independent-review",
+          "state": "completed",
+          "raw_verdict": "PASS"
+        }
+      ],
+      "steps_by_role": [
+        {
+          "role": "main",
+          "step": "plan",
+          "state": "assignments_returned",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "plan",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "proposal",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "proposal",
+          "state": "proposal",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "proposal-revision",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "summary",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "independent-review",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "plan",
+          "state": "assignments_returned",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "plan",
+          "state": "completed",
+          "count": 2
+        },
+        {
+          "role": "replan",
+          "step": "plan",
+          "state": "no_assignments_returned",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "proposal",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "proposal",
+          "state": "proposal",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "summary",
+          "state": "completed",
+          "count": 2
+        },
+        {
+          "role": "stop_challenger",
+          "step": "proposal",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "stop_challenger",
+          "step": "proposal",
+          "state": "stop",
+          "count": 1
+        }
+      ],
+      "inventory_sha256": "c99df80e8f829b4bfefc4bd7863edd6348fdef984b15042b2fdb16a06663e38c",
+      "ops_evidence_sha256": "a6bb6de74fff0aa0629c92b8b9f344542bc2040f0cea5bde7465e2edb079696c",
+      "evidence_sha256": {
+        "capability-filtered-2024-windows/field-evidence/A-operations.json": "a6bb6de74fff0aa0629c92b8b9f344542bc2040f0cea5bde7465e2edb079696c",
+        "capability-filtered-2024-windows/field-evidence/A-inventory.json": "a78fceff2f24e5beeeaa16ca43e642b192505a7f77428e865ef41e6dc55ea00a",
+        "capability-filtered-2024-windows/field-evidence/source-coverage-A.json": "a6d69ec89a0ffa9c8faecfc6b4d43ad736d5ab5c028acdeab5edc380bbf3eec0",
+        "capability-filtered-2024-windows/A-scorecard.json": "931d36ac13e076887ac0bc0a4fdc2aa0e49c1c3b223dadb95ae43cdee905d963"
+      }
+    },
+    {
+      "cohort": "capability-filtered-2024-windows",
+      "window": "B",
+      "controller_release": "8bd05353353f4180ea80e75de390cf335d21230390a058616f5c2af7d4b9b675",
+      "authenticated_starts": 1,
+      "original_replies": 0,
+      "dual_native_reply": false,
+      "operator_redrives": 0,
+      "controller_failures": 6,
+      "controller_error_class": "RuntimeError",
+      "typed_file_gate_enabled": false,
+      "precommitted_members": 6,
+      "matched_index_reads": 1,
+      "verified_visible_members": 6,
+      "verified_individual_members_read": null,
+      "native_development_starts": 0,
+      "recorded_admission_decisions": 0,
+      "recorded_admission_verdicts": {
+        "PASS": 0,
+        "HOLD": 0,
+        "REJECT": 0
+      },
+      "candidate_packages": 0,
+      "release_acceptance_rows": 0,
+      "signed_private_packages": 0,
+      "verified_same_package_unseen_input_passes": 0,
+      "stop_events": {
+        "proposer_citation_repair_authorized": 1,
+        "quote_not_verified": 1
+      },
+      "proposal_rechecks": [
+        {
+          "role": "main",
+          "requested_exact_citations": 2,
+          "attempted_assigned_citations": 2,
+          "authenticated_assigned_citations": 2,
+          "complete_nonstop_response": true,
+          "original_citations": 2,
+          "unassigned_observation_rows": 0
+        }
+      ],
+      "review_turns": [
+        {
+          "role": "replan",
+          "step": "independent-review",
+          "state": "failed",
+          "raw_verdict": null
+        }
+      ],
+      "steps_by_role": [
+        {
+          "role": "main",
+          "step": "plan",
+          "state": "assignments_returned",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "plan",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "proposal",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "proposal",
+          "state": "proposal",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "proposal-citation-repair",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "proposal-revision",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "summary",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "independent-review",
+          "state": "failed",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "plan",
+          "state": "assignments_returned",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "plan",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "proposal",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "proposal",
+          "state": "proposal",
+          "count": 1
+        }
+      ],
+      "inventory_sha256": "e75cadd0ad1cfbd2e55e0d4208601d1aab1e359abee9901d0f48cdcc11029e38",
+      "ops_evidence_sha256": "bd3a099c7501577367883852b2907d20973de08ca1ead195b35da3dadfca000f",
+      "evidence_sha256": {
+        "capability-filtered-2024-windows/field-evidence/B-operations.json": "bd3a099c7501577367883852b2907d20973de08ca1ead195b35da3dadfca000f",
+        "capability-filtered-2024-windows/field-evidence/B-inventory.json": "f84b26f9ab8173da3edc2e17418acc4d77311c446d48646df0e266fd7be15992",
+        "capability-filtered-2024-windows/field-evidence/B-technical-stop.json": "7654ccb7f82dd4da17bdade46d0d66900bc467b8f9496e85632aae521ff257af"
+      }
+    },
+    {
+      "cohort": "file-processing-windows",
+      "window": "A",
+      "controller_release": "7312df538992b39218d6c66034474f65f0eca5d0685fa1f78c7bb96019560699",
+      "authenticated_starts": 1,
+      "original_replies": 1,
+      "dual_native_reply": true,
+      "operator_redrives": 0,
+      "controller_failures": 0,
+      "controller_error_class": null,
+      "typed_file_gate_enabled": false,
+      "precommitted_members": 6,
+      "matched_index_reads": 2,
+      "verified_visible_members": 6,
+      "verified_individual_members_read": 3,
+      "native_development_starts": 0,
+      "recorded_admission_decisions": 0,
+      "recorded_admission_verdicts": {
+        "PASS": 0,
+        "HOLD": 0,
+        "REJECT": 0
+      },
+      "candidate_packages": 0,
+      "release_acceptance_rows": 0,
+      "signed_private_packages": 0,
+      "verified_same_package_unseen_input_passes": 0,
+      "stop_events": {},
+      "proposal_rechecks": [],
+      "review_turns": [
+        {
+          "role": "main",
+          "step": "independent-review",
+          "state": "completed",
+          "raw_verdict": "PASS"
+        },
+        {
+          "role": "main",
+          "step": "independent-review-quote",
+          "state": "completed",
+          "raw_verdict": "PASS"
+        }
+      ],
+      "steps_by_role": [
+        {
+          "role": "main",
+          "step": "independent-review",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "independent-review-quote",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "plan",
+          "state": "failed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "plan-revision",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "proposal",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "proposal",
+          "state": "proposal",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "summary",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "plan",
+          "state": "completed",
+          "count": 2
+        },
+        {
+          "role": "replan",
+          "step": "plan",
+          "state": "no_assignments_returned",
+          "count": 2
+        },
+        {
+          "role": "replan",
+          "step": "summary",
+          "state": "completed",
+          "count": 2
+        },
+        {
+          "role": "stop_challenger",
+          "step": "proposal",
+          "state": "completed",
+          "count": 2
+        },
+        {
+          "role": "stop_challenger",
+          "step": "proposal",
+          "state": "stop",
+          "count": 2
+        }
+      ],
+      "inventory_sha256": "c6912bb448ed1ac5f90fabd0d7d9efef412ca0aebaea4352f3338e2fa8b021fd",
+      "ops_evidence_sha256": "df3ceb40d0ed0bd3203b3a5ca8a5fb41795b70df101e3300a7075eb73c691450",
+      "evidence_sha256": {
+        "file-processing-windows/field-evidence/A-operations.json": "df3ceb40d0ed0bd3203b3a5ca8a5fb41795b70df101e3300a7075eb73c691450",
+        "file-processing-windows/field-evidence/A-inventory.json": "c8ee41776703468c029e576ea3e188b995a4c72c7fdefa798c28edffb336e833",
+        "file-processing-windows/field-evidence/source-coverage.json": "f3330785168876a47f277afa70131efe542661f9abc94ba8274da8a52f558179",
+        "file-processing-windows/field-evidence/A-terminal.json": "1362fa2ec0dd6a6f79cf519df578e4f5c42b5a93a960eba96882a88b18bd9847",
+        "file-processing-windows/A-scorecard.json": "ff4d1504acebf98b6a63b7388133b0d385b1a99d19dc87f5d4d625d805821625"
+      }
+    },
+    {
+      "cohort": "file-processing-windows",
+      "window": "B",
+      "controller_release": "7312df538992b39218d6c66034474f65f0eca5d0685fa1f78c7bb96019560699",
+      "authenticated_starts": 1,
+      "original_replies": 1,
+      "dual_native_reply": true,
+      "operator_redrives": 0,
+      "controller_failures": 0,
+      "controller_error_class": null,
+      "typed_file_gate_enabled": false,
+      "precommitted_members": 6,
+      "matched_index_reads": 1,
+      "verified_visible_members": 6,
+      "verified_individual_members_read": 2,
+      "native_development_starts": 0,
+      "recorded_admission_decisions": 1,
+      "recorded_admission_verdicts": {
+        "PASS": 0,
+        "HOLD": 1,
+        "REJECT": 0
+      },
+      "candidate_packages": 0,
+      "release_acceptance_rows": 0,
+      "signed_private_packages": 0,
+      "verified_same_package_unseen_input_passes": 0,
+      "stop_events": {
+        "proposer_citation_repair_authorized": 1
+      },
+      "proposal_rechecks": [
+        {
+          "role": "main",
+          "requested_exact_citations": 2,
+          "attempted_assigned_citations": 2,
+          "authenticated_assigned_citations": 2,
+          "complete_nonstop_response": true,
+          "original_citations": 2,
+          "unassigned_observation_rows": 0
+        }
+      ],
+      "review_turns": [
+        {
+          "role": "main",
+          "step": "independent-review",
+          "state": "completed",
+          "raw_verdict": "HOLD"
+        }
+      ],
+      "steps_by_role": [
+        {
+          "role": "main",
+          "step": "independent-review",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "plan",
+          "state": "assignments_returned",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "plan",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "proposal",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "proposal",
+          "state": "proposal",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "proposal-citation-repair",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "proposal-revision",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "summary",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "plan",
+          "state": "completed",
+          "count": 2
+        },
+        {
+          "role": "replan",
+          "step": "plan",
+          "state": "no_assignments_returned",
+          "count": 2
+        },
+        {
+          "role": "replan",
+          "step": "summary",
+          "state": "completed",
+          "count": 2
+        },
+        {
+          "role": "stop_challenger",
+          "step": "proposal",
+          "state": "completed",
+          "count": 2
+        },
+        {
+          "role": "stop_challenger",
+          "step": "proposal",
+          "state": "stop",
+          "count": 2
+        }
+      ],
+      "inventory_sha256": "403378ed58f90f11849c2979bcd2a0680742c657773239e362121d9253941747",
+      "ops_evidence_sha256": "0bc4bc0b6bd327c5038d46e9b26c6642b20c4e5abbe2860c081514f41781855b",
+      "evidence_sha256": {
+        "file-processing-windows/field-evidence/B-operations.json": "0bc4bc0b6bd327c5038d46e9b26c6642b20c4e5abbe2860c081514f41781855b",
+        "file-processing-windows/field-evidence/B-inventory.json": "699814f59ea16d5f0795812df57539bca54f18a89c6a6f8b01060a3d0ec126c7",
+        "file-processing-windows/field-evidence/source-coverage.json": "f3330785168876a47f277afa70131efe542661f9abc94ba8274da8a52f558179",
+        "file-processing-windows/field-evidence/B-terminal.json": "9e83338769a4afa3f3ef1d52de456d60a487b66de73a034ff7edf9bf9e0c81aa",
+        "file-processing-windows/B-scorecard.json": "2e52e1a184ac611de679ee395d76d980a4d2bea8f4064ab385cc4cefd8522d31"
+      }
+    },
+    {
+      "cohort": "unseen-text-windows",
+      "window": "A",
+      "controller_release": "bcceea8147759ad2888e0e5d8009cc0c8ce06aac58373b6da88cdfa4aaaea073",
+      "authenticated_starts": 1,
+      "original_replies": 0,
+      "dual_native_reply": false,
+      "operator_redrives": 0,
+      "controller_failures": 6,
+      "controller_error_class": "NativeTurnFailed",
+      "typed_file_gate_enabled": true,
+      "precommitted_members": 6,
+      "matched_index_reads": 1,
+      "verified_visible_members": 6,
+      "verified_individual_members_read": 1,
+      "native_development_starts": 0,
+      "recorded_admission_decisions": 0,
+      "recorded_admission_verdicts": {
+        "PASS": 0,
+        "HOLD": 0,
+        "REJECT": 0
+      },
+      "candidate_packages": 0,
+      "release_acceptance_rows": 0,
+      "signed_private_packages": 0,
+      "verified_same_package_unseen_input_passes": 0,
+      "stop_events": {
+        "missing_exact_get": 1
+      },
+      "proposal_rechecks": [
+        {
+          "role": "main",
+          "requested_exact_citations": 3,
+          "attempted_assigned_citations": 2,
+          "authenticated_assigned_citations": 2,
+          "complete_nonstop_response": true,
+          "original_citations": 3,
+          "unassigned_observation_rows": 0
+        }
+      ],
+      "review_turns": [],
+      "steps_by_role": [
+        {
+          "role": "main",
+          "step": "plan",
+          "state": "assignments_returned",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "plan",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "plan-owner-revision",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "proposal",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "proposal",
+          "state": "proposal",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "proposal-revision",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "summary",
+          "state": "unknown",
+          "count": 1
+        }
+      ],
+      "inventory_sha256": "c2a2285e165ed84313521d2638200c1632ae63e473d1ce28dce9d4ff05fccc19",
+      "ops_evidence_sha256": "efe62855f3be4865aee88a3377965915d946f9a73e119c86f16978ba59a32af0",
+      "evidence_sha256": {
+        "unseen-text-windows/field-evidence/A-operations.json": "efe62855f3be4865aee88a3377965915d946f9a73e119c86f16978ba59a32af0",
+        "unseen-text-windows/field-evidence/A-inventory.json": "37a94bc0b1ed32e13a17aec92da0d211d53480f928c786bb1fdf973338b8f0e4",
+        "unseen-text-windows/field-evidence/source-coverage.json": "b28fe6c033c475677d87bf42939b8f8e9c838ef284e917b893a7bc92c49afd35",
+        "unseen-text-windows/field-evidence/A-terminal.json": "11c48fb1e290acc944d12fcbc843470b006c323d4993cd0b15d52146c58ce97e"
+      }
+    },
+    {
+      "cohort": "unseen-text-windows",
+      "window": "B",
+      "controller_release": "bcceea8147759ad2888e0e5d8009cc0c8ce06aac58373b6da88cdfa4aaaea073",
+      "authenticated_starts": 1,
+      "original_replies": 1,
+      "dual_native_reply": true,
+      "operator_redrives": 0,
+      "controller_failures": 0,
+      "controller_error_class": null,
+      "typed_file_gate_enabled": true,
+      "precommitted_members": 6,
+      "matched_index_reads": 2,
+      "verified_visible_members": 6,
+      "verified_individual_members_read": 4,
+      "native_development_starts": 0,
+      "recorded_admission_decisions": 0,
+      "recorded_admission_verdicts": {
+        "PASS": 0,
+        "HOLD": 0,
+        "REJECT": 0
+      },
+      "candidate_packages": 0,
+      "release_acceptance_rows": 0,
+      "signed_private_packages": 0,
+      "verified_same_package_unseen_input_passes": 0,
+      "stop_events": {
+        "unassigned_url": 1
+      },
+      "proposal_rechecks": [
+        {
+          "role": "main",
+          "requested_exact_citations": 2,
+          "attempted_assigned_citations": 2,
+          "authenticated_assigned_citations": 2,
+          "complete_nonstop_response": true,
+          "original_citations": 2,
+          "unassigned_observation_rows": 1
+        }
+      ],
+      "review_turns": [
+        {
+          "role": "stop_challenger",
+          "step": "independent-review",
+          "state": "completed",
+          "raw_verdict": "PASS"
+        }
+      ],
+      "steps_by_role": [
+        {
+          "role": "main",
+          "step": "plan",
+          "state": "assignments_returned",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "plan",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "proposal",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "proposal",
+          "state": "proposal",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "proposal-revision",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "main",
+          "step": "summary",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "replan",
+          "step": "plan",
+          "state": "completed",
+          "count": 2
+        },
+        {
+          "role": "replan",
+          "step": "plan",
+          "state": "no_assignments_returned",
+          "count": 2
+        },
+        {
+          "role": "replan",
+          "step": "summary",
+          "state": "completed",
+          "count": 2
+        },
+        {
+          "role": "stop_challenger",
+          "step": "independent-review",
+          "state": "completed",
+          "count": 1
+        },
+        {
+          "role": "stop_challenger",
+          "step": "proposal",
+          "state": "completed",
+          "count": 2
+        },
+        {
+          "role": "stop_challenger",
+          "step": "proposal",
+          "state": "proposal",
+          "count": 1
+        },
+        {
+          "role": "stop_challenger",
+          "step": "proposal",
+          "state": "stop",
+          "count": 1
+        }
+      ],
+      "inventory_sha256": "260fe6e943bc75392379fc5d25809a55005846c70203c4d50a9d0d9a49342819",
+      "ops_evidence_sha256": "f3b2525678cbc9f59aea12a0460900d2e786b1268995b572c2035d41101f86cb",
+      "evidence_sha256": {
+        "unseen-text-windows/field-evidence/B-operations.json": "f3b2525678cbc9f59aea12a0460900d2e786b1268995b572c2035d41101f86cb",
+        "unseen-text-windows/field-evidence/B-inventory.json": "50f1a553b70da7674626c3c1306da6c13604b3cdb0cfc1a707b3ce6e71d9fe87",
+        "unseen-text-windows/field-evidence/source-coverage.json": "b28fe6c033c475677d87bf42939b8f8e9c838ef284e917b893a7bc92c49afd35",
+        "unseen-text-windows/field-evidence/B-terminal.json": "d8e75ede19f7211223646922e332986a7eb10ddd06ece6abffc08e688ca2c004",
+        "unseen-text-windows/B-scorecard.json": "cf0afb02332ab919ca92b643dd30b224214a0f36f63a42c0261e48abd4a16b0b"
+      }
+    }
+  ]
+}

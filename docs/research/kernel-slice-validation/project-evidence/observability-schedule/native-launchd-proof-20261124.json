@@ -1,0 +1,64 @@
+{
+  "default_throttle_reproduction": {
+    "observed_start_gaps_seconds": [
+      10.088513,
+      10.089544
+    ],
+    "requested_interval_seconds": 6,
+    "stdout_sha256": "53d9c8cc22030fc967549ebeb590b5da594e0fc71ec09429f64cfc1bddc2d703",
+    "temporary_job_absent_after_cleanup": true,
+    "uncorrected_source_sha256": "935b59404bbbda90d6d64b37f8a3bfb065662aca8bec1cbfcee18b969364e1c9"
+  },
+  "formal_observation_started": false,
+  "formal_schedule_installed": false,
+  "native_probe_sha256": "82a0e5dfed9fd9e783146ce77fce0147aa9e06ad37fe36faa9dcd5e8f5deb412",
+  "new_e3_field_missions": 0,
+  "regression": {
+    "failed": 0,
+    "files": 5,
+    "passed": 76,
+    "stdout_sha256": "59f2ed68678d3a1630e60c94b556e0cba996ef898a8d69f8c5345a2e8c59a836",
+    "test_schedule_sha256": "8aed80db6e58057b1198ea820c7684811e1b3cbdd575f3fad2fb81f1e9d19a31",
+    "throttle_test_before_fix_stdout_sha256": "a0dc2e3cc7839f15a73170ecb13922df9e529c8cf242f2fea081692c5894057f"
+  },
+  "schema": "hermes-o1-schedule-local-proof-v1",
+  "scope": "Real Mac launchd on isolated temporary labels using exact O1 scheduler source, disposable plan and synthetic node adapter. Formal O1 gates remain unopened.",
+  "verified_native_probe": {
+    "actual_fixture_start_gap_seconds": [
+      6.081835,
+      6.079277,
+      6.083792
+    ],
+    "after_deadline_node_attempts": 0,
+    "auto_terminal": false,
+    "before_deadline_fixture_attempts": 4,
+    "configured_throttle_interval_seconds": 6,
+    "diagnostic_artifact_sha256": [
+      "92887cb3a47358300d2349a92d031c59df68f4baa077b1ccb8d679522c7e6c53"
+    ],
+    "duration_status": "below_duration",
+    "eligible_field_gates": [],
+    "fixture_adapter_sha256": "a6169f3fc2b2bc386b9c6fc95db29e78458c2c6f44bd665c78561dc52ecc44cf",
+    "launchd_runs": 5,
+    "live_ssh_http_model_or_message_calls": 0,
+    "manifest_sha256": "6254d51aa2be4fe2f39c77a19caffba84a0f7a715bba623af742673152dd7d3b",
+    "missing_peer_attempts": 1,
+    "missing_peer_manifest_unchanged": true,
+    "no_synthetic_backfill": true,
+    "paired_checkpoints": 3,
+    "plan_sha256": "82b7d9e2f5e11388a07c0bde4d5002918c326e150709bdb82f2c3e08b0f928d0",
+    "recorded_at_utc": "2026-11-23T17:05:13.142822+00:00",
+    "registered_before_observation": true,
+    "rendered_plist_sha256": "6d404db664c6f538a779cc5a8cc2c34fc3e377940a0647a970999551ed79d8b1",
+    "scheduled_interval_seconds": 6,
+    "scheduler_settings_sha256": "01d433806d5f3878365aaf88a76ca180e229f0551200799e2dc3df8217e6ea50",
+    "scope": "actual macOS launchd with disposable plan and synthetic node adapter; zero live routes",
+    "source_sha256": {
+      "integration/observability.py": "294197469963b1843ad20796ea2f7c0da35c4393a2ab98cdc3a76669345b9f01",
+      "integration/observability_capture.py": "d86cec6093f420d11c07f80a32773e377b87f83dfa923df75ef6245b8ce74125",
+      "integration/observability_tick.py": "abbe1538170a0e93677e6d401eab23c4d70c09102110c114e189bafc6636b219",
+      "project-evidence/observability-schedule/schedule.py": "b84e52a5eff1f01865bad666e6606bb26c5abe66f8e25d93ee69ee400e517b91"
+    },
+    "temporary_job_absent_after_cleanup": true
+  }
+}

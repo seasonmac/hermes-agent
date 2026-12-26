@@ -1,0 +1,33 @@
+{
+  "schema": "hermes-c4-individual-grant-binding-local-v1",
+  "observed_utc": "2026-11-24T04:25:14Z",
+  "scope": "typed SDK fixture with temporary ordinary v6 ledger and trusted fixture approvals",
+  "sources": {
+    "c4_authorized_commands.py": "2d4c9832b34f9a618f2c34389747bf41185abfcac858cd5d2d6308f9abcdf55a",
+    "c4_feishu_command_intake.py": "1eb98a7a324b17e6f0adbe827b21c96d2b63d8f3a2b3c18f75e4817e1904b9f3",
+    "test_c4_feishu_command_intake.py": "1fe61f91494e02b392c1ff564ef592d832285c6932bced5cd7b0e59844bffc82",
+    "independent_driver_sha256": "015f0c7d2dd455f6b6ad47403e0a244bac8601c01aa59b662df7452026bb2d1b"
+  },
+  "independent_proof": {
+    "sealed_c4_base_release": "18391148ce6dd227385c0d2a4c471e3af59fd9fda68cbae45a416a2d6243812e",
+    "registry_and_native_intake_loaded_from_separate_staging": true,
+    "workspace_and_sealed_base_reports_byte_identical": true,
+    "raw_stdout_sha256": "540af259fb83729ed0d06999b6c761d2a8637fae4bb97f6ed151a9e1745ffa8d",
+    "revoked_replay_denied_before_readback": true,
+    "native_handoffs_recorded": 1,
+    "new_attempts": 0,
+    "external_requests": 0
+  },
+  "regressions": {
+    "combined_log_sha256": "57c408015d26a8db4483349d9c204b4b127c21721d28eb200f3f8fd0463b4b27",
+    "combined_files": 6,
+    "combined_passed": 110,
+    "combined_failed": 0
+  },
+  "field": {
+    "trusted_real_approver_registered": false,
+    "live_sdk_capture_wired": false,
+    "actual_private_delivery_verified": false,
+    "production_updates": 0
+  }
+}

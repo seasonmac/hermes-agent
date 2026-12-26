@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Independent collaboration runtime message, protocol v1",
+  "type": "object",
+  "required": ["protocol_version", "kind", "message_id", "mission_id", "collaboration_id", "contract_revision"],
+  "properties": {
+    "protocol_version": {"const": 1},
+    "kind": {"enum": ["request", "reply", "receipt", "control"]},
+    "message_id": {"$ref": "#/$defs/id"},
+    "mission_id": {"$ref": "#/$defs/id"},
+    "collaboration_id": {"$ref": "#/$defs/id"},
+    "contract_revision": {"$ref": "#/$defs/revision"}
+  },
+  "oneOf": [
+    {
+      "allOf": [{"$ref": "#/$defs/peer_message"}],
+      "properties": {
+        "kind": {"const": "request"}
+      }
+    },
+    {
+      "allOf": [{"$ref": "#/$defs/peer_message"}],
+      "required": ["reply_to", "response_status"],
+      "properties": {
+        "kind": {"const": "reply"},
+        "reply_to": {"$ref": "#/$defs/id"},
+        "response_status": {"enum": ["accepted", "declined", "needs_evidence", "answered"]}
+      }
+    },
+    {
+      "required": ["in_reply_to", "request_id", "recipient_step", "status"],
+      "properties": {
+        "kind": {"const": "receipt"},
+        "in_reply_to": {"$ref": "#/$defs/id"},
+        "request_id": {"$ref": "#/$defs/id"},
+        "recipient_step": {"$ref": "#/$defs/step_ref"},
+        "status": {"const": "runtime_recorded"}
+      }
+    },
+    {
+      "required": ["command", "expected_control_version"],
+      "properties": {
+        "kind": {"const": "control"},
+        "command": {"enum": ["pause", "resume"]},
+        "expected_control_version": {"$ref": "#/$defs/control_version"}
+      }
+    }
+  ],
+  "unevaluatedProperties": false,
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}(?![\\s\\S])"},
+    "revision": {"type": "integer", "minimum": 1},
+    "control_version": {"type": "integer", "minimum": 0},
+    "step_ref": {
+      "type": "object",
+      "required": ["step_id", "step_revision"],
+      "properties": {
+        "step_id": {"$ref": "#/$defs/id"},
+        "step_revision": {"$ref": "#/$defs/revision"}
+      },
+      "additionalProperties": false
+    },
+    "peer_message": {
+      "required": ["sender_agent_id", "recipient_agent_id", "sender_step", "recipient_step", "request_id", "body"],
+      "properties": {
+        "sender_agent_id": {"$ref": "#/$defs/id"},
+        "recipient_agent_id": {"$ref": "#/$defs/id"},
+        "sender_step": {"$ref": "#/$defs/step_ref"},
+        "recipient_step": {"$ref": "#/$defs/step_ref"},
+        "request_id": {"$ref": "#/$defs/id"},
+        "body": {"type": "string", "minLength": 1}
+      }
+    }
+  }
+}

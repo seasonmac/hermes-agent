@@ -1,0 +1,301 @@
+{
+  "recorded_at_utc": "2026-11-23T15:30:01.134288+00:00",
+  "scope": "Authorized real read-only dual-site baseline and original historical reservation. New deployment and E3 admission were exercised only under isolated tests.",
+  "source_sha256": {
+    "field_controller_readback.py": "a7d4f9f3241f3fdcfe7f5c15a4b04f6273452f0668799f90a3db35da1ca5507c",
+    "test_field_controller_readback.py": "6ddb037e914a21fb90954c0681d5962374fb169f210fe1d0ebb7afe35a290fab",
+    "field_ubuntu_readback.py": "ebbf9637c3e847f236355c1887315b2ed6be13dca4352b3c56bb10e1f249a654",
+    "test_field_ubuntu_readback.py": "22549b3a5edfb578ee1516861596f6d36457790751d2d13f2bbf600c6a014873",
+    "field_launch.py": "3c215604d76e9e99a66c3099caec3e14358bf92f19ca96798e224336cbb7a285",
+    "test_field_launch.py": "1192acf8212ad9f626432233796730301ab306f16540314d7c1a5f0ecb89bae4"
+  },
+  "live_readback": {
+    "scope": "authorized read-only real Mac controller and Ubuntu pre-rollout; isolated plan reconstruction",
+    "checked_at_utc": "2026-11-23T15:24:47.078999+00:00",
+    "mac_read_before_ubuntu_gate_confirmed": true,
+    "mac_predecessor_sha256": "c7ffb979523c3ce9e30f9bece66ae56b985a89aff9eb89ef06e9b9c1313c5b5f",
+    "mac_local_history_verified": true,
+    "mac_history": {
+      "history_sha256": "0d1d2460b56298fb975626122f23e5990fcaec723d5c641c7b11689891a149c1",
+      "unconsumed_current_human_grants": 0,
+      "inflight_controller_jobs": 1,
+      "active_reservations": 5000,
+      "unacknowledged_projections": 0,
+      "windows": {},
+      "checked_at_utc": "2026-11-23T15:24:42.708039+00:00"
+    },
+    "ubuntu_host_roster_and_role_authenticated": true,
+    "ubuntu_gateway": {
+      "pid": 2472373,
+      "invocation_sha256": "e2ae6c6aab3f3657c3e92728f263c1b47f19717433a0d6445e39557e82b7b8f2",
+      "plugin_sha256": "af7a9224dbf694e575f454a787aab75b6d1155dae46a159694d1be5b2d3a8c33"
+    },
+    "ubuntu_worker_sha256": {
+      "closed": "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046",
+      "prospective": null,
+      "public": "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990"
+    },
+    "ubuntu_journal_pending": {
+      "accepted_work_pending": 0,
+      "terminal_results_unregistered": 0,
+      "outbox_unrecorded": 0
+    },
+    "candidate_absent": true,
+    "activation_blocked": true,
+    "group_starts": 0,
+    "live_writes": 0
+  },
+  "live_legacy_reservation_readback": {
+    "checked_at_utc": "2026-11-23T15:26:41.140719+00:00",
+    "scope": "read-only original Mac ledger",
+    "active": [
+      {
+        "mission_sha256": "c29bc438dba400e007a211bc7e94dba6b6d73dffd71ea3c2536f2e976fa2fec0",
+        "attempt_sha256": "8ad6a1afa8c4d78ba85efe124d03365447565e5df9dd2ea7edaa08be7eebbe38",
+        "attempt_state": "claimed",
+        "step_state": "running",
+        "step_has_blocked_reason": false,
+        "node": "mac",
+        "harness": "hermes-feishu",
+        "turn_kind": "continue",
+        "controller_native_id_present": false,
+        "native_trigger_present": true,
+        "result_hash_present": false,
+        "terminal_fingerprint_present": false,
+        "reserve_units": 5000,
+        "mission_budget_units": 15000,
+        "coverage_complete": false,
+        "usage_rows": 0,
+        "recorded_units": 0,
+        "mission_paused": false,
+        "collaboration_closed": false,
+        "cancel_requested": false,
+        "cancel_acknowledged": false,
+        "mission_attempts": 3,
+        "private_group_jobs": 0,
+        "journal_events": [
+          {
+            "event": "mission_created",
+            "about_original_attempt": false,
+            "recorded_utc": "2026-11-20T07:20:27.637925+00:00"
+          },
+          {
+            "event": "binding_registered",
+            "about_original_attempt": false,
+            "recorded_utc": "2026-11-20T07:20:27.638151+00:00"
+          },
+          {
+            "event": "step_created",
+            "about_original_attempt": false,
+            "recorded_utc": "2026-11-20T07:20:27.638262+00:00"
+          },
+          {
+            "event": "attempt_registered",
+            "about_original_attempt": false,
+            "recorded_utc": "2026-11-20T07:20:27.638760+00:00"
+          },
+          {
+            "event": "goal_registered",
+            "about_original_attempt": false,
+            "recorded_utc": "2026-11-20T07:20:27.638893+00:00"
+          },
+          {
+            "event": "claimed",
+            "about_original_attempt": false,
+            "recorded_utc": "2026-11-20T07:20:27.639088+00:00"
+          },
+          {
+            "event": "feishu_turn_dispatched",
+            "about_original_attempt": false,
+            "recorded_utc": "2026-11-20T07:20:27.639231+00:00"
+          },
+          {
+            "event": "transport_accepted",
+            "about_original_attempt": false,
+            "recorded_utc": "2026-11-20T07:20:34.827457+00:00"
+          },
+          {
+            "event": "runtime_recorded",
+            "about_original_attempt": false,
+            "recorded_utc": "2026-11-20T07:20:34.827864+00:00"
+          },
+          {
+            "event": "terminal",
+            "about_original_attempt": false,
+            "recorded_utc": "2026-11-20T07:20:34.828037+00:00"
+          },
+          {
+            "event": "feishu_native_result",
+            "about_original_attempt": false,
+            "recorded_utc": "2026-11-20T07:20:34.828206+00:00"
+          },
+          {
+            "event": "binding_registered",
+            "about_original_attempt": false,
+            "recorded_utc": "2026-11-20T07:20:39.156380+00:00"
+          },
+          {
+            "event": "attempt_registered",
+            "about_original_attempt": false,
+            "recorded_utc": "2026-11-20T07:20:39.157651+00:00"
+          },
+          {
+            "event": "claimed",
+            "about_original_attempt": false,
+            "recorded_utc": "2026-11-20T07:20:39.157951+00:00"
+          },
+          {
+            "event": "feishu_turn_dispatched",
+            "about_original_attempt": false,
+            "recorded_utc": "2026-11-20T07:20:39.158156+00:00"
+          },
+          {
+            "event": "transport_accepted",
+            "about_original_attempt": false,
+            "recorded_utc": "2026-11-20T07:20:55.392212+00:00"
+          },
+          {
+            "event": "runtime_recorded",
+            "about_original_attempt": false,
+            "recorded_utc": "2026-11-20T07:20:55.392962+00:00"
+          },
+          {
+            "event": "terminal",
+            "about_original_attempt": false,
+            "recorded_utc": "2026-11-20T07:20:55.393209+00:00"
+          },
+          {
+            "event": "feishu_native_result",
+            "about_original_attempt": false,
+            "recorded_utc": "2026-11-20T07:20:55.393439+00:00"
+          },
+          {
+            "event": "attempt_registered",
+            "about_original_attempt": true,
+            "recorded_utc": "2026-11-20T07:20:58.468229+00:00"
+          },
+          {
+            "event": "planning_continued",
+            "about_original_attempt": true,
+            "recorded_utc": "2026-11-20T07:20:58.468502+00:00"
+          },
+          {
+            "event": "claimed",
+            "about_original_attempt": true,
+            "recorded_utc": "2026-11-20T07:20:58.468745+00:00"
+          },
+          {
+            "event": "feishu_turn_dispatched",
+            "about_original_attempt": true,
+            "recorded_utc": "2026-11-20T07:20:58.468944+00:00"
+          }
+        ],
+        "feishu_projections": [
+          {
+            "kind": "start",
+            "platform_message_recorded": true,
+            "received": true
+          },
+          {
+            "kind": "request",
+            "platform_message_recorded": true,
+            "received": true
+          },
+          {
+            "kind": "reply",
+            "platform_message_recorded": true,
+            "received": true
+          }
+        ]
+      }
+    ],
+    "writes": 0
+  },
+  "live_legacy_native_gateway_readback": {
+    "checked_at_utc": "2026-11-23T15:28:03.056632+00:00",
+    "attempt_sha256": "8ad6a1afa8c4d78ba85efe124d03365447565e5df9dd2ea7edaa08be7eebbe38",
+    "native_trigger_sha256": "70d30cb1f71811fec071e81ca8647f665cff19594c637ca29be434985ae13aa5",
+    "callback_receipt_exists": true,
+    "callback_ready": true,
+    "callback_packet_digest": "513a3d7417782c02c4d9c5f7bd5dd748677b941896619b43e4e3f0011c31e1a0",
+    "native_turn_row_exists": true,
+    "native_attempt_matches_controller": true,
+    "native_kind_matches_controller": true,
+    "native_session_present": false,
+    "bound_turn_present": false,
+    "native_result_present": false,
+    "native_result_registered": false,
+    "directed_native_output_present": false,
+    "accepted_state": null,
+    "writes": 0,
+    "terminal_session_lookup_available": false
+  },
+  "combined_regression": {
+    "files": 27,
+    "passed": 297,
+    "failed": 0,
+    "log_sha256": "9b042bf0c68c5e346dc8b0a3bf6c2449b7be9ea737b81f4a915a93e90c11b1b4"
+  },
+  "scope_limit": "Accepted callback and claim do not alone establish native execution or a terminal outcome.",
+  "live_activation_count": 0,
+  "actual_group_starts": 0,
+  "exact_log_receipt_readback": {
+    "checked_at_utc": "2026-11-23T15:31:30.004914+00:00",
+    "scope": "read-only selected retained Mac logs; absence doesn't prove no dispatched work",
+    "scanned": [
+      {
+        "name": "agent.log",
+        "complete": true
+      },
+      {
+        "name": "errors.log",
+        "complete": true
+      },
+      {
+        "name": "gateway.log",
+        "complete": true
+      }
+    ],
+    "matches": [
+      {
+        "file": "agent.log",
+        "identifiers_matched": [
+          "trigger"
+        ],
+        "line_sha256": "118ef625034ceddb55118791295e84254f5123edc37932097079d41562e697a9",
+        "mentions": []
+      },
+      {
+        "file": "agent.log",
+        "identifiers_matched": [
+          "trigger"
+        ],
+        "line_sha256": "38303b47a4ef4e4e4b066992011d5bd2364b77c1912f7f085d9cf0385cfc800c",
+        "mentions": []
+      },
+      {
+        "file": "gateway.log",
+        "identifiers_matched": [
+          "trigger"
+        ],
+        "line_sha256": "118ef625034ceddb55118791295e84254f5123edc37932097079d41562e697a9",
+        "mentions": []
+      },
+      {
+        "file": "gateway.log",
+        "identifiers_matched": [
+          "trigger"
+        ],
+        "line_sha256": "38303b47a4ef4e4e4b066992011d5bd2364b77c1912f7f085d9cf0385cfc800c",
+        "mentions": []
+      }
+    ],
+    "result_scope": "Both distinct pinned log entries describe original inbound Feishu receipt, timestamp 2026-11-20 15:20:56 Asia/Shanghai. No exact terminal or session binding was found in those lines."
+  },
+  "legacy_reconciliation_review": {
+    "verified_path": "Original /v1/result reconciliation requires the original durable native result and exact native session, turn, node and trigger.",
+    "applicable_original_result_available": false,
+    "absence_is_not_proof_of_no_execution": true,
+    "locked_reservation_released": false
+  }
+}

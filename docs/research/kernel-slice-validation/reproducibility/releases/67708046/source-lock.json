@@ -1,0 +1,391 @@
+{
+  "release_tree_sha256": "67708046068cc9a65bd030e1742305d7265907062e35edfb545413391181b7db",
+  "source_archive": "source-db5f729322d1bf208268a643bf67fd95752000e4d4efde28a548334c103393ef.zip",
+  "source_archive_sha256": "db5f729322d1bf208268a643bf67fd95752000e4d4efde28a548334c103393ef",
+  "files": {
+    "collaboration-runtime/src/collab_runtime/__init__.py": {
+      "package_path": "collab_runtime/__init__.py",
+      "sha256": "ed17325c5ee9947dbb06f0ded0dc282336eb223a8711a5995e9dc5f67a5b0976"
+    },
+    "collaboration-runtime/src/collab_runtime/__main__.py": {
+      "package_path": "collab_runtime/__main__.py",
+      "sha256": "43fdc6f2a536e4e94eafaf0af9354c3c4a563389c910177c5bc26ce246ef01b3"
+    },
+    "collaboration-runtime/src/collab_runtime/collaboration.py": {
+      "package_path": "collab_runtime/collaboration.py",
+      "sha256": "e1dc82e57dcda0e047d9bba159b91df196f86c380dc7d51be5318314b5fdf431"
+    },
+    "collaboration-runtime/src/collab_runtime/demo.py": {
+      "package_path": "collab_runtime/demo.py",
+      "sha256": "341341912623069ada9817e463471288fde4002327103b79e2262fc3c3daa3b7"
+    },
+    "collaboration-runtime/src/collab_runtime/feishu_bridge.py": {
+      "package_path": "collab_runtime/feishu_bridge.py",
+      "sha256": "88ed5d7babbe4cd79a8178fe50f87131afb419522dd7f8b9e62a5d3571ebc5c1"
+    },
+    "collaboration-runtime/src/collab_runtime/intake.py": {
+      "package_path": "collab_runtime/intake.py",
+      "sha256": "88dc882f7ccc9ca017c71a1c91cddaa4c3241b1783f23411718363a3d2f5414b"
+    },
+    "collaboration-runtime/src/collab_runtime/intake_build.py": {
+      "package_path": "collab_runtime/intake_build.py",
+      "sha256": "6144acdd97618c20f90c98eb12fc5549bf71212e53db593aa909800217d57f8f"
+    },
+    "collaboration-runtime/src/collab_runtime/joplin-rule-v1.json": {
+      "package_path": "collab_runtime/joplin-rule-v1.json",
+      "sha256": "6e28b54841059b8313fb87efa27fbb8d1de231c4279558ba46f3bf8e978870dd"
+    },
+    "collaboration-runtime/src/collab_runtime/joplin-rule-v2.json": {
+      "package_path": "collab_runtime/joplin-rule-v2.json",
+      "sha256": "0063a49708d4a001a6ee193f61022d45b2f2efd02f04787d1095bff628f8ccfe"
+    },
+    "collaboration-runtime/src/collab_runtime/kernel.py": {
+      "package_path": "collab_runtime/kernel.py",
+      "sha256": "3aee54e83a3e923bf2e193e7e6152a3b79334bdcaed5c9bb7d5fcc286e7167c5"
+    },
+    "collaboration-runtime/src/collab_runtime/messaging.py": {
+      "package_path": "collab_runtime/messaging.py",
+      "sha256": "9625ff0724bc3554e3030d648b78bd89b098f7e17cc877f1a69a3dd94952a059"
+    },
+    "collaboration-runtime/src/collab_runtime/mission.py": {
+      "package_path": "collab_runtime/mission.py",
+      "sha256": "40874216999aa4014b1ee126414b913e7cacf225fbe277e643bb468d04f8c87c"
+    },
+    "collaboration-runtime/src/collab_runtime/native.py": {
+      "package_path": "collab_runtime/native.py",
+      "sha256": "9a945c3e9d7d5c970782022ad1427d1b9f308c54db7908428b627bc88f9fb5d9"
+    },
+    "collaboration-runtime/src/collab_runtime/native_results.py": {
+      "package_path": "collab_runtime/native_results.py",
+      "sha256": "4bc566500cc0d8dfd1ab0d8491fd72b8f908d8c93d16aa222ff9d5efb101f6f6"
+    },
+    "collaboration-runtime/src/collab_runtime/native_review.py": {
+      "package_path": "collab_runtime/native_review.py",
+      "sha256": "944090cb031003ccd001e16d9b31d44dd3edf1791dc9f45d479aebba799e3459"
+    },
+    "collaboration-runtime/src/collab_runtime/nodes.py": {
+      "package_path": "collab_runtime/nodes.py",
+      "sha256": "948cbb6d38d5499771308bb717bb833f40e90f9793ab7b8e44a1ea08c449c099"
+    },
+    "collaboration-runtime/src/collab_runtime/observations.py": {
+      "package_path": "collab_runtime/observations.py",
+      "sha256": "9bbb6a3d14fdd8ec86c77577b641fe3d2e12570f56f55c02ab4c49d64290ceb4"
+    },
+    "collaboration-runtime/src/collab_runtime/opportunity.py": {
+      "package_path": "collab_runtime/opportunity.py",
+      "sha256": "f0240b4cd84cfa14741802cdfcb33032a9faee6558b58f57a661e657e5a44e46"
+    },
+    "collaboration-runtime/src/collab_runtime/phase.py": {
+      "package_path": "collab_runtime/phase.py",
+      "sha256": "d5fb8a99f59db764d7ee8e2cf5d4ff486eb109fe7aecbc77672350605cbe7891"
+    },
+    "collaboration-runtime/src/collab_runtime/public_issue_source.py": {
+      "package_path": "collab_runtime/public_issue_source.py",
+      "sha256": "75fac7db09b5adacf4fcfb7439ba66222e1837838ca973a93fb20067132d1140"
+    },
+    "collaboration-runtime/src/collab_runtime/recovery.py": {
+      "package_path": "collab_runtime/recovery.py",
+      "sha256": "f4ab386db1fe15ddef9d3d28e2b604c9df325909648d11d41b44a7ab1b3f0a32"
+    },
+    "collaboration-runtime/src/collab_runtime/release_gate.py": {
+      "package_path": "collab_runtime/release_gate.py",
+      "sha256": "66000ac48979e24bc2872e04c7f66ed6b558f3ded39eff312abbaa4e8f11407b"
+    },
+    "collaboration-runtime/src/collab_runtime/repair.py": {
+      "package_path": "collab_runtime/repair.py",
+      "sha256": "87c994a64149895fd1f95466357551e3d77d5c36b99a2ef93354dd825a8641f8"
+    },
+    "collaboration-runtime/src/collab_runtime/runner.py": {
+      "package_path": "collab_runtime/runner.py",
+      "sha256": "78af651dbe5dff8027d00a52a4f9423846ebfcb15b966acf8f5b246abde942da"
+    },
+    "collaboration-runtime/src/collab_runtime/schema.sql": {
+      "package_path": "collab_runtime/schema.sql",
+      "sha256": "17a2d6942998b2626290574327c29515efe8d3b38ab7c8271389d0daaa9bb576"
+    },
+    "collaboration-runtime/src/collab_runtime/store.py": {
+      "package_path": "collab_runtime/store.py",
+      "sha256": "87496391c33f3bc690a827a359c8a51f6858a5f2515d26d4f29d678847541a1d"
+    },
+    "collaboration-runtime/src/collab_runtime/wire.py": {
+      "package_path": "collab_runtime/wire.py",
+      "sha256": "1d78ce61996adb0304bdc9d7beaacd7cffc10345dcac2217b4c692a8d98b27df"
+    },
+    "collaboration-runtime/src/collab_runtime/workflow.py": {
+      "package_path": "collab_runtime/workflow.py",
+      "sha256": "31c0c2dae18e32d79a903efc054d782f521edd580bd7abeccd1fb6510e55e4b2"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/browser-driver-history/8748d48246333ee75970f4d68244e045c488149f4d17d30f4fe3b8b31bd0173f.py.snapshot": {
+      "package_path": "browser-driver-history/8748d48246333ee75970f4d68244e045c488149f4d17d30f4fe3b8b31bd0173f.py.snapshot",
+      "sha256": "8748d48246333ee75970f4d68244e045c488149f4d17d30f4fe3b8b31bd0173f"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/browser-driver-history/8e62fcebbbba956ad0fbbc98a58ecf775a58b4e860ebc6b74af0e9243552fe9a.py.snapshot": {
+      "package_path": "browser-driver-history/8e62fcebbbba956ad0fbbc98a58ecf775a58b4e860ebc6b74af0e9243552fe9a.py.snapshot",
+      "sha256": "8e62fcebbbba956ad0fbbc98a58ecf775a58b4e860ebc6b74af0e9243552fe9a"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/native_generation_worker.py": {
+      "package_path": "native_generation_worker.py",
+      "sha256": "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/native_mission_worker.py": {
+      "package_path": "native_mission_worker.py",
+      "sha256": "aab95e07b6785a12fc1ef9a1f82b6abce3f17ff3b71ee75f573e2f550bb6ec5f"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_acceptance_coverage.py": {
+      "package_path": "private_acceptance_coverage.py",
+      "sha256": "d0f385a9637f116d572c6e47037fbb378734e84599afcbd13880dcad08f69a7b"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_attempt_budget.py": {
+      "package_path": "private_attempt_budget.py",
+      "sha256": "7108444019491f56263fa6c230133986347fda7edf64be6c3c4f833edaef085a"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_browser_file_case.py": {
+      "package_path": "private_browser_file_case.py",
+      "sha256": "5d490f8fe70b126837137e23001d984831aab574de2223dd8d7f0b6d1e1a70ad"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_browser_file_storage.py": {
+      "package_path": "private_browser_file_storage.py",
+      "sha256": "979af0f90abe1cd3982eac07c357c51c7e832d71a0d6f055311d8db23e3fdeb1"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_browser_replay.py": {
+      "package_path": "private_browser_replay.py",
+      "sha256": "0b29dc22a46bd9f5e12d27f8044b4e2db7fba8f5bc116d2f64200b54d99828ad"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_challenger_handoff.py": {
+      "package_path": "private_challenger_handoff.py",
+      "sha256": "272df0ba04ee51398b32220199b7da02ab34329f352668a97a6c7a7173a9eb26"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_citation_handoff.py": {
+      "package_path": "private_citation_handoff.py",
+      "sha256": "df4f7abb87a0ffcfe091fcbde08787b169670faa665e4fc71441f6a21fa703a1"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_correction_archive.py": {
+      "package_path": "private_correction_archive.py",
+      "sha256": "c075c6918100016b7704da715682285231525124ea57216088c0006afdf85649"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_correction_followup.py": {
+      "package_path": "private_correction_followup.py",
+      "sha256": "977ea42761686969d1f11a21cd3c31b9cd02e130993dd69c8b3590e5fdf72c42"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_correction_stage.py": {
+      "package_path": "private_correction_stage.py",
+      "sha256": "a95448575d14dbc695c01c98237ffbb9274c2d8d5a713e5463c6f48193702389"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_demand_alignment.py": {
+      "package_path": "private_demand_alignment.py",
+      "sha256": "8b990c594494635fbcd2a31831d6d43876e1c6375adee3c2b2b892a20e587759"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_development_resubmit.py": {
+      "package_path": "private_development_resubmit.py",
+      "sha256": "8cf044971567d5189c5ef21b77353f2d7dbb9a1f2f92927dc348b0889f034834"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_empty_review_retry.py": {
+      "package_path": "private_empty_review_retry.py",
+      "sha256": "17707d589af3d5db9e15fefc911f7c71635619c29c9d2954cff96e74c485889e"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_empty_summary.py": {
+      "package_path": "private_empty_summary.py",
+      "sha256": "51eb9ce126bb66a9e188fe0e10d09373d9a99003fc48c3f6440c37a6432d5b70"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_evidence_handoff.py": {
+      "package_path": "private_evidence_handoff.py",
+      "sha256": "071a589833914f6bf2a26dd38be312098d1994936648e177afaa0bbfdaed3ed7"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_feishu_observation.py": {
+      "package_path": "private_feishu_observation.py",
+      "sha256": "aa3ed930b171541e40b493b5be64db66400affde5da538b9abf020430d4c1e1c"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_feishu_service.py": {
+      "package_path": "private_feishu_service.py",
+      "sha256": "9fc59c15d2f5486aa5abfeed784fccda58d3b60a7f11193651c799b90d929092"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_file_acceptance.py": {
+      "package_path": "private_file_acceptance.py",
+      "sha256": "808021399b0c455613ef14e628df2f6f85e6839a5356c1ae418f7be595665840"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_fixed_sample.py": {
+      "package_path": "private_fixed_sample.py",
+      "sha256": "c04f509b76c895142ca7f030a7f436e675811b4c2f8e5e6940e402d3a897d509"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_fresh_plan_repair.py": {
+      "package_path": "private_fresh_plan_repair.py",
+      "sha256": "7dd284a902b8952a4f65bf63085fb1d001716b07e8bd9ca41a63842810d77d31"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_group_build_recovery.py": {
+      "package_path": "private_group_build_recovery.py",
+      "sha256": "de991f838824b2173d4dbb1626e631a08033fcbdeb4505b78b9619f5b8263e3f"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_group_recovery.py": {
+      "package_path": "private_group_recovery.py",
+      "sha256": "785e80f1556f03e5ce28c22975a4acb7c973eed3b7f410ad733959f3d595ddcb"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_group_reference.py": {
+      "package_path": "private_group_reference.py",
+      "sha256": "c4fa262b72c67760f1ed08e65a4fad683513364404f37de2874ea2b9e7feea82"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_group_rounds.py": {
+      "package_path": "private_group_rounds.py",
+      "sha256": "4540978cc6750060b0c4e975dffec129acb942651f1f828b50295e54c84e3f94"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_group_selector.py": {
+      "package_path": "private_group_selector.py",
+      "sha256": "be1914cdd1c984c447a1c2c655cba6f2a2a5a7ab53df83402212d7be44dcc0e1"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_group_stop_reason.py": {
+      "package_path": "private_group_stop_reason.py",
+      "sha256": "883e79a724a0ed2e64a0bdebcba83f5d974b6c17cb14b2d646cffbd4d3a0cd8a"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_html_smoke.py": {
+      "package_path": "private_html_smoke.py",
+      "sha256": "7882c4a3f68ca057b885dba20e79a9268e5511e5fa68021166a948b5165cc0de"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_human_grant.py": {
+      "package_path": "private_human_grant.py",
+      "sha256": "d416216786fb86fa42f6cbb455758f70b707589d0447e7f2c2f60162abdb1f88"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_investigation_history.py": {
+      "package_path": "private_investigation_history.py",
+      "sha256": "281851dcfe7a7c7e62c8a0e7e9fb101d03bb914b2bda23ad342c9f89972b2b50"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_ledger_summary.py": {
+      "package_path": "private_ledger_summary.py",
+      "sha256": "688336893e80ece6feff6d72db76694abebfbbdb13e4189e3cd2208b3d60ea46"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_market_lead.py": {
+      "package_path": "private_market_lead.py",
+      "sha256": "002f87f5e57a7b2c02f46c1049db9b8490c77cc00ce93898bd5ac1061e721fa4"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_mission.py": {
+      "package_path": "private_mission.py",
+      "sha256": "a82289b20a5e83f9e6398957afbb3f9592a2c911393a66c035785d90de75307b"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_mission_lineage.py": {
+      "package_path": "private_mission_lineage.py",
+      "sha256": "69b3327e3489ca92a3d08fb611463fa02ff35fc3c515dac4782bbb961823180c"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_mission_observation.py": {
+      "package_path": "private_mission_observation.py",
+      "sha256": "99c1f9b5c555798c66cb3e373a8c16c1541c08d8f4e0c238c4a2cd514ffb2aad"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_mission_portfolio.py": {
+      "package_path": "private_mission_portfolio.py",
+      "sha256": "fb99a054e203035b275ad8cdb75b03efe592e2370c84235f64d7659e89f3bd53"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_mission_transport.py": {
+      "package_path": "private_mission_transport.py",
+      "sha256": "abb8c742de1b4d0d726c180c3d8677c8eb3d57831cdd25222a775bbbb9f99464"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_parent_sources.py": {
+      "package_path": "private_parent_sources.py",
+      "sha256": "0c19342000b604194a8f47fb5e549f0c36a9f3387358e80d768da39ec8ce25f5"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_peer_browser.py": {
+      "package_path": "private_peer_browser.py",
+      "sha256": "0ef6ecc26a86da8f33438bdfebdf92801c0b9fc8bd709a9c54b2dde0b22559e6"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_peer_expectation.py": {
+      "package_path": "private_peer_expectation.py",
+      "sha256": "e111cfbe07850d460ecc2c00a89c81bf6f1d5fe0f144a4f2f1e70ff41efdb190"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_peer_preflight.py": {
+      "package_path": "private_peer_preflight.py",
+      "sha256": "0866ee8f1fa6ef43a3870585aa2a9bf2ceb1728c22ea50ac11640c803ff4a26a"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_plan_owner_repair.py": {
+      "package_path": "private_plan_owner_repair.py",
+      "sha256": "2f54c591334d0bae76648ece0da6df8ee4575c4e450f05605b839bf51c98d5f1"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_planner_successor.py": {
+      "package_path": "private_planner_successor.py",
+      "sha256": "6a19258740c5acfe917d178724892f96ba7b13564780796d9b40776bbd452166"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_primary_evidence_identity.py": {
+      "package_path": "private_primary_evidence_identity.py",
+      "sha256": "119274171ab6b67b0c867be83df88966f79d73d2ba404fe72df907316f8a3c9d"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_prior_demand.py": {
+      "package_path": "private_prior_demand.py",
+      "sha256": "7079c9e8fcb5d04689bf5c7307ffb32960849e2113d51cad536ec522dd100f76"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_proposal_recovery.py": {
+      "package_path": "private_proposal_recovery.py",
+      "sha256": "4062e5eca463e26b37b5a62a07b2a36416730bf5d882ee3c8a5b51b46f50cc73"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_proposer_citation_repair.py": {
+      "package_path": "private_proposer_citation_repair.py",
+      "sha256": "7afd65894d090905ca37825ec3d31e717138f8e61fb4e0995f82a4d366446f22"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_proposer_recheck.py": {
+      "package_path": "private_proposer_recheck.py",
+      "sha256": "053624f909362e8b463fa51ee70ce7ef065cd11f7354864f21a5a79d81b98fef"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_provider_statement.py": {
+      "package_path": "private_provider_statement.py",
+      "sha256": "a6b22dd4d9c66341a6b77cdc5c84529ceb930bf208ace97b0cbf92e638e92cee"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_public_record_identity.py": {
+      "package_path": "private_public_record_identity.py",
+      "sha256": "6cce026ec41e56bdcd76d62eb41ea388d6282e31d5a803d189882591dc6de8d4"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_regression_replay.py": {
+      "package_path": "private_regression_replay.py",
+      "sha256": "953b381125547626e498d920ca01b94516bcaa0bdf7b24a8a706754d43edc19f"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_release_channel.py": {
+      "package_path": "private_release_channel.py",
+      "sha256": "fdd6f76a26db0935a8569c4d2f810d4da292407f7625a7e633830ef11c2ff378"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_repeat_replan.py": {
+      "package_path": "private_repeat_replan.py",
+      "sha256": "74133438a582a89593bfe50d28270b7e1dad54515a4f598ab8a9edc4dc17e6e7"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_review_evidence_handoff.py": {
+      "package_path": "private_review_evidence_handoff.py",
+      "sha256": "14d030cc376977c13d3dc59949233f089c2b9c302c1e542025fe872b7917c241"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_review_failure_terminal.py": {
+      "package_path": "private_review_failure_terminal.py",
+      "sha256": "022d58dc09dfe615043d696a696f77a501cafe978fbbd0252fe8fb3a8aeb0b35"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_review_quote_repair.py": {
+      "package_path": "private_review_quote_repair.py",
+      "sha256": "afcaf5e78770bdd0ab4d49383126e6962aa6a33d825efe06e634a69af7c7596d"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_review_receipt_wait.py": {
+      "package_path": "private_review_receipt_wait.py",
+      "sha256": "e1c889e02d8ec7caa02244c659b0dbc9eefd05c07074cbde2d066aceeff6db1d"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_round_review_handoff.py": {
+      "package_path": "private_round_review_handoff.py",
+      "sha256": "f3cf1e5002e55d2f8ab87960675aa5edc7dd331145108055031bcd85610c8eb6"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_sample_collect.py": {
+      "package_path": "private_sample_collect.py",
+      "sha256": "7d01cd33dd45ce4d8ddfe936018fc5c187409e8924346db204c94eff1d58ff2d"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_selector_preflight.py": {
+      "package_path": "private_selector_preflight.py",
+      "sha256": "7f30af8dcbe7c5e22d645a1dd093051985ce4330504ebbbd36b55bf0055240bd"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_snapshot_review.py": {
+      "package_path": "private_snapshot_review.py",
+      "sha256": "f2568665b89136d2e96d3e31268f43eeeac780327668336ec814ba5fced14093"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_source_first.py": {
+      "package_path": "private_source_first.py",
+      "sha256": "14ded6780c5dfa82ef63c79d9c05ff02d4f37526981fe7663187ee46f16ea37c"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_stack_question_identity.py": {
+      "package_path": "private_stack_question_identity.py",
+      "sha256": "b5473a6d5f6aec3e7a2002dadefef38ed99538bf1ce43d1de8a7216c8869b482"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/private_stop_challenge.py": {
+      "package_path": "private_stop_challenge.py",
+      "sha256": "f2b2a1348fd35b9b5ec7eec86b5356a63e7077dc4dbee881c0bbc97acbbfbf17"
+    },
+    "hermes-agent/docs/research/kernel-slice-validation/integration/two_hermes_ssh.py": {
+      "package_path": "two_hermes_ssh.py",
+      "sha256": "4f0f2c350995c9fd4bc5f295fb2899307788fd7044c750566c455447b20aa86d"
+    }
+  }
+}

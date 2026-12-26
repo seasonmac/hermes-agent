@@ -1,0 +1,32 @@
+{
+  "schema": "hermes-e3-ubuntu-observer-static-transport-v1",
+  "checked_at_utc": "2026-11-24T13:51:40.950211+00:00",
+  "source_rebuild_proof": "rebuild-proof.json",
+  "source_rebuild_proof_sha256": "4ec0fbcc4b1482d5d0dd2dfb437590a3eded382320956842e06cc75856b16b96",
+  "package_manifest_sha256": "92a4c767623b9ec9c583379e651898673616cbc7f830fb3e5db1763a9f9543de",
+  "transport_archive": "transport-065e81a0bda0accd24e492bcf5209102a624c0c2138f169057519c64d191f1db.tar.gz",
+  "transport_sha256": "065e81a0bda0accd24e492bcf5209102a624c0c2138f169057519c64d191f1db",
+  "transport_bytes": 57812,
+  "file_count": 16,
+  "entry_modes": "0400",
+  "final_directory_mode": "0500",
+  "archive_format": {
+    "tar": "ustar",
+    "ordering": "lexical filenames",
+    "member_uid": 1000,
+    "member_gid": 0,
+    "tar_and_gzip_mtime": 0,
+    "gzip_compression_level": 9
+  },
+  "separate_packages_built": 2,
+  "transport_byte_identical": true,
+  "local_stock_tar_extraction_and_manifest_verified": true,
+  "destination": "/home/season/.local/share/hermes-e3-startup-observer/20261124",
+  "scope": "Archive membership is the 16 sealed observer files listed in rebuild-proof.json.",
+  "effects": {
+    "ssh_connections": 0,
+    "remote_bytes_transferred": 0,
+    "remote_writes": 0,
+    "service_operations": 0
+  }
+}

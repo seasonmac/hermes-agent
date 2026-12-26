@@ -1,0 +1,4 @@
+{
+  "github": "https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+offline+notes+in%3Atitle&sort=updated&order=desc&per_page=6",
+  "softwarerecs": "https://api.stackexchange.com/2.3/search/advanced?site=softwarerecs&filter=withbody&q=offline+notes&sort=activity&order=desc&pagesize=6"
+}

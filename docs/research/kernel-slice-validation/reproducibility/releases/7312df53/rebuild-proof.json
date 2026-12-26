@@ -1,0 +1,35 @@
+{
+  "changed": [
+    "private_citation_handoff.py",
+    "private_mission.py",
+    "private_proposer_citation_repair.py",
+    "private_proposer_recheck.py"
+  ],
+  "cold_replay_identical": true,
+  "cold_replay_sha256": "692f89a9e674a6c1680970ffe5af8d1747010dfce209238794d73418e0d2fa4a",
+  "files": 92,
+  "fixture_sha256": "586d8b060d7bf62082147f7da2103b97c823ba53f97bb261f1fc235a24cb8c28",
+  "historical_input_files": 944,
+  "historical_jobs": 23,
+  "imports": {
+    "all_local_import_origins_verified": true,
+    "ed25519_sign_verify": true,
+    "files": 92,
+    "machine": "arm64",
+    "os": "Darwin",
+    "python": "3.14.9",
+    "python_modules_imported": 87,
+    "sqlite": "3.53.1",
+    "tree_sha256": "7312df538992b39218d6c66034474f65f0eca5d0685fa1f78c7bb96019560699",
+    "venv_distributions": {
+      "cffi": "2.1.1",
+      "cryptography": "50.0.2",
+      "pip": "26.2.2",
+      "pycparser": "3.11"
+    }
+  },
+  "previous": "2c2a12b4a15cedf73f7160b967db0195d5f71b91d8e98da9356a23af37c11197",
+  "reasons_for_new_version": "prospective authenticated original citation coordinates",
+  "release": "7312df538992b39218d6c66034474f65f0eca5d0685fa1f78c7bb96019560699",
+  "source_archive_sha256": "12211a3754137f0590094a0d427916d30a2a0380294a5ae8845a83906b232136"
+}

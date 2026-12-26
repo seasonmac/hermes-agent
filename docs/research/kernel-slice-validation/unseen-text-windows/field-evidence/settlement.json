@@ -1,0 +1,70 @@
+{
+  "controller_release": "bcceea8147759ad2888e0e5d8009cc0c8ce06aac58373b6da88cdfa4aaaea073",
+  "protocol_sha256": "c7a8087fd1e791f1048ffae047c0b68a511c02c8853371ee3d7bd602646f726c",
+  "experiment": "season-p0-unseen-text-windows-20261123",
+  "sampling_sha256": "72ba8dd344240189f86168744b52758199da5a4f47b2d27e58b9eba0480082de",
+  "membership_sha256": "1f954f2fa0570b99ac650e76148f194d598dae7268da230897f6edefb8396285",
+  "archived_after_genuine_terminal": true,
+  "totals": {
+    "authenticated_starts": 2,
+    "original_replies": 1,
+    "operator_redrives": 0,
+    "controller_failures": 6,
+    "signed_private_packages": 0,
+    "exact_package_unseen_input_passes": 0,
+    "dual_native_verified_replies": 1,
+    "provider_requests": 27,
+    "reported_tokens": 197151,
+    "requests_with_reported_tokens": 27,
+    "native_gets": 19,
+    "development_starts": 0,
+    "candidate_packages": 0,
+    "release_acceptance_rows": 0,
+    "model_visible_members_by_window": {
+      "A": 6,
+      "B": 6
+    },
+    "invoice_amount": null
+  },
+  "scope_by_window": {
+    "A": {
+      "file_gate_frozen": true,
+      "typed_file_case_attempts": 0,
+      "source_repair_attempts": 0,
+      "zero_visible_independent_review_retry_attempts": 0,
+      "successful_native_release_receipts": 0,
+      "exact_same_package_unseen_input_passes": 0
+    },
+    "B": {
+      "file_gate_frozen": true,
+      "typed_file_case_attempts": 0,
+      "source_repair_attempts": 0,
+      "zero_visible_independent_review_retry_attempts": 0,
+      "successful_native_release_receipts": 0,
+      "exact_same_package_unseen_input_passes": 0
+    }
+  },
+  "e3": "open_no_qualifying_deliveries",
+  "findings": {
+    "A": "matched 6/6 sealed source records; incomplete original citation recheck; one readless Mac summary response with HTTP 200 and stop with zero visible bytes; original controller exhausted recovery queries and did not reply",
+    "B": "matched 6/6 sealed source records; original citation recheck stopped; first independent stop challenge considered the same primary without verified new evidence, second upheld the stop; one exact original reply verified by both Feishu bots"
+  },
+  "cumulative_field_admissions": 12,
+  "cumulative_field_original_replies": 10,
+  "cumulative_qualifying_deliveries": 0,
+  "verification_seals_sha256": {
+    "B-scorecard.json": "cf0afb02332ab919ca92b643dd30b224214a0f36f63a42c0261e48abd4a16b0b",
+    "field-evidence/A-operations.json": "efe62855f3be4865aee88a3377965915d946f9a73e119c86f16978ba59a32af0",
+    "field-evidence/B-operations.json": "f3b2525678cbc9f59aea12a0460900d2e786b1268995b572c2035d41101f86cb",
+    "field-evidence/A-terminal.json": "11c48fb1e290acc944d12fcbc843470b006c323d4993cd0b15d52146c58ce97e",
+    "field-evidence/B-terminal.json": "d8e75ede19f7211223646922e332986a7eb10ddd06ece6abffc08e688ca2c004",
+    "field-evidence/A-inventory.json": "37a94bc0b1ed32e13a17aec92da0d211d53480f928c786bb1fdf973338b8f0e4",
+    "field-evidence/B-inventory.json": "50f1a553b70da7674626c3c1306da6c13604b3cdb0cfc1a707b3ce6e71d9fe87",
+    "field-evidence/source-coverage.json": "b28fe6c033c475677d87bf42939b8f8e9c838ef284e917b893a7bc92c49afd35",
+    "field-evidence/A-summary-terminal.json": "a265b24e57feec7e6cace13b6b65eca9814839312ae866fd77917d5fc32ff72d",
+    "field-evidence/A-citation-audit.json": "a9072de503a6d0bcc5196ae74f7635dd579036c3c6252a3948e8242a55741840",
+    "field-evidence/B-citation-audit.json": "de2ce96df3ca8a9c068d2146b05db04cc7f0d3b85fac60e7c4770671718b8239",
+    "field-evidence/B-cold.json": "d12763bf2ca78d61866fe68f3fb6b9ebae8fbad5c73851c735cd7b54ccccbb12",
+    "field-evidence/seals.json": "7bf11a453629b6da804ec8930b36aa5cb1dd9e16344db836c726da1f0f09f951"
+  }
+}

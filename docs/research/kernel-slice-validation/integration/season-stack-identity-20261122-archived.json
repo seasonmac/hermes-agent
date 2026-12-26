@@ -1,0 +1,30 @@
+{
+  "mission": "season-private-test-4fc27e39c920e0de",
+  "verification": "archived author receipt and original bytes only",
+  "records": [
+    {
+      "round": 2,
+      "question_id": 95342,
+      "author": "ubuntu",
+      "original_proposal_sha256": "50a5a890d83e3238531d054ccdf1e6721f96bc3e8c0bcb4abf209dbf2f0b5a64",
+      "submission_sha256": "0b53356958a6f5123a00c5ecff66786aa3548d7cfa0565fa4782354873e76342",
+      "source_sha256": "2e8b3f21cb968d67556e6754942aba2aaae25a08b92553f8de5b548253b1e16a",
+      "source_bytes": 4217,
+      "exact_http_status": 200,
+      "original_decision": "unverified_proposer_sources",
+      "verified_same_record": true
+    },
+    {
+      "round": 3,
+      "question_id": 94966,
+      "author": "ubuntu",
+      "original_proposal_sha256": "8fbb2bed6ae7a1b68c416a1af33955a7c9df865a5ae086069a2be5d2eb30b62c",
+      "submission_sha256": "7e8043b5f310f7b701ef412aeab7e265178230c1b75f026f782624b60a102065",
+      "source_sha256": "ebdc2eda383e7f880e5db854106f7e2803f23dd361f99cc57f21db84ddfe4800",
+      "source_bytes": 1990,
+      "exact_http_status": 200,
+      "original_decision": "unverified_proposer_sources",
+      "verified_same_record": true
+    }
+  ]
+}

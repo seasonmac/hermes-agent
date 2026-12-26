@@ -1,0 +1,43 @@
+{
+  "exact_smoke_after_policy_fix": true,
+  "field_admissions": 0,
+  "group_messages_sent": 0,
+  "live_actions": 0,
+  "local_tailnet_readback": {
+    "checked_at_utc": "2026-11-23T12:48:43.339983+00:00",
+    "state": "Stopped"
+  },
+  "native_import_pins": {
+    "collab_runtime/feishu_bridge.py": "88ed5d7babbe4cd79a8178fe50f87131afb419522dd7f8b9e62a5d3571ebc5c1",
+    "private_feishu_service.py": "9fc59c15d2f5486aa5abfeed784fccda58d3b60a7f11193651c799b90d929092",
+    "private_prior_demand.py": "7079c9e8fcb5d04689bf5c7307ffb32960849e2113d51cad536ec522dd100f76"
+  },
+  "pending_executor": [
+    "actual independently retained GO and both authenticated live worker readbacks",
+    "trusted no-dispatch service restoration context and exact Ubuntu project-prepared ACK reader",
+    "authenticated operating policy path/SHA and exact retained activation plan"
+  ],
+  "release": "4f21b4e69f41bff64eb81ef56cdfb1075188c7cbad98860f15cec3e19eeb7c99",
+  "scope": "local exact Bridge and isolated native start adapter verification",
+  "sealed_bundle_files_verified_after_smoke": 96,
+  "source_pins": {
+    "field_native_start.py": "3eba4dcd28c3addc6b53a43bddd1bd6a190b782120a2b9b3e51ac42214caa25b",
+    "test_field_native_start.py": "0806e1605d0a5cd87ee559c09a9c1c89ed660f71cd58f2cde417e7238d115ffa"
+  },
+  "tests": {
+    "adapter_tests": 14,
+    "failed": 0,
+    "files": 150,
+    "focused_with_related_checks": 58,
+    "log_sha256": "5d915a9c6dbc1d379c127df85dbdc33ef014debf173d4b4f6e3a1962a0977b68",
+    "passed": 1076
+  },
+  "verified": [
+    "same Bridge-generated original projection and one matching peer ACK and native queued arrival",
+    "wrong sender and mismatched ACK fail closed",
+    "configuration and original frozen prior demand checks in local ledger",
+    "timeout and failed restoration omit restored proof",
+    "exact retained activation policy and authenticated live runtime path/digest are both required",
+    "existing mission contract/state and changed racing budget reject before send"
+  ]
+}

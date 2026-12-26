@@ -1,0 +1,110 @@
+{
+  "mission": "season-private-01c43ffc35",
+  "seed_origin": "prepared_peer",
+  "sender_node": "ubuntu",
+  "receiver_node": "mac",
+  "authenticated_seed_count": 1,
+  "private_plan_admissions": 1,
+  "final_group_reply_count": 1,
+  "group_trigger_sha256": "5cf7b44020864b90c189f18df2a8f7168371b8b53e4346d2dc69838cddb95ed4",
+  "final_group_reply_sha256": "d28dda68d64f5f01a3640a095fad12435ebb011ee65b546071cd8f2b24106ed1",
+  "native_callback_sha256": "a959fb308046293711e36e7a85a06817eeea062cbf7e2743a5184fbb17321561",
+  "group_goal_sha256": "39a1db8bdb933229521d37e4d03a076f043b836136827c07b1cfe0d0da4e2333",
+  "contract_sha256": "87b8669f8931db8044d7be3acb2b3024aa67e20dddcf2a8769baa30256f46d52",
+  "result_evidence_sha256": "fef107d6f9c95c3f1f4798623af681388be97518e5d829f5733a79ff7d1c3353",
+  "verified_group_result": "Mission season-private-01c43ffc35：已完成项目审查。研发启动 1 次，私有预检通过 0 个。",
+  "independently_audited_projects": [
+    {
+      "mission": "season-private-01c43ffc35.1",
+      "reviewer": "mac",
+      "author": "ubuntu",
+      "verdict": "PASS",
+      "revision": "1a9a2f032d952afc84bebfc1c546b27ca942b6ed15ba8eda55aa7b7b0f1b59ef",
+      "source_hashes": [
+        "3b541c6acc680a1486f047887cc7f5131d2db119ca6ef2814be09602a8447e7b",
+        "0a27297cbfed2f3afd3d4d985515dd59d8f270d301aec5be3404a3683bbdd07d",
+        "55c5f58562be0517e5b826cfb73155ea64a43e31cb38153258a87bcd3e8ed18b",
+        "c7f3a53b802ce9928e206bd9c751d10304b985e519a3498785187577b73fe70b",
+        "8b5294f3d56142ac8c1232ea4f8c3af14802f57e0c9b7675ffec158a8dc58f2d",
+        "896a8ce4155b2fc583ec71a6fcfd2e2172a9de13badf9b1df7cb472e6ad09d65"
+      ],
+      "development_starts": 1,
+      "build_state": "failed",
+      "release_blocked": "development_failed",
+      "private_preflight": false,
+      "verified_status": "独立研发准入 PASS，开发失败，未进入浏览器 QA"
+    }
+  ],
+  "ledgers": [
+    {
+      "mission": "season-private-01c43ffc35",
+      "ledger_role": "parent",
+      "attempts": [
+        {
+          "node": "mac",
+          "step": "plan",
+          "state": "completed",
+          "receipt_sha256": "260ed85753dd9283db83f5c0d9550404aaa07c79ecc6723471e03b8a783252e0",
+          "provider_requests": 3,
+          "reported_tokens": 11043,
+          "native_gets": 4
+        },
+        {
+          "node": "ubuntu",
+          "step": "proposal",
+          "state": "completed",
+          "receipt_sha256": "da8551535c7eafd39d0715e5eb3585d35bb1bfab962908a3f52db6b81bb2522d",
+          "provider_requests": 5,
+          "reported_tokens": 40610,
+          "native_gets": 6
+        },
+        {
+          "node": "mac",
+          "step": "independent-review",
+          "state": "completed",
+          "receipt_sha256": "b6873ed626ee208f89887cbf9efe1cad76b25ad1f2b237665ed4a5e83e0daa1d",
+          "provider_requests": 1,
+          "reported_tokens": 10664,
+          "native_gets": 0
+        },
+        {
+          "node": "ubuntu",
+          "step": "development:089a63ac9f30de5bf2c86b2172c17a77ad740a588dc7375aee7df305c851fb73",
+          "state": "failed",
+          "receipt_sha256": "c39af1e079f88b6f6bc2de74e98b8e2415908ac528dd7087ab37b04ad641fb63",
+          "provider_requests": 1,
+          "reported_tokens": 7093,
+          "native_gets": 0
+        },
+        {
+          "node": "mac",
+          "step": "summary",
+          "state": "completed",
+          "receipt_sha256": "015b426b0ab085d38e24aa4320043a0eb039b278dfc3cf509c56367384c49d13",
+          "provider_requests": 1,
+          "reported_tokens": 3859,
+          "native_gets": 0
+        }
+      ],
+      "totals": {
+        "provider_requests": 11,
+        "reported_tokens": 73269,
+        "native_gets": 10,
+        "development_starts": 1,
+        "private_packages": 0,
+        "external_delivery_intents": 0
+      }
+    }
+  ],
+  "stored_delivery_failures": 0,
+  "cold_replay": {
+    "scope": "private copy of full shared SQLite with relocated lock directory",
+    "result": "ignore",
+    "redelivery_fresh_nonce": "ignore",
+    "same_sender_ack_replayed": true,
+    "same_sql_dump": true,
+    "new_private_dispatches": 0,
+    "new_group_sends": 0,
+    "new_native_or_provider_requests": 0
+  }
+}

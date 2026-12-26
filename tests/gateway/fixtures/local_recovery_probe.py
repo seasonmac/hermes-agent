@@ -13,7 +13,9 @@ import threading
 import time
 
 from websockets.asyncio.client import connect
-from tests.gateway.test_normal_runtime_boot import control
+
+from hermes_cli.gateway_client import private_control_query
+from hermes_cli.gateway_runtime_discovery import DiscoveryError, _identify_response
 from tests.waiting import async_wait_until
 
 
@@ -55,6 +57,12 @@ def child_env():
     return {k: os.environ[k] for k in CHILD_ENV_KEYS if k in os.environ}
 
 
+def control(home, verb, params=None):
+    """Read an owner descriptor or mint a profile-bound ticket through the private control socket."""
+    request = json.dumps({'protocol': 1, 'id': 1, 'verb': verb, 'params': params or {}}).encode() + b'\n'
+    return _identify_response(private_control_query(home, request, timeout=2))
+
+
 async def rpc(ws, method, **params):
     await ws.send(json.dumps({'jsonrpc': '2.0', 'id': method, 'method': method, 'params': params}))
     async with asyncio.timeout(20):
@@ -94,10 +102,13 @@ def daemon(root, home, env, *, barrier, fixture='local_recovery_daemon.py'):
             while proc.poll() is None and time.monotonic() < deadline:
                 try:
                     desc = control(home, 'identify')
+                except (FileNotFoundError, ConnectionRefusedError, TimeoutError):
+                    pass
+                else:
                     if desc.get('state') == 'ready':
                         break
-                except (OSError, ValueError):
-                    pass
+                    if desc.get('state') != 'starting':
+                        raise DiscoveryError('invalid_control_response', 'unexpected Gateway startup state')
                 time.sleep(.05)
             log.flush()
             log.seek(0)

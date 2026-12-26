@@ -1,0 +1,37 @@
+{
+  "start_time_unix": 1795168580,
+  "end_time_unix": 1795168898,
+  "group_history_api_code": 230027,
+  "either_bot_messages": null,
+  "all_messages": null,
+  "missions": 3,
+  "contracts_including_preparations": 4,
+  "projections": 10,
+  "native_send_receipts": 10,
+  "native_receive_receipts": 9,
+  "turns": 9,
+  "unchanged_ledger_tables": 29,
+  "date": "2026-11-20",
+  "gateway_plugin_version": "0.3.0",
+  "controller_sha256": "f6e971b07bc54b0ea99d0283ea2d213fc75954257cd62271ac5472b1540a0140",
+  "plugin_sha256": "af7a9224dbf694e575f454a787aab75b6d1155dae46a159694d1be5b2d3a8c33",
+  "services": {
+    "mac_controller": "existing launchd service, authenticated loopback endpoint returned 200",
+    "mac_gateway": "existing launchd service, Feishu connected and plugin native handler wired",
+    "ubuntu_gateway": "existing user systemd service, Feishu connected and plugin native handler wired",
+    "ubuntu_tunnel": "existing SSH reverse forward, authenticated controller request returned 200"
+  },
+  "upgrade_order": [
+    "Mac controller",
+    "Ubuntu peer gateway",
+    "Mac lead gateway"
+  ],
+  "verification": "Both gateways entered a notification-suppressed drain with zero active work. All 29 original controller table contents and all five original journal tables on each gateway matched online backups after restart. Neither outbox had pending deliveries. Feishu group history listing with the Mac bot returned code 230027, so a direct count of all group messages is unavailable.",
+  "cold_recovery": "No historical accepted reply was present in the controller. A historical Mac bot callback predating canonical app-author binding remained unverified. This produced zero new projections. One preexisting controller claim and one historical start without a receive receipt were preserved.",
+  "frozen_budget": 15000,
+  "frozen_turn_reserve": 5000,
+  "existing_budget_changes": 0,
+  "new_missions": 0,
+  "new_projections": 0,
+  "rollback": "Original plugin files and SQLite online backups on each node are in the private profile directory mission-bridge-rollbacks/feishu-fulfillment-20261120/. The Mac backup also contains the previous controller module. Roll back executable files with a quiet idle restart. Preserve current databases; the backup snapshots are for reconciliation."
+}

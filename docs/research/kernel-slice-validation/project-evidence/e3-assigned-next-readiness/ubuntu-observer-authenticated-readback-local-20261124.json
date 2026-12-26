@@ -1,0 +1,39 @@
+{
+  "canonical_runner": {
+    "failed": 0,
+    "files": 61,
+    "log_sha256": "8c9878f04a33ce570e569a1aaf1da5c4c1c279f456c546389427783882e63fff",
+    "passed": 821,
+    "skipped": 4
+  },
+  "context_proof_sha256": {
+    "site-mac-original-core-crossing-20261124.json": "5b9461ffc83b822382b998e3c25bec437af20550f4c6b942c58fb5109ce1f0ba",
+    "site-ubuntu-stock-pm-startup-20261124.json": "59c926ef5ab8d7bfcf4b2a6f81dee03b949162b1232c9065c9718e8c75d3d8b9",
+    "ubuntu-dual-unit-composition-local-20261124.json": "0a76ead32e7b3fafde6a1c4878163cc10aad30319d8a849745d43321f075bd02",
+    "ubuntu-observer-store-argv-preview-20261124.json": "bcbbf732164adb3155c025e3849015f9530448ce9ae9b4abe1d041ef6724f302"
+  },
+  "e3_live_windows": 12,
+  "e3_qualifying_live_deliveries": 0,
+  "focused_runner": {
+    "passed": 34,
+    "skipped": 1,
+    "skipped_reason": "Linux-specific SO_PEERCRED kernel test skipped by Mac test runner"
+  },
+  "formal_cards_accepted": 8,
+  "formal_cards_total": 20,
+  "schema": "hermes-e3-authenticated-ubuntu-sender-readback-local-v1",
+  "scope": "isolated native-client ticket and gateway substitute with independent systemd boundary. No verified deployed observer and no actual source proof.",
+  "source_sha256": {
+    "field_ubuntu_activation.py": "1a7f2c07d4c66c4db2a894945374e4bc8dc1ad365bb5a7b896f1956089352f9b",
+    "field_ubuntu_maintenance_operator.py": "4f13e662cd1f16d97c2b890aa3173ef91055f55ac12ee44cd8a48279f44274c5",
+    "field_ubuntu_observer_readback.py": "6a87e2019dc47e02dd173194a8a51113a9c1861e0af955a118ea1ad160dbcc6c",
+    "test_field_ubuntu_observer_readback.py": "ce5edb3537739141fa0fd59a7dfcea7ce25db242b12baf7b0ed80c0c380e21eb"
+  },
+  "validation": [
+    "distinct exact old and candidate plugin digests",
+    "exact challenge and runtime identity",
+    "unchanged systemd writer before and after",
+    "different principal and receipt refusal",
+    "stock without RPC refusal"
+  ]
+}

@@ -320,8 +320,11 @@ def restore_native(payload, runner=None):
         event.internal = True
         if envelope['automation'].get('heartbeat'):
             event._heartbeat_session_id = envelope['automation']['heartbeat']
+        expected = envelope['automation'].get('expected_session_id')
         event.metadata = {'gateway_session_key': envelope['route'],
-                          'gateway_session_id': envelope['automation']['owner']}
+                          'gateway_session_id': expected if expected is not None else envelope['automation']['owner']}
+        if expected is not None:
+            event.metadata['gateway_session_strict'] = True
         from gateway.session_automation import automation_display_metadata, automation_notification_metadata
         event.metadata.update(automation_notification_metadata(envelope['automation']))
         event.metadata.update(automation_display_metadata(envelope['automation']))

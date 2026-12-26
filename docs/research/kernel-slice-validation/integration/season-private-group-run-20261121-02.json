@@ -1,0 +1,85 @@
+{
+  "mission": "season-private-50a7754486",
+  "seed_origin": "prepared_peer",
+  "sender_node": "ubuntu",
+  "receiver_node": "mac",
+  "authenticated_seed_count": 1,
+  "private_plan_admissions": 1,
+  "final_group_reply_count": 1,
+  "group_trigger_sha256": "4dc40ca5af9cea26d4074ef1295fefc608f077ef4242e5eb5db7ad69a3dc693f",
+  "final_group_reply_sha256": "2749b798ba96b49f8ae787dd1f3a19a5eddf5940929dd74151c3dd27bf94eafc",
+  "native_callback_sha256": "bd91d0040bbf81cd30d1b8b115b9f730e43a71fbf139b724045931e2cbb7dde6",
+  "group_goal_sha256": "39a1db8bdb933229521d37e4d03a076f043b836136827c07b1cfe0d0da4e2333",
+  "contract_sha256": "b848824069f1f1602a3af4351271409c8006727be06a141e92cdfa00659393d2",
+  "result_evidence_sha256": "e767b9f588ce33702e45c2a9058763dbe9cefe4f01e3cd6c81967eb526158715",
+  "verified_group_result": "Mission season-private-50a7754486：同伴独立复核后维持停止。研发启动 0 次，私有预检通过 0 个。",
+  "independently_audited_projects": [],
+  "ledgers": [
+    {
+      "mission": "season-private-50a7754486",
+      "ledger_role": "parent",
+      "attempts": [
+        {
+          "node": "mac",
+          "step": "plan",
+          "state": "completed",
+          "receipt_sha256": "742ff08888d474b83bcafd825ff9524613f0f98fcb82c32fca8b6f483f032352",
+          "provider_requests": 3,
+          "reported_tokens": 11813,
+          "native_gets": 3
+        },
+        {
+          "node": "mac",
+          "step": "summary",
+          "state": "completed",
+          "receipt_sha256": "2135fc3a7b7f39b96801812a58727fef8b7bd0328de2ad3240c7a2d91e9e19d7",
+          "provider_requests": 1,
+          "reported_tokens": 2259,
+          "native_gets": 0
+        }
+      ],
+      "totals": {
+        "provider_requests": 4,
+        "reported_tokens": 14072,
+        "native_gets": 3,
+        "development_starts": 0,
+        "private_packages": 0,
+        "external_delivery_intents": 0
+      }
+    },
+    {
+      "mission": "season-private-50a7754486",
+      "ledger_role": "independent_stop_review",
+      "attempts": [
+        {
+          "node": "ubuntu",
+          "step": "proposal",
+          "state": "completed",
+          "receipt_sha256": "7618aeeca0176a308f2281700fac6ae1cac3f1f9e7d781ecec17fd661fe396e4",
+          "provider_requests": 3,
+          "reported_tokens": 21270,
+          "native_gets": 4
+        }
+      ],
+      "totals": {
+        "provider_requests": 3,
+        "reported_tokens": 21270,
+        "native_gets": 4,
+        "development_starts": 0,
+        "private_packages": 0,
+        "external_delivery_intents": 0
+      }
+    }
+  ],
+  "stored_delivery_failures": 0,
+  "cold_replay": {
+    "scope": "private copy of full shared SQLite with relocated lock directory",
+    "result": "ignore",
+    "redelivery_fresh_nonce": "ignore",
+    "same_sender_ack_replayed": true,
+    "same_sql_dump": true,
+    "new_private_dispatches": 0,
+    "new_group_sends": 0,
+    "new_native_or_provider_requests": 0
+  }
+}

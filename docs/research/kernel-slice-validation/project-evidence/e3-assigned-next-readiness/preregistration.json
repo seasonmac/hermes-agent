@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "controller_candidate_release": "67708046068cc9a65bd030e1742305d7265907062e35edfb545413391181b7db",
+  "previous_controller_release": "c7ffb979523c3ce9e30f9bece66ae56b985a89aff9eb89ef06e9b9c1313c5b5f",
+  "candidate_rebuild_evidence_sha256": "aa4a6900aa7478226636d9bd74a14ed74db8601b9848ba7dd949cc4fd15dd02a",
+  "candidate_source_archive_sha256": "db5f729322d1bf208268a643bf67fd95752000e4d4efde28a548334c103393ef",
+  "historical_route_example_sha256": "7bf11a453629b6da804ec8930b36aa5cb1dd9e16344db836c726da1f0f09f951",
+  "marked_objective_sha256": "4b3d66f29ae5e8ceaf7a5a2e64e9a9e38f23b858dfc8a32e44ac711f85f0371e",
+  "policy": {
+    "cohort": "first source-ordered page, all six members required in both windows",
+    "no_replacement": true,
+    "no_extra_offer": true,
+    "each_window_max_original_starts": 1,
+    "staged_sequentially": true,
+    "previously_sealed_members_forbidden": true,
+    "previously_identified_primary_requests_forbidden": true,
+    "separate_send_review_required": true
+  },
+  "proposed_window_optins": {
+    "group_proposer_assigned_reads_v1": true,
+    "private_file_acceptance_v1": true
+  },
+  "expected_route_pins": {
+    "mac": {
+      "provider": "custom",
+      "model": "glm-5.3",
+      "historical_public_worker_sha256": "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990",
+      "candidate_public_worker_sha256": "aab95e07b6785a12fc1ef9a1f82b6abce3f17ff3b71ee75f573e2f550bb6ec5f",
+      "closed_worker_sha256": "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046",
+      "gateway_sha256": "af7a9224dbf694e575f454a787aab75b6d1155dae46a159694d1be5b2d3a8c33"
+    },
+    "ubuntu": {
+      "provider": "alibaba-cn",
+      "model": "glm-5.2",
+      "historical_public_worker_sha256": "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990",
+      "candidate_public_worker_sha256": "aab95e07b6785a12fc1ef9a1f82b6abce3f17ff3b71ee75f573e2f550bb6ec5f",
+      "closed_worker_sha256": "e1ab709af162034b3557d4ce57f310b4f0c3752a6e6bf000953ce9bd573d7046",
+      "gateway_sha256": "af7a9224dbf694e575f454a787aab75b6d1155dae46a159694d1be5b2d3a8c33"
+    }
+  },
+  "status": "preregistered_without_source_retrieval",
+  "experiment": "season-p0-assigned-read-successor-20261123",
+  "registered_utc": "2026-11-23T05:27:17.250133+00:00",
+  "prior_intake": {
+    "plan_sha256": "9f39faec30583a780ab64d440ea0e1ba1b6e9ed57e5d7e926242c1523e68bb9e",
+    "outcome_sha256": "8890ef7a32cc88921fa4362c5e6184ab0d2d11231e475017a0e8a86530441d9d",
+    "core_verifier_sha256": "84dc53f178a72344c3790a15200695ecf99e70438c6b0cc7af4b6b226babdcbe",
+    "observed_stopped_members_sha256": {
+      "A": [
+        "e714d625a6a070936e2365fd449a595d779f1b3ab17d3378fa31990de1006ea5",
+        "76e8159bf0afb43ca0cc40b70f7bdeab55a9013dd438eaa058b23ee78d521655",
+        "0733f7f287da0f1b51980d2cc88de033c217ce3bd675ba5e09849a67b343610b",
+        "5c59e9713a59d85644e0d82a8185034e22e3533337a955f027fbd72cd31e9a5f",
+        "2544165b0b61c45b7429ead5617d634662d5bcdc6492245da0739738a7e286d8",
+        "dc9496f3830fa085e49e5d85697087c32cf28433b8c879d5315498523efa66d2"
+      ],
+      "B": [
+        "0669ed9ba9148e99fda0338d0d38e94c1c9be18e654dfc5f8dcaff7046b74fcf"
+      ]
+    },
+    "excluded_presealed_members": 85
+  },
+  "selection_rule": {
+    "cutoff_utc_day": "2026-11-22",
+    "A": "newest contiguous unused full UTC dates following the last occupied GitHub date through cutoff",
+    "B": "latest completely elapsed Gregorian calendar half-year not intersecting any earlier Software Recommendations interval",
+    "dates_are_inclusive": true,
+    "content_used_for_interval_selection": false
+  },
+  "windows": [
+    {
+      "id": "A",
+      "source": "github",
+      "start_date": "2026-11-01",
+      "end_date": "2026-11-22",
+      "query_term": "plain text",
+      "index": "https://api.github.com/search/issues?q=is%3Aissue+is%3Aopen+is%3Apublic+label%3Aenhancement+%22plain+text%22+in%3Atitle%2Cbody+created%3A2026-11-01..2026-11-22&sort=created&order=desc&per_page=6"
+    },
+    {
+      "id": "B",
+      "source": "software_recommendations",
+      "start_date": "2023-07-01",
+      "end_date": "2023-12-31",
+      "title_term": "text",
+      "index": "https://api.stackexchange.com/2.3/search/advanced?site=softwarerecs&title=text&closed=false&accepted=false&fromdate=1688169600&todate=1704067199&sort=creation&order=desc&pagesize=6&filter=withbody"
+    }
+  ]
+}

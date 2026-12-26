@@ -250,6 +250,7 @@ class CanonicalSubmitParams(CanonicalSessionParams):
     text: str
     submission_id: str | None = None
     input_id: str | None = None
+    submission_principal: str | None = None
     queued: bool = False
     attachments: list[CanonicalAttachment] | None = None
     finite: bool = False

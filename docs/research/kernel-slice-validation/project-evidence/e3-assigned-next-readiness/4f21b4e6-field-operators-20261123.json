@@ -1,0 +1,52 @@
+{
+  "recorded_at_utc": "2026-11-23T15:06:53.814247+00:00",
+  "scope": "Local release and intake operators with exact frozen controller, isolated loopback and transport fixtures; native supervisor smoke uses a distinct temporary job. Production only read.",
+  "controller_candidate": "4f21b4e69f41bff64eb81ef56cdfb1075188c7cbad98860f15cec3e19eeb7c99",
+  "public_worker_candidate": "80943596402b721aaa33a8e1366440ea5d8600b9778605f0ffbf3f033ae48d36",
+  "ubuntu_gateway_sender_candidate": "48eefdec6cb2882154d18d0de3404c0b446818984f15cc275f251c16cbf06980",
+  "source_sha256": {
+    "activate_controller.py": "3255e56ce4fc86b0d93d5b081db64623b68e8d74f537d515417483e8e6e2942f",
+    "test_activate_controller.py": "1857d2dc24be14cb337b1a302ff488f94e158a76af209244fdb4abe025186f31",
+    "field_admission_operator.py": "3aec4364caaf26a40bbc62e17667990682087ea2136ad4921c976bccc39aebcd",
+    "test_field_admission_operator.py": "a9384b54db4789652040e69690055ef91946fe0bf8b1a9b5663a7fd27fb115df",
+    "field_sender_operator.py": "ae882c95a6e0a1717e2fee6e56d93dc181302b2228aef4a8a69df282eed56659",
+    "test_field_sender_operator.py": "024ba1b5e413f9d632779ae94840689b41cd265e96566f2e3c14fcb2942a22a6",
+    "test_e3_bound_start.py": "b4364da0f3cfb1d521ea54e2cf076663f624b27845376bffcc92428ace68e449"
+  },
+  "native_isolated_launchd_probe": {
+    "scope": "native temporary launchd job with a sleep process, no network or live E3 state",
+    "initial_exact_readback": true,
+    "wrong_command_refused": true,
+    "replacement_exact_readback": true,
+    "restored_exact_bytes_and_command": true,
+    "temporary_job_absent": true
+  },
+  "live_mac_predecessor_readback": {
+    "checked_at_utc": "2026-11-23T15:06:29.231867+00:00",
+    "launchd_path_arguments_and_contained_environment_match_sealed_predecessor": true,
+    "launch_plist_sha256": "3cb8682f3e0527ec4d51c1c9c5eae945f909c5f7b238e662af4fd4ff05709504",
+    "release": "c7ffb979523c3ce9e30f9bece66ae56b985a89aff9eb89ef06e9b9c1313c5b5f",
+    "candidate_destination_absent": true,
+    "writes": 0
+  },
+  "combined_regression": {
+    "files": 24,
+    "passed": 267,
+    "failed": 0,
+    "log_sha256": "f6ddf802d36e79f9ddac85cf5384acc54fba39721e3f3e0925ed5749cee40a0a"
+  },
+  "isolated_bound_start": {
+    "exact_original_private_bridge": true,
+    "authenticated_http_roles": 2,
+    "acknowledged_case": "one original UUID and frozen intake, no private worker dispatch inside temporary listener, exact service restored",
+    "ambiguous_case": "original attempt and admission retained, exact service restored, second send refused",
+    "field_authority": false
+  },
+  "open_field_requirements": [
+    "Explicit user authorization for the recorded controller, public worker and Ubuntu gateway activation and two original private starts.",
+    "Actual new Ubuntu gateway installation/restart witness tied to exact source, unique live process and same private journal; authorized post-rollout authenticated dual-node readback.",
+    "Actual authorized E3 A and B results and non-author unseen-input acceptance of each private product."
+  ],
+  "live_candidate_activations": 0,
+  "actual_group_starts": 0
+}

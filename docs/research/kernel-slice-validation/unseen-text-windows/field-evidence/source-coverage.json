@@ -1,0 +1,183 @@
+{
+  "protocol_sha256": "c7a8087fd1e791f1048ffae047c0b68a511c02c8853371ee3d7bd602646f726c",
+  "release": "bcceea8147759ad2888e0e5d8009cc0c8ce06aac58373b6da88cdfa4aaaea073",
+  "windows": {
+    "A": {
+      "sealed_source_index_sha256": "9d2f4c5086802508482fe1d7b131b93f14f543b47a6c8bca4461b5e9a841b70e",
+      "sealed_members": 6,
+      "matching_native_index_captures": 1,
+      "full_visibility_all_matching_captures": true,
+      "authenticated_exact_index_reads": [
+        {
+          "node": "mac",
+          "step": "plan",
+          "capture_sha256": "9d2f4c5086802508482fe1d7b131b93f14f543b47a6c8bca4461b5e9a841b70e",
+          "receipt_sha256": "9a42d8fad5580546a9bf13ceb5a59c6183ac9c7f066138349e412ff7e5016d9b",
+          "worker_sha256": "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990",
+          "presentation": "github_frozen_issue_index_v1",
+          "raw_members": 6,
+          "projected_members": 6,
+          "omitted_members": 0,
+          "matching_preseal_in_order": true,
+          "projected_members_sha256": [
+            "57d646e0468c277bfef0c40cbdfc17fd289353c97f7d4ecd5ad37d69ad000510",
+            "1d69a9e212ac187ce9fc8fa57602ba96223a98146f30ada3a1ad55c861f43b31",
+            "21bac938ade6bbc2b714345c8447e354089015b464a210b0d55265f953d2f686",
+            "43e4ec04d69cb1fd8c27d1bb74707b6c7263b1c6646ec668ac5ea44726e73464",
+            "e0bcb9c9744bd596639d965c59519362f375a0c2a1af13d5c6d00385585283a2",
+            "65537b036b0709885e55ba11721b94db192d2d01a652d791fbb89974f35a4d38"
+          ],
+          "handoff_identities_sha256": [
+            "1d69a9e212ac187ce9fc8fa57602ba96223a98146f30ada3a1ad55c861f43b31",
+            "21bac938ade6bbc2b714345c8447e354089015b464a210b0d55265f953d2f686",
+            "43e4ec04d69cb1fd8c27d1bb74707b6c7263b1c6646ec668ac5ea44726e73464",
+            "57d646e0468c277bfef0c40cbdfc17fd289353c97f7d4ecd5ad37d69ad000510",
+            "65537b036b0709885e55ba11721b94db192d2d01a652d791fbb89974f35a4d38",
+            "e0bcb9c9744bd596639d965c59519362f375a0c2a1af13d5c6d00385585283a2"
+          ],
+          "authenticated_handoff_count": 1
+        }
+      ],
+      "rounds": [],
+      "individual_sealed_member_read_count": 1,
+      "successful_individual_reads_by_identity_sha256": [
+        [
+          "57d646e0468c277bfef0c40cbdfc17fd289353c97f7d4ecd5ad37d69ad000510",
+          4
+        ]
+      ]
+    },
+    "B": {
+      "sealed_source_index_sha256": "41ab3a9ae7ac4f11cc2c9a9edb5ba93b7595562f40773c802b7f1f531b9dc853",
+      "sealed_members": 6,
+      "matching_native_index_captures": 2,
+      "full_visibility_all_matching_captures": true,
+      "authenticated_exact_index_reads": [
+        {
+          "node": "mac",
+          "step": "plan",
+          "capture_sha256": "41ab3a9ae7ac4f11cc2c9a9edb5ba93b7595562f40773c802b7f1f531b9dc853",
+          "receipt_sha256": "11ae2290a6c66d8f600e29df2940a7bfb57d0625116628021cc3ab2c56381a24",
+          "worker_sha256": "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990",
+          "presentation": "stackexchange_question_index",
+          "raw_members": 6,
+          "projected_members": 6,
+          "omitted_members": 0,
+          "matching_preseal_in_order": true,
+          "projected_members_sha256": [
+            "8ca785c28b1ce625d5576583a7eccbd8e2b66e4ac9279b66acc923061512ebe9",
+            "8941240d89cbe109298b3b67b628ab0d97afd91d4bb321939a9dfcc7e62e8ea9",
+            "98065a7f4831b195f13092cd5ec7b878dc049bb60c2fd9f88e8ba455d8af6499",
+            "97413ccb499e7cca81f7138c24674a1fa420deed9170ba528c64ee3badcb228d",
+            "ad08dccdd0079eb4a7bade6735fc7fc6e9dba5fcd5fda896e02d5bdc7ff5a357",
+            "bbdd23c1ad0765e9a479438dd045382de135595b09ee52469e7bb498698f6f43"
+          ],
+          "handoff_identities_sha256": [
+            "8941240d89cbe109298b3b67b628ab0d97afd91d4bb321939a9dfcc7e62e8ea9",
+            "8ca785c28b1ce625d5576583a7eccbd8e2b66e4ac9279b66acc923061512ebe9",
+            "97413ccb499e7cca81f7138c24674a1fa420deed9170ba528c64ee3badcb228d",
+            "98065a7f4831b195f13092cd5ec7b878dc049bb60c2fd9f88e8ba455d8af6499",
+            "ad08dccdd0079eb4a7bade6735fc7fc6e9dba5fcd5fda896e02d5bdc7ff5a357",
+            "bbdd23c1ad0765e9a479438dd045382de135595b09ee52469e7bb498698f6f43"
+          ],
+          "authenticated_handoff_count": 1
+        },
+        {
+          "node": "mac",
+          "step": "plan",
+          "capture_sha256": "1ede5a8dff791b0fffee889feff7b032331925a93ddf68b90b7ae889adeff676",
+          "receipt_sha256": "e73bea15260ea407640115cf5f91c10c05b581cec865a04be01024856cfaccbd",
+          "worker_sha256": "c23c8cb4e3a7ac8cdcfb84e152f14006e4aee77e91cfe525088c34f89ae36990",
+          "presentation": "stackexchange_question_index",
+          "raw_members": 6,
+          "projected_members": 6,
+          "omitted_members": 0,
+          "matching_preseal_in_order": true,
+          "projected_members_sha256": [
+            "8ca785c28b1ce625d5576583a7eccbd8e2b66e4ac9279b66acc923061512ebe9",
+            "8941240d89cbe109298b3b67b628ab0d97afd91d4bb321939a9dfcc7e62e8ea9",
+            "98065a7f4831b195f13092cd5ec7b878dc049bb60c2fd9f88e8ba455d8af6499",
+            "97413ccb499e7cca81f7138c24674a1fa420deed9170ba528c64ee3badcb228d",
+            "ad08dccdd0079eb4a7bade6735fc7fc6e9dba5fcd5fda896e02d5bdc7ff5a357",
+            "bbdd23c1ad0765e9a479438dd045382de135595b09ee52469e7bb498698f6f43"
+          ],
+          "handoff_identities_sha256": [
+            "8941240d89cbe109298b3b67b628ab0d97afd91d4bb321939a9dfcc7e62e8ea9",
+            "8ca785c28b1ce625d5576583a7eccbd8e2b66e4ac9279b66acc923061512ebe9",
+            "97413ccb499e7cca81f7138c24674a1fa420deed9170ba528c64ee3badcb228d",
+            "98065a7f4831b195f13092cd5ec7b878dc049bb60c2fd9f88e8ba455d8af6499",
+            "ad08dccdd0079eb4a7bade6735fc7fc6e9dba5fcd5fda896e02d5bdc7ff5a357",
+            "bbdd23c1ad0765e9a479438dd045382de135595b09ee52469e7bb498698f6f43"
+          ],
+          "authenticated_handoff_count": 1
+        }
+      ],
+      "rounds": [
+        {
+          "mission": "season-private-test-8ff2d872751b6740",
+          "verified_round_sha256": "6e5e006f6427176f3424187f0b99fe5d03a771229cf9f4083941d7c9cb6519bf",
+          "planning_index_views": [
+            {
+              "index_sha256": "41ab3a9ae7ac4f11cc2c9a9edb5ba93b7595562f40773c802b7f1f531b9dc853",
+              "projected_members": 6,
+              "raw_members": 6,
+              "omitted_members": 0,
+              "visible_sha256": [
+                "8ca785c28b1ce625d5576583a7eccbd8e2b66e4ac9279b66acc923061512ebe9",
+                "8941240d89cbe109298b3b67b628ab0d97afd91d4bb321939a9dfcc7e62e8ea9",
+                "98065a7f4831b195f13092cd5ec7b878dc049bb60c2fd9f88e8ba455d8af6499",
+                "97413ccb499e7cca81f7138c24674a1fa420deed9170ba528c64ee3badcb228d",
+                "ad08dccdd0079eb4a7bade6735fc7fc6e9dba5fcd5fda896e02d5bdc7ff5a357",
+                "bbdd23c1ad0765e9a479438dd045382de135595b09ee52469e7bb498698f6f43"
+              ]
+            }
+          ]
+        },
+        {
+          "mission": "season-private-test-8ff2d872751b6740.r1",
+          "verified_round_sha256": "0ebf48679ef91b49c5a837dcd4034f4f5609f356ccda686bc799e1ee8c95fae9",
+          "planning_index_views": [
+            {
+              "index_sha256": "1ede5a8dff791b0fffee889feff7b032331925a93ddf68b90b7ae889adeff676",
+              "projected_members": 6,
+              "raw_members": 6,
+              "omitted_members": 0,
+              "visible_sha256": [
+                "8ca785c28b1ce625d5576583a7eccbd8e2b66e4ac9279b66acc923061512ebe9",
+                "8941240d89cbe109298b3b67b628ab0d97afd91d4bb321939a9dfcc7e62e8ea9",
+                "98065a7f4831b195f13092cd5ec7b878dc049bb60c2fd9f88e8ba455d8af6499",
+                "97413ccb499e7cca81f7138c24674a1fa420deed9170ba528c64ee3badcb228d",
+                "ad08dccdd0079eb4a7bade6735fc7fc6e9dba5fcd5fda896e02d5bdc7ff5a357",
+                "bbdd23c1ad0765e9a479438dd045382de135595b09ee52469e7bb498698f6f43"
+              ]
+            }
+          ]
+        },
+        {
+          "mission": "season-private-test-8ff2d872751b6740.r2",
+          "verified_round_sha256": "bf7e133ddcd64fb4597f3557298e635a0e7354a97a378d5622731c30379e8058",
+          "planning_index_views": []
+        }
+      ],
+      "individual_sealed_member_read_count": 4,
+      "successful_individual_reads_by_identity_sha256": [
+        [
+          "8941240d89cbe109298b3b67b628ab0d97afd91d4bb321939a9dfcc7e62e8ea9",
+          3
+        ],
+        [
+          "97413ccb499e7cca81f7138c24674a1fa420deed9170ba528c64ee3badcb228d",
+          6
+        ],
+        [
+          "ad08dccdd0079eb4a7bade6735fc7fc6e9dba5fcd5fda896e02d5bdc7ff5a357",
+          1
+        ],
+        [
+          "bbdd23c1ad0765e9a479438dd045382de135595b09ee52469e7bb498698f6f43",
+          2
+        ]
+      ]
+    }
+  }
+}

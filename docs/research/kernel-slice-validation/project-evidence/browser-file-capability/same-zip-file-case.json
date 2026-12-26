@@ -1,0 +1,114 @@
+{
+  "scope": "fixed synthetic test only, no native model tasks or deployments",
+  "status": "passed",
+  "case_count": 2,
+  "same_package": true,
+  "independently_revalidated_output_bytes": true,
+  "base_driver_matches_installed": "7312df538992b39218d6c66034474f65f0eca5d0685fa1f78c7bb96019560699",
+  "cases": [
+    {
+      "authority": {
+        "case_id": "case_1",
+        "fixture": {
+          "id": "fixture_1",
+          "mime": "text/plain",
+          "bytes": 16,
+          "sha256": "c1f463a155bc72854cb0b0cefdb6cb80b0e47e6fb73315c5568935f1a473bae5"
+        },
+        "expected": {
+          "bytes": 33,
+          "sha256": "53f98cdc1f7e62bcd55f0e4346b23f2ac562db0f16af27482aad83a93e010a28"
+        }
+      },
+      "plan": {
+        "fixture_id": "fixture_1",
+        "upload_selector": "#file",
+        "download_selector": "#export"
+      },
+      "receipt": {
+        "schema": "private-browser-file-case-v1",
+        "status": "passed",
+        "case_id": "case_1",
+        "candidate_sha256": "13ac93b2b0c70bc622047836b56acf776c23f5626ef7aee480cd530429b459fa",
+        "artifact_sha256": "95260eb9eb6d0cb307f9959f8231b027529062636bfa98e67fa440cccac69047",
+        "authority_sha256": "71ff35d35bc040c0cd3f2d23be9f3e6c377dfbadfd6c32172e8b2a26578b025e",
+        "plan_sha256": "b8409784c7532d3fe53d4f1577b0c85563fdbce309191efb3681fb0d79671070",
+        "qa_attempt": "turn:synthetic-test-1",
+        "source_sha256": "057a29ff18c006264e359614dd032478e9df8b516f7b32b7240c5783b968a4d0",
+        "base_driver_sha256": "7882c4a3f68ca057b885dba20e79a9268e5511e5fa68021166a948b5165cc0de",
+        "browser": {
+          "product": "Chrome/158.0.8127.36",
+          "protocolVersion": "1.3"
+        },
+        "fixture": {
+          "id": "fixture_1",
+          "mime": "text/plain",
+          "bytes": 16,
+          "sha256": "c1f463a155bc72854cb0b0cefdb6cb80b0e47e6fb73315c5568935f1a473bae5",
+          "native_path_verified": true
+        },
+        "download": {
+          "bytes": 33,
+          "sha256": "53f98cdc1f7e62bcd55f0e4346b23f2ac562db0f16af27482aad83a93e010a28",
+          "guid": "040c428f-d88a-4f08-b1b2-24f01f17fc40",
+          "frame_sha256": "b331ae859a26c84073d37a7174ccc74987a0c6408f8f313a10994866014f7ac4",
+          "completed": true,
+          "native_path_verified": true
+        },
+        "receipt_sha256": "63be9c4f75ed268c69e1f7d2e3935a14da01349f74339baf15855bdee988db12"
+      }
+    },
+    {
+      "authority": {
+        "case_id": "case_2",
+        "fixture": {
+          "id": "fixture_2",
+          "mime": "text/plain",
+          "bytes": 29,
+          "sha256": "593bdaeab8d03943af13cc49d115996f4a2106d7943706447f5c7e7ad4d31732"
+        },
+        "expected": {
+          "bytes": 46,
+          "sha256": "c228a04fd719da47a9955beaac955f22dcc3e7a869a2cf9ba0cfe99712b1c292"
+        }
+      },
+      "plan": {
+        "fixture_id": "fixture_2",
+        "upload_selector": "#file",
+        "download_selector": "#export"
+      },
+      "receipt": {
+        "schema": "private-browser-file-case-v1",
+        "status": "passed",
+        "case_id": "case_2",
+        "candidate_sha256": "13ac93b2b0c70bc622047836b56acf776c23f5626ef7aee480cd530429b459fa",
+        "artifact_sha256": "95260eb9eb6d0cb307f9959f8231b027529062636bfa98e67fa440cccac69047",
+        "authority_sha256": "3795a7015717ea5bba811abcb01dae6623237fe898e1965b361a6be68b1d6a17",
+        "plan_sha256": "e4f81afe1c30e1df88fb680f80be445a700e7b18a0d4342803bf843041bfdeaf",
+        "qa_attempt": "turn:synthetic-test-2",
+        "source_sha256": "057a29ff18c006264e359614dd032478e9df8b516f7b32b7240c5783b968a4d0",
+        "base_driver_sha256": "7882c4a3f68ca057b885dba20e79a9268e5511e5fa68021166a948b5165cc0de",
+        "browser": {
+          "product": "Chrome/158.0.8127.36",
+          "protocolVersion": "1.3"
+        },
+        "fixture": {
+          "id": "fixture_2",
+          "mime": "text/plain",
+          "bytes": 29,
+          "sha256": "593bdaeab8d03943af13cc49d115996f4a2106d7943706447f5c7e7ad4d31732",
+          "native_path_verified": true
+        },
+        "download": {
+          "bytes": 46,
+          "sha256": "c228a04fd719da47a9955beaac955f22dcc3e7a869a2cf9ba0cfe99712b1c292",
+          "guid": "43c2aa35-4db7-4dbf-a016-928c0c85e9f2",
+          "frame_sha256": "aa9d473c1191461af8a727445b10a854fb420f5da2dba6f673a020232f888bb2",
+          "completed": true,
+          "native_path_verified": true
+        },
+        "receipt_sha256": "d2e5a9c6ff545a0a5c77a9ba5f7af1a2e2069e23e995ab488557e4ad094b3bfc"
+      }
+    }
+  ]
+}

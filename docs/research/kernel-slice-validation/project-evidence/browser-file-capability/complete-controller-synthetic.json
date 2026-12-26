@@ -1,0 +1,210 @@
+{
+  "scope": "Local private group service and cold audit; synthetic original research and reviewer routes; real Chrome through isolated browser worker; test-only owner storage",
+  "bounded_volume_mocked": true,
+  "deployed": false,
+  "model_or_provider_calls": 0,
+  "test_counts": {
+    "exact_group_boundary": 14,
+    "controller_regressions": 62
+  },
+  "results": {
+    "valid": {
+      "development_starts": 1,
+      "signed_releases": 1,
+      "case_receipts": 2,
+      "cold_group_settled": true,
+      "native_slot_usage": [
+        {
+          "mission": "private-goal",
+          "budget": 10,
+          "used": 2
+        },
+        {
+          "mission": "private-goal.1",
+          "budget": 10,
+          "used": 8
+        }
+      ],
+      "proof": {
+        "status": "passed",
+        "candidate_sha256": "557727d0908696297499e3454e661321aadb6ce0ff703d024e79e40602e849ae",
+        "commitment": "8613951b70db40993ee6e95f03c6722ea12fd2ae06103f2077fc85ac5e80ee35",
+        "qa_attempt": "turn:d1b0bc19f7c43d0941146a1740d12e873a0a7cd550fb642020e302a771d53507",
+        "reviewer": "mac",
+        "cases": {
+          "first": {
+            "condition": 1,
+            "receipt_sha256": "fbaf0b2c349138f8894941d79e4d671417ed4bc698fa8b7bd93616310678eb11"
+          },
+          "second": {
+            "condition": 1,
+            "receipt_sha256": "f7fd4a3a85465db0ef0600b682cf65aa0f40138889e0e09e26a7ed8de422cb4b"
+          }
+        }
+      },
+      "demand_proof": {
+        "admission_sha256": "b721b23531da19045451281855c7d46d0a4de62c3de09c77bc241bbc9e671a6c",
+        "assertion": "file:second",
+        "reason": "Observed exact uppercase file bytes.",
+        "receipt_sha256": "f7fd4a3a85465db0ef0600b682cf65aa0f40138889e0e09e26a7ed8de422cb4b",
+        "verified": true
+      },
+      "case_seal": {
+        "admission_attempt": "turn:ea763a682aaa43b880391ba57fd0cc6d24a64c52b863fda18bf49844fca04ba9",
+        "case_native_receipt_sha256": "0531fe962f44456ef03d35008e3d5a6d76994255db68f7caae2dbf32eadae8b1",
+        "commitment": "8613951b70db40993ee6e95f03c6722ea12fd2ae06103f2077fc85ac5e80ee35",
+        "revision": "be01b1725cab98cfc653023f0e386b2dbd2bf71e06a9b430243aaa374482015d"
+      },
+      "driver_seal": {
+        "base_driver_sha256": "7882c4a3f68ca057b885dba20e79a9268e5511e5fa68021166a948b5165cc0de",
+        "candidate": "557727d0908696297499e3454e661321aadb6ce0ff703d024e79e40602e849ae",
+        "plan_native_receipt_sha256": "a00c0116dcb2cb6643817b23355973880e995403c51da09f16daa30e360b5a30",
+        "source_sha256": "5d490f8fe70b126837137e23001d984831aab574de2223dd8d7f0b6d1e1a70ad",
+        "storage_driver_sha256": "979af0f90abe1cd3982eac07c357c51c7e832d71a0d6f055311d8db23e3fdeb1"
+      },
+      "cases": [
+        {
+          "case_id": "first",
+          "input_bytes": 11,
+          "output_bytes": 11,
+          "output_sha256": "9f99775149acb054e78ff7632c1540ffdbe52eaa1b03d131f79b8563a27465d5",
+          "native_upload": true,
+          "native_download": true,
+          "browser": {
+            "product": "Chrome/158.0.8127.36",
+            "protocolVersion": "1.3"
+          },
+          "receipt_sha256": "fbaf0b2c349138f8894941d79e4d671417ed4bc698fa8b7bd93616310678eb11"
+        },
+        {
+          "case_id": "second",
+          "input_bytes": 14,
+          "output_bytes": 14,
+          "output_sha256": "9c1d9f6b0cc7c27a9ad97d6e0ee4d4cc205ad52473da0e525efd6d375af01837",
+          "native_upload": true,
+          "native_download": true,
+          "browser": {
+            "product": "Chrome/158.0.8127.36",
+            "protocolVersion": "1.3"
+          },
+          "receipt_sha256": "f7fd4a3a85465db0ef0600b682cf65aa0f40138889e0e09e26a7ed8de422cb4b"
+        }
+      ]
+    },
+    "echo": {
+      "development_starts": 1,
+      "signed_releases": 0,
+      "case_receipts": 0,
+      "cold_group_settled": true,
+      "native_slot_usage": [
+        {
+          "mission": "private-goal",
+          "budget": 10,
+          "used": 2
+        },
+        {
+          "mission": "private-goal.1",
+          "budget": 10,
+          "used": 8
+        }
+      ],
+      "release_blocked": "private_file_qa_unverified"
+    },
+    "missing": {
+      "development_starts": 0,
+      "signed_releases": 0,
+      "case_receipts": 0,
+      "cold_group_settled": true,
+      "native_slot_usage": [
+        {
+          "mission": "private-goal",
+          "budget": 10,
+          "used": 2
+        },
+        {
+          "mission": "private-goal.1",
+          "budget": 10,
+          "used": 4
+        }
+      ],
+      "release_blocked": "private_file_cases_unverified",
+      "failure": {
+        "attempt": "turn:da9cf22dea54c1379fb42cdf73697bb0859f70d2557ff91864c87b2bc4400531",
+        "native_id": "native-turn:da9cf22dea54c1379fb42cdf73697bb0859f70d2557ff91864c87b2bc4400531",
+        "reason": "reviewer_declined",
+        "receipt_sha256": "bfd109cd1f54ff61c16ab889a237881c978c3abcddc13e8ba7e4a1f30cc53fa1"
+      },
+      "failure_seal": {
+        "result_sha256": "7fe537afca44e92bc02bfe1d76544516dbf7fda52e4b5bdbea909477bfa3abe0",
+        "revision": "be01b1725cab98cfc653023f0e386b2dbd2bf71e06a9b430243aaa374482015d"
+      }
+    },
+    "storage_unavailable": {
+      "development_starts": 1,
+      "signed_releases": 0,
+      "case_receipts": 0,
+      "cold_group_settled": true,
+      "native_slot_usage": [
+        {
+          "mission": "private-goal",
+          "budget": 10,
+          "used": 2
+        },
+        {
+          "mission": "private-goal.1",
+          "budget": 10,
+          "used": 7
+        }
+      ],
+      "release_blocked": "private_file_qa_unverified"
+    },
+    "confirmed_failure": {
+      "development_starts": 0,
+      "signed_releases": 0,
+      "case_receipts": 0,
+      "cold_group_settled": true,
+      "native_slot_usage": [
+        {
+          "mission": "private-goal",
+          "budget": 10,
+          "used": 2
+        },
+        {
+          "mission": "private-goal.1",
+          "budget": 10,
+          "used": 4
+        }
+      ],
+      "release_blocked": "private_file_cases_unverified",
+      "failure": {
+        "attempt": "turn:da9cf22dea54c1379fb42cdf73697bb0859f70d2557ff91864c87b2bc4400531",
+        "native_id": "native-turn:da9cf22dea54c1379fb42cdf73697bb0859f70d2557ff91864c87b2bc4400531",
+        "reason": "confirmed_native_failure",
+        "receipt_sha256": "48ffc44ed92b627d7df8131cf424fcc11aaefbd47f2fae8ee2d25d703bc55615"
+      },
+      "failure_seal": {
+        "result_sha256": "662680eb99c76c08232e1a9b19de523993ef056a31e9e3f861f625ae5067f324",
+        "revision": "be01b1725cab98cfc653023f0e386b2dbd2bf71e06a9b430243aaa374482015d"
+      }
+    },
+    "unconfirmed_failure": {
+      "development_starts": 0,
+      "signed_releases": 0,
+      "case_receipts": 0,
+      "cold_group_settled": false,
+      "native_slot_usage": [
+        {
+          "mission": "private-goal",
+          "budget": 10,
+          "used": 1
+        },
+        {
+          "mission": "private-goal.1",
+          "budget": 10,
+          "used": 4
+        }
+      ],
+      "last_attempt_state": "unknown"
+    }
+  }
+}

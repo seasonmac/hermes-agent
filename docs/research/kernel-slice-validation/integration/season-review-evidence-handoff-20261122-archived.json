@@ -1,0 +1,150 @@
+{
+  "mission": "season-private-test-7fc08744b04b0ed7",
+  "verified_original_receipts": {
+    "first_plan": {
+      "node": "mac",
+      "submission_sha256": "9d44bee1aa9ef9420cbe892d4d3d290c2eb75d03f0013476ddc404c6de280f91",
+      "result_sha256": "d20b75eaa22c77a9f6e1ecc79905fdd4b07433d5391cf96e85155ac5b349e0a5",
+      "native_turn_sha256": "df0b55834c804fa7e63c4747cc5f62eccb79839c4154a6c3f2abca0174756151",
+      "reads": 4
+    },
+    "first_summary": {
+      "node": "mac",
+      "submission_sha256": "6e797529351c0fe5acc056a69b6a8301e90e08af761c95817ee57584ba8a35b8",
+      "result_sha256": "0c76afaab0b29ddff5f8fa05bce7c098993e2c00fab462a34b3a0ead98b50b9e",
+      "native_turn_sha256": "6f55d5a08c8ccc7aa99fdee73b20bea2c3846d40985c273a21e712a28d2573a7",
+      "reads": 0
+    },
+    "first_proposal": {
+      "node": "ubuntu",
+      "submission_sha256": "fc4ab5f79f58d1bee6d6984212a1749498f349d22b78089d149a8b365d306750",
+      "result_sha256": "bd7c6a5682a0b326f5b5ad0576aa94f3147b6f79a54460ea65a426e9357613ef",
+      "native_turn_sha256": "be1ebd174633532697df078172b03c98d0ba9768de2bc54eb9fd70b6f2279711",
+      "reads": 4
+    },
+    "second_plan": {
+      "node": "mac",
+      "submission_sha256": "382ded0ead9b577022ce350fce5d56cb1af11eee0a1b319387429ed721941ddc",
+      "result_sha256": "59369ae0c6179d8ba46dc1d16e57b2da494dc536a8f22b357b7e7a691b73c148",
+      "native_turn_sha256": "c0c24aea06325fd2d93a8b4545d014c830b4c3b562b82dc655e6de78ab79f5a4",
+      "reads": 4
+    },
+    "second_summary": {
+      "node": "mac",
+      "submission_sha256": "9b3ca85b2a9fe419097d71cbdc15f93108c69c7e6eccd9c3cff23cca3bba3619",
+      "result_sha256": "506812ab6d0b57f26f782b02555c4be1277e03aa8f074384c6aa737cf3dcc4c0",
+      "native_turn_sha256": "41be707d4eea42b885f07021077c90824327fa87d1030bf9a1dee424ef5c8f05",
+      "reads": 0
+    },
+    "second_proposal": {
+      "node": "ubuntu",
+      "submission_sha256": "6f27a11876ea0350f614013440e424537b1e57cf51a10d4b4ef5665d7f054290",
+      "result_sha256": "aae16f6a679f7732141da48fd21f31cb944189734445b5e150e23a436b708b03",
+      "native_turn_sha256": "1fac68897bbbdfe5607a51b0cdadd83e82279c0bcb890c8a43722808e50e2daa",
+      "reads": 2
+    },
+    "third_plan": {
+      "node": "mac",
+      "submission_sha256": "c8d1d6a630d946c2d774c2c3ca82462aad0ba63a07b7279734e36b9f2f8275af",
+      "result_sha256": "6393dceb763e771091f1a93ba22c7ef023681bcfaf63e40d19084e605713fa27",
+      "native_turn_sha256": "837d14501f6d672c087212bb65ba6b667d472e4dd1e210f64ae9a3fda04fb7a5",
+      "reads": 0
+    },
+    "third_summary": {
+      "node": "mac",
+      "submission_sha256": "63bfff0fba283c8057b21d99779335097c01a776c4ffcd575e883b4246a85451",
+      "result_sha256": "6d29f5bbb6d8fbd8901326195068e4f005362107f2b917d4a622287ded15b738",
+      "native_turn_sha256": "7167f66270015cb1d8ee01e6ce5e26c9fbcccfaf92bca05e240fc175dbbe91b9",
+      "reads": 0
+    },
+    "third_proposal": {
+      "node": "ubuntu",
+      "submission_sha256": "43d8babf4c46f46131b8545df5d2d86c99fa2496409aebc3d58ecacb5823de80",
+      "result_sha256": "bc3d82aabebbceea4b87fd1466b77781befe31352f518cbf3686be2180cf6083",
+      "native_turn_sha256": "f650dda5eedd03a9bcd5ff3677d2809e2236246ae7f8648b24e3f0ca5b1e9f01",
+      "reads": 0
+    },
+    "first_independent_review": {
+      "node": "mac",
+      "submission_sha256": "64329464df8ebff553b8088b1ab876705925d1b3bd63af79245757def86b2455",
+      "result_sha256": "4cccb322328964ba66f6b8f82a76e6fbcf483b045742d0f6150d036f3b3af093",
+      "native_turn_sha256": "416a4f9bc17145bc2a9e2d7fd0005a5f53fb69d1addfc82fd80fa95e052f6e40",
+      "reads": 0
+    }
+  },
+  "first_round": {
+    "primary_question": 95248,
+    "source_sha256": "8bbf83e2b7bcb3f1a1b62cf80df6085397612900fb8e2fce450c943e6c5b3d3e",
+    "original_verdict": "PASS",
+    "quote_sha256": "70e5ab8e33365893ae450613e749543b03b1bb7594d903f6605ff49aa86a35d2",
+    "original_gate_error": "independent reviewer must identify the firsthand request in its frozen source",
+    "question_answers_at_capture": 0,
+    "unresolved_demand_gap": "原始请求明确要求浏览器扩展/快照方案而非粘贴式工具；粘贴式静态阅读器作为第一切片是否被用户实际需求支持，以及是否有现有浏览器扩展（如 Reader View、Print Edit）已满足该需求但未在回答中出现，仍需确认。",
+    "missing_conditions": [
+      2
+    ],
+    "condition_2_expected": "large",
+    "condition_2_asserted": "Hello readable world",
+    "original_registered_counts": {
+      "native_review_decisions": 0,
+      "native_development_attempts": 0,
+      "release_candidates": 0,
+      "release_acceptance": 0
+    },
+    "replayed_passage_count": 3,
+    "passage_view_sha256": "f35f39f5c425c1e594c0151d789ea16fbe9b69f2c5cf40e3967c849d104a9eb9",
+    "exact_quote_present_in_passages": [
+      3
+    ],
+    "v2_unchanged_native_quote_verified": true,
+    "v2_admission_coverage_still_missing": [
+      2
+    ]
+  },
+  "followup_rounds": [
+    {
+      "round": 2,
+      "planner_reads": 4,
+      "challenger_reads": 2,
+      "parent_captures_delivered": 4,
+      "native_rationale_delivered": false,
+      "plan_sha256": "59369ae0c6179d8ba46dc1d16e57b2da494dc536a8f22b357b7e7a691b73c148",
+      "decision_sent_sha256": "6ec6df0923a60d8d1daa1052d81ef0292922a72543d84cc7a45b16e565dfc02b",
+      "challenger_answer_sha256": "aae16f6a679f7732141da48fd21f31cb944189734445b5e150e23a436b708b03",
+      "bound_whole_group_stop": false,
+      "stop_basis_embedded_in_free_text": true,
+      "challenger_reopened_previous_question_and_its_answers": true,
+      "replayed_attributed_opinion_sha256": "8c9bfaaff202e475de19163aaef5478926a5f257bf65fd8a7621c1947600dc14",
+      "replayed_planner_observations_sha256": "5f4322c5bc50e35a05b988f84060b6b26a13883cf66e0346a8ef788d145ae0f5",
+      "current_parent_evidence_only": true,
+      "top_level_stop_basis_shape_offered": true,
+      "observation_roles": [
+        "discovery_index",
+        "discovery_index",
+        "other_read",
+        "other_read"
+      ],
+      "peek_at_current_indexes": false
+    },
+    {
+      "round": 3,
+      "planner_reads": 0,
+      "challenger_reads": 0,
+      "parent_captures_delivered": 0,
+      "native_rationale_delivered": false,
+      "plan_sha256": "6393dceb763e771091f1a93ba22c7ef023681bcfaf63e40d19084e605713fa27",
+      "decision_sent_sha256": "8692dfda872d322c4ea374524e162daae0874af6d5f685d8116e8365710a9ddf",
+      "challenger_answer_sha256": "bc3d82aabebbceea4b87fd1466b77781befe31352f518cbf3686be2180cf6083",
+      "bound_whole_group_stop": false,
+      "prior_planner_index_rows_delivered": false,
+      "replayed_attributed_opinion_sha256": "1c31d69240c112b12d748db76fb8cbf7b725f1686fdb50976e105e15226f0497",
+      "replayed_planner_observations_sha256": "cd4ce0c1afda719829f8128f88324f9c9c6c833b7780065dc57b30df45f67934",
+      "current_parent_evidence_only": true,
+      "top_level_stop_basis_shape_offered": true,
+      "observation_roles": [],
+      "peek_at_current_indexes": false
+    }
+  ],
+  "replay_scope": "Original bound receipts and source bytes, prospective inputs reconstructed offline. Historical decisions unchanged.",
+  "replay_external_or_model_requests": 0
+}

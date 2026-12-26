@@ -1,0 +1,57 @@
+{
+  "actual_oracle_opened": false,
+  "confined": {
+    "child": {
+      "arm_labels_denied": true,
+      "input_sha256_matches": true,
+      "input_write_denied": true,
+      "network_inbound_denied": true,
+      "network_outbound_denied": true,
+      "non_stdio_fds_closed": true,
+      "nonce_denied": true,
+      "oracle_denied": true,
+      "other_arm_denied": true,
+      "outside_fd_closed": true
+    },
+    "grandchild": {
+      "arm_labels_denied": true,
+      "input_sha256_matches": true,
+      "input_write_denied": true,
+      "network_inbound_denied": true,
+      "network_outbound_denied": true,
+      "non_stdio_fds_closed": true,
+      "nonce_denied": true,
+      "oracle_denied": true,
+      "other_arm_denied": true,
+      "outside_fd_closed": true
+    },
+    "worker": {
+      "arm_labels_denied": true,
+      "input_sha256_matches": true,
+      "input_write_denied": true,
+      "network_inbound_denied": true,
+      "network_outbound_denied": true,
+      "non_stdio_fds_closed": true,
+      "nonce_denied": true,
+      "oracle_denied": true,
+      "other_arm_denied": true,
+      "outside_fd_closed": true
+    }
+  },
+  "execution_zip_sha256": "044889161d06938e20395cf30bb9f4999d6ff627ecf4b583bc253414eb69701d",
+  "field_custody_verified": false,
+  "field_dispatch_performed": false,
+  "independent_custody_signed": false,
+  "preregistration_sha256": "a2399aaeb2db9e2e341f641a04ae98f48e7a61cd7406e0d283e63286de4ddc79",
+  "provider_call_performed": false,
+  "seatbelt_policy_sha256": "f3ad4f52bcd382e40e7e091be55bff9d9a223eafb999a845ce924f8c93faafb8",
+  "source_sha256": {
+    "collaboration_input_only_probe.py": "e878f4c9f3adfd6ea31bc645214513f5e8dc847ed241ee7d877e1e2129f639f2",
+    "test_collaboration_input_only_probe.py": "ca5d4f4e6d352766a85bfb52287521641944d2152a4b68d28a5719c57844b144"
+  },
+  "synthetic_only": true,
+  "unrestricted_fixture_check": {
+    "all_private_readable": true,
+    "canary_fd_inherited": true
+  }
+}

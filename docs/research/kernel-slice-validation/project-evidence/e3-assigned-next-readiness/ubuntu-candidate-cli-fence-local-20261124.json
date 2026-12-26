@@ -1,0 +1,38 @@
+{
+  "schema": "hermes-e3-ubuntu-working-candidate-cli-fence-local-v1",
+  "scope": "isolated macOS regression using actual manager child processes, a temporary private journal and a real maintenance lock, with fixture status, controller and Feishu SDK boundaries",
+  "verified": {
+    "direct_commands_denied_before_journal_initialization": ["project-prepared", "recover"],
+    "help_available_without_journal": true,
+    "managed_prepared_projection_acks": 1,
+    "managed_recovery_replays_original_projection": true,
+    "stale_child_scope_preserves_journal_bytes_and_mtime": true,
+    "stale_child_scope_contacts_controller_or_sdk": false
+  },
+  "kernel_scope": "macOS child fixture verifies that the inherited real lock excludes an independent maintenance descriptor. The Linux per-descriptor kernel proof was skipped on this host.",
+  "standard_regression": {
+    "files": 7,
+    "passed": 172,
+    "failed": 0,
+    "skipped_linux_only": 7,
+    "log_sha256": "2c8124c0a3d2a94cfdacbd6c6cbcac4d02b9f727ad0ce8c6a2d2b7f16136139e"
+  },
+  "source_sha256": {
+    "../../integration/mission_feishu_gateway/__init__.py": "d70e9342bf8415639086256a1ba29c255575348b1714644956e1f685b78eb1d5",
+    "../../integration/mission_feishu_gateway/plugin.yaml": "00a8ea329fd54db242f53144b028fb89ed2ee6fbdcb787bdbae9d27500e555bf",
+    "field_sender_operator.py": "264f047c802656762de1012c447678071f9db32762a01168bd55636a522b911a",
+    "field_ubuntu_sender_fence.py": "c67b2a372852b2773dfceeb98eca44942eba5854e8c5e7be9a9fa590072b0dd6",
+    "test_field_candidate_sender_cli.py": "66fdf5fabed8bdf50d7ed2d0ba79c3165d9e268f4cfe2d4f9e05aa73d5363f6a",
+    "test_field_sender_operator.py": "4084149f5148599f012791429483ca7810038e62a71393f2119094bc45875e59",
+    "../../../../../tests/plugins/test_mission_feishu_gateway.py": "95c293a046e09fafa354930cc7d62cd1bb06858ecc6e84f10535a5080a3724fb"
+  },
+  "formal_scope": {
+    "stage_and_activation_sender_sha256": "48eefdec6cb2882154d18d0de3404c0b446818984f15cc275f251c16cbf06980",
+    "observer_stage_manifest_sha256": "92a4c767623b9ec9c583379e651898673616cbc7f830fb3e5db1763a9f9543de",
+    "new_deployment_receipts": 0,
+    "remote_operations": 0,
+    "source_transfers": 0,
+    "native_feishu_messages": 0,
+    "live_missions": 0
+  }
+}

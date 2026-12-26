@@ -1,0 +1,41 @@
+{
+  "canonical_runner": {
+    "failed": 0,
+    "files": 63,
+    "log_sha256": "bdddb9148c78011a6a75c9a26825e8c7e951e86846a66c76489c295ef91284c4",
+    "passed": 842,
+    "skipped": 4
+  },
+  "e3_live_windows": 12,
+  "e3_qualifying_live_deliveries": 0,
+  "formal_cards_accepted": 8,
+  "formal_cards_total": 20,
+  "native_original_and_projected_boot_receipt_sha256": "9278c86237d479caa2a35c9e687be5e20dc7c7dfbd30c0baa92de051ad872a07",
+  "native_restart_policy_receipt_sha256": "1838eed2a5ef92a97b302fd2c6e4445a1cce32c448b33e50696782a0fc72af67",
+  "one_shot_transition_red_log_sha256": "850d32c7b6687e0673b93690adc3c962ac872f8ff711324cd68fcc5ade612c10",
+  "schema": "hermes-e3-single-attempt-baseline-and-selection-local-v1",
+  "scope": {
+    "automatic_retry": "one-shot maintenance Restart=no projected, no actual server change; setup-time exit 78 tested on Mac subprocesses",
+    "feishu_root_sends": 0,
+    "field_starts": 0,
+    "model_calls": 0,
+    "old_baseline_maintenance": "local deterministic proof. Genuine old loaded evidence first appears only in a new exact maintenance instance",
+    "selector_transition": "local isolated apply and lost acknowledgement readback; not integrated with the same-unit official production activation",
+    "stock_rollback": "availability-recovery approval and real native procedure outstanding; no E3 promotion implied",
+    "transfers_to_remote": 0
+  },
+  "source_sha256": {
+    "field_sender_startup_observer.py": "6d19d0738c1d8862e432e85ddf98033434e71326a4a3c17ba6318de4cb3d50db",
+    "field_sender_startup_package.py": "b3e985004d746ae48760a2a0a12d1aaa4b0252b906244cec423175f3a9df5e04",
+    "field_ubuntu_baseline_bootstrap.py": "34fa26e1a1a556423bacc41a331803e68f2d4a6a763ee127a35c5ef57c26800e",
+    "field_ubuntu_observer_readback.py": "6a87e2019dc47e02dd173194a8a51113a9c1861e0af955a118ea1ad160dbcc6c",
+    "field_ubuntu_observer_reference_transition.py": "6d52e5c14142fea08a09f3ed18428a34d13db7ef20b94ca71cac3dbfbe3e8480",
+    "field_ubuntu_unit_transition.py": "a4eb9c05e363b0ef4344de4263f328e8807e22533bbc1bae4a62300f706ed14f",
+    "test_field_sender_startup_observer.py": "46cc660894a7dc792676804571132fdfcb6a049dddf402526f04648035394db2",
+    "test_field_sender_startup_package.py": "988d2496502b5bb1a040ba8e40d7f98464cca11db9ab3a90cda5b6eb4a964b77",
+    "test_field_ubuntu_baseline_bootstrap.py": "72326bc5cf9b8c9bd2571c51eec93209c92a205fb2356abd0ad7803783f47fea",
+    "test_field_ubuntu_observer_readback.py": "ce5edb3537739141fa0fd59a7dfcea7ce25db242b12baf7b0ed80c0c380e21eb",
+    "test_field_ubuntu_observer_reference_transition.py": "0c6419cd75ed6661c00578b910bd0e9427f4452373fbd463d4843639e4193e78",
+    "test_field_ubuntu_unit_transition.py": "872e492d673c3d3a966c8e825c27a188576352e28e352794975bafd119d6896b"
+  }
+}

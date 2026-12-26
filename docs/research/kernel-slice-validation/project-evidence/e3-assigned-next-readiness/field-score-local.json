@@ -1,0 +1,34 @@
+{
+  "scope": "local synthetic receipt custody, exact worker-rendered excerpts, private artifact verification; no field actions",
+  "unchanged_frozen_field_candidate": "67708046068cc9a65bd030e1742305d7265907062e35edfb545413391181b7db",
+  "local_source_pins": {
+    "integration/native_mission_worker.py": "80943596402b721aaa33a8e1366440ea5d8600b9778605f0ffbf3f033ae48d36",
+    "integration/private_mission_transport.py": "6269c624e61dc11f2c9c6b2f280e03da1b3a0686395c515901318c36322d59ba",
+    "integration/test_native_worker_rendered_excerpt.py": "3d5a555d19ed50d14eedf651be01188768e7aa1aadefc105fea37b16b4dc79ca",
+    "project-evidence/e3-assigned-next-readiness/field_score.py": "99647186a4d2467b59fc317d72c65e89b91d6a06869e470056b9e1596e945e00",
+    "project-evidence/e3-assigned-next-readiness/test_field_score.py": "64745e25a9a8348d93ee327c9e5e5f868ed923d291584e32ae2c5ee5d7d14de3"
+  },
+  "tests": {
+    "files": 144,
+    "passed": 1016,
+    "failed": 0,
+    "log_sha256": "0c383301c1233df20e91f5b7b2807799b426b0b8cbbe29c2eec09050208904f6",
+    "field_scoring_tests": 17,
+    "new_rendered_excerpt_tests": 10
+  },
+  "verified": [
+    "exact provider-facing clipping and original source identity; no extra GET or model call",
+    "non-success HTTP body recorded if rendered; failed fetch has no excerpt",
+    "original terminal packet/receipt plus secure portable worker read",
+    "tampered same-length text cannot be emitted by source-side reader",
+    "author raw turns, exact signed input/browser artifact, and rendered source evidence",
+    "evidence missing or changed cannot credit author-unseen status"
+  ],
+  "requires_real_field_confirmation": [
+    "authorized candidate pin/route and group trigger",
+    "original source excerpt collection before scoring",
+    "two independent positive private products and actual original receipts"
+  ],
+  "field_missions_started": 0,
+  "field_deployed": false
+}

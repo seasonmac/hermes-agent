@@ -1,0 +1,59 @@
+{
+  "candidate_double_replay_byte_identical": true,
+  "changed": {
+    "private_feishu_service.py": "385a9955ca607f598f12ac14d2d822a11a933aacd799bf9a9882a3c1e31fd3b1",
+    "private_mission.py": "3be69dea898b0c17a901821c9fc41a5343bc0d3996a56f5368dc1d745604ce3d"
+  },
+  "deployed": false,
+  "exact_source_recapture_byte_identical": true,
+  "external_operations": 0,
+  "field_missions_started": 0,
+  "field_plan_resealed": false,
+  "files": 96,
+  "fixture_sha256": "e71bfa8b9a777083ac2d390382e82687c45401f3893be1c816f340d9e319da98",
+  "focused_tests": {
+    "archive_built_successor": 11,
+    "failed": 0,
+    "pristine_reproduction": 5,
+    "pristine_reproduction_test_sha256": "dd71bcc703bc272c606ad281ecc036e53a0570ea32c1e76c593baf9d45f6121a",
+    "rebuilt_suite_log_sha256": "8b858b420fa0b2885dbf94e05e2867575c328adc81389952f547b191a29214a6",
+    "successor_test_sha256": "b5b2588c3f02044557fad49f6c5027c303cfeb7a2e76d3e6e65e5a619572a0e1"
+  },
+  "forbidden_events": 0,
+  "historical_input_files": 1117,
+  "historical_jobs": 27,
+  "imports": {
+    "all_local_import_origins_verified": true,
+    "ed25519_sign_verify": true,
+    "files": 96,
+    "machine": "arm64",
+    "os": "Darwin",
+    "python": "3.14.9",
+    "python_modules_imported": 91,
+    "sqlite": "3.53.1",
+    "tree_sha256": "d6f93a330e986a6ef9c3bab8e7268c7b9d0e64f64bc77b0f16b4455e544abf95",
+    "venv_distributions": {
+      "cffi": "2.1.1",
+      "cryptography": "50.0.2",
+      "pip": "26.2.2",
+      "pycparser": "3.11"
+    }
+  },
+  "independent_fresh_builds_match": true,
+  "isolation_probes_blocked": [
+    "socket.__new__",
+    "subprocess.Popen",
+    "read outside frozen inputs"
+  ],
+  "kind": "prospective_local_candidate",
+  "only_release_identity_changed": true,
+  "patch_sha256": "695a55b9ebfb7975ed928c07a14d8cd6c9e48f505f798fa0c0a918453a074efb",
+  "previous": "4f21b4e69f41bff64eb81ef56cdfb1075188c7cbad98860f15cec3e19eeb7c99",
+  "previous_source_archive_sha256": "646cb6a4076c0a9cc5c32350b81e8bbf1b08a1f9c7e5807fc0c69383473d9feb",
+  "prior_replay_sha256": "acd6c5d09070a0693cf091112e0ae52cdefe6903fcea7a3f7f3deba72c5d7353",
+  "release": "d6f93a330e986a6ef9c3bab8e7268c7b9d0e64f64bc77b0f16b4455e544abf95",
+  "replay_sha256": "400de777163fe02e1c96dcdb4eb8b5c8f25612f39c4f4861a585407a3b969cf3",
+  "source_archive_sha256": "8f3346e705b90442e3dd75d2ac501253b583124275a4707d6a0648b14514bd9a",
+  "source_lock_sha256": "3834a7f3d5ae70085db37f6669bd44be91e58712cb194276a08db4877746ff96",
+  "validation_scope": "Offline source recapture, independent rebuilds, isolated imports, retained historical replay and local fixture tests."
+}

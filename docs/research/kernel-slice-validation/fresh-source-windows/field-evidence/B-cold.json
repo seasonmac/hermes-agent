@@ -1,0 +1,341 @@
+{
+  "mission": "season-private-test-bdfae0e00c68bb7b",
+  "seed_origin": "prepared_peer",
+  "sender_node": "ubuntu",
+  "receiver_node": "mac",
+  "authenticated_seed_count": 1,
+  "private_plan_admissions": 1,
+  "final_group_reply_count": 1,
+  "group_trigger_sha256": "6cfc826ccc777217ffb9d93727090e59f71f73dcbfbba7f30ff11316121906ab",
+  "final_group_reply_sha256": "b0c9e25fa34766ae43f601bd91ba2493580364c8924c9da6e7eb0029cc86c179",
+  "native_callback_sha256": "cfbebe74f8a8c74d9e480b1c64b8d1c23538bc89b3d442f84d9074ca2f4c33c1",
+  "group_goal_sha256": "f94ee016ad19ffa7d4fdfedd785ec3f0eafdca2b10df040cb0dd3ca60d77ae46",
+  "contract_sha256": "a98249a490c1255d777e0863aad167768230936db3a5b54782198bc993653fbb",
+  "result_evidence_sha256": "ee781294efa6cdca0d9df318c7866cb32ef347dc3a1f1fae0bf47b2ff231ad6a",
+  "verified_group_result": "Mission season-private-test-bdfae0e00c68bb7b，已完成 3 轮调查。\n第 1 轮　season-private-test-bdfae0e00c68bb7b.1：独立原生意见 无，有效准入 未获准入，私有预检未运行。调查者认为私有环境无法独立验证所需能力。研发启动 0 次，已打包 0 个，私有预检通过 0 个。同伴停止了本次调查；现有回执未证实可提前结束其余轮次。\n第 2 轮　season-private-test-bdfae0e00c68bb7b.r1.1：独立原生意见 无，有效准入 未获准入，私有预检未运行。调查者认为私有环境无法独立验证所需能力。研发启动 0 次，已打包 0 个，私有预检通过 0 个。同伴停止了本次调查；现有回执未证实可提前结束其余轮次。\n第 3 轮　season-private-test-bdfae0e00c68bb7b.r2.1：独立原生意见 无，有效准入 未获准入，私有预检未运行。调查者认为私有环境无法独立验证所需能力。研发启动 0 次，已打包 0 个，私有预检通过 0 个。同伴停止了本次调查；现有回执未证实可提前结束其余轮次。",
+  "independently_audited_projects": [],
+  "group_rounds": {
+    "origin": "season-private-test-bdfae0e00c68bb7b",
+    "original_contract_sha256": "a98249a490c1255d777e0863aad167768230936db3a5b54782198bc993653fbb",
+    "additional_round_limit": 2,
+    "results": [
+      {
+        "mission": "season-private-test-bdfae0e00c68bb7b",
+        "sha256": "72fb37e648d2e758e6dd66503cc6b0b0f4d130bfbdd646d14a0d531add0015b7"
+      },
+      {
+        "mission": "season-private-test-bdfae0e00c68bb7b.r1",
+        "sha256": "248b8fe643bc8526a746ab20ba96132b5cea87ff9325eeeafed6e4b824d5349f"
+      },
+      {
+        "mission": "season-private-test-bdfae0e00c68bb7b.r2",
+        "sha256": "e45dae5fd3fea185f28cfcb116432bd87562695318a16baeba02b32085a90a6b"
+      }
+    ]
+  },
+  "audited_round_summaries": [
+    {
+      "mission": "season-private-test-bdfae0e00c68bb7b",
+      "summary": "season-private-test-bdfae0e00c68bb7b.1：独立原生意见 无，有效准入 未获准入，私有预检未运行。调查者认为私有环境无法独立验证所需能力。研发启动 0 次，已打包 0 个，私有预检通过 0 个。",
+      "ledger_facts_sha256": "3ffb3912de6c1133906904349089b016335ce9d1d78732e4b957a77e29f32dd5"
+    },
+    {
+      "mission": "season-private-test-bdfae0e00c68bb7b.r1",
+      "summary": "season-private-test-bdfae0e00c68bb7b.r1.1：独立原生意见 无，有效准入 未获准入，私有预检未运行。调查者认为私有环境无法独立验证所需能力。研发启动 0 次，已打包 0 个，私有预检通过 0 个。",
+      "ledger_facts_sha256": "02ddb1d6e5c03abff6e9181fffff57da8cf7b0d1bb47292c3e61f14307bc9500"
+    },
+    {
+      "mission": "season-private-test-bdfae0e00c68bb7b.r2",
+      "summary": "season-private-test-bdfae0e00c68bb7b.r2.1：独立原生意见 无，有效准入 未获准入，私有预检未运行。调查者认为私有环境无法独立验证所需能力。研发启动 0 次，已打包 0 个，私有预检通过 0 个。",
+      "ledger_facts_sha256": "2757445a644c432b35dd569c6cddef22579f5e2efe1d9e33abbef406aaf2f800"
+    }
+  ],
+  "ledgers": [
+    {
+      "mission": "season-private-test-bdfae0e00c68bb7b",
+      "ledger_role": "parent",
+      "attempts": [
+        {
+          "node": "mac",
+          "step": "plan",
+          "state": "completed",
+          "receipt_sha256": "a12faed70b481fdceb58569dc2f717c33cf499a61b02427c2ec159da3c9ab8a3",
+          "provider_requests": 4,
+          "reported_tokens": 16311,
+          "native_gets": 4,
+          "evidence_trace": {
+            "attempt_id": "turn:37b4c3a8a68a76ef6454c9d0e7253347e37dadb59034e0c0de03ebeca2d03123",
+            "submission_sha256": "4f8a474bcd275757d4b3715e16dadda7600885a0c71784b43a769bf32ff550ee",
+            "successful_reads": [
+              {
+                "url_sha256": "234e50d28660527fc156d10456adc6258da1235c078262dfcbc4f08948fa1b27",
+                "content_sha256": "c660b2e92b3cdf6430939ed641deec2c784971e61e84956d2ed71e52cf470348",
+                "bytes": 10590,
+                "truncated": false
+              },
+              {
+                "url_sha256": "9e08bed27b837b1d61d025bd9dd5797505e9604ba92adc39fe304be474341c14",
+                "content_sha256": "25b72487e6a8b467233295a17aeb1890a6cd152ca6eb0e163c7a1d0bc8e10b6d",
+                "bytes": 2083,
+                "truncated": false
+              },
+              {
+                "url_sha256": "4504377a36b9b9b586223dab04b391773f5cd9beac48a0465c9404614d08f105",
+                "content_sha256": "6deaab69a23b256a4dfe0d7abcabd4d21d90ce8939de0540e63a5ecf95a216b0",
+                "bytes": 1389,
+                "truncated": false
+              },
+              {
+                "url_sha256": "1740ad5f1ad1c9220e70a1dd79b007744d1bd274b40c86298897ef1450728b1c",
+                "content_sha256": "fb9e9b89b80d61ae519afc6a8ed2ec3ada7f97e0b3507dad9b5e87c96bfcd893",
+                "bytes": 67,
+                "truncated": false
+              }
+            ]
+          }
+        },
+        {
+          "node": "mac",
+          "step": "summary",
+          "state": "completed",
+          "receipt_sha256": "bf6120b637d7c6b27425d3096255880fd6f5d4a17aab85c0d41049ec7b2546e0",
+          "provider_requests": 1,
+          "reported_tokens": 2252,
+          "native_gets": 0,
+          "evidence_trace": {
+            "attempt_id": "turn:10ff0b96fb1e0746491318cc70430e502ab8ee3978ee232457bf003fcb0e0716",
+            "submission_sha256": "9a3cd2550f67c5dbfdf659cecf555aabd6204982a2b9b93df09d205e6263610a",
+            "successful_reads": []
+          }
+        }
+      ],
+      "totals": {
+        "provider_requests": 5,
+        "reported_tokens": 18563,
+        "native_gets": 4,
+        "development_starts": 0,
+        "private_packages": 0,
+        "external_delivery_intents": 0
+      }
+    },
+    {
+      "mission": "season-private-test-bdfae0e00c68bb7b",
+      "ledger_role": "independent_stop_review",
+      "attempts": [
+        {
+          "node": "ubuntu",
+          "step": "proposal",
+          "state": "completed",
+          "receipt_sha256": "759cfa53a5aa1e2c620bdb89ef26acc0976b176276808a9a26f9d97768f06b3c",
+          "provider_requests": 1,
+          "reported_tokens": 7009,
+          "native_gets": 0,
+          "evidence_trace": {
+            "attempt_id": "turn:c96707c8e199cd863a7320dd3cddefbbbc81665768e8f180be614d8e6f5f31f8",
+            "submission_sha256": "3eb1ecfcf0725569e9bfbbf906e392a0129b49eb1b69cbcd095d7b0b2a256772",
+            "successful_reads": [],
+            "parent_plan": {
+              "attempt_id": "turn:37b4c3a8a68a76ef6454c9d0e7253347e37dadb59034e0c0de03ebeca2d03123",
+              "submission_sha256": "4f8a474bcd275757d4b3715e16dadda7600885a0c71784b43a769bf32ff550ee"
+            }
+          }
+        }
+      ],
+      "totals": {
+        "provider_requests": 1,
+        "reported_tokens": 7009,
+        "native_gets": 0,
+        "development_starts": 0,
+        "private_packages": 0,
+        "external_delivery_intents": 0
+      }
+    },
+    {
+      "mission": "season-private-test-bdfae0e00c68bb7b.r1",
+      "ledger_role": "parent",
+      "attempts": [
+        {
+          "node": "mac",
+          "step": "plan",
+          "state": "completed",
+          "receipt_sha256": "8d500c98e62c4a159caf87e5ace30daff4dda9e6c7d956fde78d777277a4a86a",
+          "provider_requests": 2,
+          "reported_tokens": 17419,
+          "native_gets": 2,
+          "evidence_trace": {
+            "attempt_id": "turn:fbb1261294709eedd75649f602f6d09b30d93c8943e882a18a2920c66f7eb516",
+            "submission_sha256": "e88b2b2d838778d52eea22574ebd10e5b14ff887bb77793b8c58b50e41f7c4f8",
+            "successful_reads": [
+              {
+                "url_sha256": "19c0e35584eeb275f0e4da889c8b72a47ca6fba3f7d409dd8dc70f0a81ffa0d3",
+                "content_sha256": "69714671edb8e5c71d9c90667b8f19d228e9513138d248ab9fa0429abedd2a07",
+                "bytes": 2077,
+                "truncated": false
+              },
+              {
+                "url_sha256": "dc6053af65209c5c0c444c2ab07f3410e32450bc63e0028166cb669448d1d326",
+                "content_sha256": "1f929062210c17b37ec4c9f145370409f26f9e17e4f86532752bbb8ff24d5696",
+                "bytes": 67,
+                "truncated": false
+              }
+            ]
+          }
+        },
+        {
+          "node": "mac",
+          "step": "summary",
+          "state": "completed",
+          "receipt_sha256": "c8fbc4b6fd74d97564c66d623e74c805eb508a11e249209fee7b135d8d083fc0",
+          "provider_requests": 1,
+          "reported_tokens": 1944,
+          "native_gets": 0,
+          "evidence_trace": {
+            "attempt_id": "turn:3e766dd608d6f1963a77b67c26daf7b38c2a0abb160212258beb782724c28267",
+            "submission_sha256": "4119f39af6fc2c8f84c129dcadf2ad96b2043bf868f45f02ee3c5c125742a773",
+            "successful_reads": []
+          }
+        }
+      ],
+      "totals": {
+        "provider_requests": 3,
+        "reported_tokens": 19363,
+        "native_gets": 2,
+        "development_starts": 0,
+        "private_packages": 0,
+        "external_delivery_intents": 0
+      }
+    },
+    {
+      "mission": "season-private-test-bdfae0e00c68bb7b.r1",
+      "ledger_role": "independent_stop_review",
+      "attempts": [
+        {
+          "node": "ubuntu",
+          "step": "proposal",
+          "state": "completed",
+          "receipt_sha256": "2a05e67b09f268c406e23882424e74ad4c888bc666d13dea60edadff4bac73b1",
+          "provider_requests": 2,
+          "reported_tokens": 21173,
+          "native_gets": 2,
+          "evidence_trace": {
+            "attempt_id": "turn:d7c959392ae8c6ee9d45e8bb61be7ef1345db062d88602d32462e3b793ecf264",
+            "submission_sha256": "87e41e0f3557954283dffcef8dc83c0d72c1c5ae240f13c06418571b235ed8d4",
+            "successful_reads": [
+              {
+                "url_sha256": "19c0e35584eeb275f0e4da889c8b72a47ca6fba3f7d409dd8dc70f0a81ffa0d3",
+                "content_sha256": "359ed3f9a1a23c37b16fb26e89699a0bfc31577dcaa175ff760a124d0c7334b2",
+                "bytes": 2077,
+                "truncated": false
+              },
+              {
+                "url_sha256": "9e08bed27b837b1d61d025bd9dd5797505e9604ba92adc39fe304be474341c14",
+                "content_sha256": "43f2ea8e52594daba77295fb8f09221df64bec0bdef26b5eef45e79c55e912b0",
+                "bytes": 2083,
+                "truncated": false
+              }
+            ],
+            "parent_plan": {
+              "attempt_id": "turn:fbb1261294709eedd75649f602f6d09b30d93c8943e882a18a2920c66f7eb516",
+              "submission_sha256": "e88b2b2d838778d52eea22574ebd10e5b14ff887bb77793b8c58b50e41f7c4f8"
+            }
+          }
+        }
+      ],
+      "totals": {
+        "provider_requests": 2,
+        "reported_tokens": 21173,
+        "native_gets": 2,
+        "development_starts": 0,
+        "private_packages": 0,
+        "external_delivery_intents": 0
+      }
+    },
+    {
+      "mission": "season-private-test-bdfae0e00c68bb7b.r2",
+      "ledger_role": "parent",
+      "attempts": [
+        {
+          "node": "mac",
+          "step": "plan",
+          "state": "completed",
+          "receipt_sha256": "dc9bc28857f8aa17424f9c87b572e6b4a02017bfde465d1d1daa83927afcd376",
+          "provider_requests": 1,
+          "reported_tokens": 10062,
+          "native_gets": 0,
+          "evidence_trace": {
+            "attempt_id": "turn:496c35f503c755d67acf89b5d6dd2f398dd0e6879a0f2677e5f1b009df2c4d36",
+            "submission_sha256": "a01e6742411cfe7160d7a10575c6ef9d88cb363ed3753081060424ed6d2fd1a3",
+            "successful_reads": []
+          }
+        },
+        {
+          "node": "mac",
+          "step": "summary",
+          "state": "completed",
+          "receipt_sha256": "2ae8809a63c612f2eb6523eecb0a6504394b4272d7b557d642da68523be41187",
+          "provider_requests": 1,
+          "reported_tokens": 1656,
+          "native_gets": 0,
+          "evidence_trace": {
+            "attempt_id": "turn:0880a548ea680912acf7ef1774b6d8f6cd2e2ab966d715c410540dad8c674272",
+            "submission_sha256": "d5195f6a3512be4ab9a4aefaadf956a529d0d9c38fe1a6d90726ca88606a2864",
+            "successful_reads": []
+          }
+        }
+      ],
+      "totals": {
+        "provider_requests": 2,
+        "reported_tokens": 11718,
+        "native_gets": 0,
+        "development_starts": 0,
+        "private_packages": 0,
+        "external_delivery_intents": 0
+      }
+    },
+    {
+      "mission": "season-private-test-bdfae0e00c68bb7b.r2",
+      "ledger_role": "independent_stop_review",
+      "attempts": [
+        {
+          "node": "ubuntu",
+          "step": "proposal",
+          "state": "completed",
+          "receipt_sha256": "1abae88ce3ac78bca4276e28bfca93319b1724abe1e4e27c4d332424f9ddfa6d",
+          "provider_requests": 1,
+          "reported_tokens": 11777,
+          "native_gets": 0,
+          "evidence_trace": {
+            "attempt_id": "turn:6fa28deddfd481efd766a9aa753e84083db086b6eba40e45eded912349e0c391",
+            "submission_sha256": "daa2ee3865428099c7ce26fafd3257e87df918bdf74d4eac7d42eda3ea969a86",
+            "successful_reads": [],
+            "parent_plan": {
+              "attempt_id": "turn:496c35f503c755d67acf89b5d6dd2f398dd0e6879a0f2677e5f1b009df2c4d36",
+              "submission_sha256": "a01e6742411cfe7160d7a10575c6ef9d88cb363ed3753081060424ed6d2fd1a3"
+            }
+          }
+        }
+      ],
+      "totals": {
+        "provider_requests": 1,
+        "reported_tokens": 11777,
+        "native_gets": 0,
+        "development_starts": 0,
+        "private_packages": 0,
+        "external_delivery_intents": 0
+      }
+    }
+  ],
+  "controller_failures": 0,
+  "operator_redrives": [],
+  "blocked_events": [],
+  "cold_replay": {
+    "scope": "private copy of full shared SQLite with relocated lock directory",
+    "result": "ignore",
+    "redelivery_fresh_nonce": "ignore",
+    "same_sender_ack_replayed": true,
+    "same_sql_dump": true,
+    "new_private_dispatches": 0,
+    "new_group_sends": 0,
+    "new_native_or_provider_requests": 0
+  }
+}

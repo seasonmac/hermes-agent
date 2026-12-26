@@ -1,0 +1,56 @@
+{
+  "window": "B",
+  "release": "7312df538992b39218d6c66034474f65f0eca5d0685fa1f78c7bb96019560699",
+  "status": "replied",
+  "authenticated_starts": 1,
+  "original_replies": 1,
+  "original_reply_dual_native_readback": true,
+  "controller_failures": 0,
+  "controller_error_class": null,
+  "operator_redrives": 0,
+  "coverage": {
+    "precommitted_member_count": 6,
+    "covered_precommitted_members": 6,
+    "native_index_captures": [
+      {
+        "status": 200,
+        "truncated": false,
+        "matching_members": true,
+        "receipt_sha256": "241e276e28bc1221e687000e6823305fb2aafb2eae613d4c8cb1233b8d837580",
+        "index_sha256": "ae78b2bd940927ed3f8e4e1a56463aa84e23a90478b7326ec9d88c4ee7babc9a",
+        "sealed_rows_in_capture": 6,
+        "shown_rows": 6
+      }
+    ]
+  },
+  "independent_reviews": [
+    {
+      "step": "independent-review",
+      "state": "completed",
+      "receipt_sha256": "8a4a3d400a7e998d59de5fac29c87d01d2744b550e554184b3d8ad72b02e7d14",
+      "native_exit_reason": "text_response(finish_reason=stop)",
+      "provider_requests": 1,
+      "wire": [
+        {
+          "http_status": 200,
+          "finish_reason": "stop",
+          "visible_bytes": 1828,
+          "tool_calls": false
+        }
+      ]
+    }
+  ],
+  "signed_private_packages": 0,
+  "exact_package_unseen_input_passes": 0,
+  "credited_delivery_receipts": [],
+  "totals": {
+    "provider_requests": 18,
+    "reported_tokens": 128007,
+    "requests_with_reported_tokens": 18,
+    "native_gets": 9,
+    "development_starts": 0,
+    "candidate_packages": 0,
+    "release_acceptance_rows": 0,
+    "invoice_amount": null
+  }
+}

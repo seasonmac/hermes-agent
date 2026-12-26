@@ -1,0 +1,86 @@
+{
+  "windows": [
+    {
+      "mission": "season-private-test-fb7b195aa52586da",
+      "provider_requests": 18,
+      "reported_tokens": 119621,
+      "native_receipts": 12,
+      "status": "awaiting_statement",
+      "identifiable_requests": 18,
+      "ambiguous_response_ids": 0,
+      "unkeyed_requests": 0,
+      "incomplete_submission_log": false,
+      "amounts": null
+    },
+    {
+      "mission": "season-private-test-26a430c167afc408",
+      "provider_requests": 23,
+      "reported_tokens": 175447,
+      "native_receipts": 14,
+      "status": "awaiting_statement",
+      "identifiable_requests": 23,
+      "ambiguous_response_ids": 0,
+      "unkeyed_requests": 0,
+      "incomplete_submission_log": false,
+      "amounts": null
+    },
+    {
+      "mission": "season-private-test-8a4cf86b2a1b336b",
+      "provider_requests": 19,
+      "reported_tokens": 162315,
+      "native_receipts": 9,
+      "status": "awaiting_statement",
+      "identifiable_requests": 19,
+      "ambiguous_response_ids": 0,
+      "unkeyed_requests": 0,
+      "incomplete_submission_log": false,
+      "amounts": null
+    },
+    {
+      "mission": "season-private-test-bdfae0e00c68bb7b",
+      "provider_requests": 14,
+      "reported_tokens": 89603,
+      "native_receipts": 9,
+      "status": "awaiting_statement",
+      "identifiable_requests": 14,
+      "ambiguous_response_ids": 0,
+      "unkeyed_requests": 0,
+      "incomplete_submission_log": false,
+      "amounts": null
+    },
+    {
+      "mission": "season-private-test-c9212caafc8314e7",
+      "provider_requests": 24,
+      "reported_tokens": 221682,
+      "native_receipts": 11,
+      "status": "awaiting_statement",
+      "identifiable_requests": 24,
+      "ambiguous_response_ids": 0,
+      "unkeyed_requests": 0,
+      "incomplete_submission_log": false,
+      "amounts": null
+    },
+    {
+      "mission": "season-private-test-5163ed5db69dbb2d",
+      "provider_requests": 17,
+      "reported_tokens": 125246,
+      "native_receipts": 9,
+      "status": "awaiting_statement",
+      "identifiable_requests": 17,
+      "ambiguous_response_ids": 0,
+      "unkeyed_requests": 0,
+      "incomplete_submission_log": false,
+      "amounts": null
+    }
+  ],
+  "combined": {
+    "provider_requests": 115,
+    "reported_tokens": 893914,
+    "status": "awaiting_statement",
+    "identifiable_requests": 115,
+    "ambiguous_response_ids": 0,
+    "unkeyed_requests": 0,
+    "incomplete_submission_log": false,
+    "amounts": null
+  }
+}

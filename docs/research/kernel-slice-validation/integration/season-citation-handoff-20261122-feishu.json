@@ -1,0 +1,73 @@
+{
+  "authenticated_start_projection_count": 1,
+  "exact_reply_body_verified": true,
+  "exact_test_goal_verified": true,
+  "group_matches": true,
+  "live_feishu_get_count": 2,
+  "mission": "season-private-test-ae22530dfeaa18e3",
+  "native_parent_matches": true,
+  "native_thread_count_available": false,
+  "operator_redrives": 0,
+  "original_reply_id_count": 1,
+  "reply_body_sha256": "f5cb0401fbce118881541db11cef9d7fa661869415a536926b7cab92659578bb",
+  "reply_sha256": "fd1dfc98d581091860b25f4848cc7a563fa7877c4288386d776090ade32db12f",
+  "replying_mac_app_verified": true,
+  "sender_ubuntu_app_verified": true,
+  "shared_transitions": {
+    "private_group_reply_delivered": 1,
+    "private_work_queued": 1,
+    "private_work_returned": 1
+  },
+  "trigger_sha256": "68f4fe8e22ade57b4e903d367c6cd124c95e0982f13af3b6e8f4d70a17eb3d72",
+  "ubuntu_readback": {
+    "body_hash": "f5cb0401fbce118881541db11cef9d7fa661869415a536926b7cab92659578bb",
+    "mission": "season-private-test-ae22530dfeaa18e3",
+    "native_parent_verified": true,
+    "ubuntu_gateway_start_ack": 1,
+    "ubuntu_native_reads": 2,
+    "ubuntu_native_start_and_reply_verified": true
+  },
+  "private_channel": {
+    "mission": "season-private-test-ae22530dfeaa18e3",
+    "old_channel_rows_unchanged": true,
+    "signed_packages": {}
+  },
+  "live_round_findings": [
+    {
+      "round": 1,
+      "owner": "ubuntu",
+      "step": "proposal",
+      "verdict": null,
+      "submission_sha256": "6c5c86809c62a57342f406a57b8147954456e0d03bb6534e670c209fa0e998fc",
+      "reason": "[UNTESTABLE] The requester needs offline sentence-level French→English machine translation on Windows 10 (free, self-contained, no admin rights, no internet). This requires an MT model or engine that cannot run inside a static HTML page, and our private QA can only verify rendered text and field values from fill/click interactions. No independently testable first slice of actual translation capability exists within our DOM-only preflight scope. A dictionary or phrase reference would not meet the explicit sentence-translation requirement. The question body was partially truncated (requirements 4-6 clipped) but the title and visible body confirm the core need is full offline MT, which is untestable in our environment."
+    },
+    {
+      "round": 2,
+      "owner": "ubuntu",
+      "step": "proposal",
+      "verdict": null,
+      "submission_sha256": "0dded0229a1b4cc10c5827dcba70bd2454b551f0d47dc8086901a4180663fafe",
+      "reason": "[UNTESTABLE] The requester (DarkShadowxx, feishin issue #47, 130 reactions, 30 comments) explicitly needs: download playlists/artists for offline playback, format/bitrate selection for storage management, and a download overview page. Comments confirm the community need is real audio file download and offline playback (e.g., foinf: 'lack of offline caching is a big hurdle'; raphmim: 'without offline support it is unusable'; emifloofy: transcode songs stored locally). The core capabilities required — actual media file download, persistent filesystem storage, audio playback, and bitrate/format transcoding — are all listed as unavailable in private_qa_capabilities (no real filesystem handles, no persistent state, no media playback, no file-size/bitrate measurements, no worker/service worker). A UI-only simulation of a download overview page would not constitute the requester's stated need, which is genuinely downloading and playing music offline. No narrower slice of this request can be honestly tested in the private QA environment. The distinction between a functional download/overview UI and the actual offline playback need is unresolved in the requester's own words — they want to 'play my music in places with no or bad internet access,' which requires the unavailable capabilities. Sources: https://api.github.com/repos/jeffvli/feishin/issues/47 (sha256 3b541c6acc680a1486f047887cc7f5131d2db119ca6ef2814be09602a8447e7b), https://api.github.com/repos/jeffvli/feishin/issues/47/comments?per_page=10&page=1 (sha256 0a27297cbfed2f3afd3d4d985515dd59d8f270d301aec5be3404a3683bbdd07d). primary_request_url: https://github.com/jeffvli/feishin/issues/47. evidence_gap: Whether any UI-only slice (e.g., download queue/overview rendering) is separately requested by the requester versus being incidental to the core offline playback need — the requester's words treat download, storage management, and playback as one integrated need, not separable into a testable UI slice."
+    },
+    {
+      "round": 3,
+      "owner": "mac",
+      "step": "independent-review",
+      "verdict": "HOLD",
+      "submission_sha256": "b1463b6525bc1b0b31da0c5a56f74f8ec09c810a9a24097bd073c341fe987961",
+      "reason": "[UNTESTABLE] The primary request is a real, firsthand, unanswered SoftwareRecs question (LuC, Q95248): capture a static snapshot of the current page via a Firefox/LibreFox extension and read it comfortably without updates. The proposal honestly defers the core requested capability — the snapshot-capture step — and substitutes a paste-style offline reader with comfort controls. The requester's task is capture-then-read; a prototype that only renders pre-inlined article text exercises the reading half while the distinguishing capability (snapshotting a live page without dynamic content) is untestable in private QA, which has no network, no page loading, and no extension environment. Prior rounds on adjacent offline needs also consistently failed private capability verification. Conditions 1–4 describe UI simulations of reader comfort (visible text, font toggle, dark mode, width toggle); these are testable as DOM states but do not substantiate the requested snapshot capability. No new firsthand evidence resolves this gap."
+    }
+  ],
+  "controller_release": "ecffc4cf05c2a764f45956fbaeab1441126f54f4dcd015c90d8a3bf53577ce29",
+  "archived_replay_sha256": "d3da6ce1137e43c5a92d32973733d8427ef19ca86c28692a9ff7fef6b8035807",
+  "sealed_replay": {
+    "completed": 12,
+    "blocked": 2,
+    "network_or_process_calls": 0
+  },
+  "regression": {
+    "test_files": 83,
+    "passed": 487,
+    "failed": 0
+  }
+}
