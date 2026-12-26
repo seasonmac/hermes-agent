@@ -7,35 +7,37 @@ import re
 from gateway.config import Platform
 from gateway.owner_identity import same_owner
 from gateway.session_authorities import require_serving
+from gateway.session_authority import admission_row
+from gateway.session_persistence import authority_persistence
 from gateway.session_results import receipt_payload
-from hermes_state_local import POLICY_PREFIX
-from hermes_state_local_migration import LEGACY_PREFIX
-from hermes_state_runtime import RuntimeStoreError, find_session_admission
+from persistence.core.errors import AuthorityRefusal
 
 
 async def lookup_receipt(connection, ref, params):
     authority, actor = connection.authority, connection.actor
     require_serving(authority)
     if actor.profile_id != authority.profile_id or 'session:submit' not in actor.capabilities:
-        raise RuntimeStoreError('permission_denied')
+        raise AuthorityRefusal('permission_denied')
     request_id, principal_id, digest = (params[key] for key in ('request_id', 'principal_id', 'input_digest'))
     if (any(not isinstance(value, str) or not value for value in (ref.session_id, request_id, principal_id, digest))
             or not re.fullmatch(r'[0-9a-f]{64}', digest)
             or (params.get('include_result') is not None and type(params['include_result']) is not bool)):
-        raise RuntimeStoreError('invalid_params')
+        raise AuthorityRefusal('invalid_params')
     if principal_id != actor.subject:
         return {'receipt': None}
     # Read the durable acceptance below the session restore/attach layer. A normal receipt or
     # resume can adopt old session state. Even a cold lookup must leave the session untouched.
-    row = await asyncio.to_thread(find_session_admission, authority.db, principal_id=actor.subject,
-                                  session_id=ref.session_id, request_id=request_id)
+    store = authority_persistence(authority)
+    record = await asyncio.to_thread(store.admissions.find, principal_id=actor.subject,
+                                     session_id=ref.session_id, request_id=request_id)
+    row = admission_row(record) if record is not None else None
     require_serving(authority)
     if row is None or not _matches_plain_input(row, ref, digest):
         return {'receipt': None}
     if not _can_read(authority, actor, ref):
         return {'receipt': None}
     receipt = authority.project_receipt(ref, row)
-    return {'receipt': receipt_payload(authority.db, receipt, include_result=params.get('include_result') is True)}
+    return {'receipt': receipt_payload(store, receipt, include_result=params.get('include_result') is True)}
 
 
 def _can_read(authority, actor, ref):
@@ -49,16 +51,14 @@ def _can_read(authority, actor, ref):
         return (source is None or source.platform != Platform.LOCAL
                 or operator or same_owner(source.user_id, actor.subject))
     # Adopted local sessions can retain their legacy ID as the chat ID.
-    session = authority.db._read_one(
-        '''SELECT user_id, chat_id, EXISTS(
-               SELECT 1 FROM state_meta WHERE key IN (?, ?)
-           ) AS local_policy FROM sessions WHERE id=?''',
-        (POLICY_PREFIX + ref.session_id, LEGACY_PREFIX + ref.session_id, ref.session_id),
-    )
-    if session is None:
+    store = authority_persistence(authority)
+    record = store.sessions.get(ref.session_id)
+    if record is None:
         return False
-    local = session['local_policy'] or str(session['chat_id'] or '').startswith('local-')
-    return operator or not local or same_owner(session['user_id'], actor.subject)
+    marks = store.bindings.binding_marks(ref.session_id)
+    local = (marks.policy or marks.legacy
+             or str(record.chat_id or '').startswith('local-'))
+    return operator or not local or same_owner(record.user_id, actor.subject)
 
 
 def _matches_plain_input(row, ref, digest):

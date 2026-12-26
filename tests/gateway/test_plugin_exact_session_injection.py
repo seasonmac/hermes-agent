@@ -21,6 +21,7 @@ async def injection(monkeypatch, request):
     from gateway.platforms.event import MessageEvent
     from gateway.run import GatewayRunner
     from gateway.session_authority import initialize_session_authority
+    from gateway.session_persistence import authority_persistence
     from gateway.session_results import execution_result
     from hermes_cli.plugins import PluginContext, PluginManager, PluginManifest
     from hermes_constants import get_hermes_home
@@ -38,7 +39,7 @@ async def injection(monkeypatch, request):
     runner.adapters = {platform: adapter}
     authority = await initialize_session_authority(runner, profile_id="default", instance_id="owner")
     if thread_id is not None:
-        authority.db.enable_telegram_topic_mode(chat_id="42", user_id="42")
+        authority_persistence(authority).routing.enable_topic_mode(chat_id="42", user_id="42")
     runner._wire_adapter_handlers(adapter)
     turns = []
 
@@ -74,15 +75,15 @@ async def injection(monkeypatch, request):
         return ctx.inject_message("injected", session_key=key, expected_session_id=session_id)
 
     return SimpleNamespace(enqueue=enqueue, runner=runner, store=store, key=key, session_id=session_id,
-                           authority=authority, db=authority.db, owner=owner, live=live, turns=turns,
+                           authority=authority, db=authority_persistence(authority), owner=owner, live=live, turns=turns,
                            adapter=adapter, source=source)
 
 
 def _injection_row(injection):
-    from hermes_state_runtime import list_session_admissions
+    from gateway.session_authority import admission_row
 
-    return next((row for row in list_session_admissions(injection.db, session_id=injection.owner, pending_only=False)
-                 if row["payload"]["text"] == "injected"), None)
+    rows = [admission_row(r) for r in injection.db.admissions.list(session_id=injection.owner, pending_only=False)]
+    return next((row for row in rows if row["payload"]["text"] == "injected"), None)
 
 
 async def _settled_injection(case):
@@ -94,17 +95,17 @@ async def _settled_injection(case):
 
 
 def _assert_no_injected_turn(case, replacement):
-    from hermes_state_runtime import list_session_admissions
-
     assert case.turns == [("initial input", "42", case.session_id)]
     assert replacement != case.session_id and case.store.peek_session_id(case.key) == replacement
-    assert not list_session_admissions(case.db, session_id=replacement, pending_only=False)
+    assert not case.db.admissions.list(session_id=replacement, pending_only=False)
 
 
 def _advance_compression(case):
+    from persistence.conversation.sessions import NewSession
+
     replacement = "compressed-tip"
-    case.db.create_session(replacement, source="discord", parent_session_id=case.session_id)
-    case.db.end_session(case.session_id, end_reason="compression")
+    case.db.sessions.create(NewSession(session_id=replacement, source="discord", parent_session_id=case.session_id))
+    case.db.sessions.end(case.session_id, "compression")
     assert case.store.advance_compression_session(case.key, case.session_id, replacement) is not None
     return replacement
 
@@ -242,9 +243,11 @@ async def test_exact_keyed_injection_keeps_the_human_origin_in_a_shared_route(in
 @pytest.mark.parametrize("injection", ["telegram"], indirect=True)
 async def test_exact_injection_does_not_adopt_a_different_telegram_topic_binding(injection):
     case = injection
-    case.db.create_session("another-topic-session", source="telegram", user_id="42")
-    case.db.bind_telegram_topic(chat_id="42", thread_id="123", user_id="42", session_key=case.key,
-                                session_id="another-topic-session")
+    from persistence.conversation.sessions import NewSession
+
+    case.db.sessions.create(NewSession(session_id="another-topic-session", source="telegram", user_id="42"))
+    case.db.routing.bind_topic(chat_id="42", thread_id="123", user_id="42", session_key=case.key,
+                               session_id="another-topic-session")
     assert case.enqueue() is True
     settled = await _settled_injection(case)
     assert settled["outcome"] == "failed"
